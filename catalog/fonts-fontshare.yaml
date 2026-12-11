@@ -1,0 +1,1505 @@
+branch: fonts-fontshare
+title: Fontshare (full list)
+generated: true
+intro: 'Fonts listed by the Fontshare API on 2026-12-10. ITF Free Font License: load from Fontshare, never copy the files into another repo.'
+entries:
+- name: Kihim
+  url: https://www.fontshare.com/fonts/kihim
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Kihim Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Synonym
+  url: https://www.fontshare.com/fonts/synonym
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Synonym Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Gambarino
+  url: https://www.fontshare.com/fonts/gambarino
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Gambarino Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Technor
+  url: https://www.fontshare.com/fonts/technor
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Technor Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Gambetta
+  url: https://www.fontshare.com/fonts/gambetta
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Gambetta Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Comico
+  url: https://www.fontshare.com/fonts/comico
+  branch: fonts-fontshare
+  subcategory: Handwritten
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Comico Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Rowan
+  url: https://www.fontshare.com/fonts/rowan
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Rowan Fontshare
+  verified_by: auto
+  never_copy: true
+- name: General Sans
+  url: https://www.fontshare.com/fonts/general-sans
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: General Sans Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Sentient
+  url: https://www.fontshare.com/fonts/sentient
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Sentient Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Boska
+  url: https://www.fontshare.com/fonts/boska
+  branch: fonts-fontshare
+  subcategory: Serif, Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Boska Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Switzer
+  url: https://www.fontshare.com/fonts/switzer
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Switzer Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Tabular
+  url: https://www.fontshare.com/fonts/tabular
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Tabular Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Tanker
+  url: https://www.fontshare.com/fonts/tanker
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Tanker Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Expose
+  url: https://www.fontshare.com/fonts/expose
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Expose Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Striper
+  url: https://www.fontshare.com/fonts/striper
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Striper Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Boxing
+  url: https://www.fontshare.com/fonts/boxing
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Boxing Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Pilcrow Rounded
+  url: https://www.fontshare.com/fonts/pilcrow-rounded
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Pilcrow Rounded Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Melodrama
+  url: https://www.fontshare.com/fonts/melodrama
+  branch: fonts-fontshare
+  subcategory: Sans, Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Melodrama Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Kohinoor Zerone
+  url: https://www.fontshare.com/fonts/kohinoor-zerone
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Kohinoor Zerone Fontshare
+  verified_by: auto
+  never_copy: true
+- name: New Title
+  url: https://www.fontshare.com/fonts/new-title
+  branch: fonts-fontshare
+  subcategory: Sans, Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: New Title Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Aktura
+  url: https://www.fontshare.com/fonts/aktura
+  branch: fonts-fontshare
+  subcategory: Serif,  Blackletter, Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Aktura Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Alpino
+  url: https://www.fontshare.com/fonts/alpino
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Alpino Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Amulya
+  url: https://www.fontshare.com/fonts/amulya
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Amulya Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Array
+  url: https://www.fontshare.com/fonts/array
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Array Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Author
+  url: https://www.fontshare.com/fonts/author
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Author Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Bespoke Sans
+  url: https://www.fontshare.com/fonts/bespoke-sans
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Bespoke Sans Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Bespoke Serif
+  url: https://www.fontshare.com/fonts/bespoke-serif
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Bespoke Serif Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Bespoke Slab
+  url: https://www.fontshare.com/fonts/bespoke-slab
+  branch: fonts-fontshare
+  subcategory: Slab
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Bespoke Slab Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Bespoke Stencil
+  url: https://www.fontshare.com/fonts/bespoke-stencil
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Bespoke Stencil Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Clash Grotesk
+  url: https://www.fontshare.com/fonts/clash-grotesk
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Clash Grotesk Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Clash Display
+  url: https://www.fontshare.com/fonts/clash-display
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Clash Display Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Chubbo
+  url: https://www.fontshare.com/fonts/chubbo
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Chubbo Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Chillax
+  url: https://www.fontshare.com/fonts/chillax
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Chillax Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Cabinet Grotesk
+  url: https://www.fontshare.com/fonts/cabinet-grotesk
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Cabinet Grotesk Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Britney
+  url: https://www.fontshare.com/fonts/britney
+  branch: fonts-fontshare
+  subcategory: Script
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Britney Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Bonny
+  url: https://www.fontshare.com/fonts/bonny
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Bonny Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Bevellier
+  url: https://www.fontshare.com/fonts/bevellier
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Bevellier Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Archivo
+  url: https://www.fontshare.com/fonts/archivo
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Archivo Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Anton
+  url: https://www.fontshare.com/fonts/anton
+  branch: fonts-fontshare
+  subcategory: Sans, Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Anton Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Poppins
+  url: https://www.fontshare.com/fonts/poppins
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Poppins Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Bebas Neue
+  url: https://www.fontshare.com/fonts/bebas-neue
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Bebas Neue Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Dancing Script
+  url: https://www.fontshare.com/fonts/dancing-script
+  branch: fonts-fontshare
+  subcategory: Script
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Dancing Script Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Be Vietnam Pro
+  url: https://www.fontshare.com/fonts/beVietnam-pro
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Be Vietnam Pro Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Nunito
+  url: https://www.fontshare.com/fonts/nunito
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Nunito Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Azeret Mono
+  url: https://www.fontshare.com/fonts/azeret-mono
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Azeret Mono Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Crimson Pro
+  url: https://www.fontshare.com/fonts/crimson-pro
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Crimson Pro Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Oswald
+  url: https://www.fontshare.com/fonts/oswald
+  branch: fonts-fontshare
+  subcategory: Sans, Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Oswald Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Asap
+  url: https://www.fontshare.com/fonts/asap
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Asap Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Lora
+  url: https://www.fontshare.com/fonts/lora
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Lora Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Outfit
+  url: https://www.fontshare.com/fonts/outfit
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Outfit Fontshare
+  verified_by: auto
+  never_copy: true
+- name: JetBrains Mono
+  url: https://www.fontshare.com/fonts/jet-brains-mono
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: JetBrains Mono Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Epilogue
+  url: https://www.fontshare.com/fonts/epilogue
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Epilogue Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Work Sans
+  url: https://www.fontshare.com/fonts/work-sans
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Work Sans Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Spline Sans
+  url: https://www.fontshare.com/fonts/spline-sans
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Spline Sans Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Montserrat
+  url: https://www.fontshare.com/fonts/montserrat
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Montserrat Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Manrope
+  url: https://www.fontshare.com/fonts/manrope
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Manrope Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Public Sans
+  url: https://www.fontshare.com/fonts/public-sans
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Public Sans Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Fira Sans
+  url: https://www.fontshare.com/fonts/fira-sans
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Fira Sans Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Plus Jakarta Sans
+  url: https://www.fontshare.com/fonts/plus-jakarta-sans
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Plus Jakarta Sans Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Familjen Grotesk
+  url: https://www.fontshare.com/fonts/familjen-grotesk
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Familjen Grotesk Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Kola
+  url: https://www.fontshare.com/fonts/kola
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Kola Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Kalam
+  url: https://www.fontshare.com/fonts/kalam
+  branch: fonts-fontshare
+  subcategory: Handwritten
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Kalam Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Nippo
+  url: https://www.fontshare.com/fonts/nippo
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Nippo Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Hoover
+  url: https://www.fontshare.com/fonts/hoover
+  branch: fonts-fontshare
+  subcategory: Slab
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Hoover Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Erode
+  url: https://www.fontshare.com/fonts/erode
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Erode Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Roundo
+  url: https://www.fontshare.com/fonts/roundo
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Roundo Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Excon
+  url: https://www.fontshare.com/fonts/excon
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Excon Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Pally
+  url: https://www.fontshare.com/fonts/pally
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Pally Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Pencerio
+  url: https://www.fontshare.com/fonts/pencerio
+  branch: fonts-fontshare
+  subcategory: Script
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Pencerio Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Neco
+  url: https://www.fontshare.com/fonts/neco
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Neco Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Hind
+  url: https://www.fontshare.com/fonts/hind
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Hind Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Panchang
+  url: https://www.fontshare.com/fonts/panchang
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Panchang Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Space Grotesk
+  url: https://www.fontshare.com/fonts/space-grotesk
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Space Grotesk Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Styro
+  url: https://www.fontshare.com/fonts/styro
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Styro Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Paquito
+  url: https://www.fontshare.com/fonts/paquito
+  branch: fonts-fontshare
+  subcategory: Serif, Slab
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Paquito Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Zodiak
+  url: https://www.fontshare.com/fonts/zodiak
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Zodiak Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Quilon
+  url: https://www.fontshare.com/fonts/quilon
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Quilon Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Pramukh Rounded
+  url: https://www.fontshare.com/fonts/pramukh-rounded
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Pramukh Rounded Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Stardom
+  url: https://www.fontshare.com/fonts/stardom
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Stardom Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Sharpie
+  url: https://www.fontshare.com/fonts/sharpie
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Sharpie Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Supreme
+  url: https://www.fontshare.com/fonts/supreme
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Supreme Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Trench Slab
+  url: https://www.fontshare.com/fonts/trench-slab
+  branch: fonts-fontshare
+  subcategory: Slab
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Trench Slab Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Segment
+  url: https://www.fontshare.com/fonts/segment
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Segment Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Rosaline
+  url: https://www.fontshare.com/fonts/rosaline
+  branch: fonts-fontshare
+  subcategory: Script
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Rosaline Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Zina
+  url: https://www.fontshare.com/fonts/zina
+  branch: fonts-fontshare
+  subcategory: Display
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Zina Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Recia
+  url: https://www.fontshare.com/fonts/recia
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Recia Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Ranade
+  url: https://www.fontshare.com/fonts/ranade
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Ranade Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Rajdhani
+  url: https://www.fontshare.com/fonts/rajdhani
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Rajdhani Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Telma
+  url: https://www.fontshare.com/fonts/telma
+  branch: fonts-fontshare
+  subcategory: Script
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Telma Fontshare
+  verified_by: auto
+  never_copy: true
+- name: RX100
+  url: https://www.fontshare.com/fonts/rx-100
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: RX100 Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Plein
+  url: https://www.fontshare.com/fonts/plein
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Plein Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Satoshi
+  url: https://www.fontshare.com/fonts/satoshi
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Satoshi Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Khand
+  url: https://www.fontshare.com/fonts/khand
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Khand Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Red Hat Display
+  url: https://www.fontshare.com/fonts/red-hat-display
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Red Hat Display Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Sora
+  url: https://www.fontshare.com/fonts/sora
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Sora Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Literata
+  url: https://www.fontshare.com/fonts/literata
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Literata Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Merriweather Sans
+  url: https://www.fontshare.com/fonts/merriweather-sans
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Merriweather Sans Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Quicksand
+  url: https://www.fontshare.com/fonts/quicksand
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Quicksand Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Teko
+  url: https://www.fontshare.com/fonts/teko
+  branch: fonts-fontshare
+  subcategory: Sans
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Teko Fontshare
+  verified_by: auto
+  never_copy: true
+- name: Karma
+  url: https://www.fontshare.com/fonts/karma
+  branch: fonts-fontshare
+  subcategory: Serif
+  license: ITF Free Font License (install only)
+  cost: free
+  install: CDN link from fontshare.com
+  stack:
+  - css
+  - web
+  verified: true
+  note: Free for personal and commercial use from Fontshare; do not redistribute the files.
+  search: Karma Fontshare
+  verified_by: auto
+  never_copy: true

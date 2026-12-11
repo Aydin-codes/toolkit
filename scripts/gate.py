@@ -97,6 +97,8 @@ def main():
     paths = list(inbox_files()) + ([] if "--inbox" in sys.argv else branch_files())
     for p in paths:
         doc = load(p)
+        if doc.get("generated"):
+            continue
         entries = (doc.get("proposals") or []) if p.parent.name == "_inbox" else entries_of(doc)
         for e in entries:
             s = gate(e)

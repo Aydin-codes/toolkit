@@ -24,6 +24,7 @@ UA = {"User-Agent": "Mozilla/5.0 (toolkit validate)"}
 def schema_errors(files=None):
     errs, warns = [], []
     urls, seen_files = {}, files or branch_files()
+    gen_urls = {}  # generated lists may repeat a curated pick; they only have to be unique among themselves
     for p in seen_files:
         doc = load(p)
         rel = p.relative_to(ROOT).as_posix()
@@ -33,6 +34,7 @@ def schema_errors(files=None):
         if doc.get("branch") != p.stem:
             errs.append(f"{rel}: branch '{doc.get('branch')}' must equal the file name '{p.stem}'")
         names = set()
+        pool = gen_urls if doc.get("generated") else urls
         for i, e in enumerate(entries_of(doc)):
             w = f"{rel} > {e.get('name', i)}"
             errs += [f"{w}: missing '{k}'" for k in REQUIRED if not e.get(k)]
@@ -58,9 +60,9 @@ def schema_errors(files=None):
             if n in names:
                 errs.append(f"{w}: duplicate name in this branch")
             names.add(n)
-            if u in urls:
-                errs.append(f"{w}: duplicate url (also {urls[u]})")
-            urls[u] = f"{rel} > {e.get('name')}"
+            if u in pool:
+                errs.append(f"{w}: duplicate url (also {pool[u]})")
+            pool[u] = f"{rel} > {e.get('name')}"
     return errs, warns
 
 
@@ -95,7 +97,10 @@ def link_errors(since=None):
     targets = {}
     only = changed_urls(since) if since else None
     for p in branch_files():
-        for e in entries_of(load(p)):
+        doc = load(p)
+        if doc.get("generated"):
+            continue
+        for e in entries_of(doc):
             for key in ("url", "license_url"):
                 u = e.get(key)
                 if u and (only is None or u in only):

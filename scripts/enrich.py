@@ -107,7 +107,9 @@ def main():
         docs.append((p, load(p), "inbox"))
     if not inbox_only:
         for p in branch_files():
-            docs.append((p, load(p), "branch"))
+            d = load(p)
+            if not d.get("generated"):
+                docs.append((p, d, "branch"))
     todo = []
     for path, doc, kind in docs:
         entries = (doc.get("proposals") or []) if kind == "inbox" else entries_of(doc)
