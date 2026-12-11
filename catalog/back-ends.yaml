@@ -1,0 +1,107 @@
+branch: back-ends
+title: Back ends
+intro: Databases, hosting back ends, storage, email, search, analytics and monitoring.
+entries:
+- name: Plausible
+  url: https://plausible.io
+  branch: back-ends
+  subcategory: Analytics
+  license: AGPL-3.0 (Community Edition); tracker MIT; cloud is paid
+  cost: paid
+  install: script tag, or npm i @plausible-analytics/tracker; self-host with https://github.com/plausible/community-edition/
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want simple, cookie-free page analytics Cloud from $9/month with a 30-day free trial; self-hosted Community Edition is free (https://plausible.io/self-hosted-web-analytics).
+  pick_first: true
+  search: Plausible privacy-friendly analytics
+  repo: plausible/analytics
+  npm: '@plausible-analytics/tracker'
+  license_url: https://plausible.io/#pricing
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 29957
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_license: MIT
+    npm_modified: '2026-10-28'
+    npm_error: 429
+- name: Vercel Web Analytics
+  url: https://vercel.com/docs/analytics
+  branch: back-ends
+  subcategory: Analytics
+  license: free tier, then paid
+  cost: paid
+  install: npm i @vercel/analytics
+  verified: true
+  note: Your site is already on Vercel and you want page views with no extra service Hobby plan includes 50K events a month.
+  search: Vercel Web Analytics
+  license_url: https://vercel.com/pricing
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Sentry
+  url: https://github.com/getsentry/sentry-javascript
+  branch: back-ends
+  subcategory: Error tracking and monitoring
+  license: free tier, then paid; JS SDK is MIT
+  cost: paid
+  install: npm i @sentry/browser (or @sentry/nextjs, npx @sentry/wizard)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want error reports with stack traces from the browser and server Free tier limits and pricing page not checked yet.
+  pick_first: true
+  search: Sentry error tracking free tier
+  repo: getsentry/sentry-javascript
+  npm: '@sentry/browser'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8785
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Uptime Kuma
+  url: https://github.com/louislam/uptime-kuma
+  branch: back-ends
+  subcategory: Error tracking and monitoring
+  license: MIT
+  cost: free
+  install: docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2
+  last_commit: '2026-11-27'
+  verified: true
+  note: 'You want a self-hosted uptime monitor and status page Demo (data wiped after 10 minutes): https://demo.kuma.pet/start-demo'
+  search: Uptime Kuma self-hosted uptime monitor
+  repo: louislam/uptime-kuma
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 94969
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Vercel Observability
+  url: https://vercel.com/products/observability
+  branch: back-ends
+  subcategory: Error tracking and monitoring
+  license: free tier, then paid
+  cost: paid
+  verified: true
+  note: Your app is on Vercel and you want function logs and traces without another service Hobby keeps runtime logs for 1 day and traces for 3 days.
+  search: Vercel Observability logs traces
+  license_url: https://vercel.com/pricing
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200

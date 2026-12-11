@@ -5,6 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install pyyaml skills-ref
@@ -17,3 +18,11 @@ jobs:
           [ "$n" -lt 200 ] || { echo "Move detail into a branch file"; exit 1; }
       - name: Catalog is valid and reference pages are up to date
         run: python scripts/build.py --check
+      - name: Validate catalog (schema, duplicates, licence)
+        run: python scripts/validate.py
+      - name: Dead links (changed entries on pull requests)
+        if: github.event_name == 'pull_request'
+        run: python scripts/validate.py --links --since "origin/${{ github.base_ref }}"
+      - name: Dead links (every entry on push)
+        if: github.event_name == 'push'
+        run: python scripts/validate.py --links

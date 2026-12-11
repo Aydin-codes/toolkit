@@ -1,65 +1,71 @@
 # Catalog format
 
-Each file in `catalog/` is one branch. `scripts/build.py` turns it into the matching page in `reference/`. Edit the YAML, never the generated page.
+One file per branch: `catalog/<branch>.yaml`, flat. `python scripts/build.py` turns it into `reference/<branch>.md`. Edit the YAML, never the generated page.
 
 ```yaml
-branch: frontend/type          # output: reference/frontend/type.md
-title: Typography
+branch: motion                 # must equal the file name
+title: Motion and animation
 intro: One or two lines on what this branch covers.
-notice: Optional warning shown at the top (e.g. "listed, not endorsed").
-sections:
-  - name: Font sources
-    note: Optional line under the heading.
-    default:  { ...entry }      # one pick
-    alternatives: [ entry, ... ] # 3-5, each with use_when
-    big_lists: [ entry, ... ]    # bigger lists we link to, not copy
-    more: [ entry, ... ]         # extra options beyond the 5 alternatives (filled by scripts/merge.py)
-    paid: [ entry, ... ]         # listed separately, with a free option in `note`
-    list: [ entry, ... ]         # plain list, for sections that don't rank (e.g. style buckets)
+notice: Optional warning shown at the top.
+entries:
+  - name: Motion
+    url: https://motion.dev
+    branch: motion
+    subcategory: Animation libraries
+    license: MIT
+    cost: free                 # free | freemium | paid
+    install: npm i motion
+    stack: [react, vanilla]
+    last_commit: 2026-11-30    # filled by enrich.py from the GitHub API
+    verified: true             # set by gate.py, never by hand (unless verified_by: human)
+    note: Spring and layout animations in React with a small API.
+    pick_first: true           # optional: the obvious first choice in its subcategory
+    search: Motion animation library React
+    repo: motiondivision/motion
+    npm: motion
+    license_url: https://github.com/motiondivision/motion/blob/main/LICENSE.md
 ```
 
-## Entry fields
+## Fields
 
 | Field | Required | Meaning |
 | --- | --- | --- |
-| `name` | yes | Tool, library, source or font name |
-| `url` | yes | Official page |
+| `name`, `url` | yes | Tool name and official page (`https://` only) |
+| `branch` | yes | The branch (file) the entry lives in |
+| `subcategory` | yes | Group inside the page |
+| `license` | yes | SPDX id for code (MIT, Apache-2.0, ...), or the plain licence name for fonts, art and services |
+| `cost` | yes | `free`, `freemium` (free tier with limits) or `paid` |
 | `search` | yes | What to search if the link breaks |
-| `license` | yes | e.g. OFL, MIT, CC0, "free, not open source", "paid" |
-| `use_when` | for alternatives | One line: when to pick this over the default |
-| `install` | no | How an agent gets it: npm package, `npx shadcn add …`, MCP, download, CDN |
-| `never_copy` | no | `true` if it may be installed into a project but never copied into another repo |
-| `note` | no | Anything else, one line |
-| `status` | yes | `candidate` (not checked yet), `verified` (passed the 5 checks), `declining` (still works, no longer recommended) |
-| `checked` | no | Date of the last check, `YYYY-MM-DD` |
+| `verified` | yes | `true` only when `gate.py` passed it (or `verified_by: human`) |
+| `note` | no (warned) | One line: when to pick it, caveats |
+| `install` | no | npm package, `npx shadcn add ...`, MCP command, download, CDN |
+| `stack` | no | Frameworks or languages it works with |
+| `last_commit` | no | Date of the last push, from `enrich.py` |
+| `pick_first` | no | Marks the first choice; sorts first among entries of the same cost |
+| `repo`, `npm`, `license_url` | no | Evidence for `enrich.py` and `gate.py`; `license_url` is required for anything that isn't code |
+| `never_copy` | no | Forces `install-only` |
+| `hold` | no | Keeps the entry unverified until a person removes it |
 
-## The 5 checks for `verified`
-1. License read; it's clear whether it can be installed, bundled or only linked.
-2. Commits in the last 12 months (or a stable, finished project such as a font).
-3. An agent can install or fetch it.
-4. Works with the stack it's listed under.
-5. A free demo or specimen you can actually see.
+## Sort order on the page
 
-## Fields the pipeline adds
+Subcategory, then free before freemium before paid, then `pick_first` first, then name.
 
-| Field | Set by | Meaning |
-| --- | --- | --- |
-| `repo` | harvester | GitHub `owner/name`, so `enrich.py` can read stars, activity and license |
-| `npm` | harvester | npm package name, for license, last publish and weekly downloads |
-| `license_url` | harvester / license-checker | The license page; required evidence for anything that isn't code |
-| `facts` | `scripts/enrich.py` | What the web says: link status, stars, last push, archived, licenses, downloads, date checked |
-| `verified_by` | `scripts/gate.py` or a person | `auto` (passed the gate rules) or `human` (a person checked it) |
-| `problems` | `scripts/gate.py` | Why an entry is still a candidate |
-| `hold` | auditor or a person | Keeps an entry a candidate until a person removes it |
+## Licence rule (derived, `bundle_of()` in `scripts/catalog.py`)
 
-## The pipeline
+| Licence | Bundle? |
+| --- | --- |
+| MIT, Apache, ISC, BSD, Zlib, CC0, Unlicense, OFL | `yes`: can be bundled |
+| Commons Clause, custom, proprietary, GPL family, CC-BY and similar, Fontshare/ITF, paid | `install-only`: install or link, never copy into another repo |
+| Missing or unclear | `unknown`: `verified` must be `false` |
+
+## Pipeline
 
 ```
-harvester agents ──► catalog/_inbox/*.yaml
-                         │
-   enrich.py (facts) ──► gate.py (status) ──► merge.py (place or reject) ──► build.py (pages + index.json)
-                                                   │
-                                        catalog/_rejected.yaml
+harvester agents --> catalog/_inbox/*.yaml
+   enrich.py (facts) --> gate.py (verified) --> merge.py (place or reject) --> build.py (pages + index.json)
+                                                      |
+                                           catalog/_rejected.yaml
+validate.py: schema, duplicates, licence, dead links (CI)
 ```
 
-`python scripts/pipeline.py` runs the four scripts and writes a report to `runs/`. The gate rules are at the top of `scripts/gate.py`. `python scripts/find.py "<need>"` searches every entry.
+Proposals in the inbox are `proposals: [entry, ...]` with the same fields as an entry. `python scripts/pipeline.py` runs enrich, gate, merge and build and writes a report to `runs/`. `merge.py --keep-unverified` also places entries that fail the gate, as `verified: false`. `python scripts/find.py "<need>"` searches every entry.

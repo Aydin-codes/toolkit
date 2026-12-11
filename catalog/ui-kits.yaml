@@ -1,0 +1,635 @@
+branch: ui-kits
+title: UI kits and component registries
+intro: Component kits, animated blocks, registries, colour and tokens.
+entries:
+- name: shadcn/ui
+  url: https://ui.shadcn.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest init, then npx shadcn@latest add <component>
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want accessible React components copied into your repo as editable Tailwind source
+  pick_first: true
+  search: shadcn/ui components
+  repo: shadcn-ui/ui
+  npm: shadcn
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 129266
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: Radix Primitives
+  url: https://radix-ui.com/primitives
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i radix-ui
+  last_commit: '2026-10-14'
+  verified: true
+  note: You want unstyled accessible React primitives and will write all styling yourself
+  search: Radix UI Primitives
+  repo: radix-ui/primitives
+  npm: radix-ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 19615
+    pushed: '2026-10-14'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-14'
+    npm_error: 429
+- name: Base UI
+  url: https://base-ui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @base-ui/react
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want unstyled accessible React primitives from the Radix/MUI team, and shadcn's Base UI option
+  search: Base UI MUI unstyled components
+  repo: mui/base-ui
+  npm: '@base-ui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 11510
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-09'
+    npm_error: 429
+- name: React Aria Components
+  url: https://github.com/adobe/react-spectrum
+  branch: ui-kits
+  subcategory: Base kits
+  license: Apache-2.0
+  cost: free
+  install: npm i react-aria-components
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need the strongest accessibility and internationalization (date pickers, drag and drop, many locales)
+  search: React Aria Components Adobe
+  repo: adobe/react-spectrum
+  npm: react-aria-components
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 16074
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-10-09'
+    npm_error: 429
+- name: Mantine
+  url: https://mantine.dev/
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @mantine/core @mantine/hooks
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a full styled React kit with forms, dates, notifications and hooks, without Tailwind
+  search: Mantine React components
+  repo: mantinedev/mantine
+  npm: '@mantine/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 32031
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-20'
+    npm_error: 429
+- name: daisyUI
+  url: https://daisyui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i -D daisyui
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want Tailwind component classes and themes that work in any framework, with no JS
+  search: daisyUI Tailwind components
+  repo: saadeghi/daisyui
+  npm: daisyui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 43029
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Headless UI
+  url: https://github.com/tailwindlabs/headlessui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @headlessui/react
+  last_commit: '2026-04-13'
+  verified: true
+  note: You want a small set of unstyled React or Vue components from the Tailwind team
+  search: Headless UI Tailwind Labs
+  repo: tailwindlabs/headlessui
+  npm: '@headlessui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 28852
+    pushed: '2026-04-13'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-13'
+    npm_error: 429
+- name: Ark UI
+  url: https://ark-ui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @ark-ui/react
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want the same headless components across React, Vue, Solid and Svelte
+  search: Ark UI headless components Zag
+  repo: chakra-ui/ark
+  npm: '@ark-ui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5489
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Chakra UI
+  url: https://chakra-ui.com/
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @chakra-ui/react @emotion/react
+  last_commit: '2026-11-25'
+  verified: true
+  note: You want a styled React kit with style props and theming, built on Ark UI
+  search: Chakra UI React
+  repo: chakra-ui/chakra-ui
+  npm: '@chakra-ui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 40754
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-03'
+    npm_error: 429
+- name: Park UI
+  url: https://park-ui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i -D @park-ui/panda-preset
+  last_commit: '2026-04-10'
+  verified: true
+  note: You use Ark UI with Panda CSS or Tailwind and want ready styled recipes
+  search: Park UI Ark Panda components
+  repo: cschroeter/park-ui
+  npm: '@park-ui/panda-preset'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2385
+    pushed: '2026-04-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-11-22'
+    npm_error: 429
+- name: Reka UI
+  url: https://github.com/unovue/reka-ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i reka-ui
+  last_commit: '2026-11-27'
+  verified: true
+  note: You build in Vue or Nuxt and want Radix-style headless primitives
+  search: Reka UI Vue headless (formerly Radix Vue)
+  repo: unovue/reka-ui
+  npm: reka-ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 6978
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Bits UI
+  url: https://github.com/huntabyte/bits-ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i bits-ui
+  last_commit: '2026-11-25'
+  verified: true
+  note: You build in Svelte and want headless primitives (used by shadcn-svelte)
+  search: Bits UI Svelte headless components
+  repo: huntabyte/bits-ui
+  npm: bits-ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3684
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-21'
+    npm_error: 429
+- name: Motion Primitives
+  url: https://www.motion-primitives.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @motion-primitives/<component>
+  last_commit: '2026-09-28'
+  verified: true
+  note: You want small, plain animated building blocks (text effects, transitions, dialogs) built on Motion
+  search: Motion Primitives ibelick
+  repo: ibelick/motion-primitives
+  npm: motion-primitives
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7049
+    pushed: '2026-09-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-04'
+    npm_error: 429
+- name: Cult UI
+  url: https://www.cult-ui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @cult-ui/<component>
+  last_commit: '2026-10-29'
+  verified: true
+  note: You want shadcn-compatible animated components with a more tactile style
+  search: Cult UI shadcn components
+  repo: nolly-studio/cult-ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7723
+    pushed: '2026-10-29'
+    archived: false
+    gh_license: MIT
+- name: Kokonut UI
+  url: https://kokonutui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @kokonutui/<component>
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want free animated Tailwind and Motion components for Next.js
+  search: Kokonut UI open source components
+  repo: kokonut-labs/kokonutui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2435
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Fancy Components
+  url: https://fancycomponents.dev
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @fancy/<component>
+  last_commit: '2026-11-23'
+  verified: true
+  note: You want playful, experimental interaction and text components
+  search: Fancy Components danielpetho
+  repo: danielpetho/fancy
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3322
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: MIT
+- name: Eldora UI
+  url: https://eldoraui.site
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @eldoraui/<component>
+  last_commit: '2026-09-26'
+  verified: true
+  note: You want another set of free animated Tailwind and Motion components and templates
+  search: Eldora UI animated components
+  repo: karthikmudunuri/eldoraui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1976
+    pushed: '2026-09-26'
+    archived: false
+    gh_license: MIT
+- name: React Bits
+  url: https://reactbits.dev
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT + Commons Clause
+  cost: free
+  install: npx shadcn@latest add @react-bits/<Component>-TS-TW
+  last_commit: '2026-11-26'
+  verified: true
+  note: 'You want animated text, backgrounds and effects to use inside your own app or site Commons Clause: use in a product is fine; do not resell or republish the components.'
+  search: React Bits animated components DavidHDev
+  repo: DavidHDev/react-bits
+  license_url: https://raw.githubusercontent.com/DavidHDev/react-bits/main/LICENSE.md
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 52839
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: NOASSERTION
+  never_copy: true
+- name: Animate UI
+  url: https://animate-ui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT + Commons Clause
+  cost: free
+  install: npx shadcn@latest add @animate-ui/<component>
+  last_commit: '2026-11-15'
+  verified: true
+  note: 'You want animated versions of shadcn/ui components (tabs, dialogs, switches) to use in your product Commons Clause: use in a product is fine; do not resell or republish the components.'
+  search: Animate UI animated shadcn components
+  repo: imskyleen/animate-ui
+  license_url: https://raw.githubusercontent.com/imskyleen/animate-ui/main/LICENSE.md
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 5148
+    pushed: '2026-11-15'
+    archived: false
+    gh_license: NOASSERTION
+  never_copy: true
+- name: shadcn/studio
+  url: https://shadcnstudio.com
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: MIT (open source part); Pro blocks paid
+  cost: paid
+  install: npx shadcn@latest add @shadcn-studio/<block>
+  last_commit: '2026-08-20'
+  verified: true
+  note: You want free shadcn/ui blocks and component variants as editable source
+  pick_first: true
+  search: shadcn studio blocks components themes
+  repo: themeselection/shadcn-studio
+  license_url: https://shadcnstudio.com/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 2008
+    pushed: '2026-08-20'
+    archived: false
+    gh_license: NOASSERTION
+- name: shadcnblocks
+  url: https://shadcnblocks.com
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: free blocks plus paid Pro (shadcnblocks license)
+  cost: paid
+  install: npx shadcn@latest add @shadcnblocks/<block>
+  verified: true
+  note: You want a large set of marketing sections (heroes, pricing, features) for shadcn/ui Check which blocks are free; Pro blocks may not be redistributed.
+  search: shadcnblocks marketing blocks
+  license_url: https://www.shadcnblocks.com/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Tailwind Plus
+  url: https://tailwindcss.com/plus/license
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: paid (Tailwind Plus license)
+  cost: paid
+  verified: true
+  note: 'Free option: shadcn/studio or shadcnblocks free blocks.'
+  search: Tailwind Plus UI blocks templates
+  license_url: https://tailwindcss.com/plus/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: tweakcn
+  url: https://github.com/jnsahaj/tweakcn
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-09-03'
+  verified: true
+  note: You want to build and preview a shadcn/ui theme visually and export the CSS variables Hosted editor is at tweakcn.com (not opened here). npm package 'tweakcn' is unrelated.
+  pick_first: true
+  search: tweakcn shadcn theme editor
+  repo: jnsahaj/tweakcn
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 10581
+    pushed: '2026-09-03'
+    archived: false
+    gh_license: Apache-2.0
+- name: Radix Colors
+  url: https://github.com/radix-ui/colors
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: MIT
+  cost: free
+  install: npm i @radix-ui/colors
+  last_commit: '2025-12-17'
+  verified: true
+  note: You want 12-step color scales with light and dark versions designed for UI roles
+  search: Radix Colors scales
+  repo: radix-ui/colors
+  npm: '@radix-ui/colors'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1753
+    pushed: '2025-12-17'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-12-24'
+    npm_error: 429
+- name: Color.js
+  url: https://colorjs.io
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: MIT
+  cost: free
+  install: npm i colorjs.io
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need to convert, mix or check contrast of colors in OKLCH and other spaces in code
+  search: Color.js color science library
+  repo: color-js/color.js
+  npm: colorjs.io
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2331
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-24'
+    npm_error: 429
+- name: Culori
+  url: https://github.com/Evercoder/culori
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: MIT
+  cost: free
+  install: npm i culori
+  last_commit: '2026-11-04'
+  verified: true
+  note: You want a small functional color library for OKLCH scales and interpolation
+  search: Culori color library
+  repo: Evercoder/culori
+  npm: culori
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1259
+    pushed: '2026-11-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-03'
+    npm_error: 429
+- name: APCA (apca-w3)
+  url: https://git.myndex.com
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: Limited W3 License (not open source)
+  cost: free
+  install: npm i apca-w3
+  last_commit: '2026-05-06'
+  verified: true
+  note: You want the APCA contrast method proposed for WCAG 3 to check text readability WCAG 2 contrast ratio is still the legal standard; use APCA as an extra check.
+  search: APCA contrast algorithm apca-w3
+  repo: Myndex/apca-w3
+  npm: apca-w3
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 220
+    pushed: '2026-05-06'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Limited W3 License
+    npm_modified: '2022-07-04'
+    npm_error: 429
+- name: shadcn registry directory
+  url: https://ui.shadcn.com/docs/directory
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: MIT (site); each registry has its own license
+  cost: free
+  last_commit: '2026-11-27'
+  verified: true
+  note: 'You want to find a shadcn-compatible registry and install from it by namespace (@name/component) Machine-readable index: https://ui.shadcn.com/r/registries.json. Community registries are third-party;
+    review code before installing.'
+  pick_first: true
+  search: shadcn registry directory community registries
+  repo: shadcn-ui/ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 129266
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT

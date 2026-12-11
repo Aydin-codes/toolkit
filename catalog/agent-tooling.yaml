@@ -1,237 +1,389 @@
 branch: agent-tooling
-title: Agent tooling
-intro: ''
-sections:
-- name: MCP servers and connectors
-  alternatives:
-  - name: GitHub MCP Server
-    url: https://github.com/github/github-mcp-server
-    repo: github/github-mcp-server
-    search: github-mcp-server official GitHub MCP
-    license: MIT
-    install: remote https://api.githubcopilot.com/mcp/ or local Docker image with GITHUB_PERSONAL_ACCESS_TOKEN
-    use_when: the agent needs to read and act on GitHub issues, pull requests, code and Actions
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 34807
-      pushed: '2026-11-27'
-      archived: false
-      gh_license: MIT
-    verified_by: auto
-  - name: Playwright MCP
-    url: https://github.com/microsoft/playwright-mcp
-    repo: microsoft/playwright-mcp
-    npm: '@playwright/mcp'
-    search: microsoft playwright-mcp browser automation MCP
-    license: Apache-2.0
-    install: claude mcp add playwright npx @playwright/mcp@latest
-    use_when: the agent needs to open, click through and check a real browser page through the accessibility tree
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 40219
-      pushed: '2026-11-27'
-      archived: false
-      gh_license: Apache-2.0
-      npm_license: Apache-2.0
-      npm_modified: '2026-11-18'
-      npm_weekly: 9696321
-    verified_by: auto
-  - name: Chrome DevTools MCP
-    url: https://github.com/ChromeDevTools/chrome-devtools-mcp
-    repo: ChromeDevTools/chrome-devtools-mcp
-    npm: chrome-devtools-mcp
-    search: ChromeDevTools chrome-devtools-mcp
-    license: Apache-2.0
-    install: npx chrome-devtools-mcp@latest
-    use_when: you want the agent to read console, network and performance traces from Chrome while debugging
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 59617
-      pushed: '2026-11-27'
-      archived: false
-      gh_license: Apache-2.0
-      npm_license: Apache-2.0
-      npm_modified: '2026-11-24'
-      npm_weekly: 2886356
-    verified_by: auto
-  - name: shadcn MCP server
-    url: https://ui.shadcn.com/docs/mcp
-    repo: shadcn-ui/ui
-    npm: shadcn
-    search: shadcn MCP server registry
-    license: MIT
-    install: npx shadcn@latest mcp init --client claude
-    use_when: you want the agent to browse, search and install components from shadcn and other registries set in components.json
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 129266
-      pushed: '2026-11-27'
-      archived: false
-      gh_license: MIT
-      npm_license: MIT
-      npm_modified: '2026-11-25'
-      npm_weekly: 17931411
-    verified_by: auto
-  - name: Supabase MCP Server
-    url: https://github.com/supabase/mcp
-    repo: supabase/mcp
-    npm: '@supabase/mcp-server-supabase'
-    search: Supabase MCP server mcp.supabase.com
-    license: Apache-2.0
-    install: remote https://mcp.supabase.com/mcp (OAuth login)
-    use_when: the agent needs to manage tables, read config and query data in a Supabase project
-    note: older links point to supabase-community/supabase-mcp
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 3025
-      pushed: '2026-11-27'
-      archived: false
-      gh_license: Apache-2.0
-      npm_license: Apache-2.0
-      npm_modified: '2026-11-26'
-      npm_weekly: 225520
-    verified_by: auto
-  more:
-  - name: Sentry MCP
-    url: https://github.com/getsentry/sentry-mcp
-    repo: getsentry/sentry-mcp
-    npm: '@sentry/mcp-server'
-    search: getsentry sentry-mcp
-    license: FSL-1.1-ALv2 (source-available, becomes Apache-2.0 later)
-    install: remote https://mcp.sentry.dev/mcp, or npx @sentry/mcp-server@latest --access-token=<token>
-    use_when: the agent should read production errors and issues from Sentry while fixing bugs
-    note: npm package metadata points to getsentry/toolkit; GitHub page is getsentry/sentry-mcp
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 976
-      pushed: '2026-11-27'
-      archived: false
-      gh_license: NOASSERTION
-      npm_license: FSL-1.1-ALv2
-      npm_modified: '2026-11-24'
-      npm_weekly: 231292
-    verified_by: auto
-  - name: Next.js DevTools MCP
-    url: https://github.com/vercel/next-devtools-mcp
-    repo: vercel/next-devtools-mcp
-    npm: next-devtools-mcp
-    search: vercel next-devtools-mcp
-    license: MIT
-    install: npx next-devtools-mcp@latest
-    use_when: you build with Next.js and want the agent to read the dev server's errors and Next.js docs
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 835
-      pushed: '2026-09-15'
-      archived: false
-      gh_license: null
-      npm_license: MIT
-      npm_modified: '2026-06-24'
-      npm_weekly: 175538
-    verified_by: auto
-  paid:
-  - name: Figma MCP server
-    url: https://github.com/figma/mcp-server-guide
-    repo: figma/mcp-server-guide
-    search: Figma MCP server Dev Mode guide
-    license: Figma Developer Terms (not open source); free Starter use limited to 6 tool calls a month
-    license_url: https://www.figma.com/legal/developer-terms/
-    install: claude mcp add --transport http figma https://mcp.figma.com/mcp
-    note: 'Full use needs a Dev or Full seat on a paid plan. Free option: export design tokens and screenshots by hand.'
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      license_link: 200
-      stars: 2242
-      pushed: '2026-11-27'
-      archived: false
-      gh_license: null
-    verified_by: auto
-  big_lists:
-  - name: awesome-mcp-servers (punkpeye)
-    url: https://github.com/punkpeye/awesome-mcp-servers
-    repo: punkpeye/awesome-mcp-servers
-    search: punkpeye awesome-mcp-servers
-    license: MIT
-    note: web directory at https://glama.ai/mcp/servers
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 98578
-      pushed: '2026-11-26'
-      archived: false
-      gh_license: MIT
-    verified_by: auto
-- name: Skills
-  alternatives:
-  - name: Agent Skills specification
-    url: https://agentskills.io
-    repo: agentskills/agentskills
-    search: Agent Skills open standard SKILL.md specification
-    license: Apache-2.0 (code), CC-BY-4.0 (docs)
-    install: read https://agentskills.io/specification.md
-    use_when: you write a SKILL.md and need the exact format rules, best practices and the list of clients that load skills
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 27698
-      pushed: '2026-11-04'
-      archived: false
-      gh_license: Apache-2.0
-    verified_by: auto
-  - name: skills-ref
-    url: https://github.com/agentskills/agentskills
-    repo: agentskills/agentskills
-    search: agentskills skills-ref validator
-    license: Apache-2.0
-    install: from the skills-ref/ folder of agentskills/agentskills
-    use_when: you want to check a skill folder against the spec before publishing it
-    note: an npm package named skills-ref (MIT) exists but its metadata has no repository link; not confirmed to be the same tool
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 27698
-      pushed: '2026-11-04'
-      archived: false
-      gh_license: Apache-2.0
-    verified_by: auto
-- name: Docs for agents
-  default:
-    name: Context7
-    url: https://github.com/upstash/context7
-    repo: upstash/context7
-    npm: '@upstash/context7-mcp'
-    search: Context7 MCP up-to-date code docs
-    license: MIT (MCP server); the API backend and crawler are closed
-    install: npx ctx7 setup, or remote https://mcp.context7.com/mcp (API key recommended for higher limits)
-    use_when: the agent needs current, version-specific docs and code examples for a library instead of its training data
-    status: verified
-    facts:
-      checked: '2026-11-27'
-      link: 200
-      stars: 65557
-      pushed: '2026-11-27'
-      archived: false
-      gh_license: MIT
-      npm_license: MIT
-      npm_modified: '2026-11-27'
-      npm_weekly: 964217
-    verified_by: auto
+title: Agent tooling and MCP servers
+intro: MCP servers, skills and docs for coding agents.
+entries:
+- name: GitHub MCP Server
+  url: https://github.com/github/github-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: MIT
+  cost: free
+  install: remote https://api.githubcopilot.com/mcp/ or local Docker image with GITHUB_PERSONAL_ACCESS_TOKEN
+  last_commit: '2026-11-27'
+  verified: true
+  note: The agent needs to read and act on GitHub issues, pull requests, code and Actions
+  search: github-mcp-server official GitHub MCP
+  repo: github/github-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 34807
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Playwright MCP
+  url: https://github.com/microsoft/playwright-mcp
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: Apache-2.0
+  cost: free
+  install: claude mcp add playwright npx @playwright/mcp@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: The agent needs to open, click through and check a real browser page through the accessibility tree
+  search: microsoft playwright-mcp browser automation MCP
+  repo: microsoft/playwright-mcp
+  npm: '@playwright/mcp'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 40219
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-18'
+    npm_weekly: 9696321
+- name: Chrome DevTools MCP
+  url: https://github.com/ChromeDevTools/chrome-devtools-mcp
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: Apache-2.0
+  cost: free
+  install: npx chrome-devtools-mcp@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want the agent to read console, network and performance traces from Chrome while debugging
+  search: ChromeDevTools chrome-devtools-mcp
+  repo: ChromeDevTools/chrome-devtools-mcp
+  npm: chrome-devtools-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 59617
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-24'
+    npm_weekly: 2886356
+- name: shadcn MCP server
+  url: https://ui.shadcn.com/docs/mcp
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: MIT
+  cost: free
+  install: npx shadcn@latest mcp init --client claude
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want the agent to browse, search and install components from shadcn and other registries set in components.json
+  search: shadcn MCP server registry
+  repo: shadcn-ui/ui
+  npm: shadcn
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 129266
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_weekly: 17931411
+- name: Supabase MCP Server
+  url: https://github.com/supabase/mcp
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: Apache-2.0
+  cost: free
+  install: remote https://mcp.supabase.com/mcp (OAuth login)
+  last_commit: '2026-11-27'
+  verified: true
+  note: The agent needs to manage tables, read config and query data in a Supabase project older links point to supabase-community/supabase-mcp
+  search: Supabase MCP server mcp.supabase.com
+  repo: supabase/mcp
+  npm: '@supabase/mcp-server-supabase'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3025
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-26'
+    npm_weekly: 225520
+- name: Sentry MCP
+  url: https://github.com/getsentry/sentry-mcp
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: FSL-1.1-ALv2 (source-available, becomes Apache-2.0 later)
+  cost: free
+  install: remote https://mcp.sentry.dev/mcp, or npx @sentry/mcp-server@latest --access-token=<token>
+  last_commit: '2026-11-27'
+  verified: true
+  note: The agent should read production errors and issues from Sentry while fixing bugs npm package metadata points to getsentry/toolkit; GitHub page is getsentry/sentry-mcp
+  search: getsentry sentry-mcp
+  repo: getsentry/sentry-mcp
+  npm: '@sentry/mcp-server'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 976
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: FSL-1.1-ALv2
+    npm_modified: '2026-11-24'
+    npm_weekly: 231292
+- name: Next.js DevTools MCP
+  url: https://github.com/vercel/next-devtools-mcp
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: MIT
+  cost: free
+  install: npx next-devtools-mcp@latest
+  last_commit: '2026-09-15'
+  verified: true
+  note: You build with Next.js and want the agent to read the dev server's errors and Next.js docs
+  search: vercel next-devtools-mcp
+  repo: vercel/next-devtools-mcp
+  npm: next-devtools-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 835
+    pushed: '2026-09-15'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-06-24'
+    npm_weekly: 175538
+- name: awesome-mcp-servers (punkpeye)
+  url: https://github.com/punkpeye/awesome-mcp-servers
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: MIT
+  cost: free
+  last_commit: '2026-11-26'
+  verified: true
+  note: Web directory at https://glama.ai/mcp/servers
+  search: punkpeye awesome-mcp-servers
+  repo: punkpeye/awesome-mcp-servers
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 98578
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+- name: Figma MCP server
+  url: https://github.com/figma/mcp-server-guide
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: Figma Developer Terms (not open source); free Starter use limited to 6 tool calls a month
+  cost: paid
+  install: claude mcp add --transport http figma https://mcp.figma.com/mcp
+  last_commit: '2026-11-27'
+  verified: true
+  note: 'Full use needs a Dev or Full seat on a paid plan. Free option: export design tokens and screenshots by hand.'
+  search: Figma MCP server Dev Mode guide
+  repo: figma/mcp-server-guide
+  license_url: https://www.figma.com/legal/developer-terms/
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 2242
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: null
+- name: Agent Skills specification
+  url: https://agentskills.io
+  branch: agent-tooling
+  subcategory: Skills
+  license: Apache-2.0 (code), CC-BY-4.0 (docs)
+  cost: free
+  install: read https://agentskills.io/specification.md
+  last_commit: '2026-11-04'
+  verified: true
+  note: You write a SKILL.md and need the exact format rules, best practices and the list of clients that load skills
+  search: Agent Skills open standard SKILL.md specification
+  repo: agentskills/agentskills
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 27698
+    pushed: '2026-11-04'
+    archived: false
+    gh_license: Apache-2.0
+- name: skills-ref
+  url: https://github.com/agentskills/agentskills
+  branch: agent-tooling
+  subcategory: Skills
+  license: Apache-2.0
+  cost: free
+  install: from the skills-ref/ folder of agentskills/agentskills
+  last_commit: '2026-11-04'
+  verified: true
+  note: You want to check a skill folder against the spec before publishing it an npm package named skills-ref (MIT) exists but its metadata has no repository link; not confirmed to be the same tool
+  search: agentskills skills-ref validator
+  repo: agentskills/agentskills
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 27698
+    pushed: '2026-11-04'
+    archived: false
+    gh_license: Apache-2.0
+- name: Context7
+  url: https://github.com/upstash/context7
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: MIT (MCP server); the API backend and crawler are closed
+  cost: free
+  install: npx ctx7 setup, or remote https://mcp.context7.com/mcp (API key recommended for higher limits)
+  last_commit: '2026-11-27'
+  verified: true
+  note: The agent needs current, version-specific docs and code examples for a library instead of its training data
+  pick_first: true
+  search: Context7 MCP up-to-date code docs
+  repo: upstash/context7
+  npm: '@upstash/context7-mcp'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 65557
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_weekly: 964217
+- name: MCP TypeScript SDK
+  url: https://modelcontextprotocol.io
+  branch: agent-tooling
+  subcategory: MCP servers
+  license: MIT
+  cost: free
+  install: npm i @modelcontextprotocol/sdk
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want to build an MCP server or client in TypeScript with the official SDK
+  pick_first: true
+  search: Model Context Protocol TypeScript SDK
+  repo: modelcontextprotocol/typescript-sdk
+  npm: '@modelcontextprotocol/sdk'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 13832
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-10-23'
+    npm_error: 429
+- name: MCP Python SDK
+  url: https://py.sdk.modelcontextprotocol.io/
+  branch: agent-tooling
+  subcategory: MCP servers
+  license: MIT
+  cost: free
+  install: pip install mcp
+  last_commit: '2026-11-17'
+  verified: true
+  note: Your server is in Python and you want the official SDK
+  search: Model Context Protocol Python SDK
+  repo: modelcontextprotocol/python-sdk
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 24993
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+- name: FastMCP
+  url: https://gofastmcp.com
+  branch: agent-tooling
+  subcategory: MCP servers
+  license: Apache-2.0
+  cost: free
+  install: uv add fastmcp
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a higher-level Python framework with less boilerplate than the official SDK
+  search: FastMCP Python MCP framework
+  repo: PrefectHQ/fastmcp
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 28790
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+- name: MCP Inspector
+  url: https://modelcontextprotocol.io/docs/tools/inspector
+  branch: agent-tooling
+  subcategory: MCP servers
+  license: see LICENSE in repo (npm says "SEE LICENSE IN LICENSE")
+  cost: free
+  install: npx @modelcontextprotocol/inspector
+  last_commit: '2026-11-27'
+  verified: false
+  note: You need to test and debug an MCP server in a browser, CLI or terminal UI
+  search: MCP Inspector debug MCP servers
+  repo: modelcontextprotocol/inspector
+  npm: '@modelcontextprotocol/inspector'
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 11377
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: MCP reference servers
+  url: https://github.com/modelcontextprotocol/servers
+  branch: agent-tooling
+  subcategory: MCP servers
+  license: see LICENSE in repo (npm says "SEE LICENSE IN LICENSE")
+  cost: free
+  install: npx -y @modelcontextprotocol/server-filesystem <dir>
+  last_commit: '2026-11-27'
+  verified: false
+  note: You want working example servers to copy patterns from or run as-is
+  search: modelcontextprotocol servers reference implementations
+  repo: modelcontextprotocol/servers
+  npm: '@modelcontextprotocol/server-filesystem'
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 92302
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE
+    npm_modified: '2026-11-27'
+    npm_error: 429

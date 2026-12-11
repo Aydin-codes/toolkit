@@ -1,0 +1,344 @@
+branch: deploy
+title: Deploy
+intro: Hosting, CI, SEO and sharing.
+entries:
+- name: Vercel
+  url: https://vercel.com
+  branch: deploy
+  subcategory: Hosting
+  license: free tier (Hobby), then paid; CLI is Apache-2.0
+  cost: paid
+  install: npm i -g vercel
+  last_commit: '2026-11-25'
+  verified: true
+  note: You deploy a Next.js or other frontend app and want git push deploys with preview URLs Hobby is $0 with hard caps (1M function invocations, 100 GB transfer, 1 seat a month) and no paid overage;
+    see https://vercel.com/docs/limits/fair-use-guidelines and https://vercel.com/legal/terms.
+  pick_first: true
+  search: Vercel hosting Hobby plan
+  repo: vercel/vercel
+  npm: vercel
+  license_url: https://vercel.com/pricing
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 16681
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Netlify CLI
+  url: https://github.com/netlify/cli
+  branch: deploy
+  subcategory: Hosting
+  license: MIT (CLI); Netlify hosting has a free tier, then paid
+  cost: paid
+  install: npm i -g netlify-cli
+  last_commit: '2026-11-27'
+  verified: true
+  note: You host a static site or Jamstack app on Netlify and want to deploy from the terminal Pricing page URL not checked yet.
+  search: Netlify hosting netlify-cli
+  repo: netlify/cli
+  npm: netlify-cli
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1936
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: Cloudflare Pages
+  url: https://developers.cloudflare.com/pages/
+  branch: deploy
+  subcategory: Hosting
+  license: free tier, then paid; Wrangler CLI is MIT OR Apache-2.0
+  cost: paid
+  install: npm i -D wrangler
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want static or full-stack hosting on Cloudflare's network with a generous free tier Free tier limits not checked yet; Cloudflare's own pricing page needed for license_url.
+  search: Cloudflare Pages static hosting
+  repo: cloudflare/workers-sdk
+  npm: wrangler
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4752
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT OR Apache-2.0
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Cloudflare Workers
+  url: https://developers.cloudflare.com/workers/
+  branch: deploy
+  subcategory: Hosting
+  license: free tier, then paid; Wrangler CLI is MIT OR Apache-2.0
+  cost: paid
+  install: npm i -D wrangler
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need small serverless functions or APIs that run at the edge Free tier limits not checked yet.
+  search: Cloudflare Workers serverless
+  repo: cloudflare/workers-sdk
+  npm: wrangler
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4752
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT OR Apache-2.0
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Renovate
+  url: https://docs.renovatebot.com/
+  branch: deploy
+  subcategory: CI and automation
+  license: AGPL-3.0-only
+  cost: free
+  install: Mend Renovate GitHub app (free), or npx renovate
+  last_commit: '2026-11-27'
+  verified: true
+  note: 'You want automatic dependency update PRs with grouping and schedules, on GitHub, GitLab or others Hosted app: https://docs.renovatebot.com/mend-hosted/overview/ (Community tier is free).'
+  search: Renovate dependency update bot
+  repo: renovatebot/renovate
+  npm: renovate
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 23312
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_license: AGPL-3.0-only
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: gitlab-ci-local
+  url: https://github.com/firecow/gitlab-ci-local
+  branch: deploy
+  subcategory: CI and automation
+  license: MIT
+  cost: free
+  install: npm i -g gitlab-ci-local
+  last_commit: '2026-11-24'
+  verified: true
+  note: You want to run .gitlab-ci.yml jobs on your machine before pushing
+  search: gitlab-ci-local run GitLab pipelines locally
+  repo: firecow/gitlab-ci-local
+  npm: gitlab-ci-local
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4169
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-04'
+    npm_error: 429
+- name: Changesets
+  url: https://changesets.dev
+  branch: deploy
+  subcategory: CI and automation
+  license: MIT
+  cost: free
+  install: npm i -D @changesets/cli
+  last_commit: '2026-11-27'
+  verified: true
+  note: You publish npm packages (often a monorepo) and want versioning and changelogs from small change files
+  search: Changesets versioning changelog monorepo
+  repo: changesets/changesets
+  npm: '@changesets/cli'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 12609
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: release-please
+  url: https://github.com/googleapis/release-please
+  branch: deploy
+  subcategory: CI and automation
+  license: Apache-2.0
+  cost: free
+  install: googleapis/release-please-action in GitHub Actions, or npm i -g release-please
+  last_commit: '2026-11-23'
+  verified: true
+  note: You use conventional commits and want a release PR that bumps versions and writes the changelog
+  search: release-please conventional commits release PR
+  repo: googleapis/release-please
+  npm: release-please
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7824
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-08-24'
+    npm_error: 429
+- name: semantic-release
+  url: https://github.com/semantic-release/semantic-release
+  branch: deploy
+  subcategory: CI and automation
+  license: MIT
+  cost: free
+  install: npm i -D semantic-release
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want fully automatic version bumps and publishing on every merge, with no release PR
+  search: semantic-release automated versioning
+  repo: semantic-release/semantic-release
+  npm: semantic-release
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 24204
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-20'
+    npm_error: 429
+- name: Lighthouse CI
+  url: https://github.com/GoogleChrome/lighthouse-ci
+  branch: deploy
+  subcategory: CI and automation
+  license: Apache-2.0
+  cost: free
+  install: npm i -D @lhci/cli
+  last_commit: '2026-11-17'
+  verified: true
+  note: You want Lighthouse scores checked on every PR and fail the build when they drop
+  search: Lighthouse CI performance budgets
+  repo: GoogleChrome/lighthouse-ci
+  npm: '@lhci/cli'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7166
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-11'
+    npm_error: 429
+- name: next-sitemap
+  url: https://github.com/iamvishnusankar/next-sitemap
+  branch: deploy
+  subcategory: SEO and sharing
+  license: MIT
+  cost: free
+  install: npm i -D next-sitemap
+  last_commit: '2026-05-13'
+  verified: true
+  note: You want sitemap.xml and robots.txt generated at build time for a Next.js site Next.js App Router also has a built-in sitemap file convention.
+  search: next-sitemap sitemap robots.txt Next.js
+  repo: iamvishnusankar/next-sitemap
+  npm: next-sitemap
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3750
+    pushed: '2026-05-13'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-09-06'
+    npm_error: 429
+- name: Satori
+  url: https://github.com/vercel/satori
+  branch: deploy
+  subcategory: SEO and sharing
+  license: MPL-2.0
+  cost: free
+  install: npm i satori
+  last_commit: '2026-11-25'
+  verified: true
+  note: You want to render Open Graph images from JSX/HTML to SVG in any JS runtime
+  search: vercel satori HTML to SVG OG image
+  repo: vercel/satori
+  npm: satori
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 14222
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MPL-2.0
+    npm_license: MPL-2.0
+    npm_modified: '2026-10-20'
+    npm_weekly: 7951394
+- name: next-seo
+  url: https://github.com/garmeeh/next-seo
+  branch: deploy
+  subcategory: SEO and sharing
+  license: MIT
+  cost: free
+  install: npm i next-seo
+  last_commit: '2026-07-29'
+  verified: true
+  note: You want meta tags and JSON-LD structured data components for Next.js
+  search: next-seo meta tags JSON-LD Next.js
+  repo: garmeeh/next-seo
+  npm: next-seo
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8546
+    pushed: '2026-07-29'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-29'
+    npm_error: 429
+- name: schema-dts
+  url: https://opensource.google/projects/schema-dts
+  branch: deploy
+  subcategory: SEO and sharing
+  license: Apache-2.0
+  cost: free
+  install: npm i -D schema-dts
+  last_commit: '2026-11-01'
+  verified: true
+  note: You write schema.org JSON-LD by hand in TypeScript and want it type-checked
+  search: schema-dts TypeScript schema.org JSON-LD types
+  repo: google/schema-dts
+  npm: schema-dts
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1265
+    pushed: '2026-11-01'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-10-02'
+    npm_error: 429

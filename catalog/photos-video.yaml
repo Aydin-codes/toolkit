@@ -1,0 +1,56 @@
+branch: photos-video
+title: Photos and video
+intro: Free stock photos, video and the licences they come with.
+entries:
+- name: Burst
+  url: https://burst.shopify.com
+  branch: photos-video
+  subcategory: Photos
+  license: Burst license, mostly "Shopify some rights reserved" (some photos CC0)
+  cost: free
+  install: download
+  verified: true
+  note: You need product, e-commerce and small-business photos Check each photo's license; CC0 photos are listed at https://burst.shopify.com/licenses/creative-commons
+  search: Burst by Shopify free stock photos
+  license_url: https://burst.shopify.com/licenses/shopify-some-rights-reserved
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: StockSnap
+  url: https://stocksnap.io
+  branch: photos-video
+  subcategory: Photos
+  license: CC0
+  cost: free
+  install: download
+  verified: true
+  note: You want photos that are CC0 so they can sit in a repo without license questions
+  search: StockSnap.io CC0 photos
+  license_url: https://www.stocksnap.io/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Openverse
+  url: https://github.com/wordpress/openverse
+  branch: photos-video
+  subcategory: Photos
+  license: per item (CC licenses and public domain); the code is MIT
+  cost: free
+  install: openverse.org search, or its public API
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want one search (and API) across many openly licensed image and audio sources, filterable by license Each result keeps its own CC license; read it and credit where required. Catalog docs https://make.wordpress.org/openverse/handbook/openverse-catalog/
+  search: Openverse openly licensed images audio search
+  repo: WordPress/openverse
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 838
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT

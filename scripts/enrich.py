@@ -21,7 +21,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 
-from catalog import branch_files, inbox_files, load, repo_of, save, today, walk
+from catalog import branch_files, entries_of, inbox_files, load, repo_of, save, today
 
 UA = {"User-Agent": "Mozilla/5.0 (toolkit enrich)"}
 
@@ -110,15 +110,17 @@ def main():
             docs.append((p, load(p), "branch"))
     todo = []
     for path, doc, kind in docs:
-        entries = (doc.get("proposals") or []) if kind == "inbox" else [e for _, _, e in walk(doc)]
+        entries = (doc.get("proposals") or []) if kind == "inbox" else entries_of(doc)
         todo += [e for e in entries if e.get("url") and stale(e, force)]
     print(f"enriching {len(todo)} entries (GitHub token: {'yes' if TOKEN else 'no, 60 calls/hour'})")
     with ThreadPoolExecutor(8) as pool:
         for e, f in zip(todo, pool.map(facts_for, todo)):
             e["facts"] = f
+            if f.get("pushed"):
+                e["last_commit"] = f["pushed"]
     touched = {id(e) for e in todo}
     for path, doc, kind in docs:
-        entries = (doc.get("proposals") or []) if kind == "inbox" else [e for _, _, e in walk(doc)]
+        entries = (doc.get("proposals") or []) if kind == "inbox" else entries_of(doc)
         if any(id(e) in touched for e in entries):
             save(path, doc)
     bad = [e["name"] for e in todo if e["facts"].get("link") not in (200, 206, 429)]

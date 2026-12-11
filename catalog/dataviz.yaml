@@ -1,0 +1,816 @@
+branch: dataviz
+title: Data visualisation
+intro: Charts, maps, diagrams, tables and grids.
+entries:
+- name: Recharts
+  url: https://github.com/recharts/recharts
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i recharts
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need standard line, bar, area and pie charts in a React app
+  pick_first: true
+  search: Recharts React chart library
+  repo: recharts/recharts
+  npm: recharts
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 27777
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Chart.js
+  url: https://www.chartjs.org
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i chart.js (React wrapper - npm i react-chartjs-2)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want simple canvas charts without a framework, or in plain HTML
+  search: Chart.js canvas charts
+  repo: chartjs/Chart.js
+  npm: chart.js
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 67829
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Apache ECharts
+  url: https://echarts.apache.org
+  branch: dataviz
+  subcategory: Charts
+  license: Apache-2.0
+  cost: free
+  install: npm i echarts (React wrapper - npm i echarts-for-react)
+  last_commit: '2026-11-25'
+  verified: true
+  note: You need many chart types, large datasets, or dashboards with zoom and brushing
+  search: Apache ECharts
+  repo: apache/echarts
+  npm: echarts
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 67817
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-05-19'
+    npm_error: 429
+- name: Observable Plot
+  url: https://github.com/observablehq/plot
+  branch: dataviz
+  subcategory: Charts
+  license: ISC
+  cost: free
+  install: npm i @observablehq/plot
+  last_commit: '2026-11-05'
+  verified: true
+  note: You want quick, concise exploratory charts from tabular data with little code
+  search: Observable Plot JavaScript library exploratory charts
+  repo: observablehq/plot
+  npm: '@observablehq/plot'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5437
+    pushed: '2026-11-05'
+    archived: false
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-11-05'
+    npm_error: 429
+- name: D3
+  url: https://d3js.org
+  branch: dataviz
+  subcategory: Charts
+  license: ISC
+  cost: free
+  install: npm i d3
+  last_commit: '2026-11-23'
+  verified: true
+  note: You need a custom or unusual visualization and full control over SVG
+  search: D3.js data-driven documents
+  repo: d3/d3
+  npm: d3
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 114031
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-11-03'
+    npm_weekly: 34118285
+- name: visx
+  url: https://github.com/airbnb/visx
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i @visx/visx (or single packages like @visx/shape)
+  last_commit: '2026-06-22'
+  verified: true
+  note: You want D3-style custom charts built from React components
+  search: visx airbnb React visualization primitives
+  repo: airbnb/visx
+  npm: '@visx/visx'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 21120
+    pushed: '2026-06-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-11'
+    npm_error: 429
+- name: Nivo
+  url: https://github.com/plouc/nivo
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i @nivo/core @nivo/<chart>, e.g. @nivo/bar
+  last_commit: '2026-07-21'
+  verified: true
+  note: You want ready-made React charts with themes, including heatmaps, sankey and treemaps
+  search: nivo React dataviz components
+  repo: plouc/nivo
+  npm: '@nivo/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 14144
+    pushed: '2026-07-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-05-23'
+    npm_error: 429
+- name: uPlot
+  url: https://github.com/leeoniya/uPlot
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i uplot
+  last_commit: '2026-11-27'
+  verified: true
+  note: You plot large time series and need a very small, fast library
+  search: uPlot fast time series chart
+  repo: leeoniya/uPlot
+  npm: uplot
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 10677
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-14'
+    npm_error: 429
+- name: Vega-Lite
+  url: https://vega.github.io/vega-lite/
+  branch: dataviz
+  subcategory: Charts
+  license: BSD-3-Clause
+  cost: free
+  install: npm i vega vega-lite vega-embed
+  last_commit: '2026-11-24'
+  verified: true
+  note: You want charts described as JSON specs that can be stored, generated or shared
+  search: Vega-Lite grammar of interactive graphics JSON spec
+  repo: vega/vega-lite
+  npm: vega-lite
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5568
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: BSD-3-Clause
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-10-08'
+    npm_error: 429
+- name: Plotly.js
+  url: https://github.com/plotly/plotly.js
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i plotly.js-dist-min
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need scientific or 3D charts, or match charts made with Plotly in Python
+  search: plotly.js scientific charts 3D
+  repo: plotly/plotly.js
+  npm: plotly.js
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 18392
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-10'
+    npm_error: 429
+- name: MapLibre GL JS
+  url: https://maplibre.org/
+  branch: dataviz
+  subcategory: Maps
+  license: BSD-3-Clause
+  cost: free
+  install: npm i maplibre-gl (React - npm i react-map-gl)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need an interactive vector map without a paid provider
+  pick_first: true
+  search: MapLibre GL JS vector maps
+  repo: maplibre/maplibre-gl-js
+  npm: maplibre-gl
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 12192
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Leaflet
+  url: https://leafletjs.com/
+  branch: dataviz
+  subcategory: Maps
+  license: BSD-2-Clause
+  cost: free
+  install: npm i leaflet
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a small, simple map with raster tiles and markers
+  search: Leaflet JavaScript map library
+  repo: Leaflet/Leaflet
+  npm: leaflet
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 46003
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: BSD-2-Clause
+    npm_license: BSD-2-Clause
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: deck.gl
+  url: https://deck.gl
+  branch: dataviz
+  subcategory: Maps
+  license: MIT
+  cost: free
+  install: npm i deck.gl
+  last_commit: '2026-11-27'
+  verified: true
+  note: You draw very large geo datasets (points, arcs, hexbins) on top of a map
+  search: deck.gl WebGL large data map layers
+  repo: visgl/deck.gl
+  npm: deck.gl
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 14831
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: OpenFreeMap
+  url: https://openfreemap.org
+  branch: dataviz
+  subcategory: Maps
+  license: free hosted tiles; map data from OpenStreetMap (ODbL), attribution required
+  cost: free
+  install: point MapLibre at an OpenFreeMap style URL (see openfreemap.org/quick_start)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need free hosted map tiles with no API key
+  search: OpenFreeMap free vector tiles
+  repo: hyperknot/openfreemap
+  license_url: https://www.openstreetmap.org/copyright
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 6532
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+- name: Protomaps
+  url: https://protomaps.com/
+  branch: dataviz
+  subcategory: Maps
+  license: BSD-3-Clause (code); map data from OpenStreetMap (ODbL)
+  cost: free
+  install: npm i pmtiles @protomaps/basemaps
+  last_commit: '2026-09-11'
+  verified: true
+  note: You want to self-host a basemap as one PMTiles file on static storage
+  search: Protomaps PMTiles basemaps self-host
+  repo: protomaps/basemaps
+  npm: pmtiles
+  license_url: https://www.openstreetmap.org/copyright
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 781
+    pushed: '2026-09-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-08-10'
+    npm_error: 429
+- name: OpenLayers
+  url: https://openlayers.org/
+  branch: dataviz
+  subcategory: Maps
+  license: BSD-2-Clause
+  cost: free
+  install: npm i ol
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need GIS features such as projections, WMS/WFS and many data formats
+  search: OpenLayers web mapping library
+  repo: openlayers/openlayers
+  npm: ol
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 12690
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: BSD-2-Clause
+    npm_license: BSD-2-Clause
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: react-map-gl
+  url: https://github.com/visgl/react-map-gl
+  branch: dataviz
+  subcategory: Maps
+  license: MIT
+  cost: free
+  install: npm i react-map-gl maplibre-gl
+  last_commit: '2026-10-24'
+  verified: true
+  note: You use MapLibre in React and want it as components
+  search: react-map-gl MapLibre React wrapper
+  repo: visgl/react-map-gl
+  npm: react-map-gl
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8512
+    pushed: '2026-10-24'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-09-02'
+    npm_error: 429
+- name: OpenStreetMap
+  url: https://www.openstreetmap.org/copyright
+  branch: dataviz
+  subcategory: Maps
+  license: ODbL (data); attribution required
+  cost: free
+  install: use through a tile provider or extracts; don't use the openstreetmap.org tile servers for heavy traffic
+  verified: true
+  note: You need the underlying free map data, or must check attribution rules
+  search: OpenStreetMap data ODbL attribution
+  license_url: https://www.openstreetmap.org/copyright
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: React Leaflet
+  url: https://react-leaflet.js.org
+  branch: dataviz
+  subcategory: Maps
+  license: Hippocratic-2.1
+  cost: free
+  install: npm i react-leaflet leaflet
+  last_commit: '2026-11-15'
+  verified: true
+  note: You use Leaflet in React Hippocratic License is not an OSI open-source license; read it before commercial use.
+  search: React Leaflet components
+  repo: PaulLeCam/react-leaflet
+  npm: react-leaflet
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5608
+    pushed: '2026-11-15'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Hippocratic-2.1
+    npm_modified: '2024-12-14'
+    npm_error: 429
+- name: Mermaid
+  url: https://github.com/mermaid-js/mermaid
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i mermaid (CLI - npm i @mermaid-js/mermaid-cli)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need flowcharts, sequence or ER diagrams written as text, in docs or a page
+  pick_first: true
+  search: Mermaid diagrams from text
+  repo: mermaid-js/mermaid
+  npm: mermaid
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 91290
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: React Flow (xyflow)
+  url: https://reactflow.dev
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i @xyflow/react
+  last_commit: '2026-11-23'
+  verified: true
+  note: You need interactive node graphs or editors that users drag and connect
+  search: React Flow xyflow node editor
+  repo: xyflow/xyflow
+  npm: '@xyflow/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 39193
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: D2
+  url: https://d2lang.com/
+  branch: dataviz
+  subcategory: Diagrams
+  license: MPL-2.0
+  cost: free
+  install: CLI install from d2lang.com, or npm i @terrastruct/d2 (WASM)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want text diagrams with better automatic layout and styling than Mermaid
+  search: D2 declarative diagramming language
+  repo: d2lang/d2
+  npm: '@terrastruct/d2'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 25976
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MPL-2.0
+    npm_license: MPL-2.0
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Viz.js (Graphviz in the browser)
+  url: https://github.com/mdaines/viz-js
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i @viz-js/viz
+  last_commit: '2026-11-16'
+  verified: true
+  note: You have Graphviz DOT graphs and want to render them in JavaScript Graphviz itself is the desktop/CLI tool; install it with the OS package manager.
+  search: Graphviz DOT viz-js WebAssembly
+  repo: mdaines/viz-js
+  npm: '@viz-js/viz'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4362
+    pushed: '2026-11-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-28'
+    npm_error: 429
+- name: Cytoscape.js
+  url: https://js.cytoscape.org
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i cytoscape
+  last_commit: '2026-11-10'
+  verified: true
+  note: You visualize and analyze network graphs with many nodes
+  search: Cytoscape.js graph network visualization
+  repo: cytoscape/cytoscape.js
+  npm: cytoscape
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 11315
+    pushed: '2026-11-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-10'
+    npm_error: 429
+- name: dagre
+  url: https://github.com/dagrejs/dagre
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i @dagrejs/dagre
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need automatic layered layout for nodes, e.g. with React Flow
+  search: dagre directed graph layout
+  repo: dagrejs/dagre
+  npm: '@dagrejs/dagre'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5867
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: ELK.js
+  url: https://github.com/kieler/elkjs
+  branch: dataviz
+  subcategory: Diagrams
+  license: EPL-2.0 OR GPL-3.0-or-later
+  cost: free
+  install: npm i elkjs
+  last_commit: '2026-11-25'
+  verified: true
+  note: You need more layout options than dagre, such as ports and nested groups
+  search: elkjs Eclipse Layout Kernel JavaScript
+  repo: kieler/elkjs
+  npm: elkjs
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2916
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: EPL-2.0 OR GPL-3.0-or-later
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: TanStack Table
+  url: https://tanstack.com/table
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i @tanstack/react-table
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need sorting, filtering and pagination with your own table markup and styles
+  pick_first: true
+  search: TanStack Table headless table
+  repo: TanStack/table
+  npm: '@tanstack/react-table'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 28639
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-12'
+    npm_error: 429
+- name: AG Grid Community
+  url: https://www.ag-grid.com/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT (Community); Enterprise features are paid
+  cost: paid
+  install: npm i ag-grid-community ag-grid-react
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need a full spreadsheet-like grid with editing and large row counts out of the box
+  search: AG Grid Community free data grid
+  repo: ag-grid/ag-grid
+  npm: ag-grid-community
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 15700
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-04'
+    npm_error: 429
+- name: Glide Data Grid
+  url: https://grid.glideapps.com
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i @glideapps/glide-data-grid
+  last_commit: '2026-11-21'
+  verified: true
+  note: You show millions of rows in React and need canvas rendering for speed
+  search: Glide Data Grid canvas React
+  repo: glideapps/glide-data-grid
+  npm: '@glideapps/glide-data-grid'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5459
+    pushed: '2026-11-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-16'
+    npm_error: 429
+- name: react-data-grid
+  url: https://github.com/Comcast/react-data-grid
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i react-data-grid
+  last_commit: '2026-11-25'
+  verified: true
+  note: You want a lightweight, virtualized editable grid in React v7 is still published as beta on npm.
+  search: react-data-grid Excel-like React grid
+  repo: Comcast/react-data-grid
+  npm: react-data-grid
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7690
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-05'
+    npm_error: 429
+- name: MUI X Data Grid
+  url: https://mui.com/x/react-data-grid/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT (free version); Pro and Premium are paid
+  cost: paid
+  install: npm i @mui/x-data-grid
+  last_commit: '2026-11-27'
+  verified: true
+  note: The project already uses Material UI
+  search: MUI X Data Grid
+  repo: mui/mui-x
+  npm: '@mui/x-data-grid'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5883
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-11-13'
+    npm_error: 429
+- name: Tabulator
+  url: https://tabulator.info/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i tabulator-tables
+  last_commit: '2026-11-19'
+  verified: true
+  note: You need an interactive table without a framework
+  search: Tabulator interactive tables JavaScript
+  repo: tabulator-tables/tabulator
+  npm: tabulator-tables
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7828
+    pushed: '2026-11-19'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-22'
+    npm_error: 429
+- name: Material React Table
+  url: https://www.material-react-table.com/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i material-react-table
+  last_commit: '2026-06-05'
+  verified: true
+  note: You want TanStack Table features with ready-made Material UI styling
+  search: Material React Table TanStack MUI
+  repo: KevinVandy/material-react-table
+  npm: material-react-table
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1808
+    pushed: '2026-06-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-01'
+    npm_error: 429
+- name: RevoGrid
+  url: https://rv-grid.com
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i @revolist/revogrid
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need a fast grid as a web component that works in any framework
+  search: RevoGrid web component data grid
+  repo: revolist/revogrid
+  npm: '@revolist/revogrid'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3467
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429

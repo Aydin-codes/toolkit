@@ -1,5 +1,5 @@
 proposals:
-- branch: assets/make-your-own
+- branch: 3d
   branch_title: Make your own assets
   section: 3D
   tier: default
@@ -10,21 +10,23 @@ proposals:
   license: GPL-3.0
   license_url: https://docs.blender.org/manual/en/4.2/getting_started/about/license.html
   install: download from blender.org
-  use_when: you need to model, texture, rig, animate or render 3D assets and export glTF for the web
-  note: GitHub repo is the official mirror of projects.blender.org
-  status: candidate
+  note: you need to model, texture, rig, animate or render 3D assets and export glTF for the web GitHub repo is the official mirror of projects.blender.org
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 403
     license_link: 200
-    stars: 22631
-    pushed: '2026-11-27'
+    stars: 23352
+    pushed: '2026-12-11'
     archived: false
     gh_license: NOASSERTION
   problems:
   - link returned 403
-  attempts: 1
-- branch: assets/make-your-own
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-11'
+  subcategory: 3D
+  cost: free
+- branch: 3d
   section: 3D
   tier: alternatives
   name: Mixamo
@@ -33,18 +35,19 @@ proposals:
   license: free with an Adobe ID, not open source; characters and animations royalty-free for commercial use
   license_url: https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html
   install: web app, sign in with an Adobe ID, download FBX
-  use_when: you need a humanoid character auto-rigged or stock animations (walk, run, idle) fast
-  note: url is the official FAQ page; mixamo.com itself was not opened. Not for Enterprise/Federated IDs.
-  status: candidate
+  note: you need a humanoid character auto-rigged or stock animations (walk, run, idle) fast url is the official FAQ page; mixamo.com itself was not opened. Not for Enterprise/Federated IDs.
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 403
     license_link: 403
   problems:
   - link returned 403
   - license has no evidence (add license_url)
-  attempts: 1
-- branch: assets/make-your-own
+  attempts: 2
+  verified: false
+  subcategory: 3D
+  cost: free
+- branch: 3d
   section: 3D
   tier: more
   name: MagicaVoxel
@@ -52,16 +55,17 @@ proposals:
   search: MagicaVoxel voxel editor ephtracy
   license: free, not open source; no license text found on the official site
   install: download from the official site
-  use_when: you want voxel-style models and quick voxel renders
-  note: copyright shown runs 2011-2021, so updates may have slowed; license not confirmed
-  status: candidate
+  note: you want voxel-style models and quick voxel renders copyright shown runs 2011-2021, so updates may have slowed; license not confirmed
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
   problems:
   - license has no evidence (add license_url)
-  attempts: 1
-- branch: assets/make-your-own
+  attempts: 2
+  verified: false
+  subcategory: 3D
+  cost: free
+- branch: illustrations
   section: Vector
   tier: default
   name: Inkscape
@@ -69,16 +73,17 @@ proposals:
   search: Inkscape vector graphics editor
   license: GPL (version not checked; source at gitlab.com/inkscape/inkscape)
   install: download from inkscape.org
-  use_when: you need to draw or edit SVG illustrations, icons and logos
-  note: license page could not be read; main repo is on GitLab, the GitHub copy has no license file
-  status: candidate
+  note: you need to draw or edit SVG illustrations, icons and logos license page could not be read; main repo is on GitLab, the GitHub copy has no license file
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
   problems:
   - license has no evidence (add license_url)
-  attempts: 1
-- branch: assets/make-your-own
+  attempts: 2
+  verified: false
+  subcategory: Vector
+  cost: free
+- branch: illustrations
   section: Vector
   tier: alternatives
   name: SVGOMG
@@ -87,19 +92,22 @@ proposals:
   search: SVGOMG web GUI for SVGO
   license: MIT
   install: web app, no install
-  use_when: you want to optimise one SVG in the browser and preview each SVGO option
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 6214
+    stars: 6216
     pushed: '2025-09-29'
     archived: false
     gh_license: MIT
   problems:
   - no updates in the last year
-  attempts: 1
-- branch: assets/make-your-own
+  attempts: 2
+  verified: false
+  last_commit: '2025-09-29'
+  subcategory: Vector
+  note: you want to optimise one SVG in the browser and preview each SVGO option
+  cost: free
+- branch: illustrations
   section: Painting and raster
   tier: alternatives
   name: GIMP
@@ -108,20 +116,22 @@ proposals:
   search: GIMP GNU image manipulation program
   license: GPL-3.0
   install: download from gimp.org
-  use_when: you need general raster editing, retouching and layer work; also fits photo editing
-  note: GitHub repo is a read-only mirror of gitlab.gnome.org/GNOME/gimp
-  status: candidate
+  note: you need general raster editing, retouching and layer work; also fits photo editing GitHub repo is a read-only mirror of gitlab.gnome.org/GNOME/gimp
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 6631
-    pushed: '2026-11-27'
+    stars: 6656
+    pushed: '2026-12-10'
     archived: false
     gh_license: NOASSERTION
   problems:
   - license has no evidence (add license_url)
-  attempts: 1
-- branch: assets/make-your-own
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-10'
+  subcategory: Painting and raster
+  cost: free
+- branch: illustrations
   section: Painting and raster
   tier: alternatives
   name: Photopea
@@ -129,16 +139,17 @@ proposals:
   search: Photopea online photo editor PSD
   license: free, not open source (web app)
   install: web app, no install
-  use_when: you need to open or edit PSD files in the browser without installing anything
-  note: free tier is reported to show ads; not confirmed from the page
-  status: candidate
+  note: you need to open or edit PSD files in the browser without installing anything free tier is reported to show ads; not confirmed from the page
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
   problems:
   - license has no evidence (add license_url)
-  attempts: 1
-- branch: assets/make-your-own
+  attempts: 2
+  verified: false
+  subcategory: Painting and raster
+  cost: freemium
+- branch: illustrations
   section: Audio
   tier: alternatives
   name: jsfxr
@@ -148,18 +159,22 @@ proposals:
   search: jsfxr sfxr game sound effects JavaScript
   license: not stated in npm metadata; check the repo
   install: npm i jsfxr, or use the web generator
-  use_when: you need retro game sound effects (jumps, coins, hits) generated in seconds
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 471
+    stars: 488
     pushed: '2026-05-05'
     archived: false
     gh_license: Unlicense
     npm_license: null
     npm_modified: '2026-05-05'
-    npm_weekly: 3468
+    npm_weekly: 3282
   problems:
   - license says 'not stated in npm metadata; check the repo' but gh_license is Unlicense
-  attempts: 1
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  attempts: 2
+  verified: false
+  last_commit: '2026-05-05'
+  subcategory: Audio
+  note: you need retro game sound effects (jumps, coins, hits) generated in seconds
+  cost: free

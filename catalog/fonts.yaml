@@ -1,0 +1,593 @@
+branch: fonts
+title: Fonts
+intro: Where to get free fonts, starting picks by style, and type tools.
+entries:
+- name: Google Fonts
+  url: https://fonts.google.com
+  branch: fonts
+  subcategory: Font sources
+  license: mostly OFL (check each family)
+  cost: free
+  install: CDN link, or self-host through Fontsource
+  verified: false
+  pick_first: true
+  search: Google Fonts
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Fontsource
+  url: https://fontsource.org
+  branch: fonts
+  subcategory: Font sources
+  license: per font, mostly OFL
+  cost: free
+  install: npm i @fontsource/<font>
+  verified: false
+  note: You want to self-host Google and other open fonts as npm packages
+  search: Fontsource npm fonts
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Fontshare
+  url: https://www.fontshare.com
+  branch: fonts
+  subcategory: Font sources
+  license: free, not open source (ITF license); load from Fontshare's CDN, don't redistribute
+  cost: free
+  install: CDN link from fontshare.com
+  verified: false
+  note: You want high-quality free fonts that aren't on Google Fonts
+  search: Fontshare Indian Type Foundry free fonts
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+  never_copy: true
+- name: Velvetyne
+  url: https://velvetyne.fr
+  branch: fonts
+  subcategory: Font sources
+  license: OFL
+  cost: free
+  install: download
+  verified: false
+  note: You want experimental, characterful display faces
+  search: Velvetyne libre fonts
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Collletttivo
+  url: https://www.collletttivo.it
+  branch: fonts
+  subcategory: Font sources
+  license: OFL
+  cost: free
+  install: download
+  verified: false
+  note: You want contemporary open-source faces from independent designers
+  search: Collletttivo open source type foundry
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Uncut
+  url: https://uncut.wtf
+  branch: fonts
+  subcategory: Font sources
+  license: OFL (check each)
+  cost: free
+  install: download from each font's page
+  verified: false
+  note: You want a curated catalogue of contemporary libre fonts
+  search: uncut.wtf libre typeface catalogue
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Velvetyne Libre Friends
+  url: https://velvetyne.fr/velvetyne-libre-friends
+  branch: fonts
+  subcategory: Font sources
+  license: list of OFL / libre foundries
+  cost: free
+  verified: false
+  search: Velvetyne Libre Friends free foundries list
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Free Faces
+  url: https://www.freefaces.gallery
+  branch: fonts
+  subcategory: Font sources
+  license: mixed; check each font
+  cost: free
+  verified: false
+  search: Free Faces gallery free typefaces
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: awesome-typography
+  url: https://github.com/Jolg42/awesome-typography
+  branch: fonts
+  subcategory: Font sources
+  license: list
+  cost: free
+  last_commit: '2026-11-18'
+  verified: false
+  search: Jolg42 awesome-typography
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1554
+    pushed: '2026-11-18'
+    archived: false
+    gh_license: CC0-1.0
+- name: Adobe Fonts
+  url: https://fonts.adobe.com
+  branch: fonts
+  subcategory: Font sources
+  license: paid (with a Creative Cloud plan)
+  cost: paid
+  verified: false
+  note: 'Free option: Google Fonts or Fontshare.'
+  search: Adobe Fonts
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Open Foundry
+  url: https://open-foundry.com
+  branch: fonts
+  subcategory: More libre foundries
+  license: OFL
+  cost: free
+  install: download
+  verified: false
+  note: You want to test fonts on a clean specimen page first
+  search: Open Foundry open source typefaces
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: The League of Moveable Type
+  url: https://www.theleagueofmoveabletype.com
+  branch: fonts
+  subcategory: More libre foundries
+  license: OFL
+  cost: free
+  install: download
+  verified: false
+  note: You want classic, well-made open-source faces
+  search: League of Moveable Type
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Sans: Public Sans'
+  url: https://fonts.google.com/specimen/Public+Sans
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Public Sans font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Sans: IBM Plex Sans'
+  url: https://fonts.google.com/specimen/IBM+Plex+Sans
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: IBM Plex Sans font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Sans: Work Sans'
+  url: https://fonts.google.com/specimen/Work+Sans
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Work Sans font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Sans: Hanken Grotesk'
+  url: https://fonts.google.com/specimen/Hanken+Grotesk
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Hanken Grotesk font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Sans: Instrument Sans'
+  url: https://fonts.google.com/specimen/Instrument+Sans
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Instrument Sans font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Sans: Schibsted Grotesk'
+  url: https://fonts.google.com/specimen/Schibsted+Grotesk
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Schibsted Grotesk font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Sans: Archivo'
+  url: https://fonts.google.com/specimen/Archivo
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Archivo font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Serif: Source Serif 4'
+  url: https://fonts.google.com/specimen/Source+Serif+4
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Source Serif 4 font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Serif: Newsreader'
+  url: https://fonts.google.com/specimen/Newsreader
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Newsreader font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Serif: Fraunces'
+  url: https://fonts.google.com/specimen/Fraunces
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Fraunces font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Serif: EB Garamond'
+  url: https://fonts.google.com/specimen/EB+Garamond
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: EB Garamond font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Serif: Literata'
+  url: https://fonts.google.com/specimen/Literata
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Literata font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Serif: Spectral'
+  url: https://fonts.google.com/specimen/Spectral
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Spectral font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Display: Syne'
+  url: https://fonts.google.com/specimen/Syne
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Syne font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Display: Unbounded'
+  url: https://fonts.google.com/specimen/Unbounded
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Unbounded font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Display: Big Shoulders'
+  url: https://fonts.google.com/specimen/Big+Shoulders
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Big Shoulders font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Display: Bebas Neue'
+  url: https://fonts.google.com/specimen/Bebas+Neue
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Bebas Neue font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Display: Anton'
+  url: https://fonts.google.com/specimen/Anton
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Anton font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Mono: Space Mono'
+  url: https://fonts.google.com/specimen/Space+Mono
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Space Mono font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Mono: Fira Code'
+  url: https://fonts.google.com/specimen/Fira+Code
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Fira Code font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Mono: Red Hat Mono'
+  url: https://fonts.google.com/specimen/Red+Hat+Mono
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Red Hat Mono font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Mono: Martian Mono'
+  url: https://fonts.google.com/specimen/Martian+Mono
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Martian Mono font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Handwriting: Caveat'
+  url: https://fonts.google.com/specimen/Caveat
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Caveat font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Handwriting: Kalam'
+  url: https://fonts.google.com/specimen/Kalam
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Kalam font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: 'Handwriting: Patrick Hand'
+  url: https://fonts.google.com/specimen/Patrick+Hand
+  branch: fonts
+  subcategory: Starting picks by style
+  license: OFL
+  cost: free
+  verified: false
+  search: Patrick Hand font
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Utopia
+  url: https://utopia.fyi
+  branch: fonts
+  subcategory: Type scale and fitting tools
+  license: free tool
+  cost: free
+  verified: false
+  note: Fluid type and space scales in CSS clamp()
+  search: Utopia fluid type scale
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Typescale
+  url: https://typescale.com
+  branch: fonts
+  subcategory: Type scale and fitting tools
+  license: free tool
+  cost: free
+  verified: false
+  search: Typescale type scale generator
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200
+- name: Capsize
+  url: https://seek-oss.github.io/capsize/
+  branch: fonts
+  subcategory: Type scale and fitting tools
+  license: MIT
+  cost: free
+  install: npm i @capsizecss/core
+  verified: false
+  note: Trims the extra space above and below text so it aligns
+  search: Capsize SEEK text trimming
+  problems:
+  - license has no evidence (add license_url)
+  checked: 2026-11-26
+  facts:
+    checked: '2026-11-27'
+    link: 200

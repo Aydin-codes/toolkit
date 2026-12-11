@@ -1,0 +1,265 @@
+branch: icons
+title: Icons
+intro: Icon sets and icon tooling.
+entries:
+- name: Lucide
+  url: https://lucide.dev
+  branch: icons
+  subcategory: Icons
+  license: ISC
+  cost: free
+  install: npm i lucide-react
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a consistent stroke icon set with packages for every framework (shadcn's default) Very common in AI-built UIs; pick another set if you want to look less generic.
+  pick_first: true
+  search: Lucide icons
+  repo: lucide-icons/lucide
+  npm: lucide-react
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 26042
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Phosphor Icons
+  url: https://phosphoricons.com
+  branch: icons
+  subcategory: Icons
+  license: MIT
+  cost: free
+  install: npm i @phosphor-icons/react
+  last_commit: '2026-01-06'
+  verified: true
+  note: You want six weights per icon (thin to fill, duotone) from one set
+  search: Phosphor Icons
+  repo: phosphor-icons/react
+  npm: '@phosphor-icons/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1801
+    pushed: '2026-01-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-05-22'
+    npm_error: 429
+- name: Tabler Icons
+  url: https://tabler.io/icons
+  branch: icons
+  subcategory: Icons
+  license: MIT
+  cost: free
+  install: npm i @tabler/icons-react
+  last_commit: '2026-11-25'
+  verified: true
+  note: You need a very large free stroke set (5000+) with adjustable stroke width
+  search: Tabler Icons
+  repo: tabler/tabler-icons
+  npm: '@tabler/icons-react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 22853
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: Heroicons
+  url: https://github.com/tailwindlabs/heroicons
+  branch: icons
+  subcategory: Icons
+  license: MIT
+  cost: free
+  install: npm i @heroicons/react
+  last_commit: '2026-05-12'
+  verified: true
+  note: You want a small, clean set from the Tailwind team in outline, solid and mini sizes
+  search: Heroicons Tailwind Labs
+  repo: tailwindlabs/heroicons
+  npm: '@heroicons/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 23928
+    pushed: '2026-05-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-05-12'
+    npm_error: 429
+- name: Iconoir
+  url: https://iconoir.com
+  branch: icons
+  subcategory: Icons
+  license: MIT
+  cost: free
+  install: npm i iconoir-react
+  last_commit: '2026-11-21'
+  verified: true
+  note: You want a free stroke set with a slightly softer look than Lucide
+  search: Iconoir icons
+  repo: iconoir-icons/iconoir
+  npm: iconoir-react
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4702
+    pushed: '2026-11-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-04'
+    npm_error: 429
+- name: Material Symbols
+  url: https://github.com/google/material-design-icons
+  branch: icons
+  subcategory: Icons
+  license: Apache-2.0
+  cost: free
+  install: npm i material-symbols (self-hosted fonts by marella) or Google Fonts CDN
+  last_commit: '2026-10-23'
+  verified: true
+  note: You want Google's variable icon font (fill, weight, grade) or a Material look npm package material-symbols is a community repackage (marella/material-symbols, Apache-2.0).
+  search: Google Material Symbols icons
+  repo: google/material-design-icons
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 54379
+    pushed: '2026-10-23'
+    archived: false
+    gh_license: Apache-2.0
+- name: Remix Icon
+  url: https://remixicon.com
+  branch: icons
+  subcategory: Icons
+  license: Apache-2.0
+  cost: free
+  install: npm i remixicon
+  last_commit: '2026-04-28'
+  verified: true
+  note: You want a neutral set with matching line and fill versions of each icon
+  search: Remix Icon
+  repo: Remix-Design/remixicon
+  npm: remixicon
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8475
+    pushed: '2026-04-28'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-01-29'
+    npm_error: 429
+- name: Simple Icons
+  url: https://simpleicons.org
+  branch: icons
+  subcategory: Icons
+  license: CC0-1.0 (the SVG files); logos are trademarks of their owners
+  cost: free
+  install: npm i simple-icons
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need SVG brand logos (GitHub, Stripe, etc.) for footers, integrations or login buttons CC0 covers the files, not the trademarks; follow each brand's guidelines.
+  search: Simple Icons brand logos SVG
+  repo: simple-icons/simple-icons
+  npm: simple-icons
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 26289
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: CC0-1.0
+    npm_license: CC0-1.0
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: Iconify
+  url: https://iconify.design/
+  branch: icons
+  subcategory: Icons
+  license: MIT (framework); each icon set keeps its own license
+  cost: free
+  install: npm i @iconify/react
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want one API to load icons from 200+ open sets by name
+  search: Iconify icon framework
+  repo: iconify/iconify
+  npm: '@iconify/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 6420
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-01'
+    npm_error: 429
+- name: Hugeicons
+  url: https://hugeicons.com
+  branch: icons
+  subcategory: Icons
+  license: MIT (free set); Pro paid
+  cost: paid
+  install: npm i @hugeicons/react
+  last_commit: '2026-11-16'
+  verified: true
+  note: You want a large modern set with a free tier and several styles
+  search: Hugeicons free icons
+  repo: hugeicons/hugeicons
+  npm: '@hugeicons/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1244
+    pushed: '2026-11-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-21'
+    npm_error: 429
+- name: react-icons
+  url: https://github.com/react-icons/react-icons
+  branch: icons
+  subcategory: Icons
+  license: MIT (package); each bundled set keeps its own license
+  cost: free
+  install: npm i react-icons
+  last_commit: '2026-10-23'
+  verified: true
+  note: You want many popular icon sets in React through one package
+  search: react-icons
+  repo: react-icons/react-icons
+  npm: react-icons
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 12702
+    pushed: '2026-10-23'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-09-21'
+    npm_error: 429

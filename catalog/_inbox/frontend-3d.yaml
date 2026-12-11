@@ -1,5 +1,5 @@
 proposals:
-- branch: frontend/3d
+- branch: 3d
   branch_title: 3D on the web
   section: Engines
   tier: alternatives
@@ -10,22 +10,25 @@ proposals:
   search: OGL minimal WebGL library oframe
   license: Unlicense
   install: npm i ogl
-  use_when: you want a very small WebGL library for shader-heavy effects and can do without three.js extras
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 4766
+    stars: 4783
     pushed: '2025-04-13'
     archived: false
     gh_license: null
     npm_license: Unlicense
     npm_modified: '2025-01-27'
-    npm_weekly: 1063075
+    npm_weekly: 1081748
   problems:
   - no updates in the last year
-  attempts: 1
-- branch: frontend/3d
+  attempts: 2
+  verified: false
+  last_commit: '2025-04-13'
+  subcategory: Engines
+  note: you want a very small WebGL library for shader-heavy effects and can do without three.js extras
+  cost: free
+- branch: 3d
   branch_title: 3D on the web
   section: Engines
   tier: big_lists
@@ -34,18 +37,21 @@ proposals:
   repo: AxiomeCG/awesome-threejs
   search: AxiomeCG awesome-threejs
   license: list
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 1035
+    stars: 1047
     pushed: '2026-07-28'
     archived: false
     gh_license: CC0-1.0
   problems:
   - license says 'list' but gh_license is CC0-1.0
-  attempts: 1
-- branch: frontend/3d
+  attempts: 2
+  verified: false
+  last_commit: '2026-07-28'
+  subcategory: Engines
+  cost: free
+- branch: 3d
   branch_title: 3D on the web
   section: Engines
   tier: big_lists
@@ -54,18 +60,21 @@ proposals:
   repo: sjfricke/awesome-webgl
   search: sjfricke awesome-webgl
   license: list
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 1548
-    pushed: '2026-11-15'
+    stars: 1550
+    pushed: '2026-12-05'
     archived: false
     gh_license: CC0-1.0
   problems:
   - license says 'list' but gh_license is CC0-1.0
-  attempts: 1
-- branch: frontend/3d
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-05'
+  subcategory: Engines
+  cost: free
+- branch: 3d
   branch_title: 3D on the web
   section: React helpers
   tier: alternatives
@@ -76,22 +85,25 @@ proposals:
   search: pmndrs leva React GUI controls
   license: MIT
   install: npm i leva
-  use_when: you want a quick tweak panel for scene values while developing
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 6280
+    stars: 6285
     pushed: '2025-11-09'
     archived: false
     gh_license: MIT
     npm_license: MIT
     npm_modified: '2025-10-31'
-    npm_weekly: 1295934
+    npm_weekly: 1277935
   problems:
   - no updates in the last year
-  attempts: 1
-- branch: frontend/3d
+  attempts: 2
+  verified: false
+  last_commit: '2025-11-09'
+  subcategory: React helpers
+  note: you want a quick tweak panel for scene values while developing
+  cost: free
+- branch: 3d
   branch_title: 3D on the web
   section: React helpers
   tier: more
@@ -102,22 +114,25 @@ proposals:
   search: r3f-perf React Three Fiber performance monitor
   license: MIT
   install: npm i r3f-perf
-  use_when: you want an on-screen panel of draw calls, FPS and GPU time in an R3F scene
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 783
+    stars: 785
     pushed: '2024-12-20'
     archived: false
     gh_license: MIT
     npm_license: MIT
     npm_modified: '2024-11-08'
-    npm_weekly: 47570
+    npm_weekly: 56753
   problems:
   - no updates in the last year
-  attempts: 1
-- branch: frontend/3d
+  attempts: 2
+  verified: false
+  last_commit: '2024-12-20'
+  subcategory: React helpers
+  note: you want an on-screen panel of draw calls, FPS and GPU time in an R3F scene
+  cost: free
+- branch: 3d
   branch_title: 3D on the web
   section: Physics
   tier: more
@@ -128,23 +143,25 @@ proposals:
   search: ammo.js Bullet physics Emscripten
   license: Zlib
   install: npm i ammo.js (or a build from the repo)
-  use_when: you need Bullet features such as soft bodies and accept an older, less active project
-  note: The npm package is old; most projects use a build from the repo.
-  status: candidate
+  note: you need Bullet features such as soft bodies and accept an older, less active project The npm package is old; most projects use a build from the repo.
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 4614
+    stars: 4637
     pushed: '2026-09-22'
     archived: false
     gh_license: NOASSERTION
     npm_license: null
     npm_modified: '2022-06-13'
-    npm_weekly: 2162
+    npm_weekly: 2467
   problems:
   - license has no evidence (add license_url)
-  attempts: 1
-- branch: frontend/3d
+  attempts: 2
+  verified: false
+  last_commit: '2026-09-22'
+  subcategory: Physics
+  cost: free
+- branch: 3d
   branch_title: 3D on the web
   section: Model tools and compression
   tier: alternatives
@@ -154,17 +171,18 @@ proposals:
   license: GPL-2.0-or-later
   license_url: https://docs.blender.org/manual/en/4.2/getting_started/about/license.html
   install: download from blender.org
-  use_when: you need to model, fix or bake a model and export it as glTF/GLB
-  note: glTF import/export is built in (KhronosGroup/glTF-Blender-IO).
-  status: candidate
+  note: you need to model, fix or bake a model and export it as glTF/GLB glTF import/export is built in (KhronosGroup/glTF-Blender-IO).
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 403
     license_link: 200
   problems:
   - link returned 403
-  attempts: 1
-- branch: frontend/3d
+  attempts: 2
+  verified: false
+  subcategory: Model tools and compression
+  cost: free
+- branch: 3d
   branch_title: 3D on the web
   section: Model tools and compression
   tier: more
@@ -175,10 +193,8 @@ proposals:
   search: Cesium obj2gltf converter
   license: Apache-2.0
   install: npx obj2gltf -i model.obj -o model.glb
-  use_when: you have OBJ files and need glTF/GLB
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
     stars: 1855
     pushed: '2025-11-19'
@@ -186,7 +202,12 @@ proposals:
     gh_license: Apache-2.0
     npm_license: Apache-2.0
     npm_modified: '2025-11-19'
-    npm_weekly: 26942
+    npm_weekly: 26018
   problems:
   - no updates in the last year
-  attempts: 1
+  attempts: 2
+  verified: false
+  last_commit: '2025-11-19'
+  subcategory: Model tools and compression
+  note: you have OBJ files and need glTF/GLB
+  cost: free

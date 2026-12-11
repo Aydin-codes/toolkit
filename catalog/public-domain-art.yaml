@@ -1,0 +1,87 @@
+branch: public-domain-art
+title: Public-domain art
+intro: 'Museum and archive collections: NASA, Met, Rijksmuseum, LoC, Europeana, Public Domain Review.'
+entries:
+- name: Wikimedia Commons
+  url: https://commons.wikimedia.org
+  branch: public-domain-art
+  subcategory: Public domain and open collections
+  license: per file (public domain, CC0, CC BY, CC BY-SA and others)
+  cost: free
+  install: download, or the MediaWiki API
+  verified: true
+  note: You need a photo or diagram of a real place, thing or historic subject Read each file's license; CC BY-SA needs credit and share-alike. Not all files are free of trademark or personality rights.
+  pick_first: true
+  search: Wikimedia Commons free media
+  license_url: https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: NASA Image and Video Library
+  url: https://images.nasa.gov
+  branch: public-domain-art
+  subcategory: Public domain and open collections
+  license: generally not copyrighted (US government work); see NASA media guidelines
+  cost: free
+  install: download, or the images.nasa.gov API (docs https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf)
+  verified: false
+  note: You need space, Earth and spaceflight images, video or audio NASA logos and insignia are restricted (https://www.nasa.gov/nasa-brand-center/nasa-logo-use/); don't imply NASA endorsement; some items
+    are third-party.
+  search: NASA Image and Video Library images.nasa.gov
+  license_url: https://nasa.gov/nasa-brand-center/images-and-media
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Library of Congress Free to Use and Reuse
+  url: https://loc.gov/free-to-use
+  branch: public-domain-art
+  subcategory: Public domain and open collections
+  license: public domain or no known restrictions (per set)
+  cost: free
+  install: download
+  verified: true
+  note: You want themed sets of historic American photos, posters and maps that are cleared for reuse Machine-readable sets at https://data.labs.loc.gov/free-to-use/
+  search: Library of Congress free to use and reuse sets
+  license_url: https://loc.gov/free-to-use
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Rijksmuseum
+  url: https://data.rijksmuseum.nl
+  branch: public-domain-art
+  subcategory: Public domain and open collections
+  license: public domain images (CC0) for most collection items; see data policy
+  cost: free
+  install: download from the collection, or the data services
+  verified: true
+  note: You want Dutch Golden Age paintings and prints in high resolution
+  search: Rijksmuseum open data public domain images
+  license_url: https://www.rijksmuseum.nl/en/data/policy
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: The Public Domain Review
+  url: https://publicdomainreview.org
+  branch: public-domain-art
+  subcategory: Public domain and open collections
+  license: curated public-domain works; rights label on each item
+  cost: free
+  verified: false
+  note: A curated guide that links to the source archives; see https://publicdomainreview.org/reusing-material/
+  search: Public Domain Review collections images
+  license_url: https://www.publicdomainreview.org/rights-labelling-on-our-site
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200

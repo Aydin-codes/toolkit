@@ -1,5 +1,5 @@
 proposals:
-- branch: frontend/dataviz
+- branch: dataviz
   section: Charts
   tier: more
   name: Tremor
@@ -9,23 +9,25 @@ proposals:
   search: Tremor React dashboard components Tailwind
   license: Apache-2.0
   install: npm i @tremor/react
-  use_when: you are building a Tailwind dashboard and want KPI cards and charts that match
-  note: Tremor also offers copy-paste components; check which version the project uses.
-  status: candidate
+  note: you are building a Tailwind dashboard and want KPI cards and charts that match Tremor also offers copy-paste components; check which version the project uses.
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 16460
+    stars: 16462
     pushed: '2025-01-13'
     archived: false
     gh_license: Apache-2.0
     npm_license: Apache 2.0
     npm_modified: '2025-01-13'
-    npm_error: 429
+    npm_weekly: 541618
   problems:
   - no updates in the last year
-  attempts: 1
-- branch: frontend/dataviz
+  attempts: 2
+  verified: false
+  last_commit: '2025-01-13'
+  subcategory: Charts
+  cost: free
+- branch: dataviz
   section: Charts
   tier: paid
   name: Highcharts
@@ -36,19 +38,20 @@ proposals:
   license_url: https://www.highcharts.com/license
   install: npm i highcharts
   note: 'Free option: Apache ECharts or Chart.js.'
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
     license_link: 200
     npm_license: https://www.highcharts.com/license
-    npm_modified: '2026-10-20'
-    npm_error: 429
+    npm_modified: '2026-11-30'
+    npm_weekly: 3857651
   problems:
   - license says 'paid for commercial use (free for some non-commercial use)' but npm_license is https://www.highcharts.com/license
-  - under 100 stars and 500 weekly downloads
-  attempts: 1
-- branch: frontend/dataviz
+  attempts: 2
+  verified: false
+  cost: paid
+  subcategory: Charts
+- branch: dataviz
   section: Charts
   tier: big_lists
   name: awesome-dataviz
@@ -56,19 +59,22 @@ proposals:
   repo: hal9ai/awesome-dataviz
   search: hal9ai awesome-dataviz
   license: list
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 402
-    stars: 4471
+    stars: 4476
     pushed: '2026-11-11'
     archived: false
     gh_license: NOASSERTION
   problems:
   - link returned 402
   - license has no evidence (add license_url)
-  attempts: 1
-- branch: frontend/dataviz
+  attempts: 2
+  verified: false
+  last_commit: '2026-11-11'
+  subcategory: Charts
+  cost: free
+- branch: dataviz
   section: Maps
   tier: paid
   name: Mapbox GL JS
@@ -80,21 +86,24 @@ proposals:
   install: npm i mapbox-gl
   never_copy: true
   note: 'Free option: MapLibre GL JS with OpenFreeMap or Protomaps.'
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
-    stars: 12501
-    pushed: '2026-11-27'
+    stars: 12519
+    pushed: '2026-12-10'
     archived: false
     gh_license: NOASSERTION
     npm_license: SEE LICENSE IN LICENSE.txt
-    npm_modified: '2026-11-26'
-    npm_error: 429
+    npm_modified: '2026-12-10'
+    npm_weekly: 6553867
   problems:
   - license says 'proprietary (Mapbox terms); needs a Mapbox account and token, billed by usage' but npm_license is SEE LICENSE IN LICENSE.txt
-  attempts: 1
-- branch: frontend/dataviz
+  attempts: 2
+  verified: false
+  cost: paid
+  last_commit: '2026-12-10'
+  subcategory: Maps
+- branch: dataviz
   section: Diagrams
   tier: more
   name: AntV X6
@@ -104,22 +113,25 @@ proposals:
   search: AntV X6 graph editing engine
   license: MIT
   install: npm i @antv/x6
-  use_when: you build a diagram editor (flowchart, ER, DAG) outside React or across frameworks
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 404
-    stars: 6774
-    pushed: '2026-11-13'
+    stars: 6785
+    pushed: '2026-12-10'
     archived: false
     gh_license: MIT
     npm_license: MIT
     npm_modified: '2026-09-21'
-    npm_error: 429
+    npm_weekly: 209545
   problems:
   - link returned 404
-  attempts: 1
-- branch: frontend/dataviz
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-10'
+  subcategory: Diagrams
+  note: you build a diagram editor (flowchart, ER, DAG) outside React or across frameworks
+  cost: free
+- branch: dataviz
   section: Tables and grids
   tier: paid
   name: Handsontable
@@ -131,17 +143,20 @@ proposals:
   install: npm i handsontable
   never_copy: true
   note: 'Free option: AG Grid Community or react-data-grid.'
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
     stars: 22083
-    pushed: '2026-11-27'
+    pushed: '2026-12-11'
     archived: false
     gh_license: NOASSERTION
     npm_license: SEE LICENSE IN LICENSE.txt
-    npm_modified: '2026-11-26'
-    npm_error: 429
+    npm_modified: '2026-12-10'
+    npm_weekly: 385973
   problems:
   - license says 'paid for commercial use (free non-commercial license)' but npm_license is SEE LICENSE IN LICENSE.txt
-  attempts: 1
+  attempts: 2
+  verified: false
+  cost: paid
+  last_commit: '2026-12-11'
+  subcategory: Tables and grids

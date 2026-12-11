@@ -1,5 +1,5 @@
 proposals:
-- branch: frontend/frameworks
+- branch: frameworks
   branch_title: Frameworks and front-end libraries
   section: Web frameworks
   tier: alternatives
@@ -10,22 +10,25 @@ proposals:
   search: SolidStart SolidJS meta-framework
   license: MIT
   install: npm init solid@latest
-  use_when: you want fine-grained reactivity with Solid and a full-stack starter
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 404
-    stars: 5928
-    pushed: '2026-11-18'
+    stars: 5927
+    pushed: '2026-12-08'
     archived: false
     gh_license: MIT
     npm_license: null
-    npm_modified: '2026-11-16'
-    npm_error: 429
+    npm_modified: '2026-12-08'
+    npm_weekly: 288947
   problems:
   - link returned 404
-  attempts: 1
-- branch: frontend/frameworks
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-08'
+  subcategory: Web frameworks
+  note: you want fine-grained reactivity with Solid and a full-stack starter
+  cost: free
+- branch: frameworks
   branch_title: Frameworks and front-end libraries
   section: Web frameworks
   tier: big_lists
@@ -35,19 +38,22 @@ proposals:
   search: janosh awesome-sveltekit
   license: list
   license_url: https://github.com/janosh/awesome-sveltekit
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
     license_link: 200
-    stars: 1334
-    pushed: '2026-10-30'
+    stars: 1333
+    pushed: '2026-12-07'
     archived: false
     gh_license: MIT
   problems:
   - license says 'list' but gh_license is MIT
-  attempts: 1
-- branch: frontend/frameworks
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-07'
+  subcategory: Web frameworks
+  cost: free
+- branch: frameworks
   branch_title: Frameworks and front-end libraries
   section: Build tools
   tier: big_lists
@@ -57,19 +63,22 @@ proposals:
   search: vitejs awesome-vite
   license: list
   license_url: https://github.com/vitejs/awesome-vite
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
     license_link: 200
-    stars: 17299
+    stars: 17307
     pushed: '2026-02-04'
     archived: false
     gh_license: MIT
   problems:
   - license says 'list' but gh_license is MIT
-  attempts: 1
-- branch: frontend/frameworks
+  attempts: 2
+  verified: false
+  last_commit: '2026-02-04'
+  subcategory: Build tools
+  cost: free
+- branch: frameworks
   branch_title: Frameworks and front-end libraries
   section: Styling
   tier: big_lists
@@ -79,19 +88,22 @@ proposals:
   search: aniftyco awesome-tailwindcss
   license: list
   license_url: https://github.com/aniftyco/awesome-tailwindcss
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
     license_link: 200
-    stars: 15235
-    pushed: '2026-10-27'
+    stars: 15242
+    pushed: '2026-12-10'
     archived: false
     gh_license: CC0-1.0
   problems:
   - license says 'list' but gh_license is CC0-1.0
-  attempts: 1
-- branch: frontend/frameworks
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-10'
+  subcategory: Styling
+  cost: free
+- branch: frameworks
   branch_title: Frameworks and front-end libraries
   section: Forms and validation
   tier: big_lists
@@ -101,15 +113,18 @@ proposals:
   search: brillout awesome-react-components forms
   license: list
   license_url: https://github.com/brillout/awesome-react-components
-  status: candidate
   facts:
-    checked: '2026-11-27'
+    checked: '2026-12-10'
     link: 200
     license_link: 200
-    stars: 48984
+    stars: 49070
     pushed: '2026-01-26'
     archived: false
     gh_license: CC0-1.0
   problems:
   - license says 'list' but gh_license is CC0-1.0
-  attempts: 1
+  attempts: 2
+  verified: false
+  last_commit: '2026-01-26'
+  subcategory: Forms and validation
+  cost: free
