@@ -9,36 +9,36 @@ Databases, hosting back ends, storage, email, search, analytics and monitoring.
 ## Analytics
 
 - ★ [Plausible](https://plausible.io) (search: Plausible privacy-friendly analytics): You want simple, cookie-free page analytics Cloud from $9/month with a 30-day free trial; self-hosted Community Edition is free (https://plausible.io/self-hosted-web-analytics). Paid. License: AGPL-3.0 (Community Edition); tracker MIT; cloud is paid. **Install only; never copy its files or code into another repo.** Install: `script tag, or npm i @plausible-analytics/tracker; self-host with https://github.com/plausible/community-edition/`. (30k stars, last commit 2026-11)
-- [Vercel Web Analytics](https://vercel.com/docs/analytics) (search: Vercel Web Analytics): Your site is already on Vercel and you want page views with no extra service Hobby plan includes 50K events a month. Paid. License: free tier, then paid. **Install only; never copy its files or code into another repo.** Install: `npm i @vercel/analytics`.
+- [Vercel Web Analytics](https://vercel.com/docs/analytics) (search: Vercel Web Analytics): Your site is already on Vercel and you want page views with no extra service Hobby plan includes 50K events a month. Paid. License: free tier, then paid. **Install only; never copy its files or code into another repo.** Install: `npm i @vercel/analytics`. *(unverified)*
 
 ## Analytics and monitoring
 
 - [Apache Superset](https://superset.apache.org/) (search: Apache Superset analytics and monitoring): Data exploration and dashboards. Free. License: Apache-2.0. (75.9k stars, last commit 2026-12)
-- [Microsoft Clarity](https://clarity.microsoft.com/) (search: Microsoft Clarity analytics and monitoring): Free heatmaps and session recordings. Free. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Microsoft Clarity](https://clarity.microsoft.com/) (search: Microsoft Clarity analytics and monitoring): Free heatmaps and session recordings. Free. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Offen](https://www.offen.dev/) (search: Offen analytics and monitoring): Self-hosted analytics with user data access. Free. License: Apache-2.0. (984 stars, last commit 2026-03)
 - [Redash](https://redash.io) (search: Redash analytics and monitoring): Query and visualize data from many sources. Free. License: BSD-2-Clause. (28.9k stars, last commit 2026-12)
-- [Amplitude](https://amplitude.com/) (search: Amplitude analytics and monitoring): Product analytics. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Amplitude](https://amplitude.com/) (search: Amplitude analytics and monitoring): Product analytics. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Aptabase](https://aptabase.com) (search: Aptabase analytics and monitoring): Privacy-first analytics for apps. Freemium. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (1.9k stars, last commit 2026-12)
-- [Axiom](https://axiom.co/) (search: Axiom analytics and monitoring): Log and event data platform. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Bugsnag](https://www.bugsnag.com/) (search: Bugsnag analytics and monitoring): Error monitoring. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Axiom](https://axiom.co/) (search: Axiom analytics and monitoring): Log and event data platform. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Bugsnag](https://www.bugsnag.com/) (search: Bugsnag analytics and monitoring): Error monitoring. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Countly](https://count.ly) (search: Countly analytics and monitoring): Product analytics platform. Freemium. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (5.9k stars, last commit 2026-12) *(unverified)*
-- [Datadog](https://www.datadoghq.com/) (search: Datadog analytics and monitoring): Infrastructure and application monitoring. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Datadog](https://www.datadoghq.com/) (search: Datadog analytics and monitoring): Infrastructure and application monitoring. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Exceptionless](https://exceptionless.com) (search: Exceptionless analytics and monitoring): Error and log tracking. Freemium. License: Apache-2.0. (2.5k stars, last commit 2026-12)
 - [GlitchTip](https://glitchtip.com/) (search: GlitchTip analytics and monitoring): Open source error tracking compatible with Sentry SDKs. Freemium. License: MIT. *(unverified)*
 - [GoatCounter](https://www.goatcounter.com) (search: GoatCounter analytics and monitoring): Lightweight web analytics without tracking. Freemium. License: EUPL-1.2. **Licence unclear; check before use.** (6.2k stars, last commit 2026-09) *(unverified)*
-- [Google Analytics](https://analytics.google.com/) (search: Google Analytics analytics and monitoring): Web and app analytics. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Grafana Cloud](https://grafana.com/products/cloud/) (search: Grafana Cloud analytics and monitoring): Hosted Grafana, Loki and Prometheus. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Honeybadger](https://www.honeybadger.io) (search: Honeybadger analytics and monitoring): Error tracking and uptime monitoring. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Hotjar](https://contentsquare.com/) (search: Hotjar analytics and monitoring): Heatmaps and session recordings. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [LogRocket](https://www.logrocket.com) (search: LogRocket analytics and monitoring): Session replay and frontend monitoring. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Google Analytics](https://analytics.google.com/) (search: Google Analytics analytics and monitoring): Web and app analytics. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Grafana Cloud](https://grafana.com/products/cloud/) (search: Grafana Cloud analytics and monitoring): Hosted Grafana, Loki and Prometheus. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Honeybadger](https://www.honeybadger.io) (search: Honeybadger analytics and monitoring): Error tracking and uptime monitoring. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Hotjar](https://contentsquare.com/) (search: Hotjar analytics and monitoring): Heatmaps and session recordings. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [LogRocket](https://www.logrocket.com) (search: LogRocket analytics and monitoring): Session replay and frontend monitoring. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Matomo](https://matomo.org/) (search: Matomo analytics and monitoring): Self-hosted web analytics. Freemium. License: GPL-3.0. **Install only; never copy its files or code into another repo.** (22.1k stars, last commit 2026-12)
 - [Metabase](https://metabase.com/) (search: Metabase analytics and monitoring): Business intelligence and dashboards. Freemium. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (50.9k stars, last commit 2026-12) *(unverified)*
-- [Mixpanel](https://mixpanel.com/) (search: Mixpanel analytics and monitoring): Product analytics. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [New Relic](https://www.newrelic.com) (search: New Relic analytics and monitoring): Observability platform. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Mixpanel](https://mixpanel.com/) (search: Mixpanel analytics and monitoring): Product analytics. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [New Relic](https://www.newrelic.com) (search: New Relic analytics and monitoring): Observability platform. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [OpenReplay](https://www.openreplay.com) (search: OpenReplay analytics and monitoring): Session replay and product analytics. Freemium. License: ELv2. **Licence unclear; check before use.** (13.3k stars, last commit 2026-12) *(unverified)*
 - [PostHog](https://posthog.com) (search: PostHog analytics and monitoring): Product analytics, session replay and feature flags. Freemium. License: MIT. (41.5k stars, last commit 2026-12) *(unverified)*
-- [Rollbar](https://rollbar.com/) (search: Rollbar analytics and monitoring): Error tracking. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [RudderStack](https://rudderstack.com/) (search: RudderStack analytics and monitoring): Customer data pipeline. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Rollbar](https://rollbar.com/) (search: Rollbar analytics and monitoring): Error tracking. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [RudderStack](https://rudderstack.com/) (search: RudderStack analytics and monitoring): Customer data pipeline. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Rybbit](https://rybbit.io) (search: Rybbit analytics and monitoring): Open source web analytics. Freemium. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (13.5k stars, last commit 2026-12)
 - [Swetrix](https://swetrix.com/) (search: Swetrix analytics and monitoring): Privacy-focused web analytics. Freemium. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (1.2k stars, last commit 2026-12)
 - [Umami](https://umami.is/) (search: Umami analytics and monitoring): Privacy-focused web analytics. Freemium. License: MIT. (40.7k stars, last commit 2026-12)
@@ -70,15 +70,15 @@ Databases, hosting back ends, storage, email, search, analytics and monitoring.
 - [Feathers](https://github.com/feathersjs/feathers) (search: Feathers backend as a service): Real-time API framework for Node.js and the browser. Free. License: MIT. Install: `npm i @feathersjs/feathers`. (15.3k stars, last commit 2026-12)
 - [Meteor](https://github.com/meteor/meteor) (search: Meteor backend as a service): Full-stack JavaScript platform with built-in realtime data. Free. License: MIT. Stack: javascript. (44.8k stars, last commit 2026-12) *(unverified)*
 - [Parse Platform](https://parseplatform.org/) (search: Parse Platform backend as a service): Open source backend framework with REST and GraphQL APIs. Free. License: BSD-3-Clause. Install: `npm i parse-server`. (21.4k stars, last commit 2026-12) *(unverified)*
-- [8base](https://www.8base.com/) (search: 8base backend as a service): Low-code GraphQL backend platform. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Back4app](https://www.back4app.com) (search: Back4app backend as a service): Parse-based managed backend. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Backendless](https://backendless.com/) (search: Backendless backend as a service): Visual BaaS with database, APIs and logic. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [codehooks.io](https://codehooks.io/) (search: codehooks.io backend as a service): Serverless JavaScript backend with NoSQL database. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [ConnectyCube](https://connectycube.com) (search: ConnectyCube backend as a service): Chat and video calling backend with SDKs. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [8base](https://www.8base.com/) (search: 8base backend as a service): Low-code GraphQL backend platform. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Back4app](https://www.back4app.com) (search: Back4app backend as a service): Parse-based managed backend. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Backendless](https://backendless.com/) (search: Backendless backend as a service): Visual BaaS with database, APIs and logic. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [codehooks.io](https://codehooks.io/) (search: codehooks.io backend as a service): Serverless JavaScript backend with NoSQL database. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [ConnectyCube](https://connectycube.com) (search: ConnectyCube backend as a service): Chat and video calling backend with SDKs. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Convex](https://convex.dev/) (search: Convex backend as a service): Reactive TypeScript backend with database and functions. Freemium. License: FSL-1.1-Apache-2.0. Install: `npm i convex`. Stack: typescript. (12.8k stars, 2918.5k npm/week, last commit 2026-12)
-- [LeanCloud](https://leancloud.app/) (search: LeanCloud backend as a service): Mobile backend with data storage and push. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [LeanCloud](https://leancloud.app/) (search: LeanCloud backend as a service): Mobile backend with data storage and push. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Nhost](https://nhost.io) (search: Nhost backend as a service): Postgres, Hasura GraphQL, auth and storage backend. Freemium. License: MIT. Install: `npm i @nhost/nhost-js`. (9.4k stars, 23.6k npm/week, last commit 2026-12)
-- [Simperium](https://simperium.com/) (search: Simperium backend as a service): Real-time data sync backend. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Simperium](https://simperium.com/) (search: Simperium backend as a service): Real-time data sync backend. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Supabase](https://supabase.com) (search: Supabase backend as a service): Postgres with auth, storage, realtime and edge functions. Freemium. License: Apache-2.0. Install: `npm i @supabase/supabase-js`. (116k stars, 68302.9k npm/week, last commit 2026-12)
 
 ## Databases
@@ -87,59 +87,59 @@ Databases, hosting back ends, storage, email, search, analytics and monitoring.
 - [CloudBeaver](https://dbeaver.com/) (search: CloudBeaver databases): Web database client from the DBeaver team. Free. License: Apache-2.0. (5.3k stars, last commit 2026-12)
 - [Datasette](https://datasette.io/) (search: Datasette databases): Explore and publish SQLite data with a JSON API. Free. License: Apache-2.0. Install: `pip install datasette`. Stack: python. (11.9k stars, last commit 2026-12)
 - [Mathesar](https://mathesar.org/) (search: Mathesar databases): Spreadsheet-like web UI on top of Postgres. Free. License: GPL-3.0. **Install only; never copy its files or code into another repo.** (5.2k stars, last commit 2026-12)
-- [Airtable](https://airtable.com/) (search: Airtable databases): Spreadsheet-style database with a REST API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Aiven](https://aiven.io/) (search: Aiven databases): Managed Postgres, MySQL, Kafka and other open source data services. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Azure Cosmos DB](https://azure.microsoft.com/services/cosmos-db/) (search: Azure Cosmos DB databases): Multi-model managed database on Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Airtable](https://airtable.com/) (search: Airtable databases): Spreadsheet-style database with a REST API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Aiven](https://aiven.io/) (search: Aiven databases): Managed Postgres, MySQL, Kafka and other open source data services. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Azure Cosmos DB](https://azure.microsoft.com/services/cosmos-db/) (search: Azure Cosmos DB databases): Multi-model managed database on Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Baserow](https://baserow.io/) (search: Baserow databases): Open source no-code database with REST API. Freemium. License: MIT. (6.5k stars, last commit 2026-12) *(unverified)*
 - [Bytebase](https://www.bytebase.com/) (search: Bytebase databases): Database schema change and review workflow. Freemium. License: MIT. (14.8k stars, last commit 2026-12) *(unverified)*
-- [Cloud Firestore](https://cloud.google.com/firestore) (search: Cloud Firestore databases): Managed document database from Google Cloud. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Cloudflare D1](https://developers.cloudflare.com/d1/) (search: Cloudflare D1 databases): Serverless SQLite database for Cloudflare Workers. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Cloudflare Workers KV](https://developers.cloudflare.com/kv) (search: Cloudflare Workers KV databases): Global key-value store for Workers. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [CockroachDB Cloud](https://www.cockroachlabs.com/pricing/) (search: CockroachDB Cloud databases): Managed distributed SQL database, Postgres wire compatible. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Couchbase Capella](https://www.couchbase.com/products/capella/) (search: Couchbase Capella databases): Managed Couchbase document database. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Cloud Firestore](https://cloud.google.com/firestore) (search: Cloud Firestore databases): Managed document database from Google Cloud. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Cloudflare D1](https://developers.cloudflare.com/d1/) (search: Cloudflare D1 databases): Serverless SQLite database for Cloudflare Workers. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Cloudflare Workers KV](https://developers.cloudflare.com/kv) (search: Cloudflare Workers KV databases): Global key-value store for Workers. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [CockroachDB Cloud](https://www.cockroachlabs.com/pricing/) (search: CockroachDB Cloud databases): Managed distributed SQL database, Postgres wire compatible. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Couchbase Capella](https://www.couchbase.com/products/capella/) (search: Couchbase Capella databases): Managed Couchbase document database. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [CrateDB](https://cratedb.com/) (search: CrateDB databases): Distributed SQL database for time series and search. Freemium. License: Apache-2.0. (4.5k stars, last commit 2026-12)
-- [DynamoDB](https://aws.amazon.com/dynamodb/) (search: DynamoDB databases): Managed key-value and document database on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [InfluxDB](https://www.influxdata.com/) (search: InfluxDB databases): Time series database and cloud service. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) (search: MongoDB Atlas databases): Managed MongoDB on AWS, GCP and Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Neo4j Aura](https://neo4j.com/cloud/aura/) (search: Neo4j Aura databases): Managed graph database. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [DynamoDB](https://aws.amazon.com/dynamodb/) (search: DynamoDB databases): Managed key-value and document database on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [InfluxDB](https://www.influxdata.com/) (search: InfluxDB databases): Time series database and cloud service. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) (search: MongoDB Atlas databases): Managed MongoDB on AWS, GCP and Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Neo4j Aura](https://neo4j.com/cloud/aura/) (search: Neo4j Aura databases): Managed graph database. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Neon](https://neon.com) (search: Neon databases): Serverless Postgres with branching. Freemium. License: Apache-2.0. (23.5k stars, last commit 2026-08)
-- [Nile](https://www.thenile.dev/) (search: Nile databases): Postgres built for multi-tenant apps. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Prisma Postgres](https://prisma.io/postgres) (search: Prisma Postgres databases): Managed Postgres from the Prisma team. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [restdb.io](https://restdb.io/) (search: restdb.io databases): NoSQL database with automatic REST API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [SeaTable](https://seatable.com/) (search: SeaTable databases): Spreadsheet-database with API and self-host option. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Tinybird](https://tinybird.co) (search: Tinybird databases): Managed ClickHouse with API endpoints from SQL. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Nile](https://www.thenile.dev/) (search: Nile databases): Postgres built for multi-tenant apps. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Prisma Postgres](https://prisma.io/postgres) (search: Prisma Postgres databases): Managed Postgres from the Prisma team. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [restdb.io](https://restdb.io/) (search: restdb.io databases): NoSQL database with automatic REST API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [SeaTable](https://seatable.com/) (search: SeaTable databases): Spreadsheet-database with API and self-host option. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Tinybird](https://tinybird.co) (search: Tinybird databases): Managed ClickHouse with API endpoints from SQL. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Turso](https://turso.tech/) (search: Turso databases): Managed SQLite-compatible database built on libSQL. Freemium. License: MIT. (17.5k stars, last commit 2026-12)
-- [Upstash](https://upstash.com/) (search: Upstash databases): Serverless Redis and Kafka over HTTP. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Upstash](https://upstash.com/) (search: Upstash databases): Serverless Redis and Kafka over HTTP. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Email
 
-- [Amazon SES](https://aws.amazon.com/ses/) (search: Amazon SES email): Bulk and transactional email on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Brevo](https://www.brevo.com/) (search: Brevo email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [MailChannels](https://www.mailchannels.com) (search: MailChannels email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Maileroo](https://maileroo.com) (search: Maileroo email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [MailerSend](https://www.mailersend.com) (search: MailerSend email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Mailjet](https://www.mailjet.com/) (search: Mailjet email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Mailtrap](https://mailtrap.io/) (search: Mailtrap email): Email sandbox and sending API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Plunk](https://useplunk.com) (search: Plunk email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Postmark](https://postmarkapp.com/) (search: Postmark email): Transactional email service. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Resend](https://resend.com) (search: Resend email): Email API for developers. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Sendpulse](https://sendpulse.com) (search: Sendpulse email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [turboSMTP](https://serversmtp.com) (search: turboSMTP email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Zoho Mail](https://zoho.com/mail) (search: Zoho Mail email): Hosted business email with SMTP. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Amazon SES](https://aws.amazon.com/ses/) (search: Amazon SES email): Bulk and transactional email on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Brevo](https://www.brevo.com/) (search: Brevo email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [MailChannels](https://www.mailchannels.com) (search: MailChannels email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Maileroo](https://maileroo.com) (search: Maileroo email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [MailerSend](https://www.mailersend.com) (search: MailerSend email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Mailjet](https://www.mailjet.com/) (search: Mailjet email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Mailtrap](https://mailtrap.io/) (search: Mailtrap email): Email sandbox and sending API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Plunk](https://useplunk.com) (search: Plunk email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Postmark](https://postmarkapp.com/) (search: Postmark email): Transactional email service. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Resend](https://resend.com) (search: Resend email): Email API for developers. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Sendpulse](https://sendpulse.com) (search: Sendpulse email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [turboSMTP](https://serversmtp.com) (search: turboSMTP email): Transactional email API and SMTP relay. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Zoho Mail](https://zoho.com/mail) (search: Zoho Mail email): Hosted business email with SMTP. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Error tracking and monitoring
 
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) (search: Uptime Kuma self-hosted uptime monitor): You want a self-hosted uptime monitor and status page Demo (data wiped after 10 minutes): https://demo.kuma.pet/start-demo. Free. License: MIT. Install: `docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2`. (95k stars, last commit 2026-11)
 - ★ [Sentry](https://github.com/getsentry/sentry-javascript) (search: Sentry error tracking free tier): You want error reports with stack traces from the browser and server Free tier limits and pricing page not checked yet. Paid. License: free tier, then paid; JS SDK is MIT. **Install only; never copy its files or code into another repo.** Install: `npm i @sentry/browser (or @sentry/nextjs, npx @sentry/wizard)`. (8.8k stars, last commit 2026-11)
 - [LaunchDarkly Observability SDK (Highlight)](https://github.com/launchdarkly/observability-sdk) (search: Highlight.io LaunchDarkly observability session replay): you want session replay, errors and logs together for a Next.js app Highlight is now part of LaunchDarkly; check current pricing before relying on it. Paid. License: Apache-2.0 (SDK); hosted service has a free tier, then paid. **Install only; never copy its files or code into another repo.** Install: `npm i @highlight-run/next`. (6 stars, 9k npm/week, last commit 2026-12)
-- [Vercel Observability](https://vercel.com/products/observability) (search: Vercel Observability logs traces): Your app is on Vercel and you want function logs and traces without another service Hobby keeps runtime logs for 1 day and traces for 3 days. Paid. License: free tier, then paid. **Install only; never copy its files or code into another repo.**
+- [Vercel Observability](https://vercel.com/products/observability) (search: Vercel Observability logs traces): Your app is on Vercel and you want function logs and traces without another service Hobby keeps runtime logs for 1 day and traces for 3 days. Paid. License: free tier, then paid. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Feature flags
 
-- [ConfigCat](https://configcat.com) (search: ConfigCat feature flags): Hosted feature flag service. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [ConfigCat](https://configcat.com) (search: ConfigCat feature flags): Hosted feature flag service. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Flagsmith](https://flagsmith.com) (search: Flagsmith feature flags): Open source feature flag and remote config service. Freemium. License: BSD-3-Clause. (10.6k stars, last commit 2026-12)
 - [GrowthBook](https://growthbook.io) (search: GrowthBook feature flags): Open source feature flags and A/B testing. Freemium. License: MIT. (8.7k stars, last commit 2026-12) *(unverified)*
-- [Statsig](https://www.statsig.com) (search: Statsig feature flags): Feature flags, experiments and analytics. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Statsig](https://www.statsig.com) (search: Statsig feature flags): Feature flags, experiments and analytics. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Headless CMS
 
@@ -148,15 +148,15 @@ Databases, hosting back ends, storage, email, search, analytics and monitoring.
 - [KeystoneJS](https://keystonejs.com/) (search: KeystoneJS headless cms): Headless CMS and GraphQL API from a schema. Free. License: MIT. Install: `npm create keystone-app@latest`. (10k stars, last commit 2026-12)
 - [Payload CMS](https://payloadcms.com/) (search: Payload CMS headless cms): TypeScript headless CMS and app framework that installs into Next.js. Free. License: MIT. Install: `npx create-payload-app@latest`. (46.2k stars, last commit 2026-12)
 - [Cockpit](https://getcockpit.com) (search: Cockpit headless cms): Self-hosted headless CMS in PHP. Freemium. License: MIT. Stack: php. (765 stars, last commit 2026-12) *(unverified)*
-- [Contentful](https://www.contentful.com/) (search: Contentful headless cms): Hosted headless CMS with content APIs. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Cosmic](https://www.cosmicjs.com/) (search: Cosmic headless cms): Hosted headless CMS with API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Crystallize](https://crystallize.com) (search: Crystallize headless cms): Headless commerce and content platform. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [DatoCMS](https://www.datocms.com/) (search: DatoCMS headless cms): Hosted headless CMS with GraphQL API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Hygraph](https://hygraph.com/) (search: Hygraph headless cms): GraphQL-native hosted headless CMS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Prismic](https://www.prismic.io/) (search: Prismic headless cms): Hosted headless CMS with slices. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Sanity](https://www.sanity.io/) (search: Sanity headless cms): Hosted content platform with an open source Studio. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Contentful](https://www.contentful.com/) (search: Contentful headless cms): Hosted headless CMS with content APIs. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Cosmic](https://www.cosmicjs.com/) (search: Cosmic headless cms): Hosted headless CMS with API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Crystallize](https://crystallize.com) (search: Crystallize headless cms): Headless commerce and content platform. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [DatoCMS](https://www.datocms.com/) (search: DatoCMS headless cms): Hosted headless CMS with GraphQL API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Hygraph](https://hygraph.com/) (search: Hygraph headless cms): GraphQL-native hosted headless CMS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Prismic](https://www.prismic.io/) (search: Prismic headless cms): Hosted headless CMS with slices. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Sanity](https://www.sanity.io/) (search: Sanity headless cms): Hosted content platform with an open source Studio. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Squidex](https://squidex.io) (search: Squidex headless cms): Open source headless CMS with GraphQL and REST. Freemium. License: MIT. (2.5k stars, last commit 2026-12)
-- [Storyblok](https://www.storyblok.com) (search: Storyblok headless cms): Hosted headless CMS with visual editor. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Storyblok](https://www.storyblok.com) (search: Storyblok headless cms): Hosted headless CMS with visual editor. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Strapi](https://strapi.io/) (search: Strapi headless cms): Open source headless CMS in Node.js. Freemium. License: MIT. Install: `npx create-strapi@latest`. (73.7k stars, 300.5k npm/week, last commit 2026-12) *(unverified)*
 - [TinaCMS](https://tina.io/) (search: TinaCMS headless cms): Git-backed headless CMS with visual editing. Freemium. License: Apache-2.0. (13.9k stars, last commit 2026-12)
 
@@ -177,7 +177,7 @@ Databases, hosting back ends, storage, email, search, analytics and monitoring.
 ## Public APIs
 
 - [JSONPlaceholder](https://jsonplaceholder.typicode.com/) (search: JSONPlaceholder public apis): Fake REST API for testing and prototyping. Free. License: MIT. (5.3k stars, last commit 2024-07) *(unverified)*
-- [Mockaroo](https://mockaroo.com/) (search: Mockaroo public apis): Generate realistic mock data and APIs. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Mockaroo](https://mockaroo.com/) (search: Mockaroo public apis): Generate realistic mock data and APIs. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Queues and jobs
 
@@ -189,13 +189,13 @@ Databases, hosting back ends, storage, email, search, analytics and monitoring.
 - [Graphile Worker](https://github.com/graphile/worker) (search: Graphile Worker queues and jobs): Job or message queue library for Node.js. Free. License: MIT. Install: `npm i graphile-worker`. Stack: node. (2.5k stars, last commit 2026-12)
 - [node-resque](https://github.com/actionhero/node-resque) (search: node-resque queues and jobs): Job or message queue library for Node.js. Free. License: Apache-2.0. Install: `npm i node-resque`. Stack: node. (1.4k stars, 37.3k npm/week, last commit 2026-12)
 - [sqs-consumer](https://github.com/bbc/sqs-consumer) (search: sqs-consumer queues and jobs): Job or message queue library for Node.js. Free. License: Apache-2.0. Install: `npm i sqs-consumer`. Stack: node. (1.9k stars, 2896.5k npm/week, last commit 2026-11)
-- [Amazon SNS](https://aws.amazon.com/sns/) (search: Amazon SNS queues and jobs): Managed pub-sub and notifications on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Amazon SQS](https://aws.amazon.com/sqs/) (search: Amazon SQS queues and jobs): Managed message queue on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [CloudAMQP](https://www.cloudamqp.com/) (search: CloudAMQP queues and jobs): Managed RabbitMQ. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Cloudflare Queues](https://developers.cloudflare.com/queues/) (search: Cloudflare Queues queues and jobs): Message queue for Workers. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Google Cloud Pub/Sub](https://cloud.google.com/pubsub) (search: Google Cloud Pub/Sub queues and jobs): Managed messaging on Google Cloud. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [HiveMQ](https://www.hivemq.com/mqtt-cloud-broker/) (search: HiveMQ queues and jobs): Managed MQTT broker. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Hookdeck](https://hookdeck.com/pricing) (search: Hookdeck queues and jobs): Webhook and event gateway. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Amazon SNS](https://aws.amazon.com/sns/) (search: Amazon SNS queues and jobs): Managed pub-sub and notifications on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Amazon SQS](https://aws.amazon.com/sqs/) (search: Amazon SQS queues and jobs): Managed message queue on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [CloudAMQP](https://www.cloudamqp.com/) (search: CloudAMQP queues and jobs): Managed RabbitMQ. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Cloudflare Queues](https://developers.cloudflare.com/queues/) (search: Cloudflare Queues queues and jobs): Message queue for Workers. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Google Cloud Pub/Sub](https://cloud.google.com/pubsub) (search: Google Cloud Pub/Sub queues and jobs): Managed messaging on Google Cloud. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [HiveMQ](https://www.hivemq.com/mqtt-cloud-broker/) (search: HiveMQ queues and jobs): Managed MQTT broker. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Hookdeck](https://hookdeck.com/pricing) (search: Hookdeck queues and jobs): Webhook and event gateway. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Trigger.dev](https://trigger.dev) (search: Trigger.dev queues and jobs): Background jobs and workflows in TypeScript. Freemium. License: Apache-2.0. (16.9k stars, last commit 2026-12)
 
 ## Realtime
@@ -206,39 +206,39 @@ Databases, hosting back ends, storage, email, search, analytics and monitoring.
 - [Socket.IO](https://github.com/socketio/socket.io) (search: Socket.IO realtime): Bidirectional event-based realtime library. Free. License: MIT. Install: `npm i socket.io`. (63.3k stars, 27703.5k npm/week, last commit 2026-12)
 - [SocketCluster](https://github.com/SocketCluster/socketcluster) (search: SocketCluster realtime): Scalable realtime WebSocket framework. Free. License: MIT. Install: `npm i socketcluster`. (6.2k stars, 6.9k npm/week, last commit 2026-12)
 - [uWebSockets](https://github.com/uNetworking/uWebSockets) (search: uWebSockets realtime): Very fast C++ WebSocket and HTTP server with Node bindings. Free. License: Apache-2.0. (19k stars, last commit 2026-11)
-- [Ably](https://www.ably.com/) (search: Ably realtime): Hosted realtime messaging and pub-sub. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Courier](https://www.courier.com/) (search: Courier realtime): Multichannel notification API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Knock](https://knock.app) (search: Knock realtime): Notification infrastructure API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Ably](https://www.ably.com/) (search: Ably realtime): Hosted realtime messaging and pub-sub. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Courier](https://www.courier.com/) (search: Courier realtime): Multichannel notification API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Knock](https://knock.app) (search: Knock realtime): Notification infrastructure API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Novu](https://novu.co) (search: Novu realtime): Open source notification infrastructure. Freemium. License: MIT. (40.5k stars, last commit 2026-12) *(unverified)*
-- [OneSignal](https://onesignal.com/) (search: OneSignal realtime): Push notification service. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [PubNub](https://www.pubnub.com/) (search: PubNub realtime): Realtime messaging network. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Pusher](https://pusher.com/) (search: Pusher realtime): Hosted WebSocket channels. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Scaledrone](https://www.scaledrone.com/) (search: Scaledrone realtime): Hosted realtime messaging. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Stream](https://getstream.io/) (search: Stream realtime): Chat and activity feed APIs. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [OneSignal](https://onesignal.com/) (search: OneSignal realtime): Push notification service. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [PubNub](https://www.pubnub.com/) (search: PubNub realtime): Realtime messaging network. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Pusher](https://pusher.com/) (search: Pusher realtime): Hosted WebSocket channels. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Scaledrone](https://www.scaledrone.com/) (search: Scaledrone realtime): Hosted realtime messaging. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Stream](https://getstream.io/) (search: Stream realtime): Chat and activity feed APIs. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Search
 
-- [Algolia](https://www.algolia.com/) (search: Algolia search): Hosted search API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Azure AI Search](https://azure.microsoft.com/services/search/#features) (search: Azure AI Search search): Managed search service on Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Bonsai](https://bonsai.io/) (search: Bonsai search): Managed Elasticsearch and OpenSearch. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Searchly](https://www.searchly.com/) (search: Searchly search): Hosted Elasticsearch. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Algolia](https://www.algolia.com/) (search: Algolia search): Hosted search API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Azure AI Search](https://azure.microsoft.com/services/search/#features) (search: Azure AI Search search): Managed search service on Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Bonsai](https://bonsai.io/) (search: Bonsai search): Managed Elasticsearch and OpenSearch. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Searchly](https://www.searchly.com/) (search: Searchly search): Hosted Elasticsearch. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Serverless functions
 
-- [AWS Lambda](https://aws.amazon.com/lambda/) (search: AWS Lambda serverless functions): Event-driven functions on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Azure Functions](https://azure.microsoft.com/services/functions/) (search: Azure Functions serverless functions): Serverless functions on Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Google Cloud Functions](https://cloud.google.com/functions) (search: Google Cloud Functions serverless functions): Serverless functions on Google Cloud. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [AWS Lambda](https://aws.amazon.com/lambda/) (search: AWS Lambda serverless functions): Event-driven functions on AWS. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Azure Functions](https://azure.microsoft.com/services/functions/) (search: Azure Functions serverless functions): Serverless functions on Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Google Cloud Functions](https://cloud.google.com/functions) (search: Google Cloud Functions serverless functions): Serverless functions on Google Cloud. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Storage and files
 
-- [Azure Storage](https://azure.microsoft.com/services/storage/) (search: Azure Storage storage and files): Blob, file and queue storage on Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Backblaze B2](https://www.backblaze.com/b2/) (search: Backblaze B2 storage and files): S3-compatible object storage. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Cloudflare R2](https://developers.cloudflare.com/r2/) (search: Cloudflare R2 storage and files): S3-compatible object storage. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Filebase](https://filebase.com/) (search: Filebase storage and files): S3-compatible storage on decentralized networks. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Google Cloud Storage](https://cloud.google.com/storage) (search: Google Cloud Storage storage and files): Object storage on Google Cloud. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
-- [Pinata](https://pinata.cloud) (search: Pinata storage and files): IPFS pinning and file API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Azure Storage](https://azure.microsoft.com/services/storage/) (search: Azure Storage storage and files): Blob, file and queue storage on Azure. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Backblaze B2](https://www.backblaze.com/b2/) (search: Backblaze B2 storage and files): S3-compatible object storage. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Cloudflare R2](https://developers.cloudflare.com/r2/) (search: Cloudflare R2 storage and files): S3-compatible object storage. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Filebase](https://filebase.com/) (search: Filebase storage and files): S3-compatible storage on decentralized networks. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Google Cloud Storage](https://cloud.google.com/storage) (search: Google Cloud Storage storage and files): Object storage on Google Cloud. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Pinata](https://pinata.cloud) (search: Pinata storage and files): IPFS pinning and file API. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Seafile](https://www.seafile.com/) (search: Seafile storage and files): Self-hosted file sync and storage. Freemium. License: GPL-2.0. **Install only; never copy its files or code into another repo.** (15.5k stars, last commit 2026-12) *(unverified)*
-- [Tigris](https://www.tigrisdata.com/) (search: Tigris storage and files): Globally distributed S3-compatible object storage. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.**
+- [Tigris](https://www.tigrisdata.com/) (search: Tigris storage and files): Globally distributed S3-compatible object storage. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Vector and AI back ends
 

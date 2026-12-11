@@ -486,11 +486,12 @@ entries:
   subcategory: Blocks and sections
   license: paid (Tailwind Plus license)
   cost: paid
-  verified: true
+  verified: false
   note: 'Free option: shadcn/studio or shadcnblocks free blocks.'
   search: Tailwind Plus UI blocks templates
   license_url: https://tailwindcss.com/plus/license
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200

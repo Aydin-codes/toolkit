@@ -52,6 +52,7 @@ entries:
   search: CS50 learning
   license_url: https://cs50.harvard.edu/x
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -64,12 +65,13 @@ entries:
   license: CC-BY-SA-3.0
   cost: free
   last_commit: '2026-10-17'
-  verified: true
+  verified: false
   note: University of Helsinki course on React, Node, GraphQL, TypeScript
   search: Full Stack Open learning
   repo: fullstack-hy2020/fullstack-hy2020.github.io
   license_url: https://fullstackopen.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -104,12 +106,13 @@ entries:
   license: Custom
   cost: free
   last_commit: '2026-12-10'
-  verified: true
+  verified: false
   note: Visual role and skill roadmaps for developers
   search: roadmap.sh learning
   repo: kamranahmedse/developer-roadmap
   license_url: https://roadmap.sh
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -125,12 +128,13 @@ entries:
   license: CC-BY-SA-2.5
   cost: free
   last_commit: '2026-12-11'
-  verified: true
+  verified: false
   note: Mozilla beginner to intermediate web development curriculum
   search: MDN Learn Web Development learning
   repo: mdn/content
   license_url: https://developer.mozilla.org/en-US/docs/Learn_web_development
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -146,12 +150,13 @@ entries:
   license: CC-BY-NC-SA-4.0
   cost: free
   last_commit: '2026-07-25'
-  verified: true
+  verified: false
   note: Modern JavaScript tutorial from basics to advanced
   search: javascript.info learning
   repo: javascript-tutorial/en.javascript.info
   license_url: https://javascript.info
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -329,6 +334,7 @@ entries:
   repo: python/cpython
   license_url: https://docs.python.org/3/tutorial
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -364,12 +370,13 @@ entries:
   license: CC-BY-NC-SA-4.0
   cost: free
   last_commit: '2026-10-08'
-  verified: true
+  verified: false
   note: MIT course on shell, git, editors, debugging tools
   search: The Missing Semester of Your CS Education learning
   repo: missing-semester/missing-semester
   license_url: https://missing.csail.mit.edu
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -385,12 +392,13 @@ entries:
   license: CC-BY-NC-3.0
   cost: free
   last_commit: '2026-07-28'
-  verified: true
+  verified: false
   note: Free JavaScript book with in-browser exercises
   search: Eloquent JavaScript learning
   repo: marijnh/Eloquent-JavaScript
   license_url: https://eloquentjavascript.net
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -406,12 +414,13 @@ entries:
   license: CC-BY-NC-ND-4.0
   cost: free
   last_commit: '2026-10-31'
-  verified: true
+  verified: false
   note: Deep-dive JavaScript book series
   search: You Don't Know JS Yet learning
   repo: getify/You-Dont-Know-JS
   license_url: https://github.com/getify/You-Dont-Know-JS
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -546,12 +555,13 @@ entries:
   license: CC-BY-NC-SA-3.0
   cost: free
   last_commit: '2026-05-25'
-  verified: true
+  verified: false
   note: Official Git book
   search: Pro Git learning
   repo: progit/progit2
   license_url: https://git-scm.com/book
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -585,11 +595,12 @@ entries:
   subcategory: Curricula and courses
   license: CC-BY-NC-SA-3.0
   cost: free
-  verified: true
+  verified: false
   note: Python for practical scripting tasks, free online
   search: 'Learn Python the Hard Way alternative: Automate the Boring Stuff learning'
   license_url: https://automatetheboringstuff.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -600,11 +611,12 @@ entries:
   subcategory: Curricula and courses
   license: CC-BY-NC-ND-3.0
   cost: free
-  verified: true
+  verified: false
   note: Free book on the Linux shell
   search: The Linux Command Line learning
   license_url: https://linuxcommand.org/tlcl.php
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -658,6 +670,7 @@ entries:
   search: SQLBolt learning
   license_url: https://sqlbolt.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -670,12 +683,13 @@ entries:
   license: CC-BY-SA-4.0
   cost: free
   last_commit: '2026-09-21'
-  verified: true
+  verified: false
   note: Quick syntax tours of many languages
   search: Learn X in Y Minutes learning
   repo: adambard/learnxinyminutes-docs
   license_url: https://learnxinyminutes.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -696,6 +710,7 @@ entries:
   repo: ghoshbishakh/teachyourselfcs
   license_url: https://teachyourselfcs.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no activity data
   - under 100 stars and 500 weekly downloads
@@ -715,6 +730,7 @@ entries:
   search: 'Playwright Learn path: Frontend Masters free courses learning'
   license_url: https://frontendmasters.com/courses
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -727,12 +743,13 @@ entries:
   license: CC0-1.0
   cost: free
   last_commit: '2026-11-19'
-  verified: true
+  verified: false
   note: Index of tutorials to rebuild databases, shells, engines, browsers
   search: build-your-own-x learning
   repo: codecrafters-io/build-your-own-x
   license_url: https://github.com/codecrafters-io/build-your-own-x
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -752,6 +769,7 @@ entries:
   search: CodeCrafters learning
   license_url: https://codecrafters.io
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -788,6 +806,7 @@ entries:
   search: Nand2Tetris learning
   license_url: https://www.nand2tetris.org
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -804,6 +823,7 @@ entries:
   search: Let's Build a Compiler learning
   license_url: https://compilers.iecc.com/crenshaw
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -837,12 +857,13 @@ entries:
   license: CC-BY-NC-SA-4.0
   cost: free
   last_commit: '2025-12-28'
-  verified: true
+  verified: false
   note: Write a Lisp in C
   search: Build Your Own Lisp learning
   repo: orangeduck/BuildYourOwnLisp
   license_url: https://buildyourownlisp.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -885,6 +906,7 @@ entries:
   search: Build Your Own Redis learning
   license_url: https://build-your-own.org/redis
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -903,6 +925,7 @@ entries:
   repo: ssloy/tinyrenderer
   license_url: https://github.com/ssloy/tinyrenderer
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1357,6 +1380,7 @@ entries:
   repo: nocodb/nocodb
   license_url: https://github.com/nocodb/nocodb
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1398,6 +1422,7 @@ entries:
   repo: toeverything/AFFiNE
   license_url: https://github.com/toeverything/AFFiNE
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1557,6 +1582,7 @@ entries:
   repo: tldraw/tldraw
   license_url: https://github.com/tldraw/tldraw
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2131,12 +2157,13 @@ entries:
   license: CC0-1.0
   cost: free
   last_commit: '2026-12-09'
-  verified: true
+  verified: false
   note: US federal design system
   search: U.S. Web Design System learning
   repo: uswds/uswds
   license_url: https://designsystem.digital.gov
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2195,6 +2222,7 @@ entries:
   search: Atlassian Design System learning
   license_url: https://atlassian.design
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2307,6 +2335,7 @@ entries:
   search: Design Systems Gallery learning
   license_url: https://designsystemsrepo.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2381,12 +2410,13 @@ entries:
   license: CC-BY-SA-3.0
   cost: free
   last_commit: '2026-12-10'
-  verified: true
+  verified: false
   note: Self-hosted software index
   search: awesome-selfhosted learning
   repo: awesome-selfhosted/awesome-selfhosted
   license_url: https://github.com/awesome-selfhosted/awesome-selfhosted
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2402,12 +2432,13 @@ entries:
   license: CC-BY-4.0
   cost: free
   last_commit: '2026-12-10'
-  verified: true
+  verified: false
   note: SaaS with free tiers for developers
   search: free-for-dev learning
   repo: ripienaar/free-for-dev
   license_url: https://github.com/ripienaar/free-for-dev
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2448,6 +2479,7 @@ entries:
   repo: hesreallyhim/awesome-claude-code
   license_url: https://github.com/hesreallyhim/awesome-claude-code
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2657,12 +2689,13 @@ entries:
   license: CC-BY-4.0
   cost: free
   last_commit: '2026-09-15'
-  verified: true
+  verified: false
   note: Scalable system design study guide with interview prep
   search: system-design-primer learning
   repo: donnemartin/system-design-primer
   license_url: https://github.com/donnemartin/system-design-primer
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2722,6 +2755,7 @@ entries:
   search: Microsoft Azure Architecture Center learning
   license_url: https://learn.microsoft.com/azure/architecture
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2752,11 +2786,12 @@ entries:
   subcategory: System design and architecture
   license: CC-BY-NC-ND-4.0
   cost: free
-  verified: true
+  verified: false
   note: Book on engineering practice at Google
   search: Software Engineering at Google learning
   license_url: https://abseil.io/resources/swe-book
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2772,6 +2807,7 @@ entries:
   search: Refactoring Guru learning
   license_url: https://refactoring.guru
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2789,6 +2825,7 @@ entries:
   repo: aosabook/aosabook.github.io
   license_url: https://aosabook.org
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - no activity data
   - under 100 stars and 500 weekly downloads
   facts:
@@ -2867,6 +2904,7 @@ entries:
   search: VisuAlgo learning
   license_url: https://visualgo.net
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2878,11 +2916,12 @@ entries:
   subcategory: System design and architecture
   license: CC-BY-4.0
   cost: free
-  verified: true
+  verified: false
   note: Free algorithms textbook
   search: Algorithms by Jeff Erickson learning
   license_url: https://jeffe.cs.illinois.edu/teaching/algorithms
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2919,6 +2958,7 @@ entries:
   search: Learn WebGL learning
   license_url: https://learnwebgl.brown37.net
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2931,12 +2971,13 @@ entries:
   license: CC-BY-NC-4.0
   cost: free
   last_commit: '2026-05-06'
-  verified: true
+  verified: false
   note: Book on simulation and creative coding with p5.js
   search: The Nature of Code learning
   repo: nature-of-code/noc-book-2
   license_url: https://natureofcode.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2978,6 +3019,7 @@ entries:
   search: Inigo Quilez articles learning
   license_url: https://iquilezles.org/articles
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -3033,6 +3075,7 @@ entries:
   search: Inclusive Components learning
   license_url: https://inclusive-components.design
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -3050,6 +3093,7 @@ entries:
   repo: jonyablonski/laws-of-ux
   license_url: https://lawsofux.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no activity data
   - under 100 stars and 500 weekly downloads
@@ -3065,12 +3109,13 @@ entries:
   license: W3C-Software-and-Document
   cost: free
   last_commit: '2026-12-10'
-  verified: true
+  verified: false
   note: Official ARIA patterns with keyboard behavior
   search: WAI-ARIA Authoring Practices learning
   repo: w3c/aria-practices
   license_url: https://www.w3.org/WAI/ARIA/apg
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3090,6 +3135,7 @@ entries:
   search: WebAIM learning
   license_url: https://webaim.org
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -3126,6 +3172,7 @@ entries:
   search: Refactoring UI learning
   license_url: https://www.refactoringui.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -3142,6 +3189,7 @@ entries:
   search: Nielsen Norman Group articles learning
   license_url: https://www.nngroup.com/articles
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -3194,12 +3242,13 @@ entries:
   license: CC-BY-SA-4.0
   cost: free
   last_commit: '2026-09-24'
-  verified: true
+  verified: false
   note: Most common web application risks
   search: OWASP Top 10 learning
   repo: OWASP/Top10
   license_url: https://owasp.org/www-project-top-ten
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3219,6 +3268,7 @@ entries:
   search: PortSwigger Web Security Academy learning
   license_url: https://portswigger.net/web-security
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'

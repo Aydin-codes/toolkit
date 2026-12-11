@@ -61,7 +61,7 @@
 "license": "CC0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "pick_first": true,
 "note": "You want consistent low-poly 3D, 2D and UI game assets you can ship anywhere Also has audio packs (CC0).",
 "install": "download zip packs"
@@ -349,7 +349,7 @@
 "license": "free web app, not open source",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You want to inspect a model's size, meshes and textures and run glTF Transform scripts in the browser Built on glTF Transform (MIT).",
 "install": "open in browser"
 },
@@ -376,7 +376,7 @@
 "license": "freemium; paid plans remove the web export watermark",
 "cost": "paid",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free option: Blender plus glTF Transform, loaded with three.js or R3F.",
 "install": "npm i @splinetool/react-spline",
 "npm_weekly": 169226
@@ -432,7 +432,7 @@
 "license": "free to read, not open source",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You want a free book that teaches three.js app structure from the start",
 "install": "read online"
 },
@@ -472,7 +472,7 @@
 "license": "paid course",
 "cost": "paid",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free option: Discover three.js and the three.js manual."
 },
 {
@@ -505,7 +505,7 @@
 "license": "Per model (CC0, CC-BY, public domain)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Biomedical models and 3D prints from NIH; licence shown per model"
 },
 {
@@ -538,7 +538,7 @@
 "license": "Per asset (CC0, CC-BY, CC-BY-NC)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Reference glTF test models covering PBR and extensions",
 "last_commit": "2026-12-10",
 "stars": 1203
@@ -551,7 +551,7 @@
 "license": "CC0, CC-BY, GPL (per item)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Community 3D models for games, licence per submission"
 },
 {
@@ -628,7 +628,7 @@
 "license": "CC0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "CC0 PBR materials"
 },
 {
@@ -639,7 +639,7 @@
 "license": "CC0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Free PBR texture sets"
 },
 {
@@ -909,7 +909,7 @@
 "license": "Custom (free tier)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Node-based 3D tool for the web built on three.js",
 "stack": [
 "three"
@@ -1044,7 +1044,7 @@
 "license": "Custom (free tier)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Web engine bridging Unity and Blender to three.js",
 "stack": [
 "three",
@@ -1124,7 +1124,7 @@
 "license": "Unity Personal (custom)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Game engine with free Personal tier",
 "stack": [
 "csharp"
@@ -1261,7 +1261,7 @@
 "license": "Custom (free tier)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "WebXR-focused web 3D engine and editor"
 },
 {
@@ -1822,7 +1822,7 @@
 "license": "CC BY-NC-ND 4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Online PBR textbook"
 },
 {
@@ -5387,7 +5387,7 @@
 "license": "GPL-3.0-or-later (editor), AGPL-3.0 (server), Apache-2.0 (GPUI)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Fast editor with a built-in agent panel, MCP and the Agent Client Protocol.",
 "stack": [
 "rust"
@@ -7855,7 +7855,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Auth, SSO and fine-grained permissions API; first 1,000 API calls free.",
 "install": "npm i authress-login",
 "stack": [
@@ -7870,7 +7870,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "WSO2 cloud identity service built on the open-source WSO2 Identity Server; free up to 1,000 monthly active users.",
 "install": "npm i @asgardeo/auth-react",
 "stack": [
@@ -9510,7 +9510,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Cancellation flows and failed-payment recovery for subscription products.",
 "install": "see docs",
 "stack": [
@@ -9596,7 +9596,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Paywall and subscription management platform for mobile.",
 "install": "see docs",
 "stack": [
@@ -9800,7 +9800,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "VAT number validation and rate lookup API; 100 free requests a month.",
 "install": "REST API",
 "stack": [
@@ -9830,7 +9830,7 @@
 "license": "free tier, then paid",
 "cost": "paid",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Your site is already on Vercel and you want page views with no extra service Hobby plan includes 50K events a month.",
 "install": "npm i @vercel/analytics"
 },
@@ -9871,7 +9871,7 @@
 "license": "free tier, then paid",
 "cost": "paid",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Your app is on Vercel and you want function logs and traces without another service Hobby keeps runtime logs for 1 day and traces for 3 days."
 },
 {
@@ -9882,7 +9882,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed document database from Google Cloud"
 },
 {
@@ -9893,7 +9893,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed key-value and document database on AWS"
 },
 {
@@ -9904,7 +9904,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Multi-model managed database on Azure"
 },
 {
@@ -9915,7 +9915,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Serverless SQLite database for Cloudflare Workers"
 },
 {
@@ -9926,7 +9926,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Global key-value store for Workers"
 },
 {
@@ -9937,7 +9937,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed distributed SQL database, Postgres wire compatible"
 },
 {
@@ -9948,7 +9948,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed MongoDB on AWS, GCP and Azure"
 },
 {
@@ -9985,7 +9985,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Serverless Redis and Kafka over HTTP"
 },
 {
@@ -9996,7 +9996,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed Postgres from the Prisma team"
 },
 {
@@ -10007,7 +10007,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed graph database"
 },
 {
@@ -10018,7 +10018,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed Couchbase document database"
 },
 {
@@ -10042,7 +10042,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Time series database and cloud service"
 },
 {
@@ -10053,7 +10053,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed ClickHouse with API endpoints from SQL"
 },
 {
@@ -10064,7 +10064,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Postgres built for multi-tenant apps"
 },
 {
@@ -10075,7 +10075,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed Postgres, MySQL, Kafka and other open source data services"
 },
 {
@@ -10086,7 +10086,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Spreadsheet-style database with a REST API"
 },
 {
@@ -10097,7 +10097,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Spreadsheet-database with API and self-host option"
 },
 {
@@ -10108,7 +10108,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "NoSQL database with automatic REST API"
 },
 {
@@ -10252,7 +10252,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Visual BaaS with database, APIs and logic"
 },
 {
@@ -10263,7 +10263,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Parse-based managed backend"
 },
 {
@@ -10274,7 +10274,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Chat and video calling backend with SDKs"
 },
 {
@@ -10285,7 +10285,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Mobile backend with data storage and push"
 },
 {
@@ -10296,7 +10296,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Real-time data sync backend"
 },
 {
@@ -10307,7 +10307,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Low-code GraphQL backend platform"
 },
 {
@@ -10318,7 +10318,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Serverless JavaScript backend with NoSQL database"
 },
 {
@@ -10904,7 +10904,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted headless CMS with content APIs"
 },
 {
@@ -10915,7 +10915,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted headless CMS with API"
 },
 {
@@ -10926,7 +10926,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Headless commerce and content platform"
 },
 {
@@ -10937,7 +10937,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted headless CMS with GraphQL API"
 },
 {
@@ -10948,7 +10948,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "GraphQL-native hosted headless CMS"
 },
 {
@@ -10959,7 +10959,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted headless CMS with slices"
 },
 {
@@ -10970,7 +10970,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted content platform with an open source Studio"
 },
 {
@@ -10981,7 +10981,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted headless CMS with visual editor"
 },
 {
@@ -11005,7 +11005,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "S3-compatible object storage"
 },
 {
@@ -11016,7 +11016,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Object storage on Google Cloud"
 },
 {
@@ -11027,7 +11027,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Blob, file and queue storage on Azure"
 },
 {
@@ -11038,7 +11038,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "S3-compatible object storage"
 },
 {
@@ -11049,7 +11049,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "S3-compatible storage on decentralized networks"
 },
 {
@@ -11060,7 +11060,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Globally distributed S3-compatible object storage"
 },
 {
@@ -11071,7 +11071,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "IPFS pinning and file API"
 },
 {
@@ -11095,7 +11095,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email API and SMTP relay"
 },
 {
@@ -11106,7 +11106,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email API and SMTP relay"
 },
 {
@@ -11117,7 +11117,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email API and SMTP relay"
 },
 {
@@ -11128,7 +11128,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Email sandbox and sending API"
 },
 {
@@ -11139,7 +11139,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email API and SMTP relay"
 },
 {
@@ -11150,7 +11150,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email service"
 },
 {
@@ -11161,7 +11161,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Email API for developers"
 },
 {
@@ -11172,7 +11172,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email API and SMTP relay"
 },
 {
@@ -11183,7 +11183,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email API and SMTP relay"
 },
 {
@@ -11194,7 +11194,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email API and SMTP relay"
 },
 {
@@ -11205,7 +11205,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Transactional email API and SMTP relay"
 },
 {
@@ -11216,7 +11216,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Bulk and transactional email on AWS"
 },
 {
@@ -11227,7 +11227,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted business email with SMTP"
 },
 {
@@ -11238,7 +11238,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted search API"
 },
 {
@@ -11249,7 +11249,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed Elasticsearch and OpenSearch"
 },
 {
@@ -11260,7 +11260,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted Elasticsearch"
 },
 {
@@ -11271,7 +11271,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed search service on Azure"
 },
 {
@@ -11368,7 +11368,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted realtime messaging and pub-sub"
 },
 {
@@ -11379,7 +11379,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted WebSocket channels"
 },
 {
@@ -11390,7 +11390,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Realtime messaging network"
 },
 {
@@ -11401,7 +11401,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted realtime messaging"
 },
 {
@@ -11412,7 +11412,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Chat and activity feed APIs"
 },
 {
@@ -11423,7 +11423,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Notification infrastructure API"
 },
 {
@@ -11434,7 +11434,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Multichannel notification API"
 },
 {
@@ -11445,7 +11445,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Push notification service"
 },
 {
@@ -11620,7 +11620,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed message queue on AWS"
 },
 {
@@ -11631,7 +11631,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed pub-sub and notifications on AWS"
 },
 {
@@ -11642,7 +11642,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed messaging on Google Cloud"
 },
 {
@@ -11653,7 +11653,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Message queue for Workers"
 },
 {
@@ -11664,7 +11664,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed RabbitMQ"
 },
 {
@@ -11675,7 +11675,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Managed MQTT broker"
 },
 {
@@ -11686,7 +11686,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Webhook and event gateway"
 },
 {
@@ -11864,7 +11864,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Error monitoring"
 },
 {
@@ -11875,7 +11875,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Error tracking"
 },
 {
@@ -11886,7 +11886,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Error tracking and uptime monitoring"
 },
 {
@@ -11897,7 +11897,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Infrastructure and application monitoring"
 },
 {
@@ -11908,7 +11908,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Observability platform"
 },
 {
@@ -11919,7 +11919,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted Grafana, Loki and Prometheus"
 },
 {
@@ -11930,7 +11930,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Log and event data platform"
 },
 {
@@ -11954,7 +11954,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Session replay and frontend monitoring"
 },
 {
@@ -11978,7 +11978,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Product analytics"
 },
 {
@@ -11989,7 +11989,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Product analytics"
 },
 {
@@ -12000,7 +12000,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Customer data pipeline"
 },
 {
@@ -12011,7 +12011,7 @@
 "license": "proprietary",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free heatmaps and session recordings"
 },
 {
@@ -12022,7 +12022,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Web and app analytics"
 },
 {
@@ -12033,7 +12033,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Heatmaps and session recordings"
 },
 {
@@ -12070,7 +12070,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hosted feature flag service"
 },
 {
@@ -12081,7 +12081,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Feature flags, experiments and analytics"
 },
 {
@@ -12105,7 +12105,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Event-driven functions on AWS"
 },
 {
@@ -12116,7 +12116,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Serverless functions on Azure"
 },
 {
@@ -12127,7 +12127,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Serverless functions on Google Cloud"
 },
 {
@@ -12151,7 +12151,7 @@
 "license": "proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Generate realistic mock data and APIs"
 },
 {
@@ -12442,7 +12442,7 @@
 "license": "ODbL (data); attribution required",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You need the underlying free map data, or must check attribution rules",
 "install": "use through a tile provider or extracts; don't use the openstreetmap.org tile servers for heavy traffic"
 },
@@ -15806,7 +15806,7 @@
 "license": "proprietary",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free automated TLS certificates from a non-profit CA",
 "install": "use certbot or an ACME client",
 "stack": [
@@ -16050,7 +16050,7 @@
 "license": "proprietary",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Reference for the og meta tags used for link previews",
 "install": "add og meta tags",
 "stack": [
@@ -50711,7 +50711,7 @@
 "license": "per font (free for commercial use or personal use only, labelled on each font)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Curated free fonts; check the label on each one, since some are personal use only",
 "install": "download from the site",
 "stack": [
@@ -50792,7 +50792,7 @@
 "license": "Braille Institute End-User License Agreement (free for personal and commercial use)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Low-vision legibility face in regular, Next and Mono versions; the EULA terms were not read, check before redistributing",
 "install": "download from the site and accept the EULA",
 "stack": [
@@ -51226,7 +51226,7 @@
 "license": "list",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "last_commit": "2026-11-02",
 "stars": 11107
 },
@@ -51546,7 +51546,7 @@
 "license": "list",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "last_commit": "2026-09-04",
 "stars": 75423
 },
@@ -54059,7 +54059,7 @@
 "license": "MIT",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Official Fluent 2 guidance page for the same icon set",
 "install": "see Fluent UI System Icons",
 "stack": [
@@ -54854,7 +54854,7 @@
 "license": "OFL-1.1",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Icons for academic sites such as ORCID and arXiv",
 "install": "download",
 "stack": [
@@ -55804,7 +55804,7 @@
 "license": "paid; source available under the Aseprite EULA (some modules MIT)",
 "cost": "paid",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free option: Pixelorama.",
 "install": "buy from aseprite.org or Steam",
 "last_commit": "2026-11-20",
@@ -55891,7 +55891,7 @@
 "license": "free plan for individuals (3 projects, 2 members, 30-day version history); paid plans beyond that",
 "cost": "paid",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free option: Penpot.",
 "install": "web app or desktop app"
 },
@@ -55903,7 +55903,7 @@
 "license": "CC0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "pick_first": true,
 "note": "You want hand-drawn people you can mix and match and keep in a repo",
 "install": "download SVG/PNG"
@@ -55916,7 +55916,7 @@
 "license": "CC0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "You want flat, colourful people illustrations you can recombine",
 "install": "download (also a Figma/Sketch library)"
 },
@@ -55928,7 +55928,7 @@
 "license": "CC0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "You want loose, sketchy people illustrations with no credit needed",
 "install": "download SVG/PNG/GIF"
 },
@@ -55988,7 +55988,7 @@
 "license": "MIT (as stated on the site)",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "You want to build simple gradient or outline illustrations from components Older project; no recent update date shown.",
 "install": "download SVG/PNG"
 },
@@ -56067,7 +56067,7 @@
 "license": "CC0-1.0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Free SVG illustrations and icons, CC0 with no attribution; page also says MIT; some files are PNG/WebP/JPG.",
 "install": "Download zip (email address required)",
 "stack": [
@@ -56082,7 +56082,7 @@
 "license": "ManyPixels License (free commercial use, no attribution, no redistribution in packs)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free for personal and commercial use, no credit needed; may not be repackaged or used to build a competing service.",
 "install": "Download from site",
 "stack": [
@@ -56098,7 +56098,7 @@
 "license": "Custom (terms not stated on homepage; check License page)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Hand-drawn illustration library by Diana Valeanu; membership offered, licence terms not verified.",
 "install": "Download from site",
 "stack": [
@@ -56114,7 +56114,7 @@
 "license": "Custom (terms not stated on listing page)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Illustration and icon packs; some free, paid packs $17 to $99; check the licence before use.",
 "install": "Download from site",
 "stack": [
@@ -56130,7 +56130,7 @@
 "license": "Royalty-free (custom, further terms not stated)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free royalty-free illustrations and templates; site mainly sells design subscriptions.",
 "install": "Download from site",
 "stack": [
@@ -56146,7 +56146,7 @@
 "license": "Public Domain (site states 100% public domain)",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "About 187,000 clipart images by 8,000 artists; API and feeds available; membership option exists.",
 "install": "Download from site",
 "stack": [
@@ -56178,7 +56178,7 @@
 "license": "Blush License Agreement (terms on blush.design/license, not read)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Placeholder doodle illustrations, customisable and copied as code; made by Blush.",
 "install": "Copy code from site",
 "stack": [
@@ -56194,7 +56194,7 @@
 "license": "SVG Backgrounds License Agreement (free set of 48; premium needs Pro)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Small SVG backgrounds and patterns; 48 free, thousands more for Pro members; terms not read in full.",
 "install": "Copy SVG or CSS from site",
 "stack": [
@@ -56226,7 +56226,7 @@
 "license": "Proprietary (z creative labs; output terms not stated on homepage)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Generates wave, blob, gradient and grid SVG backgrounds; homepage says free with no signup; Terms page not read.",
 "install": "Web app",
 "stack": [
@@ -56242,7 +56242,7 @@
 "license": "Proprietary (z creative labs; terms not stated)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "SVG wave generator now part of Haikei; has a Figma plugin.",
 "install": "Web app",
 "stack": [
@@ -56258,7 +56258,7 @@
 "license": "Proprietary (z creative labs; terms not stated)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Random organic SVG blobs with adjustable complexity and contrast; now part of Haikei.",
 "install": "Web app",
 "stack": [
@@ -56291,7 +56291,7 @@
 "license": "Custom (see site License / Pricing page, not read)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "SVG background generator with wave, circuit board and hexagon templates; licence page not read.",
 "install": "Web app",
 "stack": [
@@ -56306,7 +56306,7 @@
 "license": "Unclear (per-pattern credits, no licence stated)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "About 397 tileable background patterns with colour picker; the site states no licence, so confirm before shipping.",
 "install": "Download PNG or copy CSS",
 "stack": [
@@ -56341,7 +56341,7 @@
 "license": "Not stated on page",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Browser low-poly pattern generator; site states no licence terms.",
 "install": "Web app",
 "stack": [
@@ -56449,7 +56449,7 @@
 "license": "Proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Cloud vector editor from Pixlr with real-time collaboration; opening EPS, AI, PDF and SVGZ costs credits.",
 "install": "Web app",
 "stack": [
@@ -56606,7 +56606,7 @@
 "license": "LGPL-2.1 (core), GPL-2.0 (PDE), CC-BY-NC-SA-4.0 (reference)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Java sketchbook for visual coding; core library LGPL, editor GPL, reference docs NonCommercial.",
 "install": "Download from processing.org",
 "stack": [
@@ -56774,7 +56774,7 @@
 "license": "See repo license files (page suggests Apache-2.0/MIT, not confirmed)",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Creative-coding toolkit for Rust built on Bevy.",
 "install": "cargo run --release --example <name>",
 "stack": [
@@ -56828,7 +56828,7 @@
 "license": "Proprietary",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free plan publishes public visuals with Flourish attribution; custom branding, HTML export and private publishing are not on it.",
 "install": "Web app",
 "stack": [
@@ -56843,7 +56843,7 @@
 "license": "Proprietary (output terms at shots.so/terms, not read)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Browser mockup generator placing screenshots in iPhone, Android, MacBook and browser frames; also animated mockups.",
 "install": "Web app",
 "stack": [
@@ -56858,7 +56858,7 @@
 "license": "Proprietary (output terms not stated; has an Attribution page)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Wraps app screenshots in phone frames; output licence not confirmed.",
 "install": "Web app",
 "stack": [
@@ -56927,7 +56927,7 @@
 "license": "CC-BY-SA-3.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "University of Helsinki course on React, Node, GraphQL, TypeScript",
 "last_commit": "2026-10-17",
 "stars": 2259
@@ -56953,7 +56953,7 @@
 "license": "Custom",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Visual role and skill roadmaps for developers",
 "last_commit": "2026-12-10",
 "stars": 373657
@@ -56966,7 +56966,7 @@
 "license": "CC-BY-SA-2.5",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Mozilla beginner to intermediate web development curriculum",
 "last_commit": "2026-12-11",
 "stars": 11198
@@ -56979,7 +56979,7 @@
 "license": "CC-BY-NC-SA-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Modern JavaScript tutorial from basics to advanced",
 "last_commit": "2026-07-25",
 "stars": 25554
@@ -57120,7 +57120,7 @@
 "license": "CC-BY-NC-SA-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "MIT course on shell, git, editors, debugging tools",
 "last_commit": "2026-10-08",
 "stars": 6263
@@ -57133,7 +57133,7 @@
 "license": "CC-BY-NC-3.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free JavaScript book with in-browser exercises",
 "last_commit": "2026-07-28",
 "stars": 3112
@@ -57146,7 +57146,7 @@
 "license": "CC-BY-NC-ND-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Deep-dive JavaScript book series",
 "last_commit": "2026-10-31",
 "stars": 184844
@@ -57237,7 +57237,7 @@
 "license": "CC-BY-NC-SA-3.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Official Git book",
 "last_commit": "2026-05-25",
 "stars": 6645
@@ -57263,7 +57263,7 @@
 "license": "CC-BY-NC-SA-3.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Python for practical scripting tasks, free online"
 },
 {
@@ -57274,7 +57274,7 @@
 "license": "CC-BY-NC-ND-3.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free book on the Linux shell"
 },
 {
@@ -57322,7 +57322,7 @@
 "license": "CC-BY-SA-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Quick syntax tours of many languages",
 "last_commit": "2026-09-21",
 "stars": 12394
@@ -57357,7 +57357,7 @@
 "license": "CC0-1.0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Index of tutorials to rebuild databases, shells, engines, browsers",
 "last_commit": "2026-11-19",
 "stars": 568573
@@ -57429,7 +57429,7 @@
 "license": "CC-BY-NC-SA-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Write a Lisp in C",
 "last_commit": "2025-12-28",
 "stars": 3288
@@ -58285,7 +58285,7 @@
 "license": "CC0-1.0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "US federal design system",
 "last_commit": "2026-12-09",
 "stars": 7261
@@ -58450,7 +58450,7 @@
 "license": "CC-BY-SA-3.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Self-hosted software index",
 "last_commit": "2026-12-10",
 "stars": 345111
@@ -58463,7 +58463,7 @@
 "license": "CC-BY-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "SaaS with free tiers for developers",
 "last_commit": "2026-12-10",
 "stars": 145299
@@ -58619,7 +58619,7 @@
 "license": "CC-BY-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Scalable system design study guide with interview prep",
 "last_commit": "2026-09-15",
 "stars": 379985
@@ -58680,7 +58680,7 @@
 "license": "CC-BY-NC-ND-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Book on engineering practice at Google"
 },
 {
@@ -58763,7 +58763,7 @@
 "license": "CC-BY-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free algorithms textbook"
 },
 {
@@ -58798,7 +58798,7 @@
 "license": "CC-BY-NC-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Book on simulation and creative coding with p5.js",
 "last_commit": "2026-05-06",
 "stars": 1996
@@ -58883,7 +58883,7 @@
 "license": "W3C-Software-and-Document",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Official ARIA patterns with keyboard behavior",
 "last_commit": "2026-12-10",
 "stars": 1372
@@ -58968,7 +58968,7 @@
 "license": "CC-BY-SA-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Most common web application risks",
 "last_commit": "2026-09-24",
 "stars": 6707
@@ -59104,7 +59104,7 @@
 "license": "per repo; many recent demo repos are MIT, some older ones have no license (read only)",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "You want to study a specific creative effect; check each demo repo for a LICENSE before copying code"
 },
 {
@@ -59156,7 +59156,7 @@
 "license": "paid for commercial use; free plan is personal and non-commercial, with a logo watermark",
 "cost": "paid",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free option: Paper Shaders or ShaderGradient."
 },
 {
@@ -59264,7 +59264,7 @@
 "license": "CC BY 4.0 (credit the author)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You want ready-made Rive files to remix; credit the author"
 },
 {
@@ -60013,7 +60013,7 @@
 "license": "CC-BY-4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Browser API animating DOM state changes in single and multi page apps; docs page, not a library",
 "install": "built into browsers",
 "stack": [
@@ -60585,7 +60585,7 @@
 "license": "Proprietary (free for individuals)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Procedural 2D motion graphics app, free tier for individuals, now owned by Canva",
 "install": "download",
 "stack": [
@@ -60699,7 +60699,7 @@
 "license": "free software, mixed licenses (LPPL, GPL and others per package)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You need the complete LaTeX distribution with every package and engine (pdfLaTeX, XeLaTeX, LuaLaTeX)",
 "install": "see https://www.tug.org/texlive/acquire.html (or apt install texlive-latex-recommended)"
 },
@@ -60805,7 +60805,7 @@
 "license": "MIT core; Pro and Enterprise features under a proprietary license",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You want a self-hosted web app and API with dozens of PDF operations (merge, convert, OCR, sign) Some features are not open source; check which build you run.",
 "install": "docker run -p 8080:8080 stirlingtools/stirling-pdf",
 "last_commit": "2026-11-27",
@@ -61069,7 +61069,7 @@
 "license": "GPL-2.0-or-later",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "pick_first": true,
 "note": "You need page layout with CMYK, spot colors and PDF/X export for a print shop",
 "install": "apt install scribus, or download from scribus.net; scriptable with Python"
@@ -61082,7 +61082,7 @@
 "license": "CC-BY-SA-2.5 (MDN content)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You need page size, margins and page selectors for print CSS"
 },
 {
@@ -61093,7 +61093,7 @@
 "license": "W3C Document License",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You need the spec for margin boxes, page counters and named pages used by Paged.js, WeasyPrint and Prince"
 },
 {
@@ -61104,7 +61104,7 @@
 "license": "free reference, link only",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You check which @page features a browser supports before relying on browser print-to-PDF"
 },
 {
@@ -61115,7 +61115,7 @@
 "license": "GPL-2.0-or-later (Scribus docs)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "You need a plain explanation of ICC profiles, CMYK and soft-proofing before sending files to print"
 },
 {
@@ -62213,7 +62213,7 @@
 "license": "CC0",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Free video clips by one filmmaker"
 },
 {
@@ -62235,7 +62235,7 @@
 "license": "Mixed CC0, CC BY, CC BY-NC per sound",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Community sound effects with a licence per file; API available"
 },
 {
@@ -62257,7 +62257,7 @@
 "license": "CC BY 4.0",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Kevin MacLeod tracks, attribution required unless you buy a licence"
 },
 {
@@ -62988,7 +62988,7 @@
 "license": "Proprietary (free edition)",
 "cost": "freemium",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Pro colour and editing suite, free version with limits",
 "stack": [
 "windows",
@@ -63691,7 +63691,7 @@
 "license": "per file (public domain, CC0, CC BY, CC BY-SA and others)",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "pick_first": true,
 "note": "You need a photo or diagram of a real place, thing or historic subject Read each file's license; CC BY-SA needs credit and share-alike. Not all files are free of trademark or personality rights.",
 "install": "download, or the MediaWiki API"
@@ -63716,7 +63716,7 @@
 "license": "public domain or no known restrictions (per set)",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "You want themed sets of historic American photos, posters and maps that are cleared for reuse Machine-readable sets at https://data.labs.loc.gov/free-to-use/",
 "install": "download"
 },
@@ -63777,7 +63777,7 @@
 "license": "CC0 (for public-domain works)",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "you want art images with a clean public JSON API and IIIF image server",
 "install": "public API (https://www.artic.edu/collection-information/open-access/public-api)"
 },
@@ -63804,7 +63804,7 @@
 "license": "NASA images public domain; some APOD images copyrighted by their owners",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Daily space image with caption; check each image credit for copyright.",
 "install": "API via https://api.nasa.gov (free key)",
 "stack": [
@@ -63924,7 +63924,7 @@
 "license": "CC0 for data and CC0-status artworks; others marked Copyrighted or Other",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Check share_license_status per artwork before using images.",
 "install": "no key in the docs examples",
 "stack": [
@@ -63953,7 +63953,7 @@
 "license": "API terms: non-commercial use, 2500 calls per day",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Non-commercial only; do not cache beyond two weeks.",
 "install": "free API key by request form, docs in the repo",
 "stack": [
@@ -63970,7 +63970,7 @@
 "license": "CC BY 4.0 for site content; image rights vary per item",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Health and medical history images and catalogue records.",
 "install": "Catalogue and IIIF APIs, docs at the URL",
 "stack": [
@@ -64014,7 +64014,7 @@
 "license": "CC0 for Open Content images; check each item",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "421,556 images listed as free of rights; terms of use linked in the site footer.",
 "install": "collections API at https://apicollections.parismusees.paris.fr",
 "stack": [
@@ -64172,7 +64172,7 @@
 "license": "public domain items marked; check per item",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Public-domain items are marked and downloadable.",
 "install": "web download"
 },
@@ -64215,7 +64215,7 @@
 "license": "Public Domain Mark or CC0; sensitive items have ethical terms",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Millions of illustrations from 17th to 19th century books.",
 "install": "Flickr web and API"
 },
@@ -64305,7 +64305,7 @@
 "license": "CC BY-SA 4.0 (texts often public domain)\"",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Volunteer-transcribed source texts in all languages.",
 "install": "MediaWiki API",
 "stack": [
@@ -64320,7 +64320,7 @@
 "license": "varies per file, check license template",
 "cost": "free",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "MediaWiki API; read the per-file license before reuse.",
 "install": "https://commons.wikimedia.org/w/api.php",
 "stack": [
@@ -64335,7 +64335,7 @@
 "license": "CC0 for structured data",
 "cost": "free",
 "bundle": "yes",
-"verified": true,
+"verified": false,
 "note": "Structured data is CC0; other namespaces are CC BY-SA 4.0.",
 "install": "SPARQL and REST APIs",
 "stack": [
@@ -64810,7 +64810,7 @@
 "license": "paid (Tailwind Plus license)",
 "cost": "paid",
 "bundle": "install-only",
-"verified": true,
+"verified": false,
 "note": "Free option: shadcn/studio or shadcnblocks free blocks."
 },
 {

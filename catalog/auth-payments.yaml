@@ -91,7 +91,7 @@ entries:
   search: Stytch passwordless authentication
   npm: stytch
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license says 'proprietary' but npm_license is MIT
   facts:
     checked: '2026-12-11'
     link: 200
@@ -113,7 +113,7 @@ entries:
   note: Auth with feature flags and billing in one service; free up to 7,500 monthly active users.
   search: Kinde auth billing
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -132,7 +132,8 @@ entries:
   search: Descope passwordless flows
   npm: '@descope/react-sdk'
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
     link: 200
@@ -224,7 +225,8 @@ entries:
   search: Frontegg user management
   npm: '@frontegg/react'
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
     link: 200
@@ -288,7 +290,7 @@ entries:
   note: Enterprise SSO and SCIM layer for SaaS apps; free tier of 1M monthly active users.
   search: Scalekit SSO SCIM
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -306,7 +308,7 @@ entries:
   note: Managed service running the open-source Ory stack (Kratos, Hydra, Keto).
   search: Ory Network hosted
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -339,11 +341,12 @@ entries:
   install: npm i authress-login
   stack:
   - any
-  verified: true
+  verified: false
   note: Auth, SSO and fine-grained permissions API; first 1,000 API calls free.
   search: Authress auth
   license_url: https://authress.io/app/#/terms
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -357,11 +360,12 @@ entries:
   install: npm i @asgardeo/auth-react
   stack:
   - react
-  verified: true
+  verified: false
   note: WSO2 cloud identity service built on the open-source WSO2 Identity Server; free up to 1,000 monthly active users.
   search: WSO2 Asgardeo
   license_url: https://wso2.com/asgardeo
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1449,7 +1453,7 @@ entries:
   note: Hosted authorization service using the Polar policy language; the older open-source Oso library is deprecated.
   search: Oso Cloud authorization
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2411,7 +2415,8 @@ entries:
   search: Chargebee subscription billing
   npm: chargebee
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2606,11 +2611,12 @@ entries:
   install: see docs
   stack:
   - any
-  verified: true
+  verified: false
   note: Cancellation flows and failed-payment recovery for subscription products.
   search: Churnkey cancellation flow
   license_url: https://churnkey.co
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2673,7 +2679,7 @@ entries:
   note: Subscription management and analytics SDK; free up to $10k tracked monthly revenue.
   search: Qonversion in-app purchases
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2693,7 +2699,7 @@ entries:
   note: Subscription infrastructure and paywall testing for mobile apps.
   search: Apphud subscription
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2710,11 +2716,12 @@ entries:
   - android
   - flutter
   - react-native
-  verified: true
+  verified: false
   note: Paywall and subscription management platform for mobile.
   search: Purchasely paywall
   license_url: https://www.purchasely.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2919,7 +2926,7 @@ entries:
   search: TaxJar sales tax API
   npm: taxjar
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license says 'proprietary' but npm_license is MIT
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2940,7 +2947,7 @@ entries:
   note: Global sales tax and VAT automation for software companies.
   search: Anrok sales tax SaaS
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2972,11 +2979,12 @@ entries:
   install: REST API
   stack:
   - any
-  verified: true
+  verified: false
   note: VAT number validation and rate lookup API; 100 free requests a month.
   search: vatlayer VAT validation
   license_url: https://vatlayer.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200

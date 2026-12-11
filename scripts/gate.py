@@ -44,9 +44,29 @@ def license_backed(e, f):
                 if spdx.replace("-", "") in lic.replace("-", "") or lic.replace("-", "") in spdx.replace("-", ""):
                     return True, None
                 return False, f"license says '{e['license']}' but {key} is {f[key]}"
-    if e.get("license_url") and f.get("license_link") in OK_LINK:
-        return True, None
+    lu = e.get("license_url")
+    if lu and f.get("license_link") in OK_LINK:
+        if licence_page(lu, e.get("url")):
+            return True, None
+        return False, "license_url is the product's own page, not a licence or terms page"
     return False, "license has no evidence (add license_url)"
+
+
+LICENCE_WORDS = ("licen", "terms", "legal", "copying", "copyright", "tos", "eula", "conditions", "usage", "attribution", "policy")
+
+
+def licence_page(license_url, url):
+    """A license_url counts as evidence only if it is a licence/terms page,
+    not the site root or the same page as the entry's own link."""
+    lu = norm(license_url)
+    if lu == norm(url):
+        return False
+    path = lu.split("://", 1)[-1].partition("/")[2]
+    return any(w in path for w in LICENCE_WORDS)
+
+
+def norm(u):
+    return str(u or "").split("#")[0].rstrip("/").lower()
 
 
 def decide(e):

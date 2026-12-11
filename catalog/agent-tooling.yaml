@@ -4722,12 +4722,13 @@ entries:
   stack:
   - rust
   last_commit: '2026-12-11'
-  verified: true
+  verified: false
   note: Fast editor with a built-in agent panel, MCP and the Agent Client Protocol.
   search: Zed zed
   repo: zed-industries/zed
   license_url: https://github.com/zed-industries/zed#licensing
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -6762,7 +6763,7 @@ entries:
   repo: daytonaio/daytona
   npm: '@daytonaio/sdk'
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - archived on GitHub
   facts:
     checked: '2026-12-11'
     link: 200

@@ -419,11 +419,12 @@ entries:
   license: ODbL (data); attribution required
   cost: free
   install: use through a tile provider or extracts; don't use the openstreetmap.org tile servers for heavy traffic
-  verified: true
+  verified: false
   note: You need the underlying free map data, or must check attribution rules
   search: OpenStreetMap data ODbL attribution
   license_url: https://www.openstreetmap.org/copyright
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200

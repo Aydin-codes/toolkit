@@ -9,12 +9,13 @@ entries:
   license: per file (public domain, CC0, CC BY, CC BY-SA and others)
   cost: free
   install: download, or the MediaWiki API
-  verified: true
+  verified: false
   note: You need a photo or diagram of a real place, thing or historic subject Read each file's license; CC BY-SA needs credit and share-alike. Not all files are free of trademark or personality rights.
   pick_first: true
   search: Wikimedia Commons free media
   license_url: https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -32,6 +33,7 @@ entries:
   search: NASA Image and Video Library images.nasa.gov
   license_url: https://nasa.gov/nasa-brand-center/images-and-media
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-11-27'
@@ -44,11 +46,12 @@ entries:
   license: public domain or no known restrictions (per set)
   cost: free
   install: download
-  verified: true
+  verified: false
   note: You want themed sets of historic American photos, posters and maps that are cleared for reuse Machine-readable sets at https://data.labs.loc.gov/free-to-use/
   search: Library of Congress free to use and reuse sets
   license_url: https://loc.gov/free-to-use
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -80,6 +83,7 @@ entries:
   search: Public Domain Review collections images
   license_url: https://www.publicdomainreview.org/rights-labelling-on-our-site
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-11-27'
@@ -133,11 +137,12 @@ entries:
   license: CC0 (for public-domain works)
   cost: free
   install: public API (https://www.artic.edu/collection-information/open-access/public-api)
-  verified: true
+  verified: false
   note: you want art images with a clean public JSON API and IIIF image server
   search: Art Institute of Chicago open access CC0 images API
   license_url: https://www.artic.edu/open-access/open-access-images
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-10'
     link: 200
@@ -156,6 +161,7 @@ entries:
   search: NASA open APIs APOD key
   license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -170,11 +176,12 @@ entries:
   install: API via https://api.nasa.gov (free key)
   stack:
   - rest
-  verified: true
+  verified: false
   note: Daily space image with caption; check each image credit for copyright.
   search: Astronomy Picture of the Day APOD
   license_url: https://science.nasa.gov/apod/apod-about
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -216,6 +223,7 @@ entries:
   search: NASA media usage guidelines
   license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -233,6 +241,7 @@ entries:
   search: NASA Photojournal planetary images
   license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -250,6 +259,7 @@ entries:
   search: NASA Earth Observatory image of the day
   license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -321,6 +331,7 @@ entries:
   license_url: https://www.biodiversitylibrary.org/api3
   problems:
   - link returned 403
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -335,11 +346,12 @@ entries:
   install: no key in the docs examples
   stack:
   - rest
-  verified: true
+  verified: false
   note: Check share_license_status per artwork before using images.
   search: Cleveland Museum of Art open access API
   license_url: https://openaccess-api.clevelandart.org/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -376,12 +388,13 @@ entries:
   stack:
   - rest
   last_commit: '2026-12-10'
-  verified: true
+  verified: false
   note: Non-commercial only; do not cache beyond two weeks.
   search: Harvard Art Museums API key
   repo: harvardartmuseums/api-docs
   license_url: https://github.com/harvardartmuseums/api-docs
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -400,11 +413,12 @@ entries:
   stack:
   - rest
   - iiif
-  verified: true
+  verified: false
   note: Health and medical history images and catalogue records.
   search: Wellcome Collection API catalogue IIIF
   license_url: https://developers.wellcomecollection.org
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -421,6 +435,7 @@ entries:
   search: Getty Open Content Program
   license_url: https://www.getty.edu/projects/open-content-program/
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -441,6 +456,7 @@ entries:
   search: Getty museum collection linked data
   license_url: https://www.getty.edu/projects/open-content-program/
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -455,11 +471,12 @@ entries:
   install: collections API at https://apicollections.parismusees.paris.fr
   stack:
   - rest
-  verified: true
+  verified: false
   note: 421,556 images listed as free of rights; terms of use linked in the site footer.
   search: Paris Musees collections open content CC0
   license_url: https://parismuseescollections.paris.fr
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -476,6 +493,7 @@ entries:
   search: Nationalmuseum Stockholm free images
   license_url: https://www.nationalmuseum.se/en
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -495,6 +513,7 @@ entries:
   search: SMK Open API Statens Museum for Kunst
   license_url: https://open.smk.dk/en/
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -649,6 +668,7 @@ entries:
   search: Internet Archive developers API metadata
   license_url: https://archive.org/developers/
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -681,11 +701,12 @@ entries:
   license: public domain items marked; check per item
   cost: free
   install: web download
-  verified: true
+  verified: false
   note: Public-domain items are marked and downloadable.
   search: NYPL Digital Collections public domain
   license_url: https://www.nypl.org/research/digital-collections
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -705,6 +726,7 @@ entries:
   search: loc.gov API JSON IIIF
   license_url: https://www.loc.gov/free-to-use/
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -725,6 +747,7 @@ entries:
   license_url: https://www.loc.gov/free-to-use/
   problems:
   - link returned 403
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 403
@@ -736,11 +759,12 @@ entries:
   license: Public Domain Mark or CC0; sensitive items have ethical terms
   cost: free
   install: Flickr web and API
-  verified: true
+  verified: false
   note: Millions of illustrations from 17th to 19th century books.
   search: British Library Flickr Commons Mechanical Curator
   license_url: https://www.flickr.com/people/britishlibrary/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -757,6 +781,7 @@ entries:
   search: Flickr Commons institutions
   license_url: https://www.flickr.com/commons
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -794,6 +819,7 @@ entries:
   search: Trove API National Library of Australia
   license_url: https://trove.nla.gov.au/about/create-something/using-api
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -832,6 +858,7 @@ entries:
   search: Open Library API search covers
   license_url: https://openlibrary.org/developers/api
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -862,11 +889,12 @@ entries:
   install: MediaWiki API
   stack:
   - rest
-  verified: true
+  verified: false
   note: Volunteer-transcribed source texts in all languages.
   search: Wikisource free library
   license_url: https://wikisource.org
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -880,11 +908,12 @@ entries:
   install: https://commons.wikimedia.org/w/api.php
   stack:
   - rest
-  verified: true
+  verified: false
   note: MediaWiki API; read the per-file license before reuse.
   search: Wikimedia Commons MediaWiki API
   license_url: https://commons.wikimedia.org/wiki/Commons:API
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -898,11 +927,12 @@ entries:
   install: SPARQL and REST APIs
   stack:
   - sparql
-  verified: true
+  verified: false
   note: Structured data is CC0; other namespaces are CC BY-SA 4.0.
   search: Wikidata licensing CC0
   license_url: https://www.wikidata.org/wiki/Wikidata:Licensing
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1054,6 +1084,7 @@ entries:
   search: IIIF image presentation API
   license_url: https://iiif.io/api/
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1075,6 +1106,7 @@ entries:
   repo: cantaloupe-project/cantaloupe
   license_url: https://github.com/cantaloupe-project/cantaloupe
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1156,6 +1188,7 @@ entries:
   search: Old Book Illustrations
   license_url: https://www.oldbookillustrations.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'

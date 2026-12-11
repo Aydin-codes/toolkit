@@ -608,11 +608,12 @@ entries:
   install: see Fluent UI System Icons
   stack:
   - vanilla
-  verified: true
+  verified: false
   note: Official Fluent 2 guidance page for the same icon set
   search: Fluent 2 iconography icons
   license_url: https://github.com/microsoft/fluentui-system-icons
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1733,12 +1734,13 @@ entries:
   stack:
   - vanilla
   last_commit: '2026-05-08'
-  verified: true
+  verified: false
   note: Icons for academic sites such as ORCID and arXiv
   search: Academicons icons
   repo: jpswalsh/academicons
   license_url: https://github.com/jpswalsh/academicons
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3014,6 +3016,7 @@ entries:
   search: SVG Repo icons
   license_url: https://www.svgrepo.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'

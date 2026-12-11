@@ -177,11 +177,12 @@ entries:
   license: list
   cost: free
   last_commit: '2026-11-02'
-  verified: true
+  verified: false
   search: awesome-nextjs list
   repo: unicodeveloper/awesome-nextjs
   license_url: https://github.com/unicodeveloper/awesome-nextjs
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -718,11 +719,12 @@ entries:
   license: list
   cost: free
   last_commit: '2026-09-04'
-  verified: true
+  verified: false
   search: enaqx awesome-react
   repo: enaqx/awesome-react
   license_url: https://github.com/enaqx/awesome-react
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200

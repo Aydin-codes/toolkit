@@ -36,11 +36,12 @@ entries:
   license: free tier, then paid
   cost: paid
   install: npm i @vercel/analytics
-  verified: true
+  verified: false
   note: Your site is already on Vercel and you want page views with no extra service Hobby plan includes 50K events a month.
   search: Vercel Web Analytics
   license_url: https://vercel.com/pricing
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -96,11 +97,12 @@ entries:
   subcategory: Error tracking and monitoring
   license: free tier, then paid
   cost: paid
-  verified: true
+  verified: false
   note: Your app is on Vercel and you want function logs and traces without another service Hobby keeps runtime logs for 1 day and traces for 3 days.
   search: Vercel Observability logs traces
   license_url: https://vercel.com/pricing
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -111,11 +113,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed document database from Google Cloud
   search: Cloud Firestore databases
   license_url: https://cloud.google.com/firestore
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -126,11 +129,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed key-value and document database on AWS
   search: DynamoDB databases
   license_url: https://aws.amazon.com/dynamodb/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -141,11 +145,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Multi-model managed database on Azure
   search: Azure Cosmos DB databases
   license_url: https://azure.microsoft.com/services/cosmos-db/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -156,11 +161,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Serverless SQLite database for Cloudflare Workers
   search: Cloudflare D1 databases
   license_url: https://developers.cloudflare.com/d1/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -171,11 +177,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Global key-value store for Workers
   search: Cloudflare Workers KV databases
   license_url: https://developers.cloudflare.com/kv
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -186,11 +193,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed distributed SQL database, Postgres wire compatible
   search: CockroachDB Cloud databases
   license_url: https://www.cockroachlabs.com/pricing/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -201,11 +209,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed MongoDB on AWS, GCP and Azure
   search: MongoDB Atlas databases
   license_url: https://www.mongodb.com/cloud/atlas
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -254,11 +263,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Serverless Redis and Kafka over HTTP
   search: Upstash databases
   license_url: https://upstash.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -269,11 +279,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed Postgres from the Prisma team
   search: Prisma Postgres databases
   license_url: https://prisma.io/postgres
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -284,11 +295,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed graph database
   search: Neo4j Aura databases
   license_url: https://neo4j.com/cloud/aura/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -299,11 +311,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed Couchbase document database
   search: Couchbase Capella databases
   license_url: https://www.couchbase.com/products/capella/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -333,11 +346,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Time series database and cloud service
   search: InfluxDB databases
   license_url: https://www.influxdata.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -348,11 +362,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed ClickHouse with API endpoints from SQL
   search: Tinybird databases
   license_url: https://tinybird.co
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -363,11 +378,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Postgres built for multi-tenant apps
   search: Nile databases
   license_url: https://www.thenile.dev/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -378,11 +394,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed Postgres, MySQL, Kafka and other open source data services
   search: Aiven databases
   license_url: https://aiven.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -393,11 +410,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Spreadsheet-style database with a REST API
   search: Airtable databases
   license_url: https://airtable.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -408,11 +426,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Spreadsheet-database with API and self-host option
   search: SeaTable databases
   license_url: https://seatable.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -423,11 +442,12 @@ entries:
   subcategory: Databases
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: NoSQL database with automatic REST API
   search: restdb.io databases
   license_url: https://restdb.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -634,11 +654,12 @@ entries:
   subcategory: Backend as a service
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Visual BaaS with database, APIs and logic
   search: Backendless backend as a service
   license_url: https://backendless.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -649,11 +670,12 @@ entries:
   subcategory: Backend as a service
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Parse-based managed backend
   search: Back4app backend as a service
   license_url: https://www.back4app.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -664,11 +686,12 @@ entries:
   subcategory: Backend as a service
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Chat and video calling backend with SDKs
   search: ConnectyCube backend as a service
   license_url: https://connectycube.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -679,11 +702,12 @@ entries:
   subcategory: Backend as a service
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Mobile backend with data storage and push
   search: LeanCloud backend as a service
   license_url: https://leancloud.app/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -694,11 +718,12 @@ entries:
   subcategory: Backend as a service
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Real-time data sync backend
   search: Simperium backend as a service
   license_url: https://simperium.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -709,11 +734,12 @@ entries:
   subcategory: Backend as a service
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Low-code GraphQL backend platform
   search: 8base backend as a service
   license_url: https://www.8base.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -724,11 +750,12 @@ entries:
   subcategory: Backend as a service
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Serverless JavaScript backend with NoSQL database
   search: codehooks.io backend as a service
   license_url: https://codehooks.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1624,11 +1651,12 @@ entries:
   subcategory: Headless CMS
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted headless CMS with content APIs
   search: Contentful headless cms
   license_url: https://www.contentful.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 429
@@ -1639,11 +1667,12 @@ entries:
   subcategory: Headless CMS
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted headless CMS with API
   search: Cosmic headless cms
   license_url: https://www.cosmicjs.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1654,11 +1683,12 @@ entries:
   subcategory: Headless CMS
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Headless commerce and content platform
   search: Crystallize headless cms
   license_url: https://crystallize.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1669,11 +1699,12 @@ entries:
   subcategory: Headless CMS
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted headless CMS with GraphQL API
   search: DatoCMS headless cms
   license_url: https://www.datocms.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1684,11 +1715,12 @@ entries:
   subcategory: Headless CMS
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: GraphQL-native hosted headless CMS
   search: Hygraph headless cms
   license_url: https://hygraph.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1699,11 +1731,12 @@ entries:
   subcategory: Headless CMS
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted headless CMS with slices
   search: Prismic headless cms
   license_url: https://www.prismic.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1714,11 +1747,12 @@ entries:
   subcategory: Headless CMS
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted content platform with an open source Studio
   search: Sanity headless cms
   license_url: https://www.sanity.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1729,11 +1763,12 @@ entries:
   subcategory: Headless CMS
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted headless CMS with visual editor
   search: Storyblok headless cms
   license_url: https://www.storyblok.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1767,11 +1802,12 @@ entries:
   subcategory: Storage and files
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: S3-compatible object storage
   search: Cloudflare R2 storage and files
   license_url: https://developers.cloudflare.com/r2/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1782,11 +1818,12 @@ entries:
   subcategory: Storage and files
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Object storage on Google Cloud
   search: Google Cloud Storage storage and files
   license_url: https://cloud.google.com/storage
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1797,11 +1834,12 @@ entries:
   subcategory: Storage and files
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Blob, file and queue storage on Azure
   search: Azure Storage storage and files
   license_url: https://azure.microsoft.com/services/storage/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1812,11 +1850,12 @@ entries:
   subcategory: Storage and files
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: S3-compatible object storage
   search: Backblaze B2 storage and files
   license_url: https://www.backblaze.com/b2/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1827,11 +1866,12 @@ entries:
   subcategory: Storage and files
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: S3-compatible storage on decentralized networks
   search: Filebase storage and files
   license_url: https://filebase.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1842,11 +1882,12 @@ entries:
   subcategory: Storage and files
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Globally distributed S3-compatible object storage
   search: Tigris storage and files
   license_url: https://www.tigrisdata.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1857,11 +1898,12 @@ entries:
   subcategory: Storage and files
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: IPFS pinning and file API
   search: Pinata storage and files
   license_url: https://pinata.cloud
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1892,11 +1934,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email API and SMTP relay
   search: Brevo email
   license_url: https://www.brevo.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1907,11 +1950,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email API and SMTP relay
   search: Mailjet email
   license_url: https://www.mailjet.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1922,11 +1966,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email API and SMTP relay
   search: MailerSend email
   license_url: https://www.mailersend.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1937,11 +1982,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Email sandbox and sending API
   search: Mailtrap email
   license_url: https://mailtrap.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1952,11 +1998,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email API and SMTP relay
   search: MailChannels email
   license_url: https://www.mailchannels.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1967,11 +2014,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email service
   search: Postmark email
   license_url: https://postmarkapp.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1982,11 +2030,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Email API for developers
   search: Resend email
   license_url: https://resend.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1997,11 +2046,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email API and SMTP relay
   search: Sendpulse email
   license_url: https://sendpulse.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2012,11 +2062,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email API and SMTP relay
   search: Maileroo email
   license_url: https://maileroo.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2027,11 +2078,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email API and SMTP relay
   search: turboSMTP email
   license_url: https://serversmtp.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2042,11 +2094,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Transactional email API and SMTP relay
   search: Plunk email
   license_url: https://useplunk.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2057,11 +2110,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Bulk and transactional email on AWS
   search: Amazon SES email
   license_url: https://aws.amazon.com/ses/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2072,11 +2126,12 @@ entries:
   subcategory: Email
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted business email with SMTP
   search: Zoho Mail email
   license_url: https://zoho.com/mail
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2087,11 +2142,12 @@ entries:
   subcategory: Search
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted search API
   search: Algolia search
   license_url: https://www.algolia.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2102,11 +2158,12 @@ entries:
   subcategory: Search
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed Elasticsearch and OpenSearch
   search: Bonsai search
   license_url: https://bonsai.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2117,11 +2174,12 @@ entries:
   subcategory: Search
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted Elasticsearch
   search: Searchly search
   license_url: https://www.searchly.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2132,11 +2190,12 @@ entries:
   subcategory: Search
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed search service on Azure
   search: Azure AI Search search
   license_url: https://azure.microsoft.com/services/search/#features
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2287,11 +2346,12 @@ entries:
   subcategory: Realtime
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted realtime messaging and pub-sub
   search: Ably realtime
   license_url: https://www.ably.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2302,11 +2362,12 @@ entries:
   subcategory: Realtime
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted WebSocket channels
   search: Pusher realtime
   license_url: https://pusher.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2317,11 +2378,12 @@ entries:
   subcategory: Realtime
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Realtime messaging network
   search: PubNub realtime
   license_url: https://www.pubnub.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2332,11 +2394,12 @@ entries:
   subcategory: Realtime
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted realtime messaging
   search: Scaledrone realtime
   license_url: https://www.scaledrone.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2347,11 +2410,12 @@ entries:
   subcategory: Realtime
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Chat and activity feed APIs
   search: Stream realtime
   license_url: https://getstream.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2362,11 +2426,12 @@ entries:
   subcategory: Realtime
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Notification infrastructure API
   search: Knock realtime
   license_url: https://knock.app
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2377,11 +2442,12 @@ entries:
   subcategory: Realtime
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Multichannel notification API
   search: Courier realtime
   license_url: https://www.courier.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2392,11 +2458,12 @@ entries:
   subcategory: Realtime
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Push notification service
   search: OneSignal realtime
   license_url: https://onesignal.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2654,11 +2721,12 @@ entries:
   subcategory: Queues and jobs
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed message queue on AWS
   search: Amazon SQS queues and jobs
   license_url: https://aws.amazon.com/sqs/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2669,11 +2737,12 @@ entries:
   subcategory: Queues and jobs
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed pub-sub and notifications on AWS
   search: Amazon SNS queues and jobs
   license_url: https://aws.amazon.com/sns/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2684,11 +2753,12 @@ entries:
   subcategory: Queues and jobs
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed messaging on Google Cloud
   search: Google Cloud Pub/Sub queues and jobs
   license_url: https://cloud.google.com/pubsub
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2699,11 +2769,12 @@ entries:
   subcategory: Queues and jobs
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Message queue for Workers
   search: Cloudflare Queues queues and jobs
   license_url: https://developers.cloudflare.com/queues/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2714,11 +2785,12 @@ entries:
   subcategory: Queues and jobs
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed RabbitMQ
   search: CloudAMQP queues and jobs
   license_url: https://www.cloudamqp.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2729,11 +2801,12 @@ entries:
   subcategory: Queues and jobs
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Managed MQTT broker
   search: HiveMQ queues and jobs
   license_url: https://www.hivemq.com/mqtt-cloud-broker/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2744,11 +2817,12 @@ entries:
   subcategory: Queues and jobs
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Webhook and event gateway
   search: Hookdeck queues and jobs
   license_url: https://hookdeck.com/pricing
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3006,11 +3080,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Error monitoring
   search: Bugsnag analytics and monitoring
   license_url: https://www.bugsnag.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3021,11 +3096,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Error tracking
   search: Rollbar analytics and monitoring
   license_url: https://rollbar.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3036,11 +3112,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Error tracking and uptime monitoring
   search: Honeybadger analytics and monitoring
   license_url: https://www.honeybadger.io
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3051,11 +3128,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Infrastructure and application monitoring
   search: Datadog analytics and monitoring
   license_url: https://www.datadoghq.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3066,11 +3144,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Observability platform
   search: New Relic analytics and monitoring
   license_url: https://www.newrelic.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3081,11 +3160,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted Grafana, Loki and Prometheus
   search: Grafana Cloud analytics and monitoring
   license_url: https://grafana.com/products/cloud/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3096,11 +3176,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Log and event data platform
   search: Axiom analytics and monitoring
   license_url: https://axiom.co/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3130,11 +3211,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Session replay and frontend monitoring
   search: LogRocket analytics and monitoring
   license_url: https://www.logrocket.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3152,6 +3234,7 @@ entries:
   repo: openreplay/openreplay
   license_url: https://www.openreplay.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -3167,11 +3250,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Product analytics
   search: Mixpanel analytics and monitoring
   license_url: https://mixpanel.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3182,11 +3266,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Product analytics
   search: Amplitude analytics and monitoring
   license_url: https://amplitude.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3197,11 +3282,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Customer data pipeline
   search: RudderStack analytics and monitoring
   license_url: https://rudderstack.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3212,11 +3298,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: free
-  verified: true
+  verified: false
   note: Free heatmaps and session recordings
   search: Microsoft Clarity analytics and monitoring
   license_url: https://clarity.microsoft.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3227,11 +3314,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Web and app analytics
   search: Google Analytics analytics and monitoring
   license_url: https://analytics.google.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3242,11 +3330,12 @@ entries:
   subcategory: Analytics and monitoring
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Heatmaps and session recordings
   search: Hotjar analytics and monitoring
   license_url: https://contentsquare.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3296,11 +3385,12 @@ entries:
   subcategory: Feature flags
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Hosted feature flag service
   search: ConfigCat feature flags
   license_url: https://configcat.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3311,11 +3401,12 @@ entries:
   subcategory: Feature flags
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Feature flags, experiments and analytics
   search: Statsig feature flags
   license_url: https://www.statsig.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3345,11 +3436,12 @@ entries:
   subcategory: Serverless functions
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Event-driven functions on AWS
   search: AWS Lambda serverless functions
   license_url: https://aws.amazon.com/lambda/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3360,11 +3452,12 @@ entries:
   subcategory: Serverless functions
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Serverless functions on Azure
   search: Azure Functions serverless functions
   license_url: https://azure.microsoft.com/services/functions/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3375,11 +3468,12 @@ entries:
   subcategory: Serverless functions
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Serverless functions on Google Cloud
   search: Google Cloud Functions serverless functions
   license_url: https://cloud.google.com/functions
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3410,11 +3504,12 @@ entries:
   subcategory: Public APIs
   license: proprietary
   cost: freemium
-  verified: true
+  verified: false
   note: Generate realistic mock data and APIs
   search: Mockaroo public apis
   license_url: https://mockaroo.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200

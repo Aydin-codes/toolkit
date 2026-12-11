@@ -166,11 +166,12 @@ entries:
   license: free software, mixed licenses (LPPL, GPL and others per package)
   cost: free
   install: see https://www.tug.org/texlive/acquire.html (or apt install texlive-latex-recommended)
-  verified: true
+  verified: false
   note: You need the complete LaTeX distribution with every package and engine (pdfLaTeX, XeLaTeX, LuaLaTeX)
   search: TeX Live distribution
   license_url: https://ctan.org/pkg/texlive?lang=en
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -324,12 +325,13 @@ entries:
   cost: free
   install: docker run -p 8080:8080 stirlingtools/stirling-pdf
   last_commit: '2026-11-27'
-  verified: true
+  verified: false
   note: You want a self-hosted web app and API with dozens of PDF operations (merge, convert, OCR, sign) Some features are not open source; check which build you run.
   search: Stirling-PDF self-hosted PDF tools
   repo: Stirling-Tools/Stirling-PDF
   license_url: https://isitreallyfoss.com/projects/stirling-pdf/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -715,12 +717,13 @@ entries:
   license: GPL-2.0-or-later
   cost: free
   install: apt install scribus, or download from scribus.net; scriptable with Python
-  verified: true
+  verified: false
   note: You need page layout with CMYK, spot colors and PDF/X export for a print shop
   pick_first: true
   search: Scribus desktop publishing
   license_url: https://src.opensuse.org/rpm/scribus/raw/commit/d44f77a843db51d029934f58d9c2cb5573a9e1d1c242065e94abb528000232d4/scribus.appdata.xml
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -731,11 +734,12 @@ entries:
   subcategory: Print and layout tools
   license: CC-BY-SA-2.5 (MDN content)
   cost: free
-  verified: true
+  verified: false
   note: You need page size, margins and page selectors for print CSS
   search: MDN CSS @page
   license_url: https://developer.mozilla.org/docs/Web/CSS/@page
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -746,11 +750,12 @@ entries:
   subcategory: Print and layout tools
   license: W3C Document License
   cost: free
-  verified: true
+  verified: false
   note: You need the spec for margin boxes, page counters and named pages used by Paged.js, WeasyPrint and Prince
   search: W3C CSS Paged Media Module Level 3
   license_url: https://www.w3.org/TR/css-page/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -761,11 +766,12 @@ entries:
   subcategory: Print and layout tools
   license: free reference, link only
   cost: free
-  verified: true
+  verified: false
   note: You check which @page features a browser supports before relying on browser print-to-PDF
   search: caniuse CSS paged media
   license_url: https://caniuse.com/css-paged-media
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -776,11 +782,12 @@ entries:
   subcategory: Print and layout tools
   license: GPL-2.0-or-later (Scribus docs)
   cost: free
-  verified: true
+  verified: false
   note: You need a plain explanation of ICC profiles, CMYK and soft-proofing before sending files to print
   search: Scribus color management CMYK ICC
   license_url: https://raw.githubusercontent.com/scribusproject/scribus/master/doc/en/cms.html
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200

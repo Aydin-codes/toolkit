@@ -150,11 +150,12 @@ entries:
   subcategory: Text and background effects
   license: per repo; many recent demo repos are MIT, some older ones have no license (read only)
   cost: free
-  verified: true
+  verified: false
   note: You want to study a specific creative effect; check each demo repo for a LICENSE before copying code
   search: Codrops demos tympanus
   license_url: https://github.com/orgs/codrops/repositories
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -231,11 +232,12 @@ entries:
   subcategory: Shaders and WebGL backgrounds
   license: paid for commercial use; free plan is personal and non-commercial, with a logo watermark
   cost: paid
-  verified: true
+  verified: false
   note: 'Free option: Paper Shaders or ShaderGradient.'
   search: Unicorn Studio WebGL effects no-code
   license_url: https://www.unicorn.studio/docs/pricing/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -407,11 +409,12 @@ entries:
   subcategory: Lottie and Rive
   license: CC BY 4.0 (credit the author)
   cost: free
-  verified: true
+  verified: false
   note: You want ready-made Rive files to remix; credit the author
   search: Rive community marketplace files
   license_url: https://www.rive.app/docs/community/marketplace-overview
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -1563,11 +1566,12 @@ entries:
   install: built into browsers
   stack:
   - vanilla
-  verified: true
+  verified: false
   note: Browser API animating DOM state changes in single and multi page apps; docs page, not a library
   search: View Transition API (Chrome docs) animation
   license_url: https://developer.chrome.com/docs/web-platform/view-transitions
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2291,6 +2295,7 @@ entries:
   search: Easings.net animation
   license_url: https://easings.net
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2310,6 +2315,7 @@ entries:
   search: cubic-bezier.com animation
   license_url: https://cubic-bezier.com
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2369,11 +2375,12 @@ entries:
   install: download
   stack:
   - desktop
-  verified: true
+  verified: false
   note: Procedural 2D motion graphics app, free tier for individuals, now owned by Canva
   search: Cavalry animation
   license_url: https://cavalry.studio/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200

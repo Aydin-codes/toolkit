@@ -87,12 +87,13 @@ entries:
   license: CC0
   cost: free
   install: download zip packs
-  verified: true
+  verified: false
   note: You want consistent low-poly 3D, 2D and UI game assets you can ship anywhere Also has audio packs (CC0).
   pick_first: true
   search: Kenney game assets CC0
   license_url: https://kenney.nl/assets
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -525,11 +526,12 @@ entries:
   license: free web app, not open source
   cost: free
   install: open in browser
-  verified: true
+  verified: false
   note: You want to inspect a model's size, meshes and textures and run glTF Transform scripts in the browser Built on glTF Transform (MIT).
   search: gltf.report glTF Transform web inspector
   license_url: https://gltf-transform.dev
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -565,12 +567,13 @@ entries:
   license: freemium; paid plans remove the web export watermark
   cost: paid
   install: npm i @splinetool/react-spline
-  verified: true
+  verified: false
   note: 'Free option: Blender plus glTF Transform, loaded with three.js or R3F.'
   search: Spline 3D design tool web
   npm: '@splinetool/react-spline'
   license_url: https://www.spline.design/pricing
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -647,11 +650,12 @@ entries:
   license: free to read, not open source
   cost: free
   install: read online
-  verified: true
+  verified: false
   note: You want a free book that teaches three.js app structure from the start
   search: Discover three.js free book Lewy Blue
   license_url: https://discoverthreejs.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -706,11 +710,12 @@ entries:
   subcategory: Performance and examples
   license: paid course
   cost: paid
-  verified: true
+  verified: false
   note: 'Free option: Discover three.js and the three.js manual.'
   search: Three.js Journey course Bruno Simon
   license_url: https://threejs-journey.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -725,7 +730,7 @@ entries:
   note: Low-poly glTF models, each with its own CC0 or CC-BY licence shown on the page
   search: Poly Pizza
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -741,6 +746,7 @@ entries:
   search: NASA 3D Resources
   license_url: https://www.nasa.gov/nasa-brand-center/images-and-media/
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -752,11 +758,12 @@ entries:
   subcategory: 3D models
   license: Per model (CC0, CC-BY, public domain)
   cost: free
-  verified: true
+  verified: false
   note: Biomedical models and 3D prints from NIH; licence shown per model
   search: NIH 3D
   license_url: https://3d.nih.gov/about
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -799,12 +806,13 @@ entries:
   license: Per asset (CC0, CC-BY, CC-BY-NC)
   cost: free
   last_commit: '2026-12-10'
-  verified: true
+  verified: false
   note: Reference glTF test models covering PBR and extensions
   search: Khronos glTF Sample Assets
   repo: KhronosGroup/glTF-Sample-Assets
   license_url: https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/README.md
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -819,11 +827,12 @@ entries:
   subcategory: 3D models
   license: CC0, CC-BY, GPL (per item)
   cost: free
-  verified: true
+  verified: false
   note: Community 3D models for games, licence per submission
   search: OpenGameArt 3D
   license_url: https://opengameart.org/content/faq
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -838,7 +847,8 @@ entries:
   note: Mixed free and paid models, check each licence
   search: Free3D
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -853,7 +863,8 @@ entries:
   note: 3D-printable STL models with CC licences
   search: Thingiverse
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -904,7 +915,7 @@ entries:
   note: Open-source human character generator; exports are CC0
   search: MakeHuman
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -931,11 +942,12 @@ entries:
   subcategory: Textures and HDRIs
   license: CC0
   cost: free
-  verified: true
+  verified: false
   note: CC0 PBR materials
   search: CC0 Textures
   license_url: https://cc0-textures.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -946,11 +958,12 @@ entries:
   subcategory: Textures and HDRIs
   license: CC0
   cost: free
-  verified: true
+  verified: false
   note: Free PBR texture sets
   search: 3D Textures
   license_url: https://3dtextures.me/about/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -968,6 +981,7 @@ entries:
   repo: nidorx/matcaps
   license_url: https://github.com/nidorx/matcaps/blob/master/README.md
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
@@ -988,7 +1002,8 @@ entries:
   note: Textures, models and HDRIs with a free weekly allowance
   search: Poliigon
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1041,6 +1056,7 @@ entries:
   search: HDRI-to-CubeMap matheowis
   license_url: https://matheowis.github.io/HDRI-to-CubeMap/
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1347,11 +1363,12 @@ entries:
   cost: freemium
   stack:
   - three
-  verified: true
+  verified: false
   note: Node-based 3D tool for the web built on three.js
   search: Polygonjs
   license_url: https://polygonjs.com/pricing
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1547,11 +1564,12 @@ entries:
   - three
   - unity
   - blender
-  verified: true
+  verified: false
   note: Web engine bridging Unity and Blender to three.js
   search: Needle Engine
   license_url: https://needle.tools/pricing
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1635,7 +1653,8 @@ entries:
   note: C# and C++ 3D engine
   search: Flax Engine
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1648,11 +1667,12 @@ entries:
   cost: freemium
   stack:
   - csharp
-  verified: true
+  verified: false
   note: Game engine with free Personal tier
   search: Unity
   license_url: https://unity.com/products/unity-personal
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1822,11 +1842,12 @@ entries:
   subcategory: Engines
   license: Custom (free tier)
   cost: freemium
-  verified: true
+  verified: false
   note: WebXR-focused web 3D engine and editor
   search: Wonderland Engine
   license_url: https://wonderlandengine.com/pricing/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2101,7 +2122,8 @@ entries:
   note: Browser-based SDF 3D modeling
   search: Womp
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2151,6 +2173,7 @@ entries:
   search: Cascadeur
   license_url: https://cascadeur.com/plans
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2166,7 +2189,8 @@ entries:
   note: Mocap software with a free tier
   search: Rokoko Studio
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2181,7 +2205,8 @@ entries:
   note: Markerless mocap from video
   search: Move AI
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2255,6 +2280,7 @@ entries:
   search: CMU Motion Capture Database
   license_url: https://mocap.cs.cmu.edu/faqs.php
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2270,7 +2296,8 @@ entries:
   note: Text and image to 3D with free credits
   search: Meshy
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2361,7 +2388,8 @@ entries:
   note: Photogrammetry scanning from phone
   search: Kiri Engine
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2376,7 +2404,8 @@ entries:
   note: Phone LiDAR and photo 3D scanning
   search: Polycam
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2451,7 +2480,8 @@ entries:
   note: Browser CAD with free public-document plan
   search: Onshape
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2507,7 +2537,8 @@ entries:
   note: The glTF 2.0 asset format specification
   search: glTF specification
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2656,11 +2687,12 @@ entries:
   subcategory: Learning and lists
   license: CC BY-NC-ND 4.0
   cost: free
-  verified: true
+  verified: false
   note: Online PBR textbook
   search: Physically Based Rendering book
   license_url: https://pbr-book.org
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200

@@ -75,12 +75,13 @@ entries:
   cost: paid
   install: buy from aseprite.org or Steam
   last_commit: '2026-11-20'
-  verified: true
+  verified: false
   note: 'Free option: Pixelorama.'
   search: Aseprite animated sprite editor
   repo: aseprite/aseprite
   license_url: https://github.com/aseprite/aseprite
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -206,11 +207,12 @@ entries:
   license: free plan for individuals (3 projects, 2 members, 30-day version history); paid plans beyond that
   cost: paid
   install: web app or desktop app
-  verified: true
+  verified: false
   note: 'Free option: Penpot.'
   search: Figma design tool
   license_url: https://www.figma.com/pricing/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -222,12 +224,13 @@ entries:
   license: CC0
   cost: free
   install: download SVG/PNG
-  verified: true
+  verified: false
   note: You want hand-drawn people you can mix and match and keep in a repo
   pick_first: true
   search: Open Peeps Pablo Stanley CC0
   license_url: https://www.openpeeps.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -239,11 +242,12 @@ entries:
   license: CC0
   cost: free
   install: download (also a Figma/Sketch library)
-  verified: true
+  verified: false
   note: You want flat, colourful people illustrations you can recombine
   search: Humaaans mix and match illustrations
   license_url: https://www.humaaans.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -255,11 +259,12 @@ entries:
   license: CC0
   cost: free
   install: download SVG/PNG/GIF
-  verified: true
+  verified: false
   note: You want loose, sketchy people illustrations with no credit needed
   search: Open Doodles sketchy illustrations CC0
   license_url: https://www.opendoodles.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -338,11 +343,12 @@ entries:
   license: MIT (as stated on the site)
   cost: free
   install: download SVG/PNG
-  verified: true
+  verified: false
   note: You want to build simple gradient or outline illustrations from components Older project; no recent update date shown.
   search: IRA Design Creative Tim illustrations
   license_url: https://iradesign.io
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-11-27'
     link: 200
@@ -454,11 +460,12 @@ entries:
   install: Download zip (email address required)
   stack:
   - svg
-  verified: true
+  verified: false
   note: Free SVG illustrations and icons, CC0 with no attribution; page also says MIT; some files are PNG/WebP/JPG.
   search: Lukasz Adam free SVG illustrations CC0
   license_url: https://lukaszadam.com/illustrations
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -473,11 +480,12 @@ entries:
   stack:
   - svg
   - png
-  verified: true
+  verified: false
   note: Free for personal and commercial use, no credit needed; may not be repackaged or used to build a competing service.
   search: ManyPixels free illustrations gallery license
   license_url: https://www.manypixels.co/gallery
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -493,11 +501,12 @@ entries:
   stack:
   - svg
   - png
-  verified: true
+  verified: false
   note: Hand-drawn illustration library by Diana Valeanu; membership offered, licence terms not verified.
   search: Absurd Design illustrations Diana Valeanu
   license_url: https://absurd.design/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -513,11 +522,12 @@ entries:
   stack:
   - svg
   - figma
-  verified: true
+  verified: false
   note: Illustration and icon packs; some free, paid packs $17 to $99; check the licence before use.
   search: Pixeltrue free illustrations
   license_url: https://www.pixeltrue.com/free-illustrations
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -533,11 +543,12 @@ entries:
   stack:
   - svg
   - png
-  verified: true
+  verified: false
   note: Free royalty-free illustrations and templates; site mainly sells design subscriptions.
   search: Delesign free designs illustrations
   license_url: https://free-designs.delesign.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -552,11 +563,12 @@ entries:
   install: Download from site
   stack:
   - svg
-  verified: true
+  verified: false
   note: About 187,000 clipart images by 8,000 artists; API and feeds available; membership option exists.
   search: Openclipart public domain clipart
   license_url: https://openclipart.org/share
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -592,11 +604,12 @@ entries:
   stack:
   - svg
   - html
-  verified: true
+  verified: false
   note: Placeholder doodle illustrations, customisable and copied as code; made by Blush.
   search: Doodle Ipsum Blush placeholder illustrations
   license_url: https://www.doodleipsum.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -612,11 +625,12 @@ entries:
   stack:
   - svg
   - css
-  verified: true
+  verified: false
   note: Small SVG backgrounds and patterns; 48 free, thousands more for Pro members; terms not read in full.
   search: SVG Backgrounds svgbackgrounds.com
   license_url: https://www.svgbackgrounds.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -651,11 +665,12 @@ entries:
   stack:
   - svg
   - figma
-  verified: true
+  verified: false
   note: Generates wave, blob, gradient and grid SVG backgrounds; homepage says free with no signup; Terms page not read.
   search: Haikei SVG background generator waves blobs
   license_url: https://haikei.app/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -671,11 +686,12 @@ entries:
   stack:
   - svg
   - figma
-  verified: true
+  verified: false
   note: SVG wave generator now part of Haikei; has a Figma plugin.
   search: Get Waves SVG wave generator
   license_url: https://www.getwaves.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -690,11 +706,12 @@ entries:
   install: Web app
   stack:
   - svg
-  verified: true
+  verified: false
   note: Random organic SVG blobs with adjustable complexity and contrast; now part of Haikei.
   search: Blobmaker SVG blob generator
   license_url: https://www.blobmaker.app/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -735,11 +752,12 @@ entries:
   install: Web app
   stack:
   - svg
-  verified: true
+  verified: false
   note: SVG background generator with wave, circuit board and hexagon templates; licence page not read.
   search: BGJar SVG background generator
   license_url: https://bgjar.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -755,11 +773,12 @@ entries:
   stack:
   - css
   - png
-  verified: true
+  verified: false
   note: About 397 tileable background patterns with colour picker; the site states no licence, so confirm before shipping.
   search: Transparent Textures background patterns
   license_url: https://www.transparenttextures.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -806,11 +825,12 @@ entries:
   stack:
   - svg
   - png
-  verified: true
+  verified: false
   note: Browser low-poly pattern generator; site states no licence terms.
   search: Trianglify.io low poly pattern generator
   license_url: https://trianglify.io/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -969,11 +989,12 @@ entries:
   install: Web app
   stack:
   - web
-  verified: true
+  verified: false
   note: Cloud vector editor from Pixlr with real-time collaboration; opening EPS, AI, PDF and SVGZ costs credits.
   search: Vectr vector graphics editor Pixlr
   license_url: https://vectr.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1195,12 +1216,13 @@ entries:
   - java
   - desktop
   last_commit: '2026-12-09'
-  verified: true
+  verified: false
   note: Java sketchbook for visual coding; core library LGPL, editor GPL, reference docs NonCommercial.
   search: Processing 4 creative coding Java
   repo: processing/processing4
   license_url: https://github.com/processing/processing4
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1433,6 +1455,7 @@ entries:
   repo: openrndr/openrndr
   license_url: https://github.com/openrndr/openrndr
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1453,12 +1476,13 @@ entries:
   - rust
   - bevy
   last_commit: '2026-12-02'
-  verified: true
+  verified: false
   note: Creative-coding toolkit for Rust built on Bevy.
   search: nannou Rust creative coding
   repo: nannou-org/nannou
   license_url: https://github.com/nannou-org/nannou
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1483,6 +1507,7 @@ entries:
   repo: openframeworks/openFrameworks
   license_url: https://github.com/openframeworks/openFrameworks
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1527,11 +1552,12 @@ entries:
   install: Web app
   stack:
   - web
-  verified: true
+  verified: false
   note: Free plan publishes public visuals with Flourish attribution; custom branding, HTML export and private publishing are not on it.
   search: Flourish data storytelling charts
   license_url: https://flourish.studio/pricing/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1545,11 +1571,12 @@ entries:
   install: Web app
   stack:
   - web
-  verified: true
+  verified: false
   note: Browser mockup generator placing screenshots in iPhone, Android, MacBook and browser frames; also animated mockups.
   search: Shots.so mockup generator
   license_url: https://shots.so/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1563,11 +1590,12 @@ entries:
   install: Web app
   stack:
   - web
-  verified: true
+  verified: false
   note: Wraps app screenshots in phone frames; output licence not confirmed.
   search: MockUPhone device mockups
   license_url: https://mockuphone.com/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1588,6 +1616,7 @@ entries:
   repo: willianjusten/awesome-svg
   license_url: https://github.com/willianjusten/awesome-svg
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'

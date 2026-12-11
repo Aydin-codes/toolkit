@@ -600,11 +600,12 @@ entries:
   install: download from the site
   stack:
   - any
-  verified: true
+  verified: false
   note: Curated free fonts; check the label on each one, since some are personal use only
   search: Fontesk free fonts commercial use
   license_url: https://www.fontesk.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -712,11 +713,12 @@ entries:
   install: download from the site and accept the EULA
   stack:
   - any
-  verified: true
+  verified: false
   note: Low-vision legibility face in regular, Next and Mono versions; the EULA terms were not read, check before redistributing
   search: Atkinson Hyperlegible Braille Institute font
   license_url: https://www.brailleinstitute.org/freefont/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200

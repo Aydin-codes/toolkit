@@ -53,7 +53,7 @@ Icon sets and icon tooling.
 
 ## Icon sets
 
-- [Academicons](https://github.com/jpswalsh/academicons) (search: Academicons icons): Icons for academic sites such as ORCID and arXiv. Free. License: OFL-1.1. Get it: download. Stack: vanilla. (888 stars, last commit 2026-05)
+- [Academicons](https://github.com/jpswalsh/academicons) (search: Academicons icons): Icons for academic sites such as ORCID and arXiv. Free. License: OFL-1.1. Get it: download. Stack: vanilla. (888 stars, last commit 2026-05) *(unverified)*
 - [Akar Icons](https://github.com/artcoholic/akar-icons) (search: Akar Icons icons): Rounded stroke icon set. Free. License: MIT. Get it: download. Stack: vanilla. (421 stars, last commit 2024-03) *(unverified)*
 - [Ant Design Icons](https://ant.design/components/icon) (search: Ant Design Icons icons): Icon set for Ant Design, outline, filled and two-tone. Free. License: MIT. Install: `npm i @ant-design/icons`. Stack: react, vue. (1.1k stars, last commit 2026-08)
 - [Arcticons](https://github.com/Arcticons-Team/Arcticons) (search: Arcticons icons): Line-art app icon pack, share-alike. Free. License: CC-BY-SA-4.0. **Install only; never copy its files or code into another repo.** Get it: download. Stack: vanilla. (1.7k stars, last commit 2026-12) *(unverified)*
@@ -70,7 +70,7 @@ Icon sets and icon tooling.
 - [Evil Icons](https://github.com/evil-icons/evil-icons) (search: Evil Icons icons): Simple SVG icon pack, old and inactive. Free. License: MIT. Get it: download. Stack: vanilla. (5k stars, last commit 2021-10) *(unverified)*
 - [Feather](https://feathericons.com) (search: Feather icons): Simple 24px stroke icon set; repo is in maintenance mode, Lucide is its fork. Free. License: MIT. Install: `npm i feather-icons`. Stack: vanilla. (26k stars, last commit 2025-03) *(unverified)*
 - [Flowbite Icons](https://flowbite.com/icons) (search: Flowbite Icons icons): Tailwind friendly solid and outline icons. Free. License: MIT. Get it: download. Stack: vanilla. (239 stars, last commit 2025-03) *(unverified)*
-- [Fluent 2 iconography](https://fluent2.microsoft.design/iconography) (search: Fluent 2 iconography icons): Official Fluent 2 guidance page for the same icon set. Free. License: MIT. Install: `see Fluent UI System Icons`. Stack: vanilla.
+- [Fluent 2 iconography](https://fluent2.microsoft.design/iconography) (search: Fluent 2 iconography icons): Official Fluent 2 guidance page for the same icon set. Free. License: MIT. Install: `see Fluent UI System Icons`. Stack: vanilla. *(unverified)*
 - [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) (search: Fluent UI System Icons icons): Microsoft Fluent icons in regular and filled styles, many sizes. Free. License: MIT. Install: `npm i @fluentui/react-icons`. Stack: react. (11k stars, last commit 2026-12)
 - [Font-GIS](https://github.com/viglino/font-gis) (search: Font-GIS icons): GIS and mapping icon font. Free. License: CC-BY-4.0. **Install only; never copy its files or code into another repo.** Get it: download. Stack: vanilla. (328 stars, last commit 2025-07) *(unverified)*
 - [FontAudio](https://github.com/fefanto/fontaudio) (search: FontAudio icons): Icons for audio and music software UIs. Free. License: CC-BY-4.0. **Install only; never copy its files or code into another repo.** Get it: download. Stack: vanilla. (422 stars, last commit 2026-01) *(unverified)*

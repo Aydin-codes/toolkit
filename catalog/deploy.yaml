@@ -528,7 +528,7 @@ entries:
   note: Deploy from Git with automatic framework detection
   search: Zeabur deploy
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1595,7 +1595,7 @@ entries:
   note: Hosted CI/CD for infrastructure code with a free tier
   search: Spacelift IaC platform
   problems:
-  - license_url returned 404 and was removed
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1952,7 +1952,7 @@ entries:
   note: Low-price domain registrar with free WHOIS privacy and SSL
   search: Porkbun domain registrar
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2052,11 +2052,12 @@ entries:
   install: use certbot or an ACME client
   stack:
   - ssl
-  verified: true
+  verified: false
   note: Free automated TLS certificates from a non-profit CA
   search: Let's Encrypt free certificates
   license_url: https://letsencrypt.org/repository/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2382,11 +2383,12 @@ entries:
   install: add og meta tags
   stack:
   - html
-  verified: true
+  verified: false
   note: Reference for the og meta tags used for link previews
   search: Open Graph protocol
   license_url: https://ogp.me
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2592,7 +2594,7 @@ entries:
   note: Hosted status page service with a free plan
   search: Instatus status page
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200

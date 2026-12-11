@@ -189,7 +189,8 @@ entries:
   note: Free photos plus a paid Plus tier
   search: Picjumbo stock photos
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -204,7 +205,8 @@ entries:
   note: Quirky free photos for commercial use
   search: Gratisography stock photos
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -380,11 +382,12 @@ entries:
   subcategory: Stock video
   license: CC0
   cost: free
-  verified: true
+  verified: false
   note: Free video clips by one filmmaker
   search: Dareful stock video
   license_url: https://dareful.com
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -399,7 +402,8 @@ entries:
   note: Tracks under different CC licences, check attribution and NC per track
   search: Free Music Archive music and sound effects
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -410,11 +414,12 @@ entries:
   subcategory: Music and sound effects
   license: Mixed CC0, CC BY, CC BY-NC per sound
   cost: free
-  verified: true
+  verified: false
   note: Community sound effects with a licence per file; API available
   search: Freesound music and sound effects
   license_url: https://freesound.org/help/faq/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -443,11 +448,12 @@ entries:
   subcategory: Music and sound effects
   license: CC BY 4.0
   cost: free
-  verified: true
+  verified: false
   note: Kevin MacLeod tracks, attribution required unless you buy a licence
   search: Incompetech music and sound effects
   license_url: https://incompetech.com/music/royalty-free/
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -528,6 +534,7 @@ entries:
   search: Sonniss GDC Game Audio Bundle music and sound effects
   license_url: https://sonniss.com/gameaudiogdc
   problems:
+  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -676,7 +683,8 @@ entries:
   note: GIF search API from Google
   search: Tenor API photo and video apis
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -721,7 +729,7 @@ entries:
   note: Video hosting API with a free sandbox
   search: api.video photo and video apis
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -767,7 +775,7 @@ entries:
   note: JSON-to-video rendering API with a free sandbox
   search: Shotstack photo and video apis
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -845,7 +853,7 @@ entries:
   note: File uploader widget plus image CDN, free tier
   search: Uploadcare image optimisation and cdn
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -952,7 +960,7 @@ entries:
   note: Free CDN with image optimisation for GitHub and WordPress assets
   search: Statically image optimisation and cdn
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1488,11 +1496,12 @@ entries:
   - windows
   - macos
   - linux
-  verified: true
+  verified: false
   note: Pro colour and editing suite, free version with limits
   search: DaVinci Resolve video editors and encoders
   license_url: https://www.blackmagicdesign.com/products/davinciresolve
-  verified_by: auto
+  problems:
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1808,7 +1817,7 @@ entries:
   note: Panorama stitcher
   search: Hugin photo editors
   problems:
-  - license_url returned 404 and was removed; licence needs a real source
+  - license has no evidence (add license_url)
   facts:
     checked: '2026-12-11'
     link: 200
