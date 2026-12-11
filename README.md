@@ -62,7 +62,7 @@ It works with any tool that reads `SKILL.md`: Claude Code, Codex, Cursor, Gemini
 | Page | What it covers | Status |
 |---|---|---|
 | `SKILL.md` | Which stack to use for 12 kinds of project, 12 rules (tap targets, contrast, focus rings…), a quality checklist and license rules | Written |
-| [Fonts](reference/frontend/type.md) | Where to get free fonts, 25 starting picks by style, type-scale tools, and the fonts AI overuses | Written: 40 entries, every link checked on 26 Nov 2026 |
+| [Fonts](reference/fonts.md) | Where to get free fonts, 25 starting picks by style, type-scale tools, and the fonts AI overuses | Written: 40 entries, every link checked on 26 Nov 2026 |
 | UI kits and icons, frameworks, UX, motion, 3D, charts | Component libraries, icon sets, animation and 3D tools | Planned |
 | Photos, illustrations, 3D models, sound | Free asset sources with their licenses | Planned |
 | Back end, platforms, PDF and print, shipping, quality | Databases, auth, hosting, testing and more | Planned |

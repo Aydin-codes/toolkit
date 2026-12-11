@@ -65,35 +65,35 @@ Each branch file has three tiers: **Default** (one pick), **Strong alternatives*
 | Internal tool / dashboard | Next.js + shadcn/ui + Recharts | Supabase or Airtable | — | Vercel |
 | MCP server (connect an app to an AI agent) | TypeScript or Python MCP SDK | the app's API; read-only tools first | — | stdio locally; Streamable HTTP when hosted (Cloudflare Workers, Render, Vercel) |
 | Chrome extension | Vite + TypeScript (WXT or Plasmo framework) | chrome.storage or Supabase | Tailwind | Chrome Web Store |
-| Printed document / PDF | Typst, or HTML + Paged.js | data files (CSV, JSON) | fonts from `reference/frontend/type.md` | PDF file |
+| Printed document / PDF | Typst, or HTML + Paged.js | data files (CSV, JSON) | fonts from `reference/fonts.md` | PDF file |
 
 Links for every name in this table will be in the matching branch file. Until that page is written, use the official docs.
 
 ## Where to look
 
-Open only the file the task needs. Only the fonts page is written so far; the others are marked *coming soon*.
+Open only the file the task needs. Pages are generated from `catalog/<branch>.yaml`; ★ marks the first pick. A few topics are still *coming soon*.
 
 | Need | Open |
 | --- | --- |
 | Scoping questions, project types | *coming soon* |
-| Frameworks | *coming soon* |
-| Components (base and animated kits, blocks), icons, colour | *coming soon* |
+| Frameworks, build tools, mobile, desktop, games | `reference/frameworks.md` |
+| Components (base and animated kits, blocks, registries), colour | `reference/ui-kits.md`; icons: `reference/icons.md` |
 | Real-app references, flows, forms, accessibility, copy | *coming soon* |
-| Fonts by style, type scale, overused AI fonts | `reference/frontend/type.md` |
-| Animation libraries, effects, shaders, smooth scroll, Lottie, Rive | *coming soon* |
-| 3D engines, helpers, performance rules | *coming soon* |
-| Charts and maps | *coming soon* |
-| Databases, auth, payments, email, files, search, realtime, jobs, AI features | *coming soon* |
-| Photos, public domain, illustration, icons, 3D models, textures, video, audio | *coming soon* |
-| Tools to make your own assets (Blender, Krita, Inkscape…) | *coming soon* |
+| Fonts by style, type scale, overused AI fonts | `reference/fonts.md`; every Google family: `reference/fonts-google.md`; Fontshare: `reference/fonts-fontshare.md` |
+| Animation libraries, effects, shaders, smooth scroll, Lottie, Rive, Theatre.js | `reference/motion.md` |
+| 3D engines, helpers, models, textures, compression | `reference/3d.md` |
+| Charts, maps, diagrams, tables | `reference/dataviz.md` |
+| Databases, email, files, search, realtime, jobs, analytics | `reference/back-ends.md`; auth and payments: `reference/auth-payments.md` |
+| Photos, video, audio | `reference/photos-video.md`; public domain: `reference/public-domain-art.md`; illustration: `reference/illustrations.md` |
+| Tools to make your own assets (Blender, Krita, Inkscape…) | `reference/illustrations.md`, `reference/3d.md` |
 | AI image, 3D, video, voice and music generators | *coming soon* |
-| Mobile, desktop, extensions, games, MCP servers | *coming soon* |
-| Make, edit, read and OCR PDFs; print templates | *coming soon* |
-| Hosting, CI, domains, analytics, errors, SEO | *coming soon* |
+| MCP servers, agent frameworks, skills, coding agents | `reference/agent-tooling.md` |
+| Make, edit, read and OCR PDFs; print templates | `reference/pdf-print.md` |
+| Hosting, CI, domains, SEO | `reference/deploy.md` |
 | Tests, accessibility, performance, security tools | *coming soon* |
 | Full MUST / SHOULD / NEVER list | *coming soon* |
-| Connectors, skills, plugins, shadcn registries | *coming soon* |
-| Repos to read, awesome lists, courses | *coming soon* |
+| Connectors, skills, plugins | `reference/agent-tooling.md` |
+| Repos to read, awesome lists, courses | `reference/learning.md` |
 
 ## Top rules
 
