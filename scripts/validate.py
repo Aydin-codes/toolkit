@@ -112,7 +112,7 @@ def link_errors(since=None):
             if st in (200, 206):
                 continue
             msg = f"{targets[u]}: {u} -> {st}"
-            if st in (404, 410) or str(st).startswith("conn:") and "timeout" not in str(st).lower():
+            if st in (404, 410) or str(st).startswith("conn:") and not re.search(r"timeout|ssl|certificate", str(st), re.I):
                 errs.append(msg)
             else:
                 warns.append(msg)

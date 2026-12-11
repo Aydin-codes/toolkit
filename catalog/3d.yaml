@@ -724,9 +724,8 @@ entries:
   verified: false
   note: Low-poly glTF models, each with its own CC0 or CC-BY licence shown on the page
   search: Poly Pizza
-  license_url: https://poly.pizza/about
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -838,10 +837,8 @@ entries:
   verified: false
   note: Mixed free and paid models, check each licence
   search: Free3D
-  license_url: https://free3d.com/terms
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -855,10 +852,8 @@ entries:
   verified: false
   note: 3D-printable STL models with CC licences
   search: Thingiverse
-  license_url: https://www.thingiverse.com/legal/terms-of-service
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -908,9 +903,8 @@ entries:
   verified: false
   note: Open-source human character generator; exports are CC0
   search: MakeHuman
-  license_url: https://static.makehumancommunity.org/oldsite/documentation/license.html
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -993,10 +987,8 @@ entries:
   verified: false
   note: Textures, models and HDRIs with a free weekly allowance
   search: Poliigon
-  license_url: https://help.poliigon.com/en/articles/licensing
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1642,10 +1634,8 @@ entries:
   verified: false
   note: C# and C++ 3D engine
   search: Flax Engine
-  license_url: https://flaxengine.com/pricing/
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2110,10 +2100,8 @@ entries:
   verified: false
   note: Browser-based SDF 3D modeling
   search: Womp
-  license_url: https://womp.com/terms
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2177,10 +2165,8 @@ entries:
   verified: false
   note: Mocap software with a free tier
   search: Rokoko Studio
-  license_url: https://www.rokoko.com/terms-and-conditions
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2194,10 +2180,8 @@ entries:
   verified: false
   note: Markerless mocap from video
   search: Move AI
-  license_url: https://www.move.ai/terms
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2285,10 +2269,8 @@ entries:
   verified: false
   note: Text and image to 3D with free credits
   search: Meshy
-  license_url: https://www.meshy.ai/terms
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2378,10 +2360,8 @@ entries:
   verified: false
   note: Photogrammetry scanning from phone
   search: Kiri Engine
-  license_url: https://www.kiriengine.app/terms
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2395,10 +2375,8 @@ entries:
   verified: false
   note: Phone LiDAR and photo 3D scanning
   search: Polycam
-  license_url: https://poly.cam/terms
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2472,10 +2450,8 @@ entries:
   verified: false
   note: Browser CAD with free public-document plan
   search: Onshape
-  license_url: https://www.onshape.com/en/legal/terms
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2530,10 +2506,8 @@ entries:
   verified: false
   note: The glTF 2.0 asset format specification
   search: glTF specification
-  license_url: https://github.com/KhronosGroup/glTF/blob/main/LICENSE.md
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200

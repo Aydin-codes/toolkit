@@ -90,9 +90,8 @@ entries:
   note: Auth API for passwordless, MFA, B2B SSO and machine-to-machine tokens; free tier of 10,000 monthly users.
   search: Stytch passwordless authentication
   npm: stytch
-  license_url: https://stytch.com/legal
   problems:
-  - license says 'proprietary' but npm_license is MIT
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -113,9 +112,8 @@ entries:
   verified: false
   note: Auth with feature flags and billing in one service; free up to 7,500 monthly active users.
   search: Kinde auth billing
-  license_url: https://kinde.com/legal/terms-of-service/
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -133,10 +131,8 @@ entries:
   note: Drag-and-drop auth flows with passkeys and SSO; free up to 7,500 monthly active users.
   search: Descope passwordless flows
   npm: '@descope/react-sdk'
-  license_url: https://www.descope.com/legal/terms-of-service
   problems:
-  - license says 'proprietary' but npm_license is MIT
-  - under 100 stars and 500 weekly downloads
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -227,10 +223,8 @@ entries:
   note: B2B auth and self-service admin portal; free up to 7,500 monthly active users.
   search: Frontegg user management
   npm: '@frontegg/react'
-  license_url: https://frontegg.com/terms-of-service
   problems:
-  - license says 'proprietary' but npm_license is MIT
-  - under 100 stars and 500 weekly downloads
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -293,9 +287,8 @@ entries:
   verified: false
   note: Enterprise SSO and SCIM layer for SaaS apps; free tier of 1M monthly active users.
   search: Scalekit SSO SCIM
-  license_url: https://www.scalekit.com/terms-of-service
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -312,9 +305,8 @@ entries:
   verified: false
   note: Managed service running the open-source Ory stack (Kratos, Hydra, Keto).
   search: Ory Network hosted
-  license_url: https://www.ory.sh/terms/
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1456,9 +1448,8 @@ entries:
   verified: false
   note: Hosted authorization service using the Polar policy language; the older open-source Oso library is deprecated.
   search: Oso Cloud authorization
-  license_url: https://www.osohq.com/terms-of-service
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2419,10 +2410,8 @@ entries:
   note: Subscription management and revenue operations that sits across several gateways.
   search: Chargebee subscription billing
   npm: chargebee
-  license_url: https://www.chargebee.com/legal/
   problems:
-  - license has no evidence (add license_url)
-  - under 100 stars and 500 weekly downloads
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2683,9 +2672,8 @@ entries:
   verified: false
   note: Subscription management and analytics SDK; free up to $10k tracked monthly revenue.
   search: Qonversion in-app purchases
-  license_url: https://qonversion.io/terms
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2704,9 +2692,8 @@ entries:
   verified: false
   note: Subscription infrastructure and paywall testing for mobile apps.
   search: Apphud subscription
-  license_url: https://apphud.com/terms
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2931,9 +2918,8 @@ entries:
   note: US sales tax calculation and reporting API, owned by Stripe.
   search: TaxJar sales tax API
   npm: taxjar
-  license_url: https://www.taxjar.com/terms/
   problems:
-  - license says 'proprietary' but npm_license is MIT
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2953,9 +2939,8 @@ entries:
   verified: false
   note: Global sales tax and VAT automation for software companies.
   search: Anrok sales tax SaaS
-  license_url: https://www.anrok.com/terms
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200

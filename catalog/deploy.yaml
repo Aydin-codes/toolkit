@@ -527,9 +527,8 @@ entries:
   verified: false
   note: Deploy from Git with automatic framework detection
   search: Zeabur deploy
-  license_url: https://zeabur.com/terms
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1595,9 +1594,8 @@ entries:
   verified: false
   note: Hosted CI/CD for infrastructure code with a free tier
   search: Spacelift IaC platform
-  license_url: https://spacelift.io/terms-of-service
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1953,9 +1951,8 @@ entries:
   verified: false
   note: Low-price domain registrar with free WHOIS privacy and SSL
   search: Porkbun domain registrar
-  license_url: https://porkbun.com/legal/tos
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2594,9 +2591,8 @@ entries:
   verified: false
   note: Hosted status page service with a free plan
   search: Instatus status page
-  license_url: https://instatus.com/terms
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200

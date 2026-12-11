@@ -188,10 +188,8 @@ entries:
   verified: false
   note: Free photos plus a paid Plus tier
   search: Picjumbo stock photos
-  license_url: https://picjumbo.com/terms-of-use/
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -205,10 +203,8 @@ entries:
   verified: false
   note: Quirky free photos for commercial use
   search: Gratisography stock photos
-  license_url: https://gratisography.com/faq/
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -402,10 +398,8 @@ entries:
   verified: false
   note: Tracks under different CC licences, check attribution and NC per track
   search: Free Music Archive music and sound effects
-  license_url: https://freemusicarchive.org/legal/
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -681,10 +675,8 @@ entries:
   verified: false
   note: GIF search API from Google
   search: Tenor API photo and video apis
-  license_url: https://developers.google.com/tenor/terms
   problems:
-  - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -728,9 +720,8 @@ entries:
   verified: false
   note: Video hosting API with a free sandbox
   search: api.video photo and video apis
-  license_url: https://api.video/terms-of-service/
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -775,9 +766,8 @@ entries:
   verified: false
   note: JSON-to-video rendering API with a free sandbox
   search: Shotstack photo and video apis
-  license_url: https://shotstack.io/terms-of-service/
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -854,9 +844,8 @@ entries:
   verified: false
   note: File uploader widget plus image CDN, free tier
   search: Uploadcare image optimisation and cdn
-  license_url: https://uploadcare.com/terms/
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -962,9 +951,8 @@ entries:
   verified: false
   note: Free CDN with image optimisation for GitHub and WordPress assets
   search: Statically image optimisation and cdn
-  license_url: https://statically.io/terms
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1819,9 +1807,8 @@ entries:
   verified: false
   note: Panorama stitcher
   search: Hugin photo editors
-  license_url: https://hugin.sourceforge.io/license.shtml
   problems:
-  - license has no evidence (add license_url)
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200

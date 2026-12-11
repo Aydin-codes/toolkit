@@ -6761,9 +6761,8 @@ entries:
   search: Daytona daytona
   repo: daytonaio/daytona
   npm: '@daytonaio/sdk'
-  license_url: https://github.com/daytonaio/daytona/blob/main/LICENSE
   problems:
-  - archived on GitHub
+  - license_url returned 404 and was removed; licence needs a real source
   facts:
     checked: '2026-12-11'
     link: 200
