@@ -715,3 +715,2231 @@ entries:
     checked: '2026-11-27'
     link: 200
     license_link: 200
+- name: Poly Pizza
+  url: https://poly.pizza
+  branch: 3d
+  subcategory: 3D models
+  license: CC0 and CC-BY (per model)
+  cost: free
+  verified: false
+  note: Low-poly glTF models, each with its own CC0 or CC-BY licence shown on the page
+  search: Poly Pizza
+  license_url: https://poly.pizza/about
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: NASA 3D Resources
+  url: https://science.nasa.gov/3d-resources/
+  branch: 3d
+  subcategory: 3D models
+  license: NASA media usage guidelines
+  cost: free
+  verified: false
+  note: NASA spacecraft, planet and asteroid models in glTF and OBJ
+  search: NASA 3D Resources
+  license_url: https://www.nasa.gov/nasa-brand-center/images-and-media/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: NIH 3D
+  url: https://3d.nih.gov
+  branch: 3d
+  subcategory: 3D models
+  license: Per model (CC0, CC-BY, public domain)
+  cost: free
+  verified: true
+  note: Biomedical models and 3D prints from NIH; licence shown per model
+  search: NIH 3D
+  license_url: https://3d.nih.gov/about
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Fab
+  url: https://www.fab.com
+  branch: 3d
+  subcategory: 3D models
+  license: Fab Standard License (per listing)
+  cost: freemium
+  verified: false
+  note: Epic marketplace for 3D assets, many free; usable in Unreal, Unity, Blender
+  search: Fab
+  license_url: https://www.fab.com/eula
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Sketchfab Download API
+  url: https://sketchfab.com/developers/download-api
+  branch: 3d
+  subcategory: 3D models
+  license: Per model (CC0 to CC-BY-NC)
+  cost: free
+  verified: true
+  note: Search and download CC-licensed glTF models via API; check each model licence
+  search: Sketchfab Download API
+  license_url: https://sketchfab.com/licenses
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Khronos glTF Sample Assets
+  url: https://github.com/KhronosGroup/glTF-Sample-Assets
+  branch: 3d
+  subcategory: 3D models
+  license: Per asset (CC0, CC-BY, CC-BY-NC)
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Reference glTF test models covering PBR and extensions
+  search: Khronos glTF Sample Assets
+  repo: KhronosGroup/glTF-Sample-Assets
+  license_url: https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/README.md
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1203
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+- name: OpenGameArt 3D
+  url: https://opengameart.org
+  branch: 3d
+  subcategory: 3D models
+  license: CC0, CC-BY, GPL (per item)
+  cost: free
+  verified: true
+  note: Community 3D models for games, licence per submission
+  search: OpenGameArt 3D
+  license_url: https://opengameart.org/content/faq
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Free3D
+  url: https://free3d.com
+  branch: 3d
+  subcategory: 3D models
+  license: Per model (personal use or royalty free)
+  cost: freemium
+  verified: false
+  note: Mixed free and paid models, check each licence
+  search: Free3D
+  license_url: https://free3d.com/terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Thingiverse
+  url: https://www.thingiverse.com
+  branch: 3d
+  subcategory: 3D models
+  license: Per model (CC variants)
+  cost: free
+  verified: false
+  note: 3D-printable STL models with CC licences
+  search: Thingiverse
+  license_url: https://www.thingiverse.com/legal/terms-of-service
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Printables
+  url: https://www.printables.com
+  branch: 3d
+  subcategory: 3D models
+  license: Per model (CC variants)
+  cost: free
+  verified: false
+  note: 3D-print models with per-model licence
+  search: Printables
+  license_url: https://www.printables.com/licenses
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: MakerWorld
+  url: https://makerworld.com
+  branch: 3d
+  subcategory: 3D models
+  license: Per model (CC variants)
+  cost: free
+  verified: false
+  note: Bambu Lab model hub with downloadable printable models
+  search: MakerWorld
+  license_url: https://makerworld.com/en/terms
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: MakeHuman
+  url: https://www.makehumancommunity.org
+  branch: 3d
+  subcategory: 3D models
+  license: AGPL-3.0 (software), CC0 (exported models)
+  cost: free
+  verified: false
+  note: Open-source human character generator; exports are CC0
+  search: MakeHuman
+  license_url: https://static.makehumancommunity.org/oldsite/documentation/license.html
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Sketchfab Viewer API
+  url: https://sketchfab.com/developers/viewer
+  branch: 3d
+  subcategory: 3D models
+  license: Sketchfab terms
+  cost: free
+  verified: false
+  note: Embeddable 3D viewer API for hosted models
+  search: Sketchfab Viewer API
+  license_url: https://sketchfab.com/terms
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: CC0 Textures
+  url: https://cc0-textures.com
+  branch: 3d
+  subcategory: Textures and HDRIs
+  license: CC0
+  cost: free
+  verified: true
+  note: CC0 PBR materials
+  search: CC0 Textures
+  license_url: https://cc0-textures.com
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: 3D Textures
+  url: https://3dtextures.me
+  branch: 3d
+  subcategory: Textures and HDRIs
+  license: CC0
+  cost: free
+  verified: true
+  note: Free PBR texture sets
+  search: 3D Textures
+  license_url: https://3dtextures.me/about/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Matcaps repository
+  url: https://github.com/nidorx/matcaps
+  branch: 3d
+  subcategory: Textures and HDRIs
+  license: Unspecified (check README)
+  cost: free
+  last_commit: '2025-10-13'
+  verified: false
+  note: Matcap textures for lightweight shading
+  search: Matcaps repository
+  repo: nidorx/matcaps
+  license_url: https://github.com/nidorx/matcaps/blob/master/README.md
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3418
+    pushed: '2025-10-13'
+    archived: false
+    gh_license: null
+- name: Poliigon
+  url: https://www.poliigon.com
+  branch: 3d
+  subcategory: Textures and HDRIs
+  license: Poliigon licence
+  cost: freemium
+  verified: false
+  note: Textures, models and HDRIs with a free weekly allowance
+  search: Poliigon
+  license_url: https://help.poliigon.com/en/articles/licensing
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Textures.com
+  url: https://www.textures.com
+  branch: 3d
+  subcategory: Textures and HDRIs
+  license: Textures.com licence
+  cost: freemium
+  verified: false
+  note: Large texture library with daily free credits
+  search: Textures.com
+  license_url: https://www.textures.com/terms-of-use
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Normal Map Online
+  url: https://cpetry.github.io/NormalMap-Online/
+  branch: 3d
+  subcategory: Textures and HDRIs
+  license: MIT
+  cost: free
+  last_commit: '2026-10-30'
+  verified: true
+  note: Generate normal maps from images in the browser
+  search: Normal Map Online
+  repo: cpetry/NormalMap-Online
+  license_url: https://github.com/cpetry/NormalMap-Online/blob/gh-pages/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 613
+    pushed: '2026-10-30'
+    archived: false
+    gh_license: MIT
+- name: HDRI-to-CubeMap
+  url: https://matheowis.github.io/HDRI-to-CubeMap/
+  branch: 3d
+  subcategory: Textures and HDRIs
+  license: Not stated
+  cost: free
+  verified: false
+  note: Convert equirectangular HDRIs to cube map faces in the browser
+  search: HDRI-to-CubeMap matheowis
+  license_url: https://matheowis.github.io/HDRI-to-CubeMap/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: gltfjsx
+  url: https://github.com/pmndrs/gltfjsx
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  install: npx gltfjsx model.glb
+  stack:
+  - react
+  - three
+  last_commit: '2024-11-04'
+  verified: false
+  note: Turns glTF files into R3F JSX components
+  search: gltfjsx
+  repo: pmndrs/gltfjsx
+  npm: gltfjsx
+  problems:
+  - no updates for 767 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5910
+    pushed: '2024-11-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-11-04'
+    npm_weekly: 4271
+- name: troika-three-text
+  url: https://github.com/protectwise/troika/tree/main/packages/troika-three-text
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  install: npm i troika-three-text
+  stack:
+  - three
+  last_commit: '2026-11-28'
+  verified: true
+  note: SDF text rendering for three.js
+  search: troika-three-text
+  repo: protectwise/troika
+  npm: troika-three-text
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2011
+    pushed: '2026-11-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_weekly: 6268453
+- name: three-bvh-csg
+  url: https://github.com/gkjohnson/three-bvh-csg
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  install: npm i three-bvh-csg
+  stack:
+  - three
+  last_commit: '2026-11-24'
+  verified: true
+  note: Boolean mesh operations for three.js
+  search: three-bvh-csg
+  repo: gkjohnson/three-bvh-csg
+  npm: three-bvh-csg
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 971
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_weekly: 335061
+- name: camera-controls
+  url: https://github.com/yomotsu/camera-controls
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  install: npm i camera-controls
+  stack:
+  - three
+  last_commit: '2026-10-21'
+  verified: true
+  note: Camera controller for three.js with smooth transitions
+  search: camera-controls
+  repo: yomotsu/camera-controls
+  npm: camera-controls
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2462
+    pushed: '2026-10-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-11-17'
+    npm_weekly: 6457006
+- name: three-pathfinding
+  url: https://github.com/donmccurdy/three-pathfinding
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  install: npm i three-pathfinding
+  stack:
+  - three
+  last_commit: '2026-10-06'
+  verified: true
+  note: Navmesh pathfinding for three.js
+  search: three-pathfinding
+  repo: donmccurdy/three-pathfinding
+  npm: three-pathfinding
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1380
+    pushed: '2026-10-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-05-17'
+    npm_weekly: 40196
+- name: Theatre.js
+  url: https://www.theatrejs.com
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: Apache-2.0 (core), AGPL-3.0 (studio)
+  cost: free
+  install: npm i @theatre/core @theatre/studio @theatre/r3f
+  stack:
+  - three
+  - react
+  last_commit: '2024-08-14'
+  verified: false
+  note: Animation toolkit with timeline editor and R3F bindings
+  search: Theatre.js
+  repo: theatre-js/theatre
+  npm: '@theatre/r3f'
+  license_url: https://github.com/theatre-js/theatre/blob/main/LICENSE
+  problems:
+  - no updates for 849 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 13300
+    pushed: '2024-08-14'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2024-05-19'
+    npm_weekly: 8663
+- name: TresJS
+  url: https://tresjs.org
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  install: npm i three @tresjs/core
+  stack:
+  - vue
+  - three
+  last_commit: '2026-12-10'
+  verified: true
+  note: Vue renderer for three.js
+  search: TresJS
+  repo: Tresjs/tres
+  npm: '@tresjs/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3803
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-17'
+    npm_weekly: 72303
+- name: Threlte
+  url: https://threlte.xyz
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  install: npm i three @threlte/core
+  stack:
+  - svelte
+  - three
+  last_commit: '2026-12-09'
+  verified: true
+  note: Svelte renderer for three.js
+  search: Threlte
+  repo: threlte/threlte
+  npm: '@threlte/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3378
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-02'
+    npm_weekly: 158965
+- name: angular-three
+  url: https://github.com/nartc/angular-three
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  stack:
+  - angular
+  - three
+  last_commit: '2026-12-03'
+  verified: true
+  note: Angular renderer for three.js
+  search: angular-three
+  repo: nartc/angular-three
+  npm: angular-three
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 0
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_weekly: 5906
+- name: three-stdlib
+  url: https://github.com/pmndrs/three-stdlib
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  install: npm i three-stdlib
+  stack:
+  - three
+  last_commit: '2026-06-26'
+  verified: true
+  note: Standalone ES-module port of the three.js examples
+  search: three-stdlib
+  repo: pmndrs/three-stdlib
+  npm: three-stdlib
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 863
+    pushed: '2026-06-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-11-10'
+    npm_weekly: 6301649
+- name: three-nebula
+  url: https://github.com/creativelifeform/three-nebula
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  stack:
+  - three
+  last_commit: '2026-10-22'
+  verified: true
+  note: Particle system for three.js
+  search: three-nebula
+  repo: creativelifeform/three-nebula
+  npm: three-nebula
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1258
+    pushed: '2026-10-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-19'
+    npm_weekly: 6037
+- name: Polygonjs
+  url: https://polygonjs.com
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: Custom (free tier)
+  cost: freemium
+  stack:
+  - three
+  verified: true
+  note: Node-based 3D tool for the web built on three.js
+  search: Polygonjs
+  license_url: https://polygonjs.com/pricing
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Shader Park
+  url: https://shaderpark.com
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  stack:
+  - three
+  last_commit: '2026-10-05'
+  verified: true
+  note: Procedural shading library and editor for 3D web
+  search: Shader Park
+  repo: shader-park/shader-park-core
+  npm: shader-park-core
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 833
+    pushed: '2026-10-05'
+    archived: false
+    gh_license: MIT
+    npm_license: Apache-2.0
+    npm_modified: '2024-05-28'
+    npm_weekly: 246
+- name: three-gpu-pathtracer
+  url: https://github.com/gkjohnson/three-gpu-pathtracer
+  branch: 3d
+  subcategory: Three.js ecosystem
+  license: MIT
+  cost: free
+  stack:
+  - three
+  last_commit: '2026-12-10'
+  verified: true
+  note: Path tracing renderer for three.js
+  search: three-gpu-pathtracer
+  repo: gkjohnson/three-gpu-pathtracer
+  npm: three-gpu-pathtracer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2131
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_weekly: 257239
+- name: Rapier
+  url: https://rapier.rs
+  branch: 3d
+  subcategory: Physics
+  license: Apache-2.0
+  cost: free
+  install: npm i @dimforge/rapier3d
+  stack:
+  - js
+  last_commit: '2026-07-12'
+  verified: false
+  note: Rust physics engine with JS bindings
+  search: Rapier
+  repo: dimforge/rapier.js
+  npm: '@dimforge/rapier3d'
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 700
+    pushed: '2026-07-12'
+    archived: true
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-09-25'
+    npm_weekly: 23764
+- name: cannon-es
+  url: https://pmndrs.github.io/cannon-es/
+  branch: 3d
+  subcategory: Physics
+  license: MIT
+  cost: free
+  install: npm i cannon-es
+  stack:
+  - three
+  last_commit: '2024-01-06'
+  verified: false
+  note: Lightweight JS 3D physics engine
+  search: cannon-es
+  repo: pmndrs/cannon-es
+  npm: cannon-es
+  problems:
+  - no updates for 1070 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2099
+    pushed: '2024-01-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-08-12'
+    npm_weekly: 260114
+- name: use-cannon
+  url: https://github.com/pmndrs/use-cannon
+  branch: 3d
+  subcategory: Physics
+  license: MIT
+  cost: free
+  stack:
+  - react
+  - three
+  last_commit: '2024-02-25'
+  verified: false
+  note: Physics hooks for R3F using cannon-es
+  search: use-cannon
+  repo: pmndrs/use-cannon
+  npm: '@react-three/cannon'
+  problems:
+  - no updates for 1020 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2973
+    pushed: '2024-02-25'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-08-07'
+    npm_weekly: 40683
+- name: Oimo.js
+  url: https://lo-th.github.io/Oimo.js/
+  branch: 3d
+  subcategory: Physics
+  license: MIT
+  cost: free
+  stack:
+  - js
+  last_commit: '2021-07-08'
+  verified: false
+  note: Lightweight 3D physics engine
+  search: Oimo.js
+  repo: lo-th/Oimo.js
+  npm: oimo
+  problems:
+  - no updates for 1982 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3185
+    pushed: '2021-07-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-22'
+    npm_weekly: 3033
+- name: Havok for Babylon.js
+  url: https://doc.babylonjs.com/features/featuresDeepDive/physics/havokPlugin
+  branch: 3d
+  subcategory: Physics
+  license: Havok web licence (free)
+  cost: free
+  install: npm i @babylonjs/havok
+  stack:
+  - babylon
+  verified: false
+  note: Havok WASM physics plugin for Babylon.js
+  search: Havok for Babylon.js
+  npm: '@babylonjs/havok'
+  license_url: https://www.havok.com/
+  problems:
+  - license says 'Havok web licence (free)' but npm_license is MIT
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-09-07'
+    npm_weekly: 46354
+- name: Needle Engine
+  url: https://needle.tools
+  branch: 3d
+  subcategory: Engines
+  license: Custom (free tier)
+  cost: freemium
+  stack:
+  - three
+  - unity
+  - blender
+  verified: true
+  note: Web engine bridging Unity and Blender to three.js
+  search: Needle Engine
+  license_url: https://needle.tools/pricing
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Bevy
+  url: https://bevyengine.org
+  branch: 3d
+  subcategory: Engines
+  license: MIT or Apache-2.0
+  cost: free
+  install: cargo add bevy
+  stack:
+  - rust
+  last_commit: '2026-12-11'
+  verified: true
+  note: Data-driven Rust game engine
+  search: Bevy
+  repo: bevyengine/bevy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 50354
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Panda3D
+  url: https://www.panda3d.org
+  branch: 3d
+  subcategory: Engines
+  license: BSD-3-Clause
+  cost: free
+  install: pip install panda3d
+  stack:
+  - python
+  last_commit: '2026-07-28'
+  verified: false
+  note: Python and C++ 3D engine
+  search: Panda3D
+  repo: panda3d/panda3d
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5288
+    pushed: '2026-07-28'
+    archived: false
+    gh_license: NOASSERTION
+- name: Stride
+  url: https://stride3d.net
+  branch: 3d
+  subcategory: Engines
+  license: MIT
+  cost: free
+  stack:
+  - csharp
+  last_commit: '2026-12-10'
+  verified: false
+  note: C# open-source game engine
+  search: Stride
+  repo: stride3d/stride
+  problems:
+  - link returned 400
+  facts:
+    checked: '2026-12-11'
+    link: 400
+    stars: 7995
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Flax Engine
+  url: https://flaxengine.com
+  branch: 3d
+  subcategory: Engines
+  license: Flax licence (free below revenue threshold)
+  cost: freemium
+  stack:
+  - csharp
+  verified: false
+  note: C# and C++ 3D engine
+  search: Flax Engine
+  license_url: https://flaxengine.com/pricing/
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Unity
+  url: https://unity.com
+  branch: 3d
+  subcategory: Engines
+  license: Unity Personal (custom)
+  cost: freemium
+  stack:
+  - csharp
+  verified: true
+  note: Game engine with free Personal tier
+  search: Unity
+  license_url: https://unity.com/products/unity-personal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Unreal Engine
+  url: https://www.unrealengine.com
+  branch: 3d
+  subcategory: Engines
+  license: Unreal EULA (royalty above threshold)
+  cost: freemium
+  stack:
+  - cpp
+  verified: false
+  note: AAA game engine, free to start
+  search: Unreal Engine
+  license_url: https://www.unrealengine.com/eula
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Armory3D
+  url: https://armory3d.org
+  branch: 3d
+  subcategory: Engines
+  license: zlib
+  cost: free
+  stack:
+  - blender
+  - haxe
+  last_commit: '2026-12-09'
+  verified: false
+  note: Haxe 3D engine integrated inside Blender
+  search: Armory3D
+  repo: armory3d/armory
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5577
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+- name: Ogre3D
+  url: https://www.ogre3d.org
+  branch: 3d
+  subcategory: Engines
+  license: MIT
+  cost: free
+  stack:
+  - cpp
+  last_commit: '2026-12-11'
+  verified: true
+  note: Scene-oriented C++ rendering engine
+  search: Ogre3D
+  repo: OGRECave/ogre
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4717
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: jMonkeyEngine
+  url: https://jmonkeyengine.org
+  branch: 3d
+  subcategory: Engines
+  license: BSD-3-Clause
+  cost: free
+  stack:
+  - java
+  last_commit: '2026-12-08'
+  verified: true
+  note: Java game engine
+  search: jMonkeyEngine
+  repo: jMonkeyEngine/jmonkeyengine
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4381
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Babylon.js Playground
+  url: https://playground.babylonjs.com
+  branch: 3d
+  subcategory: Engines
+  license: Apache-2.0
+  cost: free
+  stack:
+  - babylon
+  verified: false
+  note: Browser sandbox for Babylon.js
+  search: Babylon.js Playground
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: Babylon.js Node Material Editor
+  url: https://nme.babylonjs.com
+  branch: 3d
+  subcategory: Engines
+  license: Apache-2.0
+  cost: free
+  stack:
+  - babylon
+  verified: false
+  note: Visual shader editor for Babylon.js
+  search: Babylon.js Node Material Editor
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: Babylon.js Sandbox
+  url: https://sandbox.babylonjs.com
+  branch: 3d
+  subcategory: Engines
+  license: Apache-2.0
+  cost: free
+  stack:
+  - babylon
+  verified: false
+  note: Drag and drop viewer for glTF, OBJ and STL
+  search: Babylon.js Sandbox
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: react-babylonjs
+  url: https://github.com/brianzinn/react-babylonjs
+  branch: 3d
+  subcategory: Engines
+  license: MIT
+  cost: free
+  stack:
+  - react
+  - babylon
+  last_commit: '2026-06-02'
+  verified: true
+  note: React renderer for Babylon.js
+  search: react-babylonjs
+  repo: brianzinn/react-babylonjs
+  npm: react-babylonjs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 891
+    pushed: '2026-06-02'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-06-02'
+    npm_weekly: 4159
+- name: Wonderland Engine
+  url: https://wonderlandengine.com
+  branch: 3d
+  subcategory: Engines
+  license: Custom (free tier)
+  cost: freemium
+  verified: true
+  note: WebXR-focused web 3D engine and editor
+  search: Wonderland Engine
+  license_url: https://wonderlandengine.com/pricing/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: KTX-Software (toktx)
+  url: https://github.com/KhronosGroup/KTX-Software
+  branch: 3d
+  subcategory: Model tools and compression
+  license: Apache-2.0
+  cost: free
+  install: download release
+  last_commit: '2026-12-10'
+  verified: false
+  note: toktx creates KTX2 textures with Basis Universal compression
+  search: KTX-Software (toktx)
+  repo: KhronosGroup/KTX-Software
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1423
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Basis Universal
+  url: https://github.com/BinomialLLC/basis_universal
+  branch: 3d
+  subcategory: Model tools and compression
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-07'
+  verified: true
+  note: Supercompressed GPU texture codec and basisu tool
+  search: Basis Universal
+  repo: BinomialLLC/basis_universal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3168
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: Apache-2.0
+- name: glTF Validator
+  url: https://github.khronos.org/glTF-Validator/
+  branch: 3d
+  subcategory: Model tools and compression
+  license: Apache-2.0
+  cost: free
+  install: npm i gltf-validator
+  last_commit: '2026-11-24'
+  verified: true
+  note: Validates glTF 2.0 assets
+  search: glTF Validator
+  repo: KhronosGroup/glTF-Validator
+  npm: gltf-validator
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 494
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2024-10-22'
+    npm_weekly: 591238
+- name: three-gltf-viewer
+  url: https://gltf-viewer.donmccurdy.com
+  branch: 3d
+  subcategory: Model tools and compression
+  license: MIT
+  cost: free
+  last_commit: '2026-11-02'
+  verified: true
+  note: Drag-and-drop glTF viewer
+  search: three-gltf-viewer
+  repo: donmccurdy/three-gltf-viewer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2494
+    pushed: '2026-11-02'
+    archived: false
+    gh_license: MIT
+- name: Khronos glTF Sample Viewer
+  url: https://github.khronos.org/glTF-Sample-Viewer-Release/
+  branch: 3d
+  subcategory: Model tools and compression
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Reference PBR glTF viewer
+  search: Khronos glTF Sample Viewer
+  repo: KhronosGroup/glTF-Sample-Viewer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1497
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: glTF-Blender-IO
+  url: https://github.com/KhronosGroup/glTF-Blender-IO
+  branch: 3d
+  subcategory: Model tools and compression
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Official glTF import and export add-on in Blender
+  search: glTF-Blender-IO
+  repo: KhronosGroup/glTF-Blender-IO
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1709
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Assimp
+  url: https://github.com/assimp/assimp
+  branch: 3d
+  subcategory: Model tools and compression
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Library for importing many 3D formats
+  search: Assimp
+  repo: assimp/assimp
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13377
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: MeshLab
+  url: https://www.meshlab.net
+  branch: 3d
+  subcategory: Model tools and compression
+  license: GPL-3.0
+  cost: free
+  install: download
+  last_commit: '2026-11-02'
+  verified: true
+  note: Mesh processing and cleanup tool
+  search: MeshLab
+  repo: cnr-isti-vclab/meshlab
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5960
+    pushed: '2026-11-02'
+    archived: false
+    gh_license: GPL-3.0
+- name: CloudCompare
+  url: https://www.cloudcompare.org
+  branch: 3d
+  subcategory: Model tools and compression
+  license: GPL-2.0
+  cost: free
+  install: download
+  last_commit: '2026-12-10'
+  verified: false
+  note: Point cloud and mesh processing
+  search: CloudCompare
+  repo: CloudCompare/CloudCompare
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4927
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: BlenderKit
+  url: https://www.blenderkit.com
+  branch: 3d
+  subcategory: Modelling and sculpting
+  license: GPL-2.0 (add-on), per asset
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: true
+  note: In-Blender asset library with a free tier
+  search: BlenderKit
+  repo: BlenderKit/BlenderKit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 302
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-2.0
+- name: Goxel
+  url: https://github.com/guillaumechereau/goxel
+  branch: 3d
+  subcategory: Modelling and sculpting
+  license: GPL-3.0
+  cost: free
+  last_commit: '2026-07-26'
+  verified: true
+  note: Cross-platform voxel editor
+  search: Goxel
+  repo: guillaumechereau/goxel
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3276
+    pushed: '2026-07-26'
+    archived: false
+    gh_license: GPL-3.0
+- name: Wings 3D
+  url: https://www.wings3d.com
+  branch: 3d
+  subcategory: Modelling and sculpting
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2026-12-08'
+  verified: false
+  note: Subdivision modeler
+  search: Wings 3D
+  repo: dgud/wings
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 679
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: SculptGL
+  url: https://stephaneginier.com/sculptgl/
+  branch: 3d
+  subcategory: Modelling and sculpting
+  license: MIT
+  cost: free
+  last_commit: '2026-01-17'
+  verified: false
+  note: Browser sculpting tool
+  search: SculptGL
+  repo: stephomi/sculptgl
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1508
+    pushed: '2026-01-17'
+    archived: true
+    gh_license: MIT
+- name: Womp
+  url: https://womp.com
+  branch: 3d
+  subcategory: Modelling and sculpting
+  license: Service terms
+  cost: freemium
+  verified: false
+  note: Browser-based SDF 3D modeling
+  search: Womp
+  license_url: https://womp.com/terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Houdini Apprentice
+  url: https://www.sidefx.com/products/houdini-apprentice/
+  branch: 3d
+  subcategory: Modelling and sculpting
+  license: SideFX Apprentice (non-commercial)
+  cost: free
+  verified: true
+  note: Procedural 3D tool, free non-commercial
+  search: Houdini Apprentice
+  license_url: https://www.sidefx.com/legal/license-agreement/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Dust3D
+  url: https://dust3d.org
+  branch: 3d
+  subcategory: Modelling and sculpting
+  license: MIT
+  cost: free
+  last_commit: '2026-12-08'
+  verified: true
+  note: Quick 3D character modeling
+  search: Dust3D
+  repo: huxingyi/dust3d
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3735
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: Cascadeur
+  url: https://cascadeur.com
+  branch: 3d
+  subcategory: Motion capture and animation
+  license: Cascadeur free licence
+  cost: freemium
+  verified: false
+  note: Physics-aware keyframe animation tool
+  search: Cascadeur
+  license_url: https://cascadeur.com/plans
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Rokoko Studio
+  url: https://www.rokoko.com/products/studio
+  branch: 3d
+  subcategory: Motion capture and animation
+  license: Rokoko free licence
+  cost: freemium
+  verified: false
+  note: Mocap software with a free tier
+  search: Rokoko Studio
+  license_url: https://www.rokoko.com/terms-and-conditions
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Move AI
+  url: https://www.move.ai
+  branch: 3d
+  subcategory: Motion capture and animation
+  license: Service terms
+  cost: freemium
+  verified: false
+  note: Markerless mocap from video
+  search: Move AI
+  license_url: https://www.move.ai/terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: DeepMotion Animate 3D
+  url: https://www.deepmotion.com
+  branch: 3d
+  subcategory: Motion capture and animation
+  license: Service terms
+  cost: freemium
+  verified: false
+  note: AI video to 3D animation with a free tier
+  search: DeepMotion Animate 3D
+  license_url: https://www.deepmotion.com/terms
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: FreeMoCap
+  url: https://freemocap.org
+  branch: 3d
+  subcategory: Motion capture and animation
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-02'
+  verified: true
+  note: Open-source markerless mocap
+  search: FreeMoCap
+  repo: freemocap/freemocap
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11006
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: AGPL-3.0
+- name: MediaPipe Pose Landmarker
+  url: https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
+  branch: 3d
+  subcategory: Motion capture and animation
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Pose tracking usable for web mocap
+  search: MediaPipe Pose Landmarker
+  repo: google-ai-edge/mediapipe
+  npm: '@mediapipe/tasks-vision'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 38109
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_weekly: 8900797
+- name: CMU Motion Capture Database
+  url: https://mocap.cs.cmu.edu
+  branch: 3d
+  subcategory: Motion capture and animation
+  license: Free for any use (per site)
+  cost: free
+  verified: false
+  note: Large mocap dataset
+  search: CMU Motion Capture Database
+  license_url: https://mocap.cs.cmu.edu/faqs.php
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Meshy
+  url: https://www.meshy.ai
+  branch: 3d
+  subcategory: AI 3D generators and scanning
+  license: Service terms
+  cost: freemium
+  verified: false
+  note: Text and image to 3D with free credits
+  search: Meshy
+  license_url: https://www.meshy.ai/terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Tripo
+  url: https://www.tripo3d.ai
+  branch: 3d
+  subcategory: AI 3D generators and scanning
+  license: Service terms
+  cost: freemium
+  verified: false
+  note: Text and image to 3D with free credits
+  search: Tripo
+  license_url: https://www.tripo3d.ai/terms
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: TRELLIS
+  url: https://github.com/microsoft/TRELLIS
+  branch: 3d
+  subcategory: AI 3D generators and scanning
+  license: MIT
+  cost: free
+  last_commit: '2026-10-27'
+  verified: true
+  note: Microsoft image-to-3D generation model
+  search: TRELLIS
+  repo: microsoft/TRELLIS
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14533
+    pushed: '2026-10-27'
+    archived: false
+    gh_license: MIT
+- name: Hunyuan3D-2
+  url: https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+  branch: 3d
+  subcategory: AI 3D generators and scanning
+  license: Tencent Hunyuan community licence
+  cost: free
+  last_commit: '2025-10-28'
+  verified: false
+  note: Open image-to-3D generation model
+  search: Hunyuan3D-2
+  repo: Tencent-Hunyuan/Hunyuan3D-2
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15751
+    pushed: '2025-10-28'
+    archived: false
+    gh_license: NOASSERTION
+- name: TripoSR
+  url: https://github.com/VAST-AI-Research/TripoSR
+  branch: 3d
+  subcategory: AI 3D generators and scanning
+  license: MIT
+  cost: free
+  last_commit: '2026-06-04'
+  verified: true
+  note: Fast single-image 3D reconstruction
+  search: TripoSR
+  repo: VAST-AI-Research/TripoSR
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7640
+    pushed: '2026-06-04'
+    archived: false
+    gh_license: MIT
+- name: Kiri Engine
+  url: https://www.kiriengine.app
+  branch: 3d
+  subcategory: AI 3D generators and scanning
+  license: Service terms
+  cost: freemium
+  verified: false
+  note: Photogrammetry scanning from phone
+  search: Kiri Engine
+  license_url: https://www.kiriengine.app/terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Polycam
+  url: https://poly.cam
+  branch: 3d
+  subcategory: AI 3D generators and scanning
+  license: Service terms
+  cost: freemium
+  verified: false
+  note: Phone LiDAR and photo 3D scanning
+  search: Polycam
+  license_url: https://poly.cam/terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Meshroom
+  url: https://alicevision.org/#meshroom
+  branch: 3d
+  subcategory: AI 3D generators and scanning
+  license: MPL-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Open-source photogrammetry
+  search: Meshroom
+  repo: alicevision/Meshroom
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13158
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: OpenSCAD
+  url: https://openscad.org
+  branch: 3d
+  subcategory: CAD and web viewers
+  license: GPL-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Code-driven CAD
+  search: OpenSCAD
+  repo: openscad/openscad
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10867
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: CadQuery
+  url: https://github.com/CadQuery/cadquery
+  branch: 3d
+  subcategory: CAD and web viewers
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-08'
+  verified: false
+  note: Python parametric CAD
+  search: CadQuery
+  repo: CadQuery/cadquery
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6271
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: Onshape
+  url: https://www.onshape.com
+  branch: 3d
+  subcategory: CAD and web viewers
+  license: Service terms (free plan is public documents)
+  cost: freemium
+  verified: false
+  note: Browser CAD with free public-document plan
+  search: Onshape
+  license_url: https://www.onshape.com/en/legal/terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: opencascade.js
+  url: https://ocjs.org
+  branch: 3d
+  subcategory: CAD and web viewers
+  license: LGPL-2.1
+  cost: free
+  last_commit: '2023-08-15'
+  verified: false
+  note: OpenCascade compiled to WebAssembly
+  search: opencascade.js
+  repo: donalffons/opencascade.js
+  npm: opencascade.js
+  problems:
+  - no updates for 1214 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 948
+    pushed: '2023-08-15'
+    archived: false
+    gh_license: LGPL-2.1
+    npm_license: LGPL-2.1-only
+    npm_modified: '2023-03-23'
+    npm_weekly: 29936
+- name: Tinkercad
+  url: https://www.tinkercad.com
+  branch: 3d
+  subcategory: CAD and web viewers
+  license: Autodesk terms
+  cost: free
+  verified: false
+  note: Browser beginner CAD
+  search: Tinkercad
+  license_url: https://www.autodesk.com/company/terms-of-use/en/general-terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 403
+- name: glTF specification
+  url: https://www.khronos.org/gltf/
+  branch: 3d
+  subcategory: Loaders and formats
+  license: Khronos spec (royalty-free)
+  cost: free
+  verified: false
+  note: The glTF 2.0 asset format specification
+  search: glTF specification
+  license_url: https://github.com/KhronosGroup/glTF/blob/main/LICENSE.md
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: OpenUSD
+  url: https://openusd.org
+  branch: 3d
+  subcategory: Loaders and formats
+  license: Modified Apache-2.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Universal Scene Description
+  search: OpenUSD
+  repo: PixarAnimationStudios/OpenUSD
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7711
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: GaussianSplats3D
+  url: https://github.com/mkkellogg/GaussianSplats3D
+  branch: 3d
+  subcategory: Loaders and formats
+  license: MIT
+  cost: free
+  last_commit: '2025-10-19'
+  verified: false
+  note: Gaussian splat renderer for three.js
+  search: GaussianSplats3D
+  repo: mkkellogg/GaussianSplats3D
+  npm: '@mkkellogg/gaussian-splats-3d'
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2999
+    pushed: '2025-10-19'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-01-25'
+    npm_weekly: 82029
+- name: SuperSplat
+  url: https://superspl.at/editor
+  branch: 3d
+  subcategory: Loaders and formats
+  license: MIT
+  cost: free
+  last_commit: '2026-12-07'
+  verified: true
+  note: Browser editor for Gaussian splats
+  search: SuperSplat
+  repo: playcanvas/supersplat
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10800
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: awesome-webgpu
+  url: https://github.com/mikbry/awesome-webgpu
+  branch: 3d
+  subcategory: Learning and lists
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-09-10'
+  verified: true
+  note: Curated WebGPU resources
+  search: awesome-webgpu
+  repo: mikbry/awesome-webgpu
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2029
+    pushed: '2026-09-10'
+    archived: false
+    gh_license: CC0-1.0
+- name: magictools
+  url: https://github.com/ellisonleao/magictools
+  branch: 3d
+  subcategory: Learning and lists
+  license: Unspecified
+  cost: free
+  last_commit: '2026-12-09'
+  verified: false
+  note: Game dev resource list
+  search: magictools
+  repo: ellisonleao/magictools
+  problems:
+  - license says 'Unspecified' but gh_license is MIT
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18007
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: The Book of Shaders
+  url: https://thebookofshaders.com
+  branch: 3d
+  subcategory: Learning and lists
+  license: CC BY-NC-ND 4.0
+  cost: free
+  verified: true
+  note: Free guide to fragment shaders
+  search: The Book of Shaders
+  license_url: https://github.com/patriciogonzalezvivo/thebookofshaders/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Learn WebGPU for C++
+  url: https://eliemichel.github.io/LearnWebGPU/
+  branch: 3d
+  subcategory: Learning and lists
+  license: CC-BY-4.0
+  cost: free
+  last_commit: '2026-11-10'
+  verified: false
+  note: WebGPU C++ guide
+  search: Learn WebGPU for C++
+  repo: eliemichel/LearnWebGPU
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 642
+    pushed: '2026-11-10'
+    archived: false
+    gh_license: null
+- name: Physically Based Rendering book
+  url: https://pbr-book.org
+  branch: 3d
+  subcategory: Learning and lists
+  license: CC BY-NC-ND 4.0
+  cost: free
+  verified: true
+  note: Online PBR textbook
+  search: Physically Based Rendering book
+  license_url: https://pbr-book.org
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Blender
+  url: https://www.blender.org
+  branch: 3d
+  subcategory: 3D
+  license: GPL-3.0
+  cost: free
+  install: download from blender.org
+  last_commit: '2026-12-11'
+  verified: false
+  note: you need to model, texture, rig, animate or render 3D assets and export glTF for the web GitHub repo is the official mirror of projects.blender.org
+  search: Blender 3D creation suite
+  repo: blender/blender
+  license_url: https://docs.blender.org/manual/en/4.2/getting_started/about/license.html
+  problems:
+  - link returned 403
+  facts:
+    checked: '2026-12-10'
+    link: 403
+    license_link: 200
+    stars: 23352
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Mixamo
+  url: https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html
+  branch: 3d
+  subcategory: 3D
+  license: free with an Adobe ID, not open source; characters and animations royalty-free for commercial use
+  cost: free
+  install: web app, sign in with an Adobe ID, download FBX
+  verified: false
+  note: you need a humanoid character auto-rigged or stock animations (walk, run, idle) fast url is the official FAQ page; mixamo.com itself was not opened. Not for Enterprise/Federated IDs.
+  search: Adobe Mixamo free character animations auto-rig
+  license_url: https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 403
+    license_link: 403
+- name: MagicaVoxel
+  url: https://ephtracy.github.io/
+  branch: 3d
+  subcategory: 3D
+  license: free, not open source; no license text found on the official site
+  cost: free
+  install: download from the official site
+  verified: false
+  note: you want voxel-style models and quick voxel renders copyright shown runs 2011-2021, so updates may have slowed; license not confirmed
+  search: MagicaVoxel voxel editor ephtracy
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Quaternius
+  url: https://quaternius.com
+  branch: 3d
+  subcategory: 3D models
+  license: CC0 (per the site's License page; not confirmed in this pass)
+  cost: free
+  install: download packs
+  verified: false
+  note: you want low-poly characters and environments, many rigged and animated
+  search: Quaternius free low poly models CC0
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Smithsonian 3D
+  url: https://3d.si.edu
+  branch: 3d
+  subcategory: 3D models
+  license: per model; CC0 where marked
+  cost: free
+  install: download from model pages where offered
+  verified: false
+  note: you want scans of real museum objects and specimens
+  search: Smithsonian 3D digitization models
+  license_url: https://dashboard.si.edu/openaccess/faq
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 403
+    license_link: 403
+- name: OGL
+  url: https://github.com/oframe/ogl
+  branch: 3d
+  subcategory: Engines
+  license: Unlicense
+  cost: free
+  install: npm i ogl
+  last_commit: '2025-04-13'
+  verified: false
+  note: you want a very small WebGL library for shader-heavy effects and can do without three.js extras
+  search: OGL minimal WebGL library oframe
+  repo: oframe/ogl
+  npm: ogl
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 4783
+    pushed: '2025-04-13'
+    archived: false
+    gh_license: null
+    npm_license: Unlicense
+    npm_modified: '2025-01-27'
+    npm_weekly: 1081748
+- name: awesome-threejs
+  url: https://github.com/AxiomeCG/awesome-threejs
+  branch: 3d
+  subcategory: Engines
+  license: list
+  cost: free
+  last_commit: '2026-07-28'
+  verified: false
+  search: AxiomeCG awesome-threejs
+  repo: AxiomeCG/awesome-threejs
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 1047
+    pushed: '2026-07-28'
+    archived: false
+    gh_license: CC0-1.0
+- name: awesome-webgl
+  url: https://github.com/sjfricke/awesome-webgl
+  branch: 3d
+  subcategory: Engines
+  license: list
+  cost: free
+  last_commit: '2026-12-05'
+  verified: false
+  search: sjfricke awesome-webgl
+  repo: sjfricke/awesome-webgl
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 1550
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: CC0-1.0
+- name: leva
+  url: https://github.com/pmndrs/leva
+  branch: 3d
+  subcategory: React helpers
+  license: MIT
+  cost: free
+  install: npm i leva
+  last_commit: '2025-11-09'
+  verified: false
+  note: you want a quick tweak panel for scene values while developing
+  search: pmndrs leva React GUI controls
+  repo: pmndrs/leva
+  npm: leva
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 6285
+    pushed: '2025-11-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-10-31'
+    npm_weekly: 1277935
+- name: r3f-perf
+  url: https://github.com/utsuboco/r3f-perf
+  branch: 3d
+  subcategory: React helpers
+  license: MIT
+  cost: free
+  install: npm i r3f-perf
+  last_commit: '2024-12-20'
+  verified: false
+  note: you want an on-screen panel of draw calls, FPS and GPU time in an R3F scene
+  search: r3f-perf React Three Fiber performance monitor
+  repo: utsuboco/r3f-perf
+  npm: r3f-perf
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 785
+    pushed: '2024-12-20'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-11-08'
+    npm_weekly: 56753
+- name: ammo.js
+  url: https://github.com/kripken/ammo.js
+  branch: 3d
+  subcategory: Physics
+  license: Zlib
+  cost: free
+  install: npm i ammo.js (or a build from the repo)
+  last_commit: '2026-09-22'
+  verified: false
+  note: you need Bullet features such as soft bodies and accept an older, less active project The npm package is old; most projects use a build from the repo.
+  search: ammo.js Bullet physics Emscripten
+  repo: kripken/ammo.js
+  npm: ammo.js
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 4637
+    pushed: '2026-09-22'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: null
+    npm_modified: '2022-06-13'
+    npm_weekly: 2467
+- name: obj2gltf
+  url: https://github.com/CesiumGS/obj2gltf
+  branch: 3d
+  subcategory: Model tools and compression
+  license: Apache-2.0
+  cost: free
+  install: npx obj2gltf -i model.obj -o model.glb
+  last_commit: '2025-11-19'
+  verified: false
+  note: you have OBJ files and need glTF/GLB
+  search: Cesium obj2gltf converter
+  repo: CesiumGS/obj2gltf
+  npm: obj2gltf
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 1855
+    pushed: '2025-11-19'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2025-11-19'
+    npm_weekly: 26018

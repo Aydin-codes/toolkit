@@ -342,3 +342,2316 @@ entries:
     npm_license: Apache-2.0
     npm_modified: '2026-10-02'
     npm_error: 429
+- name: Netlify
+  url: https://www.netlify.com
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: npm i -g netlify-cli
+  stack:
+  - static
+  - jamstack
+  verified: true
+  note: Git-based static and frontend hosting with functions and deploy previews
+  search: Netlify hosting
+  license_url: https://www.netlify.com/legal/terms-of-use/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: GitHub Pages
+  url: https://pages.github.com
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: free
+  install: push to a branch or use Actions
+  stack:
+  - static
+  verified: true
+  note: Free static hosting from a GitHub repository with custom domains
+  search: GitHub Pages static hosting
+  license_url: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Surge
+  url: https://surge.sh
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: npm i -g surge
+  stack:
+  - static
+  last_commit: '2026-12-10'
+  verified: false
+  note: Publish a folder to a URL with one CLI command
+  search: Surge static hosting CLI
+  repo: sintaxi/surge
+  npm: surge
+  license_url: https://surge.sh/terms
+  problems:
+  - license says 'proprietary' but npm_license is ISC
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3084
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+    npm_license: ISC
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Firebase Hosting
+  url: https://firebase.google.com/docs/hosting
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: npm i -g firebase-tools
+  stack:
+  - static
+  - spa
+  verified: false
+  note: Static and SPA hosting on Google CDN with preview channels
+  search: Firebase Hosting
+  npm: firebase-tools
+  license_url: https://firebase.google.com/terms
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 5695922
+- name: Render
+  url: https://render.com
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: connect a Git repo
+  stack:
+  - node
+  - python
+  - docker
+  verified: true
+  note: PaaS for web services
+  search: Render cloud hosting
+  license_url: https://render.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Deno Deploy
+  url: https://deno.com/deploy
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: deno deploy
+  stack:
+  - deno
+  - typescript
+  verified: true
+  note: Edge hosting for JavaScript and TypeScript apps from Deno
+  search: Deno Deploy edge hosting
+  license_url: https://deno.com/deploy/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Fly.io
+  url: https://fly.io
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: curl -L https://fly.io/install.sh | sh
+  stack:
+  - docker
+  last_commit: '2026-12-11'
+  verified: false
+  note: Runs containers as Firecracker VMs in many regions; the flyctl CLI is open source
+  search: Fly.io deploy apps
+  repo: superfly/flyctl
+  license_url: https://fly.io/legal/terms-of-service/
+  problems:
+  - license says 'proprietary' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1728
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Koyeb
+  url: https://www.koyeb.com
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: connect a Git repo or Docker image
+  stack:
+  - docker
+  verified: true
+  note: Serverless container platform with a free instance
+  search: Koyeb serverless platform
+  license_url: https://www.koyeb.com/docs/legal/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Zeabur
+  url: https://zeabur.com
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: connect a Git repo
+  stack:
+  - node
+  - docker
+  verified: false
+  note: Deploy from Git with automatic framework detection
+  search: Zeabur deploy
+  license_url: https://zeabur.com/terms
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Heroku
+  url: https://www.heroku.com
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: paid
+  install: npm i -g heroku
+  stack:
+  - node
+  - python
+  - ruby
+  last_commit: '2026-12-10'
+  verified: false
+  note: Original buildpack PaaS; no free tier now
+  search: Heroku PaaS
+  repo: heroku/cli
+  license_url: https://www.salesforce.com/company/legal/
+  problems:
+  - license says 'proprietary' but gh_license is ISC
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 888
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: ISC
+- name: Azure Static Web Apps
+  url: https://azure.microsoft.com/products/app-service/static
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: az staticwebapp create
+  stack:
+  - static
+  - azure
+  verified: true
+  note: Static front end plus managed API with a free plan
+  search: Azure Static Web Apps
+  license_url: https://azure.microsoft.com/support/legal/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Google App Engine
+  url: https://cloud.google.com/appengine
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: gcloud app deploy
+  stack:
+  - python
+  - node
+  - go
+  verified: true
+  note: Managed PaaS on Google Cloud with daily free quota
+  search: Google App Engine
+  license_url: https://cloud.google.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Zoho Catalyst
+  url: https://catalyst.zoho.com
+  branch: deploy
+  subcategory: Static and frontend hosting
+  license: proprietary
+  cost: freemium
+  install: npm i -g zcatalyst-cli
+  stack:
+  - node
+  - java
+  verified: true
+  note: Full-stack serverless platform with a free tier
+  search: Catalyst by Zoho
+  license_url: https://www.zoho.com/catalyst/terms.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Coolify
+  url: https://coolify.io
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: Apache-2.0
+  cost: free
+  install: curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash
+  stack:
+  - docker
+  last_commit: '2026-12-09'
+  verified: true
+  note: Self-hosted Heroku and Netlify alternative with Git deploys and databases
+  search: Coolify self-hosted PaaS
+  repo: coollabsio/coolify
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 68158
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Dokku
+  url: https://dokku.com
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: MIT
+  cost: free
+  install: install script on Ubuntu or Debian
+  stack:
+  - docker
+  - buildpacks
+  last_commit: '2026-12-11'
+  verified: true
+  note: Small Heroku-style PaaS on one server using git push
+  search: Dokku PaaS
+  repo: dokku/dokku
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 32267
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: CapRover
+  url: https://caprover.com
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: Apache-2.0
+  cost: free
+  install: npm i -g caprover
+  stack:
+  - docker
+  last_commit: '2026-12-06'
+  verified: true
+  note: Docker Swarm based PaaS with a web UI and one-click apps
+  search: CapRover PaaS
+  repo: caprover/caprover
+  npm: caprover
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15214
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-08-29'
+    npm_weekly: 11288
+- name: Dokploy
+  url: https://dokploy.com
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: Apache-2.0
+  cost: free
+  install: curl -sSL https://dokploy.com/install.sh | sh
+  stack:
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Self-hosted PaaS for apps and databases with Docker Compose support
+  search: Dokploy self-hosted
+  repo: Dokploy/dokploy
+  license_url: https://github.com/Dokploy/dokploy/blob/canary/LICENSE.MD
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 39023
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Kamal
+  url: https://kamal-deploy.org
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: MIT
+  cost: free
+  install: gem install kamal
+  stack:
+  - docker
+  - ruby
+  last_commit: '2026-12-05'
+  verified: true
+  note: Deploys containerised apps to plain servers over SSH with zero downtime
+  search: Kamal deploy Docker
+  repo: basecamp/kamal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14803
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+- name: Portainer
+  url: https://www.portainer.io
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: Zlib
+  cost: freemium
+  install: docker run -d -p 9443:9443 portainer/portainer-ce
+  stack:
+  - docker
+  - kubernetes
+  last_commit: '2026-12-10'
+  verified: true
+  note: Web UI to manage Docker
+  search: Portainer container management
+  repo: portainer/portainer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 38983
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Zlib
+- name: Easypanel
+  url: https://easypanel.io
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: proprietary
+  cost: freemium
+  install: docker run easypanel/easypanel setup
+  stack:
+  - docker
+  verified: true
+  note: Docker based server panel with templates; free for personal use
+  search: Easypanel server control panel
+  license_url: https://easypanel.io/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Dockge
+  url: https://dockge.kuma.pet
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: MIT
+  cost: free
+  install: docker compose up -d
+  stack:
+  - docker
+  last_commit: '2026-10-23'
+  verified: true
+  note: Web manager for docker compose stacks from the Uptime Kuma author
+  search: Dockge compose manager
+  repo: louislam/dockge
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 24999
+    pushed: '2026-10-23'
+    archived: false
+    gh_license: MIT
+- name: Cloudron
+  url: https://www.cloudron.io
+  branch: deploy
+  subcategory: Self-hosted PaaS
+  license: proprietary
+  cost: freemium
+  install: install script on Ubuntu
+  stack:
+  - docker
+  verified: true
+  note: Server platform for installing and updating self-hosted apps
+  search: Cloudron self-hosting platform
+  license_url: https://www.cloudron.io/legal/terms.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Docker
+  url: https://www.docker.com
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: Docker Engine package or Docker Desktop
+  stack:
+  - containers
+  last_commit: '2026-12-10'
+  verified: true
+  note: Container runtime and tooling; Docker Desktop has paid tiers for larger companies
+  search: Docker engine
+  repo: moby/moby
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 72380
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Podman
+  url: https://podman.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: dnf install podman
+  stack:
+  - containers
+  last_commit: '2026-12-10'
+  verified: true
+  note: Daemonless rootless container engine with a Docker-compatible CLI
+  search: Podman containers
+  repo: containers/podman
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 33492
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Kubernetes
+  url: https://kubernetes.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: kubectl
+  stack:
+  - containers
+  last_commit: '2026-12-10'
+  verified: true
+  note: Standard container orchestrator for clusters
+  search: Kubernetes
+  repo: kubernetes/kubernetes
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 128948
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: K3s
+  url: https://k3s.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: curl -sfL https://get.k3s.io | sh -
+  stack:
+  - kubernetes
+  last_commit: '2026-12-10'
+  verified: true
+  note: Single-binary lightweight Kubernetes for small servers and edge
+  search: K3s lightweight Kubernetes
+  repo: k3s-io/k3s
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 34747
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Nomad
+  url: https://www.nomadproject.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: BUSL-1.1
+  cost: free
+  install: download binary
+  stack:
+  - containers
+  - vm
+  last_commit: '2026-12-07'
+  verified: true
+  note: Simple scheduler for containers and plain binaries; source-available licence
+  search: HashiCorp Nomad
+  repo: hashicorp/nomad
+  license_url: https://github.com/hashicorp/nomad/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 17157
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: NOASSERTION
+- name: Docker Compose
+  url: https://docs.docker.com/compose/
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: docker compose
+  stack:
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Define and run multi-container apps from one YAML file
+  search: Docker Compose
+  repo: docker/compose
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 39252
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Helm
+  url: https://helm.sh
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: brew install helm
+  stack:
+  - kubernetes
+  last_commit: '2026-12-10'
+  verified: true
+  note: Package manager and templating for Kubernetes manifests
+  search: Helm Kubernetes package manager
+  repo: helm/helm
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 30825
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Minikube
+  url: https://minikube.sigs.k8s.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: brew install minikube
+  stack:
+  - kubernetes
+  last_commit: '2026-12-10'
+  verified: true
+  note: Run a local single-node Kubernetes cluster for development
+  search: minikube local Kubernetes
+  repo: kubernetes/minikube
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 32299
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: kind
+  url: https://kind.sigs.k8s.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: go install sigs.k8s.io/kind@latest
+  stack:
+  - kubernetes
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Local Kubernetes clusters using Docker containers as nodes
+  search: kind Kubernetes in Docker
+  repo: kubernetes-sigs/kind
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15685
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Argo CD
+  url: https://argo-cd.readthedocs.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: kubectl apply -n argocd -f install.yaml
+  stack:
+  - kubernetes
+  last_commit: '2026-12-11'
+  verified: true
+  note: GitOps continuous delivery that syncs clusters to Git
+  search: Argo CD GitOps
+  repo: argoproj/argo-cd
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 24793
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Flux
+  url: https://fluxcd.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: brew install fluxcd/tap/flux
+  stack:
+  - kubernetes
+  last_commit: '2026-12-10'
+  verified: true
+  note: GitOps toolkit that keeps Kubernetes in sync with Git
+  search: Flux CD GitOps
+  repo: fluxcd/flux2
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8786
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Lazydocker
+  url: https://github.com/jesseduffield/lazydocker
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: MIT
+  cost: free
+  install: brew install lazydocker
+  stack:
+  - docker
+  last_commit: '2026-11-15'
+  verified: true
+  note: Terminal UI for containers
+  search: lazydocker terminal UI
+  repo: jesseduffield/lazydocker
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 53623
+    pushed: '2026-11-15'
+    archived: false
+    gh_license: MIT
+- name: k9s
+  url: https://k9scli.io
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: brew install k9s
+  stack:
+  - kubernetes
+  last_commit: '2026-12-09'
+  verified: true
+  note: Terminal UI to browse and manage Kubernetes resources
+  search: k9s Kubernetes terminal UI
+  repo: derailed/k9s
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 35294
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Dive
+  url: https://github.com/wagoodman/dive
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: MIT
+  cost: free
+  install: brew install dive
+  stack:
+  - docker
+  last_commit: '2026-12-07'
+  verified: true
+  note: Explore Docker image layers and find wasted space
+  search: dive docker image layers
+  repo: wagoodman/dive
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 54805
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Hadolint
+  url: https://github.com/hadolint/hadolint
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: GPL-3.0
+  cost: free
+  install: brew install hadolint
+  stack:
+  - docker
+  last_commit: '2026-12-08'
+  verified: true
+  note: Dockerfile linter that also checks inline shell with ShellCheck
+  search: hadolint Dockerfile linter
+  repo: hadolint/hadolint
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12573
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: GPL-3.0
+- name: Trivy
+  url: https://trivy.dev
+  branch: deploy
+  subcategory: Containers and orchestration
+  license: Apache-2.0
+  cost: free
+  install: brew install trivy
+  stack:
+  - docker
+  - kubernetes
+  last_commit: '2026-12-10'
+  verified: true
+  note: Scans images
+  search: Trivy vulnerability scanner
+  repo: aquasecurity/trivy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 40141
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: SST
+  url: https://sst.dev
+  branch: deploy
+  subcategory: Serverless and edge
+  license: MIT
+  cost: free
+  install: npx sst init
+  stack:
+  - typescript
+  - aws
+  last_commit: '2026-11-14'
+  verified: true
+  note: Define AWS and Cloudflare infrastructure in TypeScript with live dev
+  search: SST serverless framework
+  repo: sst/sst
+  npm: sst
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26493
+    pushed: '2026-11-14'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-08'
+    npm_weekly: 1975656
+- name: Serverless Framework
+  url: https://www.serverless.com
+  branch: deploy
+  subcategory: Serverless and edge
+  license: MIT
+  cost: freemium
+  install: npm i -g serverless
+  stack:
+  - node
+  - aws
+  last_commit: '2026-12-10'
+  verified: false
+  note: YAML-driven deploys of functions; V4 needs a licence for larger companies
+  search: Serverless Framework
+  repo: serverless/serverless
+  npm: serverless
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 46938
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: null
+    npm_modified: '2026-12-10'
+    npm_weekly: 1800404
+- name: Wrangler
+  url: https://developers.cloudflare.com/workers/wrangler/
+  branch: deploy
+  subcategory: Serverless and edge
+  license: MIT
+  cost: free
+  install: npm i -D wrangler
+  stack:
+  - cloudflare
+  - typescript
+  last_commit: '2026-12-10'
+  verified: false
+  note: CLI to develop and deploy Workers
+  search: Wrangler Cloudflare CLI
+  repo: cloudflare/workers-sdk
+  npm: wrangler
+  problems:
+  - license says 'MIT' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4803
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT OR Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_weekly: 54354868
+- name: Deno
+  url: https://deno.com
+  branch: deploy
+  subcategory: Serverless and edge
+  license: MIT
+  cost: free
+  install: curl -fsSL https://deno.land/install.sh | sh
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: TypeScript runtime with permissions and built-in tooling
+  search: Deno runtime
+  repo: denoland/deno
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 109170
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Vercel Functions
+  url: https://vercel.com/docs/functions
+  branch: deploy
+  subcategory: Serverless and edge
+  license: proprietary
+  cost: freemium
+  install: add files under api/ or app routes
+  stack:
+  - node
+  - edge
+  verified: true
+  note: Serverless and edge functions deployed alongside a Vercel project
+  search: Vercel Functions
+  license_url: https://vercel.com/legal/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Netlify Functions
+  url: https://docs.netlify.com/build/functions/overview/
+  branch: deploy
+  subcategory: Serverless and edge
+  license: proprietary
+  cost: freemium
+  install: add files under netlify/functions
+  stack:
+  - node
+  verified: true
+  note: Serverless functions deployed with a Netlify site
+  search: Netlify Functions
+  license_url: https://www.netlify.com/legal/terms-of-use/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Supabase Edge Functions
+  url: https://supabase.com/edge-functions
+  branch: deploy
+  subcategory: Serverless and edge
+  license: proprietary
+  cost: freemium
+  install: supabase functions new
+  stack:
+  - deno
+  - typescript
+  last_commit: '2026-12-11'
+  verified: false
+  note: Deno-based edge functions next to a Supabase database
+  search: Supabase Edge Functions
+  repo: supabase/supabase
+  license_url: https://supabase.com/terms
+  problems:
+  - license says 'proprietary' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 115966
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: OpenNext
+  url: https://opennext.js.org
+  branch: deploy
+  subcategory: Serverless and edge
+  license: MIT
+  cost: free
+  install: npx create-sst
+  stack:
+  - nextjs
+  - aws
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open adapter that runs Next.js on AWS Lambda and Cloudflare
+  search: OpenNext Next.js AWS
+  repo: opennextjs/opennextjs-aws
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5056
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Nitro
+  url: https://nitro.build
+  branch: deploy
+  subcategory: Serverless and edge
+  license: MIT
+  cost: free
+  install: npx giget nitro
+  stack:
+  - typescript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Server toolkit with deploy presets for many hosts and runtimes
+  search: Nitro server engine deploy presets
+  repo: nitrojs/nitro
+  npm: nitropack
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11590
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_weekly: 4153053
+- name: Terraform
+  url: https://www.terraform.io
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: BUSL-1.1
+  cost: free
+  install: brew install terraform
+  stack:
+  - hcl
+  last_commit: '2026-12-10'
+  verified: true
+  note: Declarative infrastructure provisioning; source-available BUSL licence
+  search: HashiCorp Terraform
+  repo: hashicorp/terraform
+  license_url: https://github.com/hashicorp/terraform/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 50549
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: OpenTofu
+  url: https://opentofu.org
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: MPL-2.0
+  cost: free
+  install: brew install opentofu
+  stack:
+  - hcl
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open source Terraform fork under the Linux Foundation
+  search: OpenTofu Terraform fork
+  repo: opentofu/opentofu
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31162
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MPL-2.0
+- name: Pulumi
+  url: https://www.pulumi.com
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: Apache-2.0
+  cost: freemium
+  install: brew install pulumi
+  stack:
+  - typescript
+  - python
+  - go
+  last_commit: '2026-12-11'
+  verified: true
+  note: Infrastructure as code in general-purpose languages; hosted state has a free tier
+  search: Pulumi infrastructure as code
+  repo: pulumi/pulumi
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 25991
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Ansible
+  url: https://www.ansible.com
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: GPL-3.0
+  cost: free
+  install: pip install ansible
+  stack:
+  - python
+  - yaml
+  last_commit: '2026-12-10'
+  verified: true
+  note: Agentless server configuration and deployment over SSH
+  search: Ansible automation
+  repo: ansible/ansible
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 71779
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-3.0
+- name: AWS CDK
+  url: https://aws.amazon.com/cdk/
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: Apache-2.0
+  cost: free
+  install: npm i -g aws-cdk
+  stack:
+  - typescript
+  - python
+  - aws
+  last_commit: '2026-12-11'
+  verified: true
+  note: Define AWS resources in code that compiles to CloudFormation
+  search: AWS CDK
+  repo: aws/aws-cdk
+  npm: aws-cdk
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13004
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_weekly: 8192768
+- name: Terragrunt
+  url: https://terragrunt.gruntwork.io
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: MIT
+  cost: free
+  install: brew install terragrunt
+  stack:
+  - terraform
+  - opentofu
+  last_commit: '2026-12-10'
+  verified: true
+  note: Wrapper that keeps Terraform configs DRY across environments
+  search: Terragrunt
+  repo: gruntwork-io/terragrunt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9957
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: tflint
+  url: https://github.com/terraform-linters/tflint
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: MPL-2.0
+  cost: free
+  install: brew install tflint
+  stack:
+  - terraform
+  last_commit: '2026-12-06'
+  verified: true
+  note: Linter that finds errors and bad practices in Terraform code
+  search: tflint Terraform linter
+  repo: terraform-linters/tflint
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5871
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MPL-2.0
+- name: Checkov
+  url: https://www.checkov.io
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: Apache-2.0
+  cost: free
+  install: pip install checkov
+  stack:
+  - terraform
+  - kubernetes
+  last_commit: '2026-12-02'
+  verified: true
+  note: Static security scanning of Terraform
+  search: Checkov IaC scanner
+  repo: bridgecrewio/checkov
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9214
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: Apache-2.0
+- name: Spacelift
+  url: https://spacelift.io
+  branch: deploy
+  subcategory: Infrastructure as code
+  license: proprietary
+  cost: freemium
+  install: connect a Git repo
+  stack:
+  - terraform
+  - opentofu
+  - pulumi
+  verified: false
+  note: Hosted CI/CD for infrastructure code with a free tier
+  search: Spacelift IaC platform
+  license_url: https://spacelift.io/terms-of-service
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 500
+- name: GitHub Actions
+  url: https://github.com/features/actions
+  branch: deploy
+  subcategory: CI and automation
+  license: proprietary
+  cost: freemium
+  install: add .github/workflows/*.yml
+  stack:
+  - yaml
+  verified: false
+  note: CI/CD built into GitHub with free minutes for public repos
+  search: GitHub Actions
+  license_url: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+  problems:
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    github_error: 404
+- name: CircleCI
+  url: https://circleci.com
+  branch: deploy
+  subcategory: CI and automation
+  license: proprietary
+  cost: freemium
+  install: add .circleci/config.yml
+  stack:
+  - yaml
+  verified: true
+  note: Hosted CI with a free monthly credit allowance
+  search: CircleCI
+  license_url: https://circleci.com/terms-of-service/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Woodpecker CI
+  url: https://woodpecker-ci.org
+  branch: deploy
+  subcategory: CI and automation
+  license: Apache-2.0
+  cost: free
+  install: docker compose
+  stack:
+  - docker
+  - yaml
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted container-based CI
+  search: Woodpecker CI
+  repo: woodpecker-ci/woodpecker
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8364
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Dagger
+  url: https://dagger.io
+  branch: deploy
+  subcategory: CI and automation
+  license: Apache-2.0
+  cost: free
+  install: curl -fsSL https://dl.dagger.io/dagger/install.sh | sh
+  stack:
+  - go
+  - typescript
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Write pipelines in code that run the same locally and in CI
+  search: Dagger CI pipelines as code
+  repo: dagger/dagger
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16691
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: act
+  url: https://nektosact.com
+  branch: deploy
+  subcategory: CI and automation
+  license: MIT
+  cost: free
+  install: brew install act
+  stack:
+  - docker
+  last_commit: '2026-12-01'
+  verified: true
+  note: Run GitHub Actions workflows locally in Docker
+  search: act run GitHub Actions locally
+  repo: nektos/act
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 72915
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: MIT
+- name: Earthly
+  url: https://earthly.dev
+  branch: deploy
+  subcategory: CI and automation
+  license: MPL-2.0
+  cost: free
+  install: brew install earthly
+  stack:
+  - docker
+  last_commit: '2026-10-26'
+  verified: true
+  note: Containerised builds with Dockerfile-like syntax; check maintenance status before adopting
+  search: Earthly build
+  repo: earthly/earthly
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12054
+    pushed: '2026-10-26'
+    archived: false
+    gh_license: MPL-2.0
+- name: Jenkins
+  url: https://www.jenkins.io
+  branch: deploy
+  subcategory: CI and automation
+  license: MIT
+  cost: free
+  install: docker run jenkins/jenkins:lts
+  stack:
+  - java
+  last_commit: '2026-12-11'
+  verified: true
+  note: Long-standing self-hosted automation server with many plugins
+  search: Jenkins CI
+  repo: jenkinsci/jenkins
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26869
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Forgejo
+  url: https://forgejo.org
+  branch: deploy
+  subcategory: CI and automation
+  license: GPL-3.0
+  cost: free
+  install: docker or binary
+  stack:
+  - go
+  verified: false
+  note: Community Gitea fork with built-in Actions CI
+  search: Forgejo git forge
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: Buildkite
+  url: https://buildkite.com
+  branch: deploy
+  subcategory: CI and automation
+  license: proprietary
+  cost: freemium
+  install: install buildkite-agent
+  stack:
+  - yaml
+  verified: true
+  note: Hosted pipeline control with your own build agents; free personal plan
+  search: Buildkite CI
+  license_url: https://buildkite.com/terms-of-service
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Codemagic
+  url: https://codemagic.io
+  branch: deploy
+  subcategory: CI and automation
+  license: proprietary
+  cost: freemium
+  install: add codemagic.yaml
+  stack:
+  - flutter
+  - react-native
+  - ios
+  - android
+  verified: true
+  note: CI/CD for mobile apps with free build minutes
+  search: Codemagic mobile CI
+  license_url: https://codemagic.io/terms/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Nx Cloud
+  url: https://nx.dev/ci
+  branch: deploy
+  subcategory: CI and automation
+  license: proprietary
+  cost: freemium
+  install: npx nx connect
+  stack:
+  - monorepo
+  - javascript
+  verified: true
+  note: Remote caching and distributed task execution for monorepos
+  search: Nx Cloud remote cache
+  license_url: https://nx.app/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: n8n
+  url: https://n8n.io
+  branch: deploy
+  subcategory: CI and automation
+  license: Sustainable Use License
+  cost: freemium
+  install: npx n8n
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: false
+  note: Self-hostable workflow automation; fair-code licence limits commercial resale
+  search: n8n workflow automation
+  repo: n8n-io/n8n
+  npm: n8n
+  license_url: https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+  problems:
+  - license says 'Sustainable Use License' but npm_license is SEE LICENSE IN LICENSE.md
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 213794
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-12-10'
+    npm_weekly: 126680
+- name: Healthchecks
+  url: https://healthchecks.io
+  branch: deploy
+  subcategory: CI and automation
+  license: BSD-3-Clause
+  cost: freemium
+  install: docker or hosted
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Cron job and scheduled task monitoring via ping URLs
+  search: Healthchecks cron monitoring
+  repo: healthchecks/healthchecks
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10601
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Cloudflare
+  url: https://www.cloudflare.com
+  branch: deploy
+  subcategory: DNS
+  license: proprietary
+  cost: freemium
+  install: change nameservers
+  stack:
+  - dns
+  - cdn
+  verified: true
+  note: Free DNS
+  search: Cloudflare DNS CDN
+  license_url: https://www.cloudflare.com/terms/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Bunny.net
+  url: https://bunny.net
+  branch: deploy
+  subcategory: DNS
+  license: proprietary
+  cost: paid
+  install: create a pull zone
+  stack:
+  - cdn
+  - storage
+  verified: true
+  note: Low-cost pay-as-you-go CDN
+  search: Bunny CDN
+  license_url: https://bunny.net/tos/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: deSEC
+  url: https://desec.io
+  branch: deploy
+  subcategory: DNS
+  license: MIT
+  cost: free
+  install: register at desec.io
+  stack:
+  - dns
+  last_commit: '2026-12-07'
+  verified: true
+  note: Free non-profit DNS hosting with DNSSEC and an API
+  search: deSEC free DNS hosting
+  repo: desec-io/desec-stack
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 719
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Porkbun
+  url: https://porkbun.com
+  branch: deploy
+  subcategory: DNS
+  license: proprietary
+  cost: paid
+  install: register a domain
+  stack:
+  - domains
+  verified: false
+  note: Low-price domain registrar with free WHOIS privacy and SSL
+  search: Porkbun domain registrar
+  license_url: https://porkbun.com/legal/tos
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Namecheap
+  url: https://www.namecheap.com
+  branch: deploy
+  subcategory: DNS
+  license: proprietary
+  cost: paid
+  install: register a domain
+  stack:
+  - domains
+  verified: false
+  note: Domain registrar with free WHOIS privacy
+  search: Namecheap domains
+  license_url: https://www.namecheap.com/legal/universal-terms/
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: DNSControl
+  url: https://docs.dnscontrol.org
+  branch: deploy
+  subcategory: DNS
+  license: MIT
+  cost: free
+  install: brew install dnscontrol
+  stack:
+  - dns
+  last_commit: '2026-12-10'
+  verified: true
+  note: Manage DNS records from code across many providers
+  search: DNSControl
+  repo: StackExchange/dnscontrol
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4028
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Tailscale
+  url: https://tailscale.com
+  branch: deploy
+  subcategory: DNS
+  license: BSD-3-Clause
+  cost: freemium
+  install: curl -fsSL https://tailscale.com/install.sh | sh
+  stack:
+  - networking
+  last_commit: '2026-12-11'
+  verified: true
+  note: WireGuard mesh VPN to reach servers privately; free personal plan
+  search: Tailscale VPN
+  repo: tailscale/tailscale
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 40725
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Cloudflare Tunnel
+  url: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+  branch: deploy
+  subcategory: DNS
+  license: Apache-2.0
+  cost: free
+  install: brew install cloudflared
+  stack:
+  - networking
+  last_commit: '2026-12-10'
+  verified: true
+  note: Expose a local service to the internet without opening ports
+  search: Cloudflare Tunnel cloudflared
+  repo: cloudflare/cloudflared
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17037
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Let's Encrypt
+  url: https://letsencrypt.org
+  branch: deploy
+  subcategory: SSL and reverse proxy
+  license: proprietary
+  cost: free
+  install: use certbot or an ACME client
+  stack:
+  - ssl
+  verified: true
+  note: Free automated TLS certificates from a non-profit CA
+  search: Let's Encrypt free certificates
+  license_url: https://letsencrypt.org/repository/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Caddy
+  url: https://caddyserver.com
+  branch: deploy
+  subcategory: SSL and reverse proxy
+  license: Apache-2.0
+  cost: free
+  install: brew install caddy
+  stack:
+  - go
+  last_commit: '2026-12-02'
+  verified: true
+  note: Web server and reverse proxy with automatic HTTPS
+  search: Caddy web server
+  repo: caddyserver/caddy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 80187
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: Apache-2.0
+- name: Traefik
+  url: https://traefik.io/traefik/
+  branch: deploy
+  subcategory: SSL and reverse proxy
+  license: MIT
+  cost: free
+  install: docker run traefik
+  stack:
+  - docker
+  - kubernetes
+  last_commit: '2026-12-10'
+  verified: true
+  note: Reverse proxy that configures itself from Docker and Kubernetes labels
+  search: Traefik proxy
+  repo: traefik/traefik
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 66085
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Certbot
+  url: https://certbot.eff.org
+  branch: deploy
+  subcategory: SSL and reverse proxy
+  license: Apache-2.0
+  cost: free
+  install: snap install --classic certbot
+  stack:
+  - ssl
+  - nginx
+  - apache
+  last_commit: '2026-12-10'
+  verified: false
+  note: EFF ACME client for issuing and renewing Let's Encrypt certificates
+  search: Certbot
+  repo: certbot/certbot
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 33380
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Nginx Proxy Manager
+  url: https://nginxproxymanager.com
+  branch: deploy
+  subcategory: SSL and reverse proxy
+  license: MIT
+  cost: free
+  install: docker compose up -d
+  stack:
+  - docker
+  - nginx
+  last_commit: '2026-12-07'
+  verified: true
+  note: Web UI for nginx proxy hosts with Let's Encrypt
+  search: Nginx Proxy Manager
+  repo: NginxProxyManager/nginx-proxy-manager
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 35006
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: acme.sh
+  url: https://acme.sh
+  branch: deploy
+  subcategory: SSL and reverse proxy
+  license: GPL-3.0
+  cost: free
+  install: curl https://get.acme.sh | sh
+  stack:
+  - shell
+  last_commit: '2026-12-10'
+  verified: true
+  note: Pure shell ACME client with many DNS provider plugins
+  search: acme.sh ACME client
+  repo: acmesh-official/acme.sh
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 48044
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-3.0
+- name: mkcert
+  url: https://github.com/FiloSottile/mkcert
+  branch: deploy
+  subcategory: SSL and reverse proxy
+  license: BSD-3-Clause
+  cost: free
+  install: brew install mkcert
+  stack:
+  - dev
+  last_commit: '2024-08-13'
+  verified: false
+  note: Locally trusted HTTPS certificates for development
+  search: mkcert local certificates
+  repo: FiloSottile/mkcert
+  problems:
+  - no updates for 850 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 60118
+    pushed: '2024-08-13'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: release-it
+  url: https://github.com/release-it/release-it
+  branch: deploy
+  subcategory: Preview and release
+  license: MIT
+  cost: free
+  install: npm i -D release-it
+  stack:
+  - javascript
+  last_commit: '2026-12-06'
+  verified: true
+  note: Bump versions
+  search: release-it
+  repo: release-it/release-it
+  npm: release-it
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9085
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-06'
+    npm_weekly: 1058781
+- name: pkg.pr.new
+  url: https://github.com/stackblitz-labs/pkg.pr.new
+  branch: deploy
+  subcategory: Preview and release
+  license: MIT
+  cost: free
+  install: npx pkg-pr-new publish
+  stack:
+  - npm
+  last_commit: '2026-11-28'
+  verified: true
+  note: Installable preview builds of npm packages from pull requests
+  search: pkg.pr.new continuous releases
+  repo: stackblitz-labs/pkg.pr.new
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1931
+    pushed: '2026-11-28'
+    archived: false
+    gh_license: MIT
+- name: GoReleaser
+  url: https://goreleaser.com
+  branch: deploy
+  subcategory: Preview and release
+  license: MIT
+  cost: freemium
+  install: brew install goreleaser
+  stack:
+  - go
+  last_commit: '2026-12-11'
+  verified: true
+  note: Build and publish Go binaries
+  search: GoReleaser
+  repo: goreleaser/goreleaser
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16206
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: unlighthouse
+  url: https://unlighthouse.dev
+  branch: deploy
+  subcategory: SEO and sharing
+  license: MIT
+  cost: free
+  install: npx unlighthouse --site https://example.com
+  stack:
+  - lighthouse
+  last_commit: '2026-12-11'
+  verified: true
+  note: Runs Lighthouse across every page of a site and reports in one view
+  search: unlighthouse
+  repo: harlan-zw/unlighthouse
+  npm: unlighthouse
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4991
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-20'
+    npm_weekly: 40230
+- name: Lighthouse
+  url: https://developer.chrome.com/docs/lighthouse/overview
+  branch: deploy
+  subcategory: SEO and sharing
+  license: Apache-2.0
+  cost: free
+  install: npm i -g lighthouse
+  stack:
+  - web
+  last_commit: '2026-12-11'
+  verified: true
+  note: Audits performance
+  search: Lighthouse audits
+  repo: GoogleChrome/lighthouse
+  npm: lighthouse
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31356
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Nuxt SEO
+  url: https://nuxtseo.com
+  branch: deploy
+  subcategory: SEO and sharing
+  license: MIT
+  cost: free
+  install: npx nuxi module add seo
+  stack:
+  - nuxt
+  last_commit: '2026-12-10'
+  verified: true
+  note: Sitemap
+  search: Nuxt SEO module
+  repo: harlan-zw/nuxt-seo
+  npm: '@nuxtjs/seo'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1465
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 173211
+- name: astro-seo
+  url: https://github.com/jonasmerlin/astro-seo
+  branch: deploy
+  subcategory: SEO and sharing
+  license: MIT
+  cost: free
+  install: npm i astro-seo
+  stack:
+  - astro
+  last_commit: '2026-08-28'
+  verified: true
+  note: Component for meta
+  search: astro-seo
+  repo: jonasmerlin/astro-seo
+  npm: astro-seo
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1428
+    pushed: '2026-08-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-28'
+    npm_weekly: 151131
+- name: Open Graph Protocol
+  url: https://ogp.me
+  branch: deploy
+  subcategory: SEO and sharing
+  license: proprietary
+  cost: free
+  install: add og meta tags
+  stack:
+  - html
+  verified: true
+  note: Reference for the og meta tags used for link previews
+  search: Open Graph protocol
+  license_url: https://ogp.me
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Schema.org
+  url: https://schema.org
+  branch: deploy
+  subcategory: SEO and sharing
+  license: CC-BY-SA-3.0
+  cost: free
+  install: add JSON-LD
+  stack:
+  - html
+  last_commit: '2026-12-09'
+  verified: false
+  note: Vocabulary reference for JSON-LD structured data
+  search: Schema.org structured data
+  repo: schemaorg/schemaorg
+  license_url: https://schema.org/docs/terms.html
+  problems:
+  - license says 'CC-BY-SA-3.0' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 6335
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Rich Results Test
+  url: https://search.google.com/test/rich-results
+  branch: deploy
+  subcategory: SEO and sharing
+  license: proprietary
+  cost: free
+  install: paste a URL
+  stack:
+  - seo
+  verified: true
+  note: Checks whether a page's structured data is eligible for rich results
+  search: Google Rich Results Test
+  license_url: https://policies.google.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Unhead
+  url: https://unhead.unjs.io
+  branch: deploy
+  subcategory: SEO and sharing
+  license: MIT
+  cost: free
+  install: npm i unhead
+  stack:
+  - vue
+  - react
+  - svelte
+  last_commit: '2026-12-11'
+  verified: true
+  note: Framework-agnostic manager for head tags and SEO meta
+  search: Unhead head manager
+  repo: unjs/unhead
+  npm: unhead
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1318
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_error: 429
+- name: Cachet
+  url: https://cachethq.io
+  branch: deploy
+  subcategory: Uptime and status
+  license: BSD-3-Clause
+  cost: free
+  install: composer or docker
+  stack:
+  - php
+  - laravel
+  last_commit: '2026-12-10'
+  verified: false
+  note: Open source status page system
+  search: Cachet status page
+  repo: cachethq/cachet
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15271
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Gatus
+  url: https://gatus.io
+  branch: deploy
+  subcategory: Uptime and status
+  license: Apache-2.0
+  cost: free
+  install: docker run twinproduction/gatus
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-02'
+  verified: true
+  note: Config-file driven health checks with a status page
+  search: Gatus health dashboard
+  repo: TwiN/gatus
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13099
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: Apache-2.0
+- name: Checkly
+  url: https://www.checklyhq.com
+  branch: deploy
+  subcategory: Uptime and status
+  license: proprietary
+  cost: freemium
+  install: npm create checkly
+  stack:
+  - playwright
+  last_commit: '2026-12-10'
+  verified: false
+  note: Synthetic monitoring written as Playwright code
+  search: Checkly monitoring as code
+  repo: checkly/checkly-cli
+  npm: checkly
+  license_url: https://www.checklyhq.com/terms/
+  problems:
+  - license says 'proprietary' but gh_license is Apache-2.0
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 97
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: UptimeRobot
+  url: https://uptimerobot.com
+  branch: deploy
+  subcategory: Uptime and status
+  license: proprietary
+  cost: freemium
+  install: add a monitor
+  stack:
+  - monitoring
+  verified: true
+  note: Hosted uptime checks with a free plan and status pages
+  search: UptimeRobot
+  license_url: https://uptimerobot.com/terms/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Upptime
+  url: https://upptime.js.org
+  branch: deploy
+  subcategory: Uptime and status
+  license: MIT
+  cost: free
+  install: use the template repository
+  stack:
+  - github-actions
+  last_commit: '2026-12-10'
+  verified: true
+  note: Uptime monitor and status page run entirely on GitHub Actions and Pages
+  search: Upptime GitHub status page
+  repo: upptime/upptime
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17229
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Instatus
+  url: https://instatus.com
+  branch: deploy
+  subcategory: Uptime and status
+  license: proprietary
+  cost: freemium
+  install: create a status page
+  stack:
+  - saas
+  verified: false
+  note: Hosted status page service with a free plan
+  search: Instatus status page
+  license_url: https://instatus.com/terms
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Railway CLI
+  url: https://github.com/railwayapp/cli
+  branch: deploy
+  subcategory: Hosting
+  license: ISC (CLI); Railway hosting is paid after a trial
+  cost: paid
+  install: npm i -g @railway/cli
+  last_commit: '2026-12-10'
+  verified: false
+  note: you need a backend, worker or database running next to your app without managing servers Pricing page not checked yet.
+  search: Railway app hosting CLI
+  repo: railwayapp/cli
+  npm: '@railway/cli'
+  problems:
+  - license says 'ISC (CLI); Railway hosting is paid after a trial' but gh_license is MIT
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 634
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: ISC
+    npm_modified: '2026-12-10'
+    npm_weekly: 447060
+- name: Codeberg Pages
+  url: https://codeberg.page/
+  branch: deploy
+  subcategory: Hosting
+  license: free (non-profit service)
+  cost: free
+  verified: false
+  note: you want free static hosting from a Codeberg repo instead of GitHub
+  search: Codeberg Pages static hosting
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: GitLab CI/CD
+  url: https://about.gitlab.com/
+  branch: deploy
+  subcategory: CI and automation
+  license: free tier, then paid
+  cost: paid
+  verified: false
+  note: your code lives on GitLab and you want built-in pipelines Free tier compute minutes not checked yet.
+  search: GitLab CI/CD pipelines
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200

@@ -785,3 +785,1146 @@ entries:
     checked: '2026-11-27'
     link: 200
     license_link: 200
+- name: pdfmake
+  url: https://pdfmake.github.io/docs/
+  branch: pdf-print
+  subcategory: PDF libraries by language
+  license: MIT
+  cost: free
+  install: npm i pdfmake
+  stack:
+  - javascript
+  - node
+  last_commit: '2026-12-08'
+  verified: true
+  note: Declarative JSON-style document definitions to PDF in browser or Node
+  search: pdfmake PDF libraries by language
+  repo: bpampuch/pdfmake
+  npm: pdfmake
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12379
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-04'
+    npm_error: 429
+- name: jsPDF
+  url: https://github.com/parallax/jsPDF
+  branch: pdf-print
+  subcategory: PDF libraries by language
+  license: MIT
+  cost: free
+  install: npm i jspdf
+  stack:
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Client-side PDF generation with a drawing API, plus HTML rendering via html2canvas
+  search: jsPDF PDF libraries by language
+  repo: parallax/jsPDF
+  npm: jspdf
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31321
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-03-17'
+    npm_error: 429
+- name: PDFKit
+  url: https://pdfkit.org
+  branch: pdf-print
+  subcategory: PDF libraries by language
+  license: MIT
+  cost: free
+  install: npm i pdfkit
+  stack:
+  - node
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Low-level PDF drawing and text API for Node and browser
+  search: PDFKit PDF libraries by language
+  repo: foliojs/pdfkit
+  npm: pdfkit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10743
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-20'
+    npm_error: 429
+- name: ReportLab
+  url: https://www.reportlab.com/opensource/
+  branch: pdf-print
+  subcategory: PDF libraries by language
+  license: BSD-3-Clause
+  cost: free
+  install: pip install reportlab
+  stack:
+  - python
+  verified: false
+  note: Python PDF toolkit for programmatic reports; paid PLUS edition exists separately
+  search: ReportLab PDF libraries by language
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: fpdf2
+  url: https://github.com/py-pdf/fpdf2
+  branch: pdf-print
+  subcategory: PDF libraries by language
+  license: LGPL-3.0
+  cost: free
+  install: pip install fpdf2
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Simple Python PDF generation with HTML subset and Unicode fonts; LGPL, install-only
+  search: fpdf2 PDF libraries by language
+  repo: py-pdf/fpdf2
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1561
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: LGPL-3.0
+- name: dompdf
+  url: https://github.com/dompdf/dompdf
+  branch: pdf-print
+  subcategory: PDF libraries by language
+  license: LGPL-2.1
+  cost: free
+  install: composer require dompdf/dompdf
+  stack:
+  - php
+  last_commit: '2026-12-08'
+  verified: true
+  note: HTML and CSS 2.1 to PDF in PHP; LGPL, install-only
+  search: dompdf PDF libraries by language
+  repo: dompdf/dompdf
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11223
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: LGPL-2.1
+- name: mPDF
+  url: https://mpdf.github.io
+  branch: pdf-print
+  subcategory: PDF libraries by language
+  license: GPL-2.0
+  cost: free
+  install: composer require mpdf/mpdf
+  stack:
+  - php
+  last_commit: '2026-12-08'
+  verified: true
+  note: PHP HTML to PDF with good UTF-8 and RTL support; GPL, install-only
+  search: mPDF PDF libraries by language
+  repo: mpdf/mpdf
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4706
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: GPL-2.0
+- name: TCPDF
+  url: https://tcpdf.org
+  branch: pdf-print
+  subcategory: PDF libraries by language
+  license: LGPL-3.0
+  cost: free
+  install: composer require tecnickcom/tcpdf
+  stack:
+  - php
+  last_commit: '2026-12-05'
+  verified: false
+  note: Older PHP PDF generator with barcodes and signing; LGPL, install-only
+  search: TCPDF PDF libraries by language
+  repo: tecnickcom/TCPDF
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4513
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: NOASSERTION
+- name: wkhtmltopdf
+  url: https://wkhtmltopdf.org
+  branch: pdf-print
+  subcategory: HTML to PDF engines
+  license: LGPL-3.0
+  cost: free
+  install: download from wkhtmltopdf.org
+  stack:
+  - cli
+  last_commit: '2022-11-22'
+  verified: false
+  note: Archived Qt WebKit HTML to PDF CLI; old CSS support, avoid for new work
+  search: wkhtmltopdf HTML to PDF engines
+  repo: wkhtmltopdf/wkhtmltopdf
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14539
+    pushed: '2022-11-22'
+    archived: true
+    gh_license: LGPL-3.0
+- name: MuPDF.js
+  url: https://github.com/ArtifexSoftware/mupdf.js
+  branch: pdf-print
+  subcategory: PDF viewing and rendering
+  license: AGPL-3.0
+  cost: free
+  install: npm i mupdf
+  stack:
+  - javascript
+  - wasm
+  last_commit: '2026-07-01'
+  verified: true
+  note: MuPDF compiled to WebAssembly for render, text and edit; AGPL, install-only, commercial licence from Artifex
+  search: MuPDF.js PDF viewing and rendering
+  repo: ArtifexSoftware/mupdf.js
+  npm: mupdf
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 615
+    pushed: '2026-07-01'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_license: AGPL-3.0-or-later
+    npm_modified: '2026-11-09'
+    npm_weekly: 1466682
+- name: Poppler
+  url: https://poppler.freedesktop.org
+  branch: pdf-print
+  subcategory: PDF viewing and rendering
+  license: GPL-2.0-or-later
+  cost: free
+  install: apt install poppler-utils
+  stack:
+  - cli
+  - c++
+  verified: false
+  note: pdftotext, pdftoppm, pdfimages and other CLI tools; GPL, install-only
+  search: Poppler PDF viewing and rendering
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: pdfminer.six
+  url: https://github.com/pdfminer/pdfminer.six
+  branch: pdf-print
+  subcategory: Extraction
+  license: MIT
+  cost: free
+  install: pip install pdfminer.six
+  stack:
+  - python
+  last_commit: '2026-11-23'
+  verified: true
+  note: Pure Python text and layout extraction that pdfplumber builds on
+  search: pdfminer.six Extraction
+  repo: pdfminer/pdfminer.six
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7065
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: MIT
+- name: Tabula
+  url: https://tabula.technology
+  branch: pdf-print
+  subcategory: Extraction
+  license: MIT
+  cost: free
+  install: download from tabula.technology
+  stack:
+  - desktop
+  - java
+  last_commit: '2025-03-14'
+  verified: false
+  note: Desktop app for pulling tables out of text-based PDFs into CSV
+  search: Tabula Extraction
+  repo: tabulapdf/tabula
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7504
+    pushed: '2025-03-14'
+    archived: false
+    gh_license: MIT
+- name: GROBID
+  url: https://github.com/kermitt2/grobid
+  branch: pdf-print
+  subcategory: Extraction
+  license: Apache-2.0
+  cost: free
+  install: docker run grobid/grobid
+  stack:
+  - java
+  - docker
+  last_commit: '2026-12-09'
+  verified: true
+  note: Extracts structured metadata, references and body from scholarly PDFs to TEI XML
+  search: GROBID Extraction
+  repo: kermitt2/grobid
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5261
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: PDF-Extract-Kit
+  url: https://github.com/opendatalab/pdf-extract-kit
+  branch: pdf-print
+  subcategory: Extraction
+  license: AGPL-3.0
+  cost: free
+  install: git clone then pip install -r requirements.txt
+  stack:
+  - python
+  last_commit: '2025-01-03'
+  verified: false
+  note: Layout, formula and table models used by MinerU; AGPL, install-only
+  search: PDF-Extract-Kit Extraction
+  repo: opendatalab/pdf-extract-kit
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10085
+    pushed: '2025-01-03'
+    archived: false
+    gh_license: AGPL-3.0
+- name: EasyOCR
+  url: https://github.com/JaidedAI/EasyOCR
+  branch: pdf-print
+  subcategory: OCR
+  license: Apache-2.0
+  cost: free
+  install: pip install easyocr
+  stack:
+  - python
+  last_commit: '2026-11-13'
+  verified: true
+  note: Python OCR for 80+ languages on PyTorch
+  search: EasyOCR OCR
+  repo: JaidedAI/EasyOCR
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 30204
+    pushed: '2026-11-13'
+    archived: false
+    gh_license: Apache-2.0
+- name: Surya
+  url: https://github.com/datalab-to/surya
+  branch: pdf-print
+  subcategory: OCR
+  license: GPL-3.0
+  cost: freemium
+  install: pip install surya-ocr
+  stack:
+  - python
+  last_commit: '2026-12-08'
+  verified: false
+  note: OCR, layout and table detection in 90+ languages; GPL code, model weights have their own limits for commercial use, install-only
+  search: Surya OCR
+  repo: datalab-to/surya
+  problems:
+  - license says 'GPL-3.0' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 21671
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: Apache-2.0
+- name: DocuSeal
+  url: https://www.docuseal.com
+  branch: pdf-print
+  subcategory: Signing and forms
+  license: AGPL-3.0
+  cost: freemium
+  install: docker run docuseal/docuseal
+  stack:
+  - ruby
+  - docker
+  last_commit: '2026-12-07'
+  verified: true
+  note: Self-hosted document signing and fillable forms; AGPL, install-only, hosted plans available
+  search: DocuSeal Signing and forms
+  repo: docusealco/docuseal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 19317
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Documenso
+  url: https://documenso.com
+  branch: pdf-print
+  subcategory: Signing and forms
+  license: AGPL-3.0
+  cost: freemium
+  install: docker compose up
+  stack:
+  - typescript
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open-source DocuSign alternative with self-host option; AGPL, install-only
+  search: Documenso Signing and forms
+  repo: documenso/documenso
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16063
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: OpenSign
+  url: https://www.opensignlabs.com
+  branch: pdf-print
+  subcategory: Signing and forms
+  license: AGPL-3.0
+  cost: freemium
+  install: docker compose up
+  stack:
+  - javascript
+  - docker
+  last_commit: '2026-12-09'
+  verified: false
+  note: Self-hostable e-signature app with templates and bulk send; AGPL, install-only
+  search: OpenSign Signing and forms
+  repo: OpenSignLabs/OpenSign
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7419
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+- name: SignServer
+  url: https://www.signserver.org
+  branch: pdf-print
+  subcategory: Signing and forms
+  license: LGPL-2.1-or-later
+  cost: free
+  install: download from signserver.org
+  stack:
+  - java
+  verified: false
+  note: Server for signing PDFs and other documents with timestamping; LGPL, install-only
+  search: SignServer Signing and forms
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: Ghostscript
+  url: https://ghostscript.com
+  branch: pdf-print
+  subcategory: PDF command-line tools
+  license: AGPL-3.0
+  cost: free
+  install: apt install ghostscript
+  stack:
+  - cli
+  last_commit: '2026-12-10'
+  verified: false
+  note: PDF and PostScript interpreter, common for compress and PDF/A conversion; AGPL, install-only
+  search: Ghostscript PDF command-line tools
+  repo: ArtifexSoftware/ghostpdl
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 322
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: PDFsam Basic
+  url: https://pdfsam.org
+  branch: pdf-print
+  subcategory: PDF desktop tools
+  license: AGPL-3.0
+  cost: freemium
+  install: download from pdfsam.org
+  stack:
+  - desktop
+  - java
+  verified: false
+  note: Desktop split, merge, rotate and extract; AGPL, install-only, paid Enhanced edition
+  search: PDFsam Basic PDF desktop tools
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: Calibre
+  url: https://calibre-ebook.com
+  branch: pdf-print
+  subcategory: E-books
+  license: GPL-3.0
+  cost: free
+  install: download from calibre-ebook.com
+  stack:
+  - desktop
+  - cli
+  last_commit: '2026-12-11'
+  verified: true
+  note: E-book manager and ebook-convert CLI between EPUB, MOBI, PDF; GPL, install-only
+  search: Calibre E-books
+  repo: kovidgoyal/calibre
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26688
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: GPL-3.0
+- name: mdBook
+  url: https://rust-lang.github.io/mdBook/
+  branch: pdf-print
+  subcategory: E-books
+  license: MPL-2.0
+  cost: free
+  install: cargo install mdbook
+  stack:
+  - rust
+  last_commit: '2026-12-10'
+  verified: true
+  note: Builds a book from Markdown into HTML; PDF needs a separate backend
+  search: mdBook E-books
+  repo: rust-lang/mdBook
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22366
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MPL-2.0
+- name: epub.js
+  url: https://github.com/futurepress/epub.js
+  branch: pdf-print
+  subcategory: E-books
+  license: BSD-2-Clause
+  cost: free
+  install: npm i epubjs
+  stack:
+  - javascript
+  last_commit: '2026-03-24'
+  verified: true
+  note: Renders EPUB files in the browser
+  search: epub.js E-books
+  repo: futurepress/epub.js
+  npm: epubjs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6968
+    pushed: '2026-03-24'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-2-Clause
+    npm_modified: '2023-09-26'
+    npm_error: 429
+- name: Calibre-Web
+  url: https://github.com/janeczku/calibre-web
+  branch: pdf-print
+  subcategory: E-books
+  license: GPL-3.0
+  cost: free
+  install: docker pull ghcr.io/linuxserver/calibre-web
+  stack:
+  - python
+  - docker
+  last_commit: '2026-12-08'
+  verified: true
+  note: Web UI for browsing and reading a Calibre library; GPL, install-only
+  search: Calibre-Web E-books
+  repo: janeczku/calibre-web
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18674
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: GPL-3.0
+- name: docx
+  url: https://docx.js.org
+  branch: pdf-print
+  subcategory: Office documents
+  license: MIT
+  cost: free
+  install: npm i docx
+  stack:
+  - javascript
+  - node
+  last_commit: '2026-12-05'
+  verified: true
+  note: Builds .docx files declaratively in Node or browser
+  search: docx Office documents
+  repo: dolanmiu/docx
+  npm: docx
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6029
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-28'
+    npm_error: 429
+- name: ExcelJS
+  url: https://github.com/exceljs/exceljs
+  branch: pdf-print
+  subcategory: Office documents
+  license: MIT
+  cost: free
+  install: npm i exceljs
+  stack:
+  - javascript
+  - node
+  last_commit: '2025-01-21'
+  verified: false
+  note: Read, write and style .xlsx workbooks with streaming support
+  search: ExcelJS Office documents
+  repo: exceljs/exceljs
+  npm: exceljs
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15530
+    pushed: '2025-01-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-12-20'
+    npm_error: 429
+- name: SheetJS Community Edition
+  url: https://sheetjs.com
+  branch: pdf-print
+  subcategory: Office documents
+  license: Apache-2.0
+  cost: freemium
+  install: npm i https://cdn.sheetjs.com/xlsx-latest/xlsx-latest.tgz
+  stack:
+  - javascript
+  last_commit: '2024-04-18'
+  verified: false
+  note: Parse and write spreadsheets in many formats; npm registry copy is outdated, Pro edition is paid
+  search: SheetJS Community Edition Office documents
+  repo: SheetJS/sheetjs
+  npm: xlsx
+  problems:
+  - no updates for 967 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 36336
+    pushed: '2024-04-18'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-07-17'
+    npm_weekly: 14588348
+- name: python-docx
+  url: https://python-docx.readthedocs.io
+  branch: pdf-print
+  subcategory: Office documents
+  license: MIT
+  cost: free
+  install: pip install python-docx
+  stack:
+  - python
+  last_commit: '2026-08-01'
+  verified: true
+  note: Create and edit Word .docx files from Python
+  search: python-docx Office documents
+  repo: python-openxml/python-docx
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5786
+    pushed: '2026-08-01'
+    archived: false
+    gh_license: MIT
+- name: python-pptx
+  url: https://python-pptx.readthedocs.io
+  branch: pdf-print
+  subcategory: Office documents
+  license: MIT
+  cost: free
+  install: pip install python-pptx
+  stack:
+  - python
+  last_commit: '2024-08-07'
+  verified: false
+  note: Create and edit PowerPoint .pptx files from Python
+  search: python-pptx Office documents
+  repo: scanny/python-pptx
+  problems:
+  - no updates for 856 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3609
+    pushed: '2024-08-07'
+    archived: false
+    gh_license: MIT
+- name: openpyxl
+  url: https://openpyxl.readthedocs.io
+  branch: pdf-print
+  subcategory: Office documents
+  license: MIT
+  cost: free
+  install: pip install openpyxl
+  stack:
+  - python
+  verified: false
+  note: Read and write .xlsx files in Python, including formulas and charts
+  search: openpyxl Office documents
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: XlsxWriter
+  url: https://xlsxwriter.readthedocs.io
+  branch: pdf-print
+  subcategory: Office documents
+  license: BSD-2-Clause
+  cost: free
+  install: pip install XlsxWriter
+  stack:
+  - python
+  last_commit: '2026-12-06'
+  verified: true
+  note: Write-only .xlsx generator with charts and formatting
+  search: XlsxWriter Office documents
+  repo: jmcnamara/XlsxWriter
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4003
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: BSD-2-Clause
+- name: PptxGenJS
+  url: https://gitbrent.github.io/PptxGenJS/
+  branch: pdf-print
+  subcategory: Office documents
+  license: MIT
+  cost: free
+  install: npm i pptxgenjs
+  stack:
+  - javascript
+  last_commit: '2025-11-28'
+  verified: false
+  note: Generate .pptx decks in browser or Node
+  search: PptxGenJS Office documents
+  repo: gitbrent/PptxGenJS
+  npm: pptxgenjs
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6460
+    pushed: '2025-11-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-06-26'
+    npm_error: 429
+- name: LibreOffice
+  url: https://www.libreoffice.org
+  branch: pdf-print
+  subcategory: Office documents
+  license: MPL-2.0
+  cost: free
+  install: download from libreoffice.org
+  stack:
+  - desktop
+  - cli
+  verified: false
+  note: soffice --headless converts docx, xlsx, pptx to PDF
+  search: LibreOffice Office documents
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: bwip-js
+  url: https://github.com/metafloor/bwip-js
+  branch: pdf-print
+  subcategory: Barcode and QR
+  license: MIT
+  cost: free
+  install: npm i bwip-js
+  stack:
+  - javascript
+  - node
+  last_commit: '2026-08-19'
+  verified: true
+  note: Barcode Writer in Pure JavaScript supporting 100+ symbologies
+  search: bwip-js Barcode and QR
+  repo: metafloor/bwip-js
+  npm: bwip-js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2436
+    pushed: '2026-08-19'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-08-19'
+    npm_error: 429
+- name: node-qrcode
+  url: https://github.com/soldair/node-qrcode
+  branch: pdf-print
+  subcategory: Barcode and QR
+  license: MIT
+  cost: free
+  install: npm i qrcode
+  stack:
+  - javascript
+  - node
+  last_commit: '2024-08-23'
+  verified: false
+  note: QR code generator to canvas, SVG, PNG or terminal
+  search: node-qrcode Barcode and QR
+  repo: soldair/node-qrcode
+  npm: qrcode
+  problems:
+  - no updates for 840 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8196
+    pushed: '2024-08-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-11-13'
+    npm_error: 429
+- name: JsBarcode
+  url: https://github.com/lindell/JsBarcode
+  branch: pdf-print
+  subcategory: Barcode and QR
+  license: MIT
+  cost: free
+  install: npm i jsbarcode
+  stack:
+  - javascript
+  last_commit: '2026-06-23'
+  verified: true
+  note: Generates 1D barcodes to SVG or canvas
+  search: JsBarcode Barcode and QR
+  repo: lindell/JsBarcode
+  npm: jsbarcode
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5905
+    pushed: '2026-06-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-01-07'
+    npm_error: 429
+- name: ZXing
+  url: https://github.com/zxing/zxing
+  branch: pdf-print
+  subcategory: Barcode and QR
+  license: Apache-2.0
+  cost: free
+  install: Maven com.google.zxing:core
+  stack:
+  - java
+  last_commit: '2026-12-10'
+  verified: true
+  note: Barcode and QR encode and decode library in maintenance mode
+  search: ZXing Barcode and QR
+  repo: zxing/zxing
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 34387
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: veraPDF
+  url: https://verapdf.org
+  branch: pdf-print
+  subcategory: Accessibility
+  license: GPL-3.0-or-later OR MPL-2.0
+  cost: free
+  install: download from verapdf.org
+  stack:
+  - java
+  - cli
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open-source PDF/A and PDF/UA validator; dual-licensed, treat as install-only
+  search: veraPDF Accessibility
+  repo: veraPDF/veraPDF-library
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 354
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-3.0
+- name: Tectonic
+  url: https://github.com/tectonic-typesetting/tectonic
+  branch: pdf-print
+  subcategory: Make PDFs
+  license: MIT
+  cost: free
+  install: brew install tectonic, cargo install tectonic, or a release binary; tectonic doc.tex
+  last_commit: '2026-08-01'
+  verified: false
+  note: you need LaTeX output from one binary that fetches packages on demand, without a full TeX Live install
+  search: Tectonic TeX LaTeX engine
+  repo: tectonic-typesetting/tectonic
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 5292
+    pushed: '2026-08-01'
+    archived: false
+    gh_license: NOASSERTION
+- name: DocRaptor
+  url: https://docraptor.com/
+  branch: pdf-print
+  subcategory: Make PDFs
+  license: paid (hosted API, free test documents)
+  cost: paid
+  verified: false
+  note: 'Hosted Prince engine. Free option: WeasyPrint or Paged.js.'
+  search: DocRaptor HTML to PDF API
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: pypdf
+  url: https://pypdf.readthedocs.io/en/latest/
+  branch: pdf-print
+  subcategory: Edit and merge
+  license: BSD-3-Clause
+  cost: free
+  install: pip install pypdf
+  last_commit: '2026-12-11'
+  verified: false
+  note: you merge, split, crop, encrypt or fill forms in pure Python with no native dependencies
+  search: pypdf Python PDF library
+  repo: py-pdf/pypdf
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 10335
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: MuPDF (mutool)
+  url: https://mupdf.com/product/ecosystem
+  branch: pdf-print
+  subcategory: Edit and merge
+  license: AGPL-3.0-or-later or Artifex commercial license
+  cost: free
+  install: apt install mupdf-tools (mutool), or npm i mupdf for the WASM build
+  verified: true
+  note: you want a small, fast CLI to render, clean, merge and extract from PDFs, or the WASM build in JS AGPL, same terms as PyMuPDF.
+  search: MuPDF mutool Artifex
+  npm: mupdf
+  license_url: https://mupdf.readthedocs.io/en/1.27.0/license.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    npm_license: AGPL-3.0-or-later
+    npm_modified: '2026-11-09'
+    npm_weekly: 1466682
+- name: awesome-pdf (OneOffTech)
+  url: https://github.com/OneOffTech/awesome-pdf/
+  branch: pdf-print
+  subcategory: Edit and merge
+  license: list
+  cost: free
+  last_commit: '2026-07-26'
+  verified: false
+  search: OneOffTech awesome-pdf
+  repo: OneOffTech/awesome-pdf
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 34
+    pushed: '2026-07-26'
+    archived: false
+    gh_license: CC0-1.0
+- name: Adobe Acrobat Pro
+  url: https://www.adobe.com/acrobat/pricing.html
+  branch: pdf-print
+  subcategory: Edit and merge
+  license: paid subscription
+  cost: paid
+  verified: false
+  note: 'Reference editor for preflight, forms and redaction. Free option: qpdf, pypdf or Stirling-PDF.'
+  search: Adobe Acrobat Pro
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 403
+- name: awesome-pdf (py-pdf)
+  url: https://github.com/py-pdf/awesome-pdf
+  branch: pdf-print
+  subcategory: Read and extract
+  license: list
+  cost: free
+  last_commit: '2026-11-08'
+  verified: false
+  search: py-pdf awesome-pdf
+  repo: py-pdf/awesome-pdf
+  problems:
+  - license says 'list' but gh_license is BSD-3-Clause
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 162
+    pushed: '2026-11-08'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Typst Universe
+  url: https://typst.app/universe
+  branch: pdf-print
+  subcategory: Templates
+  license: per package (each lists its own, mostly MIT, Apache or MIT-0)
+  cost: free
+  install: typst init @preview/<template>
+  last_commit: '2026-12-10'
+  verified: false
+  note: you want ready Typst templates for CVs, theses, letters, posters and slides
+  search: Typst Universe templates packages
+  repo: typst/packages
+  license_url: https://github.com/typst/packages/
+  problems:
+  - license says 'per package (each lists its own, mostly MIT, Apache or MIT-0)' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    stars: 1057
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Typst official templates
+  url: https://github.com/typst/templates
+  branch: pdf-print
+  subcategory: Templates
+  license: not stated on the repo page; check LICENSE
+  cost: free
+  last_commit: '2026-03-20'
+  verified: false
+  note: you want small reference templates from the Typst team to learn from or adapt
+  search: typst templates repository
+  repo: typst/templates
+  problems:
+  - license says 'not stated on the repo page; check LICENSE' but gh_license is MIT-0
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 437
+    pushed: '2026-03-20'
+    archived: false
+    gh_license: MIT-0
+- name: awesome-typst
+  url: https://github.com/qjcg/awesome-typst
+  branch: pdf-print
+  subcategory: Templates
+  license: list
+  cost: free
+  last_commit: '2026-08-07'
+  verified: false
+  search: qjcg awesome-typst
+  repo: qjcg/awesome-typst
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 3631
+    pushed: '2026-08-07'
+    archived: false
+    gh_license: CC0-1.0

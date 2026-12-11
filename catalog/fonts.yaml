@@ -591,3 +591,582 @@ entries:
   facts:
     checked: '2026-11-27'
     link: 200
+- name: Fontesk
+  url: https://www.fontesk.com
+  branch: fonts
+  subcategory: Font sources
+  license: per font (free for commercial use or personal use only, labelled on each font)
+  cost: free
+  install: download from the site
+  stack:
+  - any
+  verified: true
+  note: Curated free fonts; check the label on each one, since some are personal use only
+  search: Fontesk free fonts commercial use
+  license_url: https://www.fontesk.com
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Font Library
+  url: https://fontlibrary.org
+  branch: fonts
+  subcategory: Font sources
+  license: unknown
+  cost: free
+  install: download from the site
+  stack:
+  - any
+  verified: false
+  note: Browsable font archive with a Licenses section; the home page does not state which licence applies, so check each font
+  search: Font Library fontlibrary.org open fonts
+  license_url: https://fontlibrary.org
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Noto fonts (notofonts.github.io)
+  url: https://notofonts.github.io
+  branch: fonts
+  subcategory: Font sources
+  license: OFL-1.1
+  cost: free
+  install: download hinted, unhinted or variable files per script from the site
+  stack:
+  - any
+  last_commit: '2026-12-11'
+  verified: false
+  note: Sans, serif and mono families for over 150 writing systems, including Arabic, Devanagari, Bengali, Tamil, Thai and Hebrew
+  search: Noto fonts download all scripts
+  repo: notofonts/notofonts.github.io
+  license_url: https://github.com/notofonts/notofonts.github.io
+  problems:
+  - license says 'OFL-1.1' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 329
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Source Han Sans
+  url: https://github.com/adobe-fonts/source-han-sans
+  branch: fonts
+  subcategory: Font sources
+  license: OFL-1.1
+  cost: free
+  install: download OTF, OTC or variable files from the release branch
+  stack:
+  - any
+  last_commit: '2025-06-25'
+  verified: false
+  note: Pan-CJK sans covering Simplified and Traditional Chinese, Japanese and Korean
+  search: Source Han Sans Adobe Pan-CJK
+  repo: adobe-fonts/source-han-sans
+  license_url: https://raw.githubusercontent.com/adobe-fonts/source-han-sans/master/LICENSE.txt
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 17575
+    pushed: '2025-06-25'
+    archived: false
+    gh_license: NOASSERTION
+- name: Sarasa Gothic
+  url: https://github.com/be5invis/Sarasa-Gothic
+  branch: fonts
+  subcategory: Font sources
+  license: OFL-1.1
+  cost: free
+  install: download TTF or TTC from the releases page
+  stack:
+  - any
+  last_commit: '2026-11-26'
+  verified: true
+  note: CJK composite font built from Inter, Iosevka and Source Han Sans, with fixed-width variants for terminals
+  search: Sarasa Gothic CJK monospace font
+  repo: be5invis/Sarasa-Gothic
+  license_url: https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 13135
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: NOASSERTION
+- name: Atkinson Hyperlegible
+  url: https://www.brailleinstitute.org/freefont/
+  branch: fonts
+  subcategory: Font sources
+  license: Braille Institute End-User License Agreement (free for personal and commercial use)
+  cost: free
+  install: download from the site and accept the EULA
+  stack:
+  - any
+  verified: true
+  note: Low-vision legibility face in regular, Next and Mono versions; the EULA terms were not read, check before redistributing
+  search: Atkinson Hyperlegible Braille Institute font
+  license_url: https://www.brailleinstitute.org/freefont/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Variable Fonts (v-fonts.com)
+  url: https://v-fonts.com
+  branch: fonts
+  subcategory: Font sources
+  license: unknown
+  cost: free
+  install: browse online
+  stack:
+  - any
+  verified: false
+  note: Directory of variable fonts with axis sliders, filterable by designer, publisher and licence
+  search: v-fonts variable fonts directory
+  license_url: https://v-fonts.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: JetBrains Mono
+  url: https://jetbrains.com/mono/
+  branch: fonts
+  subcategory: Coding fonts
+  license: OFL-1.1
+  cost: free
+  install: brew install --cask font-jetbrains-mono
+  stack:
+  - any
+  last_commit: '2025-01-31'
+  verified: false
+  note: Monospace face for code with ligatures; the source code is Apache-2.0
+  search: JetBrains Mono coding font
+  repo: JetBrains/JetBrainsMono
+  license_url: https://github.com/JetBrains/JetBrainsMono
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 13256
+    pushed: '2025-01-31'
+    archived: false
+    gh_license: OFL-1.1
+- name: Fira Code
+  url: https://github.com/tonsky/FiraCode
+  branch: fonts
+  subcategory: Coding fonts
+  license: OFL-1.1
+  cost: free
+  install: download the release zip, or load from the jsDelivr CDN
+  stack:
+  - any
+  last_commit: '2026-11-30'
+  verified: true
+  note: Fira Mono extended with programming ligatures and stylistic sets
+  search: Fira Code ligatures monospace
+  repo: tonsky/FiraCode
+  license_url: https://github.com/tonsky/FiraCode
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 82238
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: OFL-1.1
+- name: Iosevka
+  url: https://typeof.net/Iosevka/
+  branch: fonts
+  subcategory: Coding fonts
+  license: OFL-1.1
+  cost: free
+  install: download from the releases page or build a custom set
+  stack:
+  - any
+  last_commit: '2026-12-11'
+  verified: true
+  note: Narrow sans and slab monospace and quasi-proportional family, customisable at build time
+  search: Iosevka coding typeface
+  repo: be5invis/Iosevka
+  license_url: https://raw.githubusercontent.com/be5invis/Iosevka/main/LICENSE.md
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 23529
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: OFL-1.1
+- name: Cascadia Code
+  url: https://github.com/microsoft/cascadia-code
+  branch: fonts
+  subcategory: Coding fonts
+  license: OFL-1.1
+  cost: free
+  install: download variable or static TTF, OTF or WOFF2 from the releases page
+  stack:
+  - any
+  last_commit: '2025-03-06'
+  verified: false
+  note: Windows Terminal font in Code (ligatures), Mono, PL and NF variants
+  search: Cascadia Code Microsoft font
+  repo: microsoft/cascadia-code
+  license_url: https://raw.githubusercontent.com/microsoft/cascadia-code/main/LICENSE
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 27978
+    pushed: '2025-03-06'
+    archived: false
+    gh_license: NOASSERTION
+- name: Commit Mono
+  url: https://commitmono.com
+  branch: fonts
+  subcategory: Coding fonts
+  license: OFL-1.1
+  cost: free
+  install: download CommitMono.zip from the site after choosing weight and spacing options
+  stack:
+  - any
+  last_commit: '2025-09-24'
+  verified: false
+  note: Neutral monospace with adjustable weight, spacing and line height; the site states OFL while the repo LICENSE file is MIT
+  search: Commit Mono anonymous coding font
+  repo: eigilnikolajsen/commit-mono
+  license_url: https://commitmono.com
+  problems:
+  - license says 'OFL-1.1' but gh_license is MIT
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2229
+    pushed: '2025-09-24'
+    archived: false
+    gh_license: MIT
+- name: Maple Mono
+  url: https://github.com/subframe7536/maple-font
+  branch: fonts
+  subcategory: Coding fonts
+  license: OFL-1.1
+  cost: free
+  install: brew install --cask font-maple-mono-nf
+  stack:
+  - any
+  last_commit: '2026-12-06'
+  verified: true
+  note: Rounded coding font with ligatures and Nerd Font icons; CJK glyphs are exactly twice the Latin width
+  search: Maple Mono font Nerd Font CJK
+  repo: subframe7536/maple-font
+  license_url: https://github.com/subframe7536/maple-font
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 30211
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: OFL-1.1
+- name: Monaspace
+  url: https://monaspace.githubnext.com
+  branch: fonts
+  subcategory: Coding fonts
+  license: OFL-1.1
+  cost: free
+  install: download from the GitHub repo
+  stack:
+  - any
+  last_commit: '2026-03-27'
+  verified: true
+  note: Five matching monospace families (Neon, Argon, Xenon, Radon, Krypton) with variable axes and texture healing
+  search: Monaspace GitHub Next font
+  repo: githubnext/monaspace
+  license_url: https://github.com/githubnext/monaspace
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 19959
+    pushed: '2026-03-27'
+    archived: false
+    gh_license: OFL-1.1
+- name: fontaine
+  url: https://github.com/unjs/fontaine
+  branch: fonts
+  subcategory: Font loading and subsetting
+  license: MIT
+  cost: free
+  install: npm i -D fontaine
+  stack:
+  - vite
+  - webpack
+  - nuxt
+  - next
+  last_commit: '2026-12-09'
+  verified: true
+  note: Generates fallback fonts with adjusted metrics to reduce layout shift while web fonts load
+  search: fontaine font fallback metrics CLS
+  repo: unjs/fontaine
+  npm: fontaine
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2027
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_weekly: 1818422
+- name: glyphhanger
+  url: https://github.com/zachleat/glyphhanger
+  branch: fonts
+  subcategory: Font loading and subsetting
+  license: MIT
+  cost: free
+  install: npm i -g glyphhanger
+  stack:
+  - node
+  last_commit: '2026-12-01'
+  verified: true
+  note: Finds the glyphs a page uses and subsets fonts to match, with unicode-range output
+  search: glyphhanger subset fonts unicode-range
+  repo: zachleat/glyphhanger
+  npm: glyphhanger
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 909
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_weekly: 1146
+- name: subfont
+  url: https://github.com/Munter/subfont
+  branch: fonts
+  subcategory: Font loading and subsetting
+  license: MIT
+  cost: free
+  install: npm i -g subfont
+  stack:
+  - node
+  last_commit: '2026-09-20'
+  verified: true
+  note: Statically analyses your pages, creates font subsets and injects them with preload hints
+  search: subfont webfont subsetting CLI
+  repo: Munter/subfont
+  npm: subfont
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1637
+    pushed: '2026-09-20'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-20'
+    npm_weekly: 12944
+- name: FontTools (pyftsubset)
+  url: https://fonttools.readthedocs.io/en/latest/
+  branch: fonts
+  subcategory: Font loading and subsetting
+  license: MIT
+  cost: free
+  install: pip install fonttools
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Python library and CLI for editing fonts; pyftsubset subsets and converts to WOFF2
+  search: fonttools pyftsubset ttx python
+  repo: fonttools/fonttools
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5358
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Google Webfonts Helper
+  url: https://gwfh.mranftl.com/fonts
+  branch: fonts
+  subcategory: Font loading and subsetting
+  license: unknown
+  cost: free
+  install: use online
+  stack:
+  - any
+  verified: false
+  note: Page title says Google Webfonts Helper; the page text did not describe its function, so confirm before use
+  search: google webfonts helper self host
+  license_url: https://gwfh.mranftl.com/fonts
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Wakamai Fondue
+  url: https://wakamaifondue.com
+  branch: fonts
+  subcategory: Font inspection and QA
+  license: unknown
+  cost: free
+  install: use online
+  stack:
+  - any
+  verified: false
+  note: Drop in a font file to see its features, axes and character set
+  search: Wakamai Fondue what can my font do
+  license_url: https://wakamaifondue.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: FontDrop
+  url: https://fontdrop.info
+  branch: fonts
+  subcategory: Font inspection and QA
+  license: unknown
+  cost: free
+  install: use online
+  stack:
+  - any
+  verified: false
+  note: Online font file inspector; the page text did not describe its function or cost
+  search: FontDrop font inspector
+  license_url: https://fontdrop.info
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: gftools
+  url: https://github.com/googlefonts/gftools
+  branch: fonts
+  subcategory: Font inspection and QA
+  license: Apache-2.0
+  cost: free
+  install: pip install gftools
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Scripts for comparing, checking and packaging font families, aimed at Google Fonts contributors
+  search: gftools Google Fonts tools
+  repo: googlefonts/gftools
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 289
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Font Bakery
+  url: https://github.com/googlefonts/fontbakery
+  branch: fonts
+  subcategory: Font inspection and QA
+  license: Apache-2.0
+  cost: free
+  install: see the install guides in the project docs
+  stack:
+  - python
+  last_commit: '2025-11-04'
+  verified: false
+  note: Command-line checks for OpenType files and project metadata; Fontspector is its Rust port
+  search: fontbakery font QA checks
+  repo: googlefonts/fontbakery
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 716
+    pushed: '2025-11-04'
+    archived: false
+    gh_license: Apache-2.0
+- name: Fluid Type Scale Calculator
+  url: https://www.fluid-type-scale.com
+  branch: fonts
+  subcategory: Type scale and fitting tools
+  license: MIT
+  cost: free
+  install: use online
+  stack:
+  - css
+  last_commit: '2025-10-15'
+  verified: false
+  note: Generates CSS clamp() font-size variables from min and max sizes, viewport widths and a ratio
+  search: fluid type scale calculator clamp
+  repo: AleksandrHovhannisyan/fluid-type-scale-calculator
+  license_url: https://github.com/AleksandrHovhannisyan/fluid-type-scale-calculator
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 319
+    pushed: '2025-10-15'
+    archived: false
+    gh_license: MIT
+- name: Modern Font Stacks
+  url: https://modernfontstacks.com
+  branch: fonts
+  subcategory: Type scale and fitting tools
+  license: CC0-1.0
+  cost: free
+  install: copy the font-family declarations
+  stack:
+  - css
+  last_commit: '2026-03-10'
+  verified: true
+  note: System font stacks grouped by typeface class, so no font download is needed
+  search: modern font stacks system fonts CSS
+  repo: system-fonts/modern-font-stacks
+  license_url: https://github.com/system-fonts/modern-font-stacks
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3543
+    pushed: '2026-03-10'
+    archived: false
+    gh_license: CC0-1.0

@@ -387,3 +387,7417 @@ entries:
     npm_license: SEE LICENSE IN LICENSE
     npm_modified: '2026-11-27'
     npm_error: 429
+- name: Notion MCP Server
+  url: https://github.com/makenotion/notion-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: free
+  install: npx -y @notionhq/notion-mcp-server
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Notion's own MCP server for reading and editing pages and databases through the Notion API.
+  search: Notion MCP Server notion-mcp-server
+  repo: makenotion/notion-mcp-server
+  npm: '@notionhq/notion-mcp-server'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4748
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 483970
+- name: Stripe MCP and agent toolkit
+  url: https://docs.stripe.com/agents
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: free
+  install: npx -y @stripe/mcp
+  stack:
+  - node
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Stripe's tools for payments, customers and subscriptions, also usable from agent SDKs. Use test keys.
+  search: Stripe MCP and agent toolkit ai
+  repo: stripe/ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2131
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Cloudflare MCP servers
+  url: https://github.com/cloudflare/mcp-server-cloudflare
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - cloudflare
+  last_commit: '2026-10-22'
+  verified: true
+  note: Product-specific remote MCP servers for Workers, KV, R2, D1, observability and docs.
+  search: Cloudflare MCP servers mcp-server-cloudflare
+  repo: cloudflare/mcp-server-cloudflare
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4524
+    pushed: '2026-10-22'
+    archived: false
+    gh_license: Apache-2.0
+- name: Cloudflare API MCP
+  url: https://mcp.cloudflare.com/mcp
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - cloudflare
+  last_commit: '2026-12-11'
+  verified: false
+  note: Single MCP server that covers the whole Cloudflare API.
+  search: Cloudflare API MCP mcp
+  repo: cloudflare/mcp
+  problems:
+  - link returned 401
+  facts:
+    checked: '2026-12-11'
+    link: 401
+    stars: 1254
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Atlassian Rovo MCP Server
+  url: https://atlassian.com/platform/rovo-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - atlassian
+  last_commit: '2026-12-01'
+  verified: true
+  note: Official remote server for Jira, Confluence and Compass; needs an Atlassian cloud account.
+  search: Atlassian Rovo MCP Server atlassian-mcp-server
+  repo: atlassian/atlassian-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1214
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: Apache-2.0
+- name: Grafana MCP server
+  url: https://github.com/grafana/mcp-grafana
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-12-10'
+  verified: true
+  note: Query dashboards, datasources, alerts and incidents in Grafana from an agent.
+  search: Grafana MCP server mcp-grafana
+  repo: grafana/mcp-grafana
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3756
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Terraform MCP server
+  url: https://github.com/hashicorp/terraform-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MPL-2.0
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-12-10'
+  verified: true
+  note: HashiCorp's server for Terraform Registry lookups and workspace operations.
+  search: Terraform MCP server terraform-mcp-server
+  repo: hashicorp/terraform-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1565
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MPL-2.0
+- name: Docker MCP Gateway
+  url: https://github.com/docker/mcp-gateway
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: free
+  stack:
+  - docker
+  last_commit: '2026-11-19'
+  verified: true
+  note: Docker CLI plugin that runs MCP servers in containers behind one gateway.
+  search: Docker MCP Gateway mcp-gateway
+  repo: docker/mcp-gateway
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1669
+    pushed: '2026-11-19'
+    archived: false
+    gh_license: MIT
+- name: AWS MCP servers
+  url: https://awslabs.github.io/mcp/
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  - aws
+  last_commit: '2026-12-11'
+  verified: true
+  note: Collection of AWS-specific MCP servers (docs, CDK, Bedrock, cost, data and more).
+  search: AWS MCP servers mcp
+  repo: awslabs/mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10018
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Microsoft MCP catalog
+  url: https://github.com/microsoft/mcp
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: free
+  stack:
+  - microsoft
+  last_commit: '2026-12-11'
+  verified: true
+  note: Catalog and source of Microsoft's official MCP servers such as Azure and Microsoft Learn.
+  search: Microsoft MCP catalog mcp
+  repo: microsoft/mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3929
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: MCP Toolbox for Databases
+  url: https://mcp-toolbox.dev/documentation/introduction/
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-12-11'
+  verified: true
+  note: Google's open source MCP server for databases such as Postgres, MySQL, Spanner and BigQuery.
+  search: MCP Toolbox for Databases mcp-toolbox
+  repo: googleapis/mcp-toolbox
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17197
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: PayPal agent toolkit
+  url: https://github.com/paypal/agent-toolkit
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - node
+  - python
+  last_commit: '2026-09-01'
+  verified: true
+  note: PayPal's tools for invoices, orders and payments, as MCP server and SDK helpers.
+  search: PayPal agent toolkit agent-toolkit
+  repo: paypal/agent-toolkit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 204
+    pushed: '2026-09-01'
+    archived: false
+    gh_license: Apache-2.0
+- name: Twilio MCP
+  url: https://github.com/twilio-labs/mcp
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-02-14'
+  verified: true
+  note: Exposes Twilio APIs as MCP tools and converts OpenAPI specs to tools.
+  search: Twilio MCP mcp
+  repo: twilio-labs/mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 115
+    pushed: '2026-02-14'
+    archived: false
+    gh_license: MIT
+- name: Google Analytics MCP
+  url: https://github.com/googleanalytics/google-analytics-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Read-only access to Google Analytics reports and account data for agents.
+  search: Google Analytics MCP google-analytics-mcp
+  repo: googleanalytics/google-analytics-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3956
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: Apache-2.0
+- name: Mapbox MCP server
+  url: https://github.com/mapbox/mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Geocoding, directions and map tools from Mapbox; needs a Mapbox token.
+  search: Mapbox MCP server mcp-server
+  repo: mapbox/mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 378
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Postman MCP server
+  url: https://www.postman.com/product/mcp-server/
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-03'
+  verified: true
+  note: Lets an agent read and edit Postman collections, environments and workspaces.
+  search: Postman MCP server postman-mcp-server
+  repo: postmanlabs/postman-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 338
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: Apache-2.0
+- name: dbt MCP server
+  url: https://github.com/dbt-labs/dbt-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: dbt's server for models, lineage, metrics and running dbt commands.
+  search: dbt MCP server dbt-mcp
+  repo: dbt-labs/dbt-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 627
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Render MCP server
+  url: https://render.com/docs/mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - go
+  last_commit: '2026-12-10'
+  verified: true
+  note: Official server to manage Render services, databases and logs.
+  search: Render MCP server render-mcp-server
+  repo: render-oss/render-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 207
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: DigitalOcean MCP
+  url: https://github.com/digitalocean-labs/mcp-digitalocean
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-12-10'
+  verified: true
+  note: Manage DigitalOcean droplets, apps and databases from an agent.
+  search: DigitalOcean MCP mcp-digitalocean
+  repo: digitalocean-labs/mcp-digitalocean
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 143
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Auth0 MCP server
+  url: https://github.com/auth0/auth0-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Connects agents to the Auth0 Management API with scoped access.
+  search: Auth0 MCP server auth0-mcp-server
+  repo: auth0/auth0-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 125
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Mailgun MCP server
+  url: https://github.com/mailgun/mailgun-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-03'
+  verified: false
+  note: Send email and read stats through Mailgun from an agent.
+  search: Mailgun MCP server mailgun-mcp-server
+  repo: mailgun/mailgun-mcp-server
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 66
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: Apache-2.0
+- name: Contentful MCP server
+  url: https://github.com/contentful/contentful-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: false
+  note: Manage Contentful entries, assets and content types.
+  search: Contentful MCP server contentful-mcp-server
+  repo: contentful/contentful-mcp-server
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 63
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Heroku MCP server
+  url: https://github.com/heroku/heroku-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: paid
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: false
+  note: Heroku apps, add-ons and logs through the Heroku CLI.
+  search: Heroku MCP server heroku-mcp-server
+  repo: heroku/heroku-mcp-server
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 83
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: JetBrains MCP server
+  url: https://github.com/JetBrains/mcp-jetbrains
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  stack:
+  - jetbrains
+  last_commit: '2026-01-07'
+  verified: true
+  note: Proxy that lets an MCP client drive a running JetBrains IDE; the IDE now ships its own server.
+  search: JetBrains MCP server mcp-jetbrains
+  repo: JetBrains/mcp-jetbrains
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 963
+    pushed: '2026-01-07'
+    archived: false
+    gh_license: Apache-2.0
+- name: Bitwarden MCP server
+  url: https://github.com/bitwarden/mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: GPL-3.0
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Vault access for agents through Bitwarden CLI; handle with care.
+  search: Bitwarden MCP server mcp-server
+  repo: bitwarden/mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 349
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-3.0
+- name: Kubernetes MCP server (containers)
+  url: https://github.com/containers/kubernetes-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: Apache-2.0
+  cost: free
+  install: npx -y kubernetes-mcp-server@latest
+  stack:
+  - go
+  last_commit: '2026-12-11'
+  verified: true
+  note: Native Go server for Kubernetes and OpenShift that talks to the API directly.
+  search: Kubernetes MCP server (containers) kubernetes-mcp-server
+  repo: containers/kubernetes-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2316
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Zotero MCP
+  url: https://stevenyuyy.com/zotero-mcp/
+  branch: agent-tooling
+  subcategory: MCP servers - official
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Search and read a Zotero library from an agent.
+  search: Zotero MCP zotero-mcp
+  repo: 54yyyu/zotero-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6379
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: MongoDB MCP server
+  url: https://github.com/mongodb-js/mongodb-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: Apache-2.0
+  cost: free
+  install: npx -y mongodb-mcp-server
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Official server for MongoDB and Atlas queries and admin.
+  search: MongoDB MCP server mongodb-mcp-server
+  repo: mongodb-js/mongodb-mcp-server
+  npm: mongodb-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1171
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-09'
+    npm_weekly: 303616
+- name: ClickHouse MCP
+  url: https://github.com/ClickHouse/mcp-clickhouse
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: Apache-2.0
+  cost: free
+  install: uvx mcp-clickhouse
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Run read queries against ClickHouse from an agent.
+  search: ClickHouse MCP mcp-clickhouse
+  repo: ClickHouse/mcp-clickhouse
+  npm: mcp-clickhouse
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 927
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: Elasticsearch MCP server
+  url: https://github.com/elastic/mcp-server-elasticsearch
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: Apache-2.0
+  cost: free
+  stack:
+  - elasticsearch
+  last_commit: '2026-12-10'
+  verified: true
+  note: Elastic's server to query Elasticsearch indices; check repo status before relying on it.
+  search: Elasticsearch MCP server mcp-server-elasticsearch
+  repo: elastic/mcp-server-elasticsearch
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 744
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Neon MCP server
+  url: https://github.com/neondatabase/mcp-server-neon
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Manage Neon Postgres projects, branches and run SQL by chat.
+  search: Neon MCP server mcp-server-neon
+  repo: neondatabase/mcp-server-neon
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 672
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Redis MCP
+  url: https://redis.io/docs/latest/integrate/redis-mcp/
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Official Redis server for strings, hashes, streams, JSON and search.
+  search: Redis MCP mcp-redis
+  repo: redis/mcp-redis
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 646
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Qdrant MCP server
+  url: https://github.com/qdrant/mcp-server-qdrant
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: Apache-2.0
+  cost: free
+  install: uvx mcp-server-qdrant
+  stack:
+  - python
+  last_commit: '2026-12-04'
+  verified: true
+  note: Semantic memory layer on a Qdrant vector database.
+  search: Qdrant MCP server mcp-server-qdrant
+  repo: qdrant/mcp-server-qdrant
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1586
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: Apache-2.0
+- name: Chroma MCP
+  url: https://github.com/chroma-core/chroma-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: Apache-2.0
+  cost: free
+  install: uvx chroma-mcp
+  stack:
+  - python
+  last_commit: '2025-09-17'
+  verified: false
+  note: Vector search, collections and documents in Chroma.
+  search: Chroma MCP chroma-mcp
+  repo: chroma-core/chroma-mcp
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 605
+    pushed: '2025-09-17'
+    archived: false
+    gh_license: Apache-2.0
+- name: Milvus MCP server
+  url: https://github.com/zilliztech/mcp-server-milvus
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-08-11'
+  verified: true
+  note: Vector search and collection management on Milvus.
+  search: Milvus MCP server mcp-server-milvus
+  repo: zilliztech/mcp-server-milvus
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 245
+    pushed: '2026-08-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Neo4j MCP servers
+  url: https://github.com/neo4j-contrib/mcp-neo4j
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: free
+  install: uvx mcp-neo4j-cypher
+  stack:
+  - python
+  last_commit: '2026-09-09'
+  verified: true
+  note: Cypher queries, memory graph and Aura management servers from Neo4j Labs.
+  search: Neo4j MCP servers mcp-neo4j
+  repo: neo4j-contrib/mcp-neo4j
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 997
+    pushed: '2026-09-09'
+    archived: false
+    gh_license: MIT
+- name: MotherDuck / DuckDB MCP
+  url: https://github.com/motherduckdb/mcp-server-motherduck
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: free
+  install: uvx mcp-server-motherduck
+  stack:
+  - python
+  last_commit: '2026-11-14'
+  verified: true
+  note: Query local DuckDB files and MotherDuck from an agent.
+  search: MotherDuck / DuckDB MCP mcp-server-motherduck
+  repo: motherduckdb/mcp-server-motherduck
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 547
+    pushed: '2026-11-14'
+    archived: false
+    gh_license: MIT
+- name: Postgres MCP Pro
+  url: https://github.com/crystaldba/postgres-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: free
+  install: uvx postgres-mcp
+  stack:
+  - python
+  last_commit: '2026-11-30'
+  verified: true
+  note: Postgres access with index tuning, explain plans and health checks.
+  search: Postgres MCP Pro postgres-mcp
+  repo: crystaldba/postgres-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3529
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: MIT
+- name: DBHub
+  url: https://dbhub.ai
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: free
+  install: npx @bytebase/dbhub
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: One MCP server for Postgres, MySQL, SQL Server, MariaDB and SQLite with token-light output.
+  search: DBHub dbhub
+  repo: bytebase/dbhub
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4120
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: MySQL MCP server (benborla)
+  url: https://github.com/benborla/mcp-server-mysql
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-07-27'
+  verified: true
+  note: Read-only MySQL access for agents.
+  search: MySQL MCP server (benborla) mcp-server-mysql
+  repo: benborla/mcp-server-mysql
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2238
+    pushed: '2026-07-27'
+    archived: false
+    gh_license: MIT
+- name: MySQL MCP server (designcomputer)
+  url: https://github.com/designcomputer/mysql_mcp_server
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-10-28'
+  verified: true
+  note: Small Python server to list tables and run MySQL queries.
+  search: MySQL MCP server (designcomputer) mysql_mcp_server
+  repo: designcomputer/mysql_mcp_server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1426
+    pushed: '2026-10-28'
+    archived: false
+    gh_license: MIT
+- name: WhoDB
+  url: https://whodb.com
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: Apache-2.0
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-12-11'
+  verified: true
+  note: Database explorer with a built-in MCP server for many SQL and NoSQL stores.
+  search: WhoDB whodb
+  repo: clidey/whodb
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5084
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Data API builder
+  url: https://aka.ms/dab/docs
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: MIT
+  cost: free
+  stack:
+  - dotnet
+  last_commit: '2026-12-11'
+  verified: true
+  note: Microsoft tool that exposes databases as REST, GraphQL and MCP endpoints.
+  search: Data API builder data-api-builder
+  repo: Azure/data-api-builder
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1556
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Jupyter MCP Server
+  url: https://jupyter-mcp-server.datalayer.tech
+  branch: agent-tooling
+  subcategory: MCP servers - databases
+  license: BSD-3-Clause
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lets an agent run and edit cells in a live Jupyter notebook.
+  search: Jupyter MCP Server jupyter-mcp-server
+  repo: datalayer/jupyter-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1340
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Executeautomation Playwright MCP
+  url: https://executeautomation.github.io/mcp-playwright/
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: MIT
+  cost: free
+  install: npx -y @executeautomation/playwright-mcp-server
+  stack:
+  - node
+  last_commit: '2025-12-13'
+  verified: true
+  note: Community Playwright server with screenshots, API calls and code generation.
+  search: Executeautomation Playwright MCP mcp-playwright
+  repo: executeautomation/mcp-playwright
+  npm: '@executeautomation/playwright-mcp-server'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5687
+    pushed: '2025-12-13'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-12-12'
+    npm_weekly: 11132
+- name: Hyperbrowser MCP
+  url: https://github.com/hyperbrowserai/mcp
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2025-11-20'
+  verified: false
+  note: Scrape, crawl and run browser agents through the Hyperbrowser cloud.
+  search: Hyperbrowser MCP mcp
+  repo: hyperbrowserai/mcp
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 792
+    pushed: '2025-11-20'
+    archived: false
+    gh_license: MIT
+- name: Browser MCP
+  url: https://browsermcp.io
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: Apache-2.0
+  cost: free
+  install: npx @browsermcp/mcp@latest
+  stack:
+  - node
+  last_commit: '2026-11-12'
+  verified: true
+  note: Drives your own logged-in Chrome through an extension instead of a fresh browser.
+  search: Browser MCP mcp
+  repo: BrowserMCP/mcp
+  npm: '@browsermcp/mcp'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7473
+    pushed: '2026-11-12'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-12'
+    npm_weekly: 22007
+- name: Browser Tools MCP
+  url: https://github.com/AgentDeskAI/browser-tools-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-10-28'
+  verified: true
+  note: Chrome extension plus server that exposes console logs, network and audits to the editor.
+  search: Browser Tools MCP browser-tools-mcp
+  repo: AgentDeskAI/browser-tools-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7349
+    pushed: '2026-10-28'
+    archived: false
+    gh_license: MIT
+- name: Mobile MCP
+  url: https://mobilenext.ai
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: Apache-2.0
+  cost: free
+  install: npx -y @mobilenext/mobile-mcp@latest
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Drive iOS and Android simulators and real devices from an agent.
+  search: Mobile MCP mobile-mcp
+  repo: mobile-next/mobile-mcp
+  npm: '@mobilenext/mobile-mcp'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11269
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-30'
+    npm_weekly: 42367
+- name: Stealth Browser MCP
+  url: https://github.com/vibheksoni/stealth-browser-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Browser automation over CDP aimed at sites that block default automation.
+  search: Stealth Browser MCP stealth-browser-mcp
+  repo: vibheksoni/stealth-browser-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3432
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Steel Browser
+  url: https://steel.dev
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Self-hostable browser API for agents with sessions, proxies and CAPTCHA handling.
+  search: Steel Browser steel-browser
+  repo: steel-dev/steel-browser
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8085
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Midscene.js
+  url: https://midscenejs.com
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Vision-based UI automation for web and mobile with a natural-language API and MCP.
+  search: Midscene.js midscene
+  repo: web-infra-dev/midscene
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15927
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Desktop Commander MCP
+  url: https://desktopcommander.app/
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: MIT
+  cost: free
+  install: npx @wonderwhy-er/desktop-commander@latest setup
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Terminal control, file edits and process management for Claude Desktop.
+  search: Desktop Commander MCP DesktopCommanderMCP
+  repo: wonderwhy-er/DesktopCommanderMCP
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10604
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: n8n MCP
+  url: https://www.n8n-mcp.com/
+  branch: agent-tooling
+  subcategory: MCP servers - browser and automation
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-07'
+  verified: true
+  note: Gives an agent n8n node docs so it can build and edit n8n workflows.
+  search: n8n MCP n8n-mcp
+  repo: czlonkowski/n8n-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 23371
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Firecrawl MCP server
+  url: https://github.com/firecrawl/firecrawl-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: freemium
+  install: npx -y firecrawl-mcp
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Search, scrape, crawl and extract web pages as clean markdown.
+  search: Firecrawl MCP server firecrawl-mcp-server
+  repo: firecrawl/firecrawl-mcp-server
+  npm: firecrawl-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8039
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 103997
+- name: Apify MCP server
+  url: https://mcp.apify.com
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: freemium
+  install: npx -y @apify/actors-mcp-server
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Run Apify Actors to scrape social media, maps, search results and more.
+  search: Apify MCP server apify-mcp-server
+  repo: apify/apify-mcp-server
+  npm: '@apify/actors-mcp-server'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20287
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 36277
+- name: Exa MCP
+  url: https://exa.ai/docs/reference/exa-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: freemium
+  install: npx -y exa-mcp-server
+  stack:
+  - node
+  last_commit: '2026-12-02'
+  verified: true
+  note: Web search and crawling through the Exa API.
+  search: Exa MCP exa-mcp-server
+  repo: exa-labs/exa-mcp-server
+  npm: exa-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5319
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_weekly: 22572
+- name: Tavily MCP
+  url: https://github.com/tavily-ai/tavily-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: freemium
+  install: npx -y tavily-mcp@latest
+  stack:
+  - node
+  last_commit: '2026-11-18'
+  verified: true
+  note: Real-time search, extract, map and crawl via Tavily.
+  search: Tavily MCP tavily-mcp
+  repo: tavily-ai/tavily-mcp
+  npm: tavily-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2514
+    pushed: '2026-11-18'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-05'
+    npm_weekly: 21701
+- name: Brave Search MCP server
+  url: https://github.com/brave/brave-search-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: freemium
+  install: npx -y @brave/brave-search-mcp-server
+  stack:
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Brave's official web, local, image and news search server.
+  search: Brave Search MCP server brave-search-mcp-server
+  repo: brave/brave-search-mcp-server
+  npm: '@brave/brave-search-mcp-server'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1630
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-30'
+    npm_weekly: 31027
+- name: Perplexity MCP server
+  url: https://docs.perplexity.ai/guides/mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-05'
+  verified: true
+  note: Search and reasoning tools backed by the Perplexity API.
+  search: Perplexity MCP server modelcontextprotocol
+  repo: perplexityai/modelcontextprotocol
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2691
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+- name: Bright Data MCP
+  url: https://brightdata.com/
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: freemium
+  install: npx @brightdata/mcp
+  stack:
+  - node
+  last_commit: '2026-12-08'
+  verified: true
+  note: Web access with unblocking, SERP and scraping through Bright Data.
+  search: Bright Data MCP brightdata-mcp
+  repo: brightdata/brightdata-mcp
+  npm: '@brightdata/mcp'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2805
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_weekly: 19358
+- name: mcp-searxng
+  url: https://www.npmjs.com/package/mcp-searxng
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: false
+  note: Private web search for agents through your own SearXNG instance.
+  search: mcp-searxng mcp-searxng
+  repo: ihor-sokoliuk/mcp-searxng
+  npm: mcp-searxng
+  problems:
+  - link returned 403
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    stars: 1416
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_weekly: 14450
+- name: arXiv MCP server
+  url: https://github.com/blazickjp/arxiv-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-11-14'
+  verified: true
+  note: Search arXiv papers and read them locally for research agents.
+  search: arXiv MCP server arxiv-mcp-server
+  repo: blazickjp/arxiv-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3336
+    pushed: '2026-11-14'
+    archived: false
+    gh_license: Apache-2.0
+- name: Paper Search MCP
+  url: https://github.com/openags/paper-search-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-10-02'
+  verified: true
+  note: Search and download papers from arXiv, PubMed, Semantic Scholar and others.
+  search: Paper Search MCP paper-search-mcp
+  repo: openags/paper-search-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3295
+    pushed: '2026-10-02'
+    archived: false
+    gh_license: MIT
+- name: Markdownify MCP
+  url: https://github.com/zcaceres/markdownify-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-07'
+  verified: true
+  note: Converts PDFs, Office files, images, audio and web pages to markdown.
+  search: Markdownify MCP markdownify-mcp
+  repo: zcaceres/markdownify-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3012
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: datagouv MCP
+  url: https://mcp.data.gouv.fr
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-11-20'
+  verified: false
+  note: Official MCP server for French open data on data.gouv.fr.
+  search: datagouv MCP datagouv-mcp
+  repo: datagouv/datagouv-mcp
+  problems:
+  - link returned 406
+  facts:
+    checked: '2026-12-11'
+    link: 406
+    stars: 1645
+    pushed: '2026-11-20'
+    archived: false
+    gh_license: MIT
+- name: Linkedin MCP server
+  url: https://github.com/stickerdaniel/linkedin-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Read LinkedIn profiles and companies through a logged-in session; check terms of use first.
+  search: Linkedin MCP server linkedin-mcp-server
+  repo: stickerdaniel/linkedin-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4448
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Google Search Console MCP
+  url: https://www.advancedgsc.com/mcp
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Search Console performance and indexing data for SEO work.
+  search: Google Search Console MCP mcp-gsc
+  repo: AminForou/mcp-gsc
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2374
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Fli (Google Flights)
+  url: https://github.com/punitarani/fli
+  branch: agent-tooling
+  subcategory: MCP servers - search and data
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-11-25'
+  verified: true
+  note: Google Flights search as Python library, CLI and MCP server.
+  search: Fli (Google Flights) fli
+  repo: punitarani/fli
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3554
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+- name: Serena
+  url: https://oraios.github.io/serena
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  install: uvx --from git+https://github.com/oraios/serena serena start-mcp-server
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: false
+  note: Semantic code navigation and editing through language servers for coding agents.
+  search: Serena serena
+  repo: oraios/serena
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 32114
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: mcp-atlassian
+  url: https://mcp-atlassian.soomiles.com
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  install: uvx mcp-atlassian
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Community Jira and Confluence server for Cloud and Data Center.
+  search: mcp-atlassian mcp-atlassian
+  repo: sooperset/mcp-atlassian
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6201
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Task Master
+  url: https://github.com/eyaltoledano/claude-task-master
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT with Commons Clause
+  cost: free
+  install: npm i -g task-master-ai
+  stack:
+  - node
+  last_commit: '2026-12-02'
+  verified: false
+  note: Parses a PRD into tasks and feeds them to Cursor, Claude Code or other agents.
+  search: Task Master claude-task-master
+  repo: eyaltoledano/claude-task-master
+  npm: task-master-ai
+  problems:
+  - license says 'MIT with Commons Clause' but npm_license is MIT WITH Commons-Clause
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28614
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT WITH Commons-Clause
+    npm_modified: '2026-03-31'
+    npm_weekly: 13414
+  never_copy: true
+- name: GitLab MCP (zereight)
+  url: https://zereight.github.io/gitlab-mcp/
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Community GitLab server for projects, merge requests, issues and pipelines.
+  search: GitLab MCP (zereight) gitlab-mcp
+  repo: zereight/gitlab-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2148
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Kubernetes MCP (Flux159)
+  url: https://www.npmjs.com/package/mcp-server-kubernetes
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  install: npx mcp-server-kubernetes
+  stack:
+  - node
+  last_commit: '2026-12-07'
+  verified: false
+  note: kubectl and Helm operations for agents with a read-only mode.
+  search: Kubernetes MCP (Flux159) mcp-server-kubernetes
+  repo: Flux159/mcp-server-kubernetes
+  npm: mcp-server-kubernetes
+  problems:
+  - link returned 403
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    stars: 1619
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_weekly: 28645
+- name: mcp-language-server
+  url: https://github.com/isaacphi/mcp-language-server
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: BSD-3-Clause
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-03-01'
+  verified: true
+  note: Exposes any language server's definitions, references and diagnostics over MCP.
+  search: mcp-language-server mcp-language-server
+  repo: isaacphi/mcp-language-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1628
+    pushed: '2026-03-01'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: ChunkHound
+  url: https://chunkhound.ai
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Local semantic and regex code search for large repositories.
+  search: ChunkHound chunkhound
+  repo: chunkhound/chunkhound
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1470
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: CocoIndex Code
+  url: https://cocoindex.io/
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Light AST-based code search CLI and MCP server.
+  search: CocoIndex Code cocoindex-code
+  repo: cocoindex-io/cocoindex-code
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3009
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Code Graph RAG
+  url: https://code-graph-rag.com
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Builds a knowledge graph of a codebase for natural-language queries and edits.
+  search: Code Graph RAG code-graph-rag
+  repo: vitali87/code-graph-rag
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5476
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Ref Tools MCP
+  url: https://ref.tools
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-03'
+  verified: true
+  note: Documentation search for public and private sources, aimed at fewer wasted tokens.
+  search: Ref Tools MCP ref-tools-mcp
+  repo: ref-tools/ref-tools-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1190
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+- name: Unity-MCP
+  url: https://ai-game.dev
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: Apache-2.0
+  cost: free
+  stack:
+  - unity
+  last_commit: '2026-12-10'
+  verified: true
+  note: MCP tools and skills to drive the Unity editor and runtime.
+  search: Unity-MCP Unity-MCP
+  repo: IvanMurzak/Unity-MCP
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4825
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: KiCad MCP server
+  url: https://kicad.orchis.ai
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Lets an agent design PCBs in KiCad.
+  search: KiCad MCP server KiCAD-MCP-Server
+  repo: mixelpixx/KiCAD-MCP-Server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3879
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: IDA Pro MCP
+  url: https://plugins.hex-rays.com/mrexodia/ida-pro-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-02'
+  verified: true
+  note: Reverse engineering in IDA Pro driven by an agent.
+  search: IDA Pro MCP ida-pro-mcp
+  repo: mrexodia/ida-pro-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13734
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+- name: GhidraMCP (bethington)
+  url: https://github.com/bethington/ghidra-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: Apache-2.0
+  cost: free
+  stack:
+  - java
+  last_commit: '2026-12-11'
+  verified: true
+  note: Ghidra plugin with a large MCP tool set for reverse engineering.
+  search: GhidraMCP (bethington) ghidra-mcp
+  repo: bethington/ghidra-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6479
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: JADX AI MCP
+  url: https://github.com/zinja-coder/jadx-ai-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: Apache-2.0
+  cost: free
+  stack:
+  - java
+  last_commit: '2026-12-01'
+  verified: true
+  note: JADX plugin for Android decompilation by an agent.
+  search: JADX AI MCP jadx-ai-mcp
+  repo: zinja-coder/jadx-ai-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3103
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: Apache-2.0
+- name: mcp-windbg
+  url: https://svnscha.de/mcp-windbg/
+  branch: agent-tooling
+  subcategory: MCP servers - dev tools
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-04'
+  verified: true
+  note: Crash dump and live debugging in WinDbg through MCP.
+  search: mcp-windbg mcp-windbg
+  repo: svnscha/mcp-windbg
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1693
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+- name: Framelink Figma MCP
+  url: https://www.framelink.ai/
+  branch: agent-tooling
+  subcategory: MCP servers - design and media
+  license: MIT
+  cost: freemium
+  install: npx -y figma-developer-mcp
+  stack:
+  - node
+  last_commit: '2026-12-08'
+  verified: true
+  note: Gives coding agents Figma layout data via the Figma API; separate from Figma's own server.
+  search: Framelink Figma MCP Figma-Context-MCP
+  repo: GLips/Figma-Context-MCP
+  npm: figma-developer-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16427
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-18'
+    npm_weekly: 147474
+- name: AntV chart MCP
+  url: https://github.com/antvis/mcp-server-chart
+  branch: agent-tooling
+  subcategory: MCP servers - design and media
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-08-27'
+  verified: true
+  note: 25+ chart types generated through MCP using AntV.
+  search: AntV chart MCP mcp-server-chart
+  repo: antvis/mcp-server-chart
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4438
+    pushed: '2026-08-27'
+    archived: false
+    gh_license: MIT
+- name: MiniMax MCP
+  url: https://www.minimax.io/platform
+  branch: agent-tooling
+  subcategory: MCP servers - design and media
+  license: MIT
+  cost: freemium
+  stack:
+  - python
+  last_commit: '2026-11-10'
+  verified: false
+  note: Official text-to-speech, image and video generation server from MiniMax.
+  search: MiniMax MCP MiniMax-MCP
+  repo: MiniMax-AI/MiniMax-MCP
+  problems:
+  - link returned 503
+  facts:
+    checked: '2026-12-11'
+    link: 503
+    stars: 1620
+    pushed: '2026-11-10'
+    archived: false
+    gh_license: MIT
+- name: DaVinci Resolve MCP
+  url: https://github.com/samuelgursky/davinci-resolve-mcp
+  branch: agent-tooling
+  subcategory: MCP servers - design and media
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Controls DaVinci Resolve Studio projects and timelines from an agent.
+  search: DaVinci Resolve MCP davinci-resolve-mcp
+  repo: samuelgursky/davinci-resolve-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4708
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: MeiGen AI Design MCP
+  url: https://www.meigen.ai
+  branch: agent-tooling
+  subcategory: MCP servers - design and media
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-11-17'
+  verified: true
+  note: Image and video generation plus a prompt inspiration library.
+  search: MeiGen AI Design MCP MeiGen-AI-Design-MCP
+  repo: jau123/MeiGen-AI-Design-MCP
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1823
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+- name: designlang
+  url: https://www.designlang.app
+  branch: agent-tooling
+  subcategory: MCP servers - design and media
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Extracts a site's design system into tokens for use by coding agents.
+  search: designlang design-extract
+  repo: Manavarya09/design-extract
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5308
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Google Workspace MCP
+  url: https://workspacemcp.com
+  branch: agent-tooling
+  subcategory: MCP servers - productivity
+  license: MIT
+  cost: free
+  install: uvx workspace-mcp
+  stack:
+  - python
+  last_commit: '2026-12-08'
+  verified: true
+  note: Gmail, Calendar, Drive, Docs, Sheets, Slides and more from one server.
+  search: Google Workspace MCP google_workspace_mcp
+  repo: taylorwilsdon/google_workspace_mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3650
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: Slack MCP server (korotovsky)
+  url: https://github.com/korotovsky/slack-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers - productivity
+  license: MIT
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-07-16'
+  verified: true
+  note: Slack server that works without app installation permissions, with search and threads.
+  search: Slack MCP server (korotovsky) slack-mcp-server
+  repo: korotovsky/slack-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1926
+    pushed: '2026-07-16'
+    archived: false
+    gh_license: MIT
+- name: mcp-obsidian
+  url: https://github.com/MarkusPfundstein/mcp-obsidian
+  branch: agent-tooling
+  subcategory: MCP servers - productivity
+  license: MIT
+  cost: free
+  install: uvx mcp-obsidian
+  stack:
+  - python
+  last_commit: '2026-08-31'
+  verified: true
+  note: Read and search an Obsidian vault via the Local REST API plugin.
+  search: mcp-obsidian mcp-obsidian
+  repo: MarkusPfundstein/mcp-obsidian
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4579
+    pushed: '2026-08-31'
+    archived: false
+    gh_license: MIT
+- name: Excel MCP server
+  url: https://excelmcpserver.com
+  branch: agent-tooling
+  subcategory: MCP servers - productivity
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Create and edit Excel workbooks without Excel installed.
+  search: Excel MCP server excel-mcp-server
+  repo: haris-musa/excel-mcp-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4417
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Keeper.sh
+  url: https://www.keeper.sh
+  branch: agent-tooling
+  subcategory: MCP servers - productivity
+  license: AGPL-3.0
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Self-hostable calendar sync with a calendar MCP server.
+  search: Keeper.sh keeper.sh
+  repo: ridafkih/keeper.sh
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1499
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: MCP Go SDK
+  url: https://github.com/modelcontextprotocol/go-sdk
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  install: go get github.com/modelcontextprotocol/go-sdk
+  stack:
+  - go
+  last_commit: '2026-12-09'
+  verified: false
+  note: Official Go SDK for MCP servers and clients, built with Google.
+  search: MCP Go SDK go-sdk
+  repo: modelcontextprotocol/go-sdk
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5463
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+- name: MCP Java SDK
+  url: https://java.sdk.modelcontextprotocol.io/latest/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  stack:
+  - java
+  last_commit: '2026-12-10'
+  verified: true
+  note: Official Java SDK for MCP servers and clients.
+  search: MCP Java SDK java-sdk
+  repo: modelcontextprotocol/java-sdk
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3790
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: MCP C# SDK
+  url: https://csharp.sdk.modelcontextprotocol.io/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  install: dotnet add package ModelContextProtocol
+  stack:
+  - dotnet
+  last_commit: '2026-12-10'
+  verified: false
+  note: Official C# SDK for MCP, maintained with Microsoft.
+  search: MCP C# SDK csharp-sdk
+  repo: modelcontextprotocol/csharp-sdk
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4682
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: MCP Rust SDK (rmcp)
+  url: https://docs.rs/rmcp
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  install: cargo add rmcp
+  stack:
+  - rust
+  last_commit: '2026-12-11'
+  verified: false
+  note: Official Rust SDK for MCP.
+  search: MCP Rust SDK (rmcp) rust-sdk
+  repo: modelcontextprotocol/rust-sdk
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4215
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: MCP Kotlin SDK
+  url: https://modelcontextprotocol.github.io/kotlin-sdk/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  stack:
+  - kotlin
+  last_commit: '2026-12-10'
+  verified: false
+  note: Official Kotlin SDK for MCP servers and clients.
+  search: MCP Kotlin SDK kotlin-sdk
+  repo: modelcontextprotocol/kotlin-sdk
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1500
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: MCP Swift SDK
+  url: https://github.com/modelcontextprotocol/swift-sdk
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  stack:
+  - swift
+  last_commit: '2026-12-10'
+  verified: false
+  note: Official Swift SDK for MCP.
+  search: MCP Swift SDK swift-sdk
+  repo: modelcontextprotocol/swift-sdk
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1597
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: MCP Ruby SDK
+  url: https://ruby.sdk.modelcontextprotocol.io
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  stack:
+  - ruby
+  last_commit: '2026-12-10'
+  verified: false
+  note: Official Ruby SDK for MCP, maintained with Shopify.
+  search: MCP Ruby SDK ruby-sdk
+  repo: modelcontextprotocol/ruby-sdk
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 975
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: MCP PHP SDK
+  url: https://php.sdk.modelcontextprotocol.io
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  stack:
+  - php
+  last_commit: '2026-12-09'
+  verified: false
+  note: Official PHP SDK for MCP, developed with the PHP Foundation.
+  search: MCP PHP SDK php-sdk
+  repo: modelcontextprotocol/php-sdk
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1697
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+- name: mcp-use
+  url: https://manufact.com
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  install: pip install mcp-use
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Full-stack MCP framework for building servers, clients and MCP Apps.
+  search: mcp-use mcp-use
+  repo: mcp-use/mcp-use
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11067
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: FastMCP (TypeScript)
+  url: https://github.com/punkpeye/fastmcp
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  install: npm i fastmcp
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: TypeScript framework for MCP servers with sessions, auth and streaming.
+  search: FastMCP (TypeScript) fastmcp
+  repo: punkpeye/fastmcp
+  npm: fastmcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3292
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 698897
+- name: mcp-framework
+  url: https://mcp-framework.com/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  install: npm i -g mcp-framework
+  stack:
+  - node
+  last_commit: '2026-04-16'
+  verified: true
+  note: TypeScript framework with directory-based tool discovery and a CLI.
+  search: mcp-framework mcp-framework
+  repo: QuantGeekDev/mcp-framework
+  npm: mcp-framework
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1009
+    pushed: '2026-04-16'
+    archived: false
+    gh_license: MIT
+    npm_license: null
+    npm_modified: '2026-04-16'
+    npm_weekly: 65146
+- name: xmcp
+  url: https://xmcp.dev
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  install: npx create-xmcp-app@latest
+  stack:
+  - node
+  last_commit: '2026-12-08'
+  verified: true
+  note: TypeScript MCP framework that deploys to Vercel or any Node host.
+  search: xmcp xmcp
+  repo: basementstudio/xmcp
+  npm: xmcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1360
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_weekly: 29474
+- name: Golf
+  url: https://golf.dev/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-09-09'
+  verified: true
+  note: Python framework that builds MCP servers from a file-per-tool layout.
+  search: Golf golf
+  repo: golf-mcp/golf
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 843
+    pushed: '2026-09-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Arcade MCP
+  url: https://docs.arcade.dev
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: freemium
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Python MCP server framework with built-in OAuth for tools.
+  search: Arcade MCP arcade-mcp
+  repo: ArcadeAI/arcade-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1117
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: mcp-go
+  url: https://mcp-go.dev/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  install: go get github.com/mark3labs/mcp-go
+  stack:
+  - go
+  last_commit: '2026-12-09'
+  verified: true
+  note: Popular community Go implementation of MCP.
+  search: mcp-go mcp-go
+  repo: mark3labs/mcp-go
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9288
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: mcp-golang
+  url: https://mcpgolang.com
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-02-25'
+  verified: true
+  note: Write MCP servers in Go with struct-based tool definitions.
+  search: mcp-golang mcp-golang
+  repo: metoro-io/mcp-golang
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1234
+    pushed: '2026-02-25'
+    archived: false
+    gh_license: MIT
+- name: FastAPI-MCP
+  url: https://fastapi-mcp.tadata.com/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  install: uv pip install fastapi-mcp
+  stack:
+  - python
+  last_commit: '2025-11-24'
+  verified: false
+  note: Exposes FastAPI endpoints as MCP tools with auth.
+  search: FastAPI-MCP fastapi_mcp
+  repo: tadata-org/fastapi_mcp
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12038
+    pushed: '2025-11-24'
+    archived: false
+    gh_license: MIT
+- name: mcp-agent
+  url: https://github.com/lastmile-ai/mcp-agent
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0
+  cost: free
+  install: uv add mcp-agent
+  stack:
+  - python
+  last_commit: '2026-01-25'
+  verified: true
+  note: Builds agent workflows on MCP servers using patterns from Anthropic's agent guide.
+  search: mcp-agent mcp-agent
+  repo: lastmile-ai/mcp-agent
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8603
+    pushed: '2026-01-25'
+    archived: false
+    gh_license: Apache-2.0
+- name: MCP Apps (ext-apps)
+  url: https://apps.extensions.modelcontextprotocol.io/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: false
+  note: 'Spec and SDK for MCP Apps: interactive UIs returned by MCP tools.'
+  search: MCP Apps (ext-apps) ext-apps
+  repo: modelcontextprotocol/ext-apps
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3229
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Skybridge
+  url: https://skybridge.tech
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Full-stack TypeScript framework for MCP Apps and ChatGPT apps.
+  search: Skybridge skybridge
+  repo: alpic-ai/skybridge
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2223
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Cloudflare Agents SDK
+  url: https://developers.cloudflare.com/agents/
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: freemium
+  install: npm i agents
+  stack:
+  - cloudflare
+  last_commit: '2026-12-10'
+  verified: true
+  note: Build and deploy stateful agents and remote MCP servers on Workers.
+  search: Cloudflare Agents SDK agents
+  repo: cloudflare/agents
+  npm: agents
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6257
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: MCP quickstart resources
+  url: https://github.com/modelcontextprotocol/quickstart-resources
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: Apache-2.0 (older code MIT)
+  cost: free
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: false
+  note: Example servers and clients from the MCP docs quickstarts.
+  search: MCP quickstart resources quickstart-resources
+  repo: modelcontextprotocol/quickstart-resources
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1252
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: mcptools
+  url: https://github.com/f/mcptools
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  stack:
+  - go
+  last_commit: '2025-12-18'
+  verified: true
+  note: Command line client for listing and calling tools on any MCP server.
+  search: mcptools mcptools
+  repo: f/mcptools
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1637
+    pushed: '2025-12-18'
+    archived: false
+    gh_license: MIT
+- name: MCP for Beginners
+  url: https://github.com/microsoft/mcp-for-beginners
+  branch: agent-tooling
+  subcategory: MCP SDKs and frameworks
+  license: MIT
+  cost: free
+  stack:
+  - python
+  - node
+  - dotnet
+  last_commit: '2026-12-10'
+  verified: true
+  note: Microsoft's curriculum with code samples for learning MCP.
+  search: MCP for Beginners mcp-for-beginners
+  repo: microsoft/mcp-for-beginners
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17842
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: MetaMCP
+  url: https://docs.metamcp.com
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: MIT
+  cost: free
+  stack:
+  - docker
+  last_commit: '2026-11-12'
+  verified: false
+  note: Aggregates many MCP servers behind one endpoint with namespaces and auth.
+  search: MetaMCP metamcp
+  repo: metatool-ai/metamcp
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2760
+    pushed: '2026-11-12'
+    archived: true
+    gh_license: MIT
+- name: mcp-proxy
+  url: https://github.com/sparfenyuk/mcp-proxy
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: MIT
+  cost: free
+  install: uvx mcp-proxy
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Bridges stdio and Streamable HTTP MCP transports in either direction.
+  search: mcp-proxy mcp-proxy
+  repo: sparfenyuk/mcp-proxy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2858
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Supergateway
+  url: https://github.com/supercorp-ai/supergateway
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: MIT
+  cost: free
+  install: npx -y supergateway
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Runs stdio MCP servers over SSE or WebSockets and the other way round.
+  search: Supergateway supergateway
+  repo: supercorp-ai/supergateway
+  npm: supergateway
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3045
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-06'
+    npm_error: 429
+- name: MCPHub
+  url: https://mcphub.app
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: Apache-2.0
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted hub to group and manage many MCP servers.
+  search: MCPHub mcphub
+  repo: samanhappy/mcphub
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2865
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: MCPJungle
+  url: https://docs.mcpjungle.com
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: MPL-2.0
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-11-29'
+  verified: true
+  note: Self-hosted registry and gateway for MCP servers in a team.
+  search: MCPJungle MCPJungle
+  repo: mcpjungle/MCPJungle
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1651
+    pushed: '2026-11-29'
+    archived: false
+    gh_license: MPL-2.0
+- name: IBM ContextForge
+  url: https://ibm.github.io/mcp-context-forge/
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Gateway, registry and proxy for MCP, A2A and REST tools.
+  search: IBM ContextForge mcp-context-forge
+  repo: IBM/mcp-context-forge
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4986
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Unla
+  url: https://github.com/AmoyLab/Unla
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: MIT
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-10-20'
+  verified: true
+  note: Gateway that turns existing HTTP APIs into MCP servers by config.
+  search: Unla Unla
+  repo: AmoyLab/Unla
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2276
+    pushed: '2026-10-20'
+    archived: false
+    gh_license: MIT
+- name: agentgateway
+  url: https://agentgateway.dev
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: Apache-2.0
+  cost: free
+  stack:
+  - rust
+  last_commit: '2026-12-10'
+  verified: true
+  note: 'Proxy for agent traffic: MCP, A2A and LLM calls with policies.'
+  search: agentgateway agentgateway
+  repo: agentgateway/agentgateway
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6783
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: 1MCP agent
+  url: https://docs.1mcp.app
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: Apache-2.0
+  cost: free
+  install: npx -y @1mcp/agent
+  stack:
+  - node
+  last_commit: '2026-12-08'
+  verified: true
+  note: Single MCP server that fronts many others to cut config duplication.
+  search: 1MCP agent agent
+  repo: 1mcp-app/agent
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 542
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: Apache-2.0
+- name: Lunar MCP gateway
+  url: https://lunar.dev
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: MIT
+  cost: free
+  stack:
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Governance and tool-access controls for MCP traffic.
+  search: Lunar MCP gateway lunar
+  repo: TheLunarCompany/lunar
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 510
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: LiteLLM
+  url: https://docs.litellm.ai/docs/
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: MIT with enterprise directory
+  cost: free
+  install: pip install litellm
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: false
+  note: LLM and MCP gateway that unifies 100+ providers behind one API.
+  search: LiteLLM litellm
+  repo: BerriAI/litellm
+  npm: litellm
+  problems:
+  - license says 'MIT with enterprise directory' but npm_license is ISC
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 64933
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2024-01-03'
+    npm_error: 429
+- name: Portkey AI Gateway
+  url: https://portkey.ai/features/ai-gateway
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: MIT
+  cost: freemium
+  install: npx @portkey-ai/gateway
+  stack:
+  - node
+  last_commit: '2026-11-20'
+  verified: true
+  note: Fast gateway with routing, fallbacks and guardrails for LLMs and MCP.
+  search: Portkey AI Gateway gateway
+  repo: Portkey-AI/gateway
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13503
+    pushed: '2026-11-20'
+    archived: false
+    gh_license: MIT
+- name: Bifrost
+  url: https://www.getmaxim.ai/bifrost
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: Apache-2.0
+  cost: freemium
+  install: npx -y @maximhq/bifrost
+  stack:
+  - go
+  last_commit: '2026-12-11'
+  verified: true
+  note: High-throughput open source LLM and MCP gateway.
+  search: Bifrost bifrost
+  repo: maximhq/bifrost
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10349
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Agent Client Protocol
+  url: https://agentclientprotocol.com
+  branch: agent-tooling
+  subcategory: MCP gateways and registries
+  license: Apache-2.0
+  cost: free
+  stack:
+  - protocol
+  last_commit: '2026-12-10'
+  verified: true
+  note: Protocol for connecting any editor to any coding agent, used by Zed and others.
+  search: Agent Client Protocol agent-client-protocol
+  repo: agentclientprotocol/agent-client-protocol
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4857
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: LangChain
+  url: https://docs.langchain.com/langchain/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install langchain
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Agent framework with model, tool and retrieval integrations.
+  search: LangChain langchain
+  repo: langchain-ai/langchain
+  npm: langchain
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 150630
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: LangGraph
+  url: https://docs.langchain.com/oss/python/langgraph/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install -U langgraph
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Graph-based runtime for stateful, long-running agents with checkpoints.
+  search: LangGraph langgraph
+  repo: langchain-ai/langgraph
+  npm: langgraph
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 46142
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: LangGraph.js
+  url: https://docs.langchain.com/oss/javascript/langgraph/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: npm i @langchain/langgraph
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: JavaScript edition of LangGraph.
+  search: LangGraph.js langgraphjs
+  repo: langchain-ai/langgraphjs
+  npm: '@langchain/langgraph'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3459
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: CrewAI
+  url: https://crewai.com
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install crewai
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Role-based multi-agent crews and event-driven flows.
+  search: CrewAI crewAI
+  repo: crewAIInc/crewAI
+  npm: crewai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 61721
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-12-11'
+    npm_error: 429
+- name: AG2
+  url: https://ag2.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install ag2
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Community continuation of AutoGen for multi-agent conversations.
+  search: AG2 ag2
+  repo: ag2ai/ag2
+  npm: ag2
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5119
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: Microsoft Agent Framework
+  url: https://aka.ms/agent-framework
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  stack:
+  - python
+  - dotnet
+  last_commit: '2026-12-11'
+  verified: true
+  note: Microsoft's successor to AutoGen and Semantic Kernel for building and orchestrating agents.
+  search: Microsoft Agent Framework agent-framework
+  repo: microsoft/agent-framework
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 283
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Semantic Kernel
+  url: https://aka.ms/semantic-kernel
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install semantic-kernel
+  stack:
+  - python
+  - dotnet
+  - java
+  last_commit: '2026-12-10'
+  verified: true
+  note: Microsoft SDK for agents and plugins in C#, Python and Java.
+  search: Semantic Kernel semantic-kernel
+  repo: microsoft/semantic-kernel
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28866
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: OpenAI Agents SDK (Python)
+  url: https://openai.github.io/openai-agents-python/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install openai-agents
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Small SDK with agents, handoffs, guardrails and tracing.
+  search: OpenAI Agents SDK (Python) openai-agents-python
+  repo: openai/openai-agents-python
+  npm: openai-agents
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31149
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-11-29'
+    npm_error: 429
+- name: OpenAI Agents SDK (JS)
+  url: https://openai.github.io/openai-agents-js/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: npm i @openai/agents
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: TypeScript version of the OpenAI Agents SDK.
+  search: OpenAI Agents SDK (JS) openai-agents-js
+  repo: openai/openai-agents-js
+  npm: '@openai/agents'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4082
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Claude Agent SDK (Python)
+  url: https://github.com/anthropics/claude-agent-sdk-python
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install claude-agent-sdk
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Anthropic's SDK that runs the Claude Code agent loop from your own code.
+  search: Claude Agent SDK (Python) claude-agent-sdk-python
+  repo: anthropics/claude-agent-sdk-python
+  npm: claude-agent-sdk
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8772
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: SEE LICENSE IN NOTICE.md
+    npm_modified: '2026-06-14'
+    npm_error: 429
+- name: Pydantic AI
+  url: https://pydantic.dev/pydantic-ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install pydantic-ai
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Type-safe agent framework from the Pydantic team.
+  search: Pydantic AI pydantic-ai
+  repo: pydantic/pydantic-ai
+  npm: pydantic-ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 21642
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Mastra
+  url: https://mastra.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0 (ee directory under Elastic License 2.0)
+  cost: free
+  install: npm create mastra@latest
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: TypeScript framework with agents, workflows, memory, evals and MCP.
+  search: Mastra mastra
+  repo: mastra-ai/mastra
+  npm: '@mastra/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 30133
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: smolagents
+  url: https://huggingface.co/docs/smolagents
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install smolagents
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Small library where agents write and run Python code as actions.
+  search: smolagents smolagents
+  repo: huggingface/smolagents
+  npm: smolagents
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 30758
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: Agno
+  url: https://docs.agno.com
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install agno
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Agent framework and runtime with memory, knowledge and teams.
+  search: Agno agno
+  repo: agno-agi/agno
+  npm: agno
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 43458
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: ISC
+    npm_modified: '2022-04-11'
+    npm_error: 429
+- name: LlamaIndex
+  url: https://developers.llamaindex.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install llama-index
+  stack:
+  - python
+  last_commit: '2026-12-08'
+  verified: true
+  note: Data framework for agents and RAG over documents.
+  search: LlamaIndex llama_index
+  repo: run-llama/llama_index
+  npm: llama-index
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 53212
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Vercel AI SDK
+  url: https://ai-sdk.dev
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: npm i ai
+  stack:
+  - node
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: TypeScript toolkit for chat, tool calling and agents across model providers.
+  search: Vercel AI SDK ai
+  repo: vercel/ai
+  npm: ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28493
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Google Agent Development Kit (Python)
+  url: https://google.github.io/adk-docs/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install google-adk
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Code-first toolkit for building, evaluating and deploying agents.
+  search: Google Agent Development Kit (Python) adk-python
+  repo: google/adk-python
+  npm: google-adk
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22625
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: Google ADK for JavaScript
+  url: https://adk.dev
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: npm i @google/adk
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: TypeScript edition of the Agent Development Kit.
+  search: Google ADK for JavaScript adk-js
+  repo: google/adk-js
+  npm: '@google/adk'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1524
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Haystack
+  url: https://haystack.deepset.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install haystack-ai
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Pipeline-based orchestration for agents and retrieval.
+  search: Haystack haystack
+  repo: deepset-ai/haystack
+  npm: haystack-ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 27203
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: CAMEL
+  url: https://docs.camel-ai.org/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install camel-ai
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Multi-agent framework with role-playing and large-scale simulations.
+  search: CAMEL camel
+  repo: camel-ai/camel
+  npm: camel-ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18106
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: MetaGPT
+  url: https://github.com/FoundationAgents/MetaGPT
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-01-21'
+  verified: true
+  note: Multi-agent framework that plays software company roles.
+  search: MetaGPT MetaGPT
+  repo: FoundationAgents/MetaGPT
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 71617
+    pushed: '2026-01-21'
+    archived: false
+    gh_license: MIT
+- name: ChatDev
+  url: https://github.com/OpenBMB/ChatDev
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-11-06'
+  verified: true
+  note: LLM multi-agent collaboration for software development tasks.
+  search: ChatDev ChatDev
+  repo: OpenBMB/ChatDev
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 34959
+    pushed: '2026-11-06'
+    archived: false
+    gh_license: Apache-2.0
+- name: BeeAI Framework
+  url: https://framework.beeai.dev
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install beeai-framework
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-08'
+  verified: true
+  note: Linux Foundation agent framework in Python and TypeScript.
+  search: BeeAI Framework beeai-framework
+  repo: i-am-bee/beeai-framework
+  npm: beeai-framework
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3464
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-04'
+    npm_error: 429
+- name: Langroid
+  url: https://langroid.github.io/langroid/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install langroid
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Multi-agent programming framework with a message-passing design.
+  search: Langroid langroid
+  repo: langroid/langroid
+  npm: langroid
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4158
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Griptape
+  url: https://www.griptape.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install griptape
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Modular Python framework with structures, tools and memory.
+  search: Griptape griptape
+  repo: griptape-ai/griptape
+  npm: griptape
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2595
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2022-05-04'
+    npm_error: 429
+- name: Swarms
+  url: https://docs.swarms.world
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install swarms
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Multi-agent orchestration framework with several swarm patterns.
+  search: Swarms swarms
+  repo: kyegomez/swarms
+  npm: swarms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7439
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2022-05-19'
+    npm_error: 429
+- name: OpenAI Swarm
+  url: https://github.com/openai/swarm
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-04-15'
+  verified: true
+  note: Educational handoff-based framework, superseded by the Agents SDK.
+  search: OpenAI Swarm swarm
+  repo: openai/swarm
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22285
+    pushed: '2026-04-15'
+    archived: false
+    gh_license: MIT
+- name: VoltAgent
+  url: https://voltagent.dev
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: npm create voltagent-app@latest
+  stack:
+  - node
+  last_commit: '2026-12-07'
+  verified: true
+  note: TypeScript agent framework with a hosted observability console.
+  search: VoltAgent voltagent
+  repo: VoltAgent/voltagent
+  npm: '@voltagent/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11117
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-04'
+    npm_error: 429
+- name: Inngest AgentKit
+  url: https://agentkit.inngest.com
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: npm i @inngest/agent-kit
+  stack:
+  - node
+  last_commit: '2026-04-29'
+  verified: true
+  note: Multi-agent networks in TypeScript with durable execution.
+  search: Inngest AgentKit agent-kit
+  repo: inngest/agent-kit
+  npm: '@inngest/agent-kit'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 977
+    pushed: '2026-04-29'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-02-06'
+    npm_error: 429
+- name: Upsonic
+  url: https://docs.upsonic.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install upsonic
+  stack:
+  - python
+  last_commit: '2026-06-18'
+  verified: true
+  note: Python agent framework with tool and safety layers.
+  search: Upsonic Upsonic
+  repo: Upsonic/Upsonic
+  npm: upsonic
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7975
+    pushed: '2026-06-18'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: fast-agent
+  url: https://fast-agent.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: uv tool install fast-agent-mcp
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: MCP-native framework to build and evaluate agents and workflows.
+  search: fast-agent fast-agent
+  repo: evalstate/fast-agent
+  npm: fast-agent-mcp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3987
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: DSPy
+  url: https://dspy.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install dspy
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Programs LLM pipelines as modules and optimises prompts and weights.
+  search: DSPy dspy
+  repo: stanfordnlp/dspy
+  npm: dspy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 39485
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Langflow
+  url: https://www.langflow.org
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: uv pip install langflow
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Visual builder for agents and RAG flows that exports to Python.
+  search: Langflow langflow
+  repo: langflow-ai/langflow
+  npm: langflow
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 157221
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: null
+    npm_modified: '2025-09-17'
+    npm_error: 429
+- name: Dify
+  url: https://dify.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Dify Open Source License (Apache-2.0 with extra conditions)
+  cost: freemium
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Visual platform for agentic workflows and RAG; license adds multi-tenant and branding limits.
+  search: Dify dify
+  repo: langgenius/dify
+  license_url: https://github.com/langgenius/dify/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 162814
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: AutoGPT
+  url: https://agpt.co
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Polyform Shield (platform), MIT (classic)
+  cost: freemium
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Platform for building and running continuous agents; the classic version is MIT.
+  search: AutoGPT AutoGPT
+  repo: Significant-Gravitas/AutoGPT
+  license_url: https://github.com/Significant-Gravitas/AutoGPT/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 188434
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: SuperAGI
+  url: https://superagi.com/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2025-01-22'
+  verified: false
+  note: Developer-first autonomous agent framework with a GUI.
+  search: SuperAGI SuperAGI
+  repo: TransformerOptimus/SuperAGI
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17767
+    pushed: '2025-01-22'
+    archived: false
+    gh_license: MIT
+- name: Composio
+  url: https://docs.composio.dev
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: freemium
+  install: pip install composio
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Managed tool catalog with auth for agents across many frameworks.
+  search: Composio composio
+  repo: ComposioHQ/composio
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31548
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: CopilotKit
+  url: https://docs.copilotkit.ai
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: freemium
+  install: npx copilotkit@latest init
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Frontend stack for in-app agents and generative UI.
+  search: CopilotKit CopilotKit
+  repo: CopilotKit/CopilotKit
+  npm: '@copilotkit/react-core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 39233
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: assistant-ui
+  url: https://www.assistant-ui.com
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: npx assistant-ui init
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: React components for AI chat UIs with streaming and tool UIs.
+  search: assistant-ui assistant-ui
+  repo: assistant-ui/assistant-ui
+  npm: '@assistant-ui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13617
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Agent2Agent protocol (A2A)
+  url: https://a2a-protocol.org/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install a2a-sdk
+  stack:
+  - protocol
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open protocol for agents from different vendors to talk to each other.
+  search: Agent2Agent protocol (A2A) A2A
+  repo: a2aproject/A2A
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26916
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: AG-UI
+  url: https://ag-ui.com
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  stack:
+  - protocol
+  last_commit: '2026-12-11'
+  verified: true
+  note: Event protocol for connecting agent backends to user interfaces.
+  search: AG-UI ag-ui
+  repo: ag-ui-protocol/ag-ui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22831
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: AGENTS.md
+  url: https://agents.md
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  stack:
+  - markdown
+  last_commit: '2026-09-10'
+  verified: true
+  note: Simple file format with instructions for coding agents, read by many tools.
+  search: AGENTS.md agents.md
+  repo: agentsmd/agents.md
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 25955
+    pushed: '2026-09-10'
+    archived: false
+    gh_license: MIT
+- name: Instructor
+  url: https://python.useinstructor.com/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install instructor
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Structured outputs from LLMs validated with Pydantic.
+  search: Instructor instructor
+  repo: 567-labs/instructor
+  npm: instructor
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14183
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: ISC
+    npm_modified: '2022-06-19'
+    npm_error: 429
+- name: Outlines
+  url: https://dottxt-ai.github.io/outlines/
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install outlines
+  stack:
+  - python
+  last_commit: '2026-12-01'
+  verified: true
+  note: Constrains model output to schemas and grammars.
+  search: Outlines outlines
+  repo: dottxt-ai/outlines
+  npm: outlines
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16045
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2022-06-23'
+    npm_error: 429
+- name: Guidance
+  url: https://github.com/guidance-ai/guidance
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: MIT
+  cost: free
+  install: pip install guidance
+  stack:
+  - python
+  last_commit: '2026-05-21'
+  verified: true
+  note: Language for controlling model output with interleaved logic and generation.
+  search: Guidance guidance
+  repo: guidance-ai/guidance
+  npm: guidance
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 21836
+    pushed: '2026-05-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-18'
+    npm_error: 429
+- name: BAML
+  url: https://boundaryml.com/explore
+  branch: agent-tooling
+  subcategory: Agent frameworks
+  license: Apache-2.0
+  cost: free
+  install: pip install baml-py
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Typed language for LLM functions with generated clients.
+  search: BAML baml
+  repo: BoundaryML/baml
+  npm: baml-py
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9666
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: Claude Code
+  url: https://code.claude.com/docs/en/overview
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Proprietary (Anthropic commercial terms)
+  cost: paid
+  install: npm i -g @anthropic-ai/claude-code
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: false
+  note: Anthropic's terminal coding agent with skills, hooks, subagents and MCP; needs a Claude plan or API key.
+  search: Claude Code claude-code
+  repo: anthropics/claude-code
+  npm: '@anthropic-ai/claude-code'
+  license_url: https://github.com/anthropics/claude-code/blob/main/LICENSE.md
+  problems:
+  - license says 'Proprietary (Anthropic commercial terms)' but npm_license is SEE LICENSE IN README.md
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 158913
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: null
+    npm_license: SEE LICENSE IN README.md
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Codex CLI
+  url: https://github.com/openai/codex
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: freemium
+  install: npm i -g @openai/codex
+  stack:
+  - rust
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: OpenAI's open source terminal coding agent; uses a ChatGPT plan or API key.
+  search: Codex CLI codex
+  repo: openai/codex
+  npm: '@openai/codex'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 137910
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-11'
+    npm_weekly: 29333090
+- name: Gemini CLI
+  url: https://geminicli.com
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: freemium
+  install: npm i -g @google/gemini-cli
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Google's open source terminal agent with a free tier and MCP support.
+  search: Gemini CLI gemini-cli
+  repo: google-gemini/gemini-cli
+  npm: '@google/gemini-cli'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 109888
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Aider
+  url: https://aider.chat/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: free
+  install: python -m pip install aider-install
+  stack:
+  - python
+  last_commit: '2026-05-22'
+  verified: true
+  note: Terminal pair programmer that edits files and commits to git, works with most models.
+  search: Aider aider
+  repo: Aider-AI/aider
+  npm: aider-chat
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 50429
+    pushed: '2026-05-22'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: OpenHands
+  url: https://openhands.dev
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT (enterprise directory separate)
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open source software-development agent with CLI, web UI and sandboxed runtime.
+  search: OpenHands OpenHands
+  repo: OpenHands/OpenHands
+  npm: openhands-ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 95324
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Cline
+  url: https://cline.bot
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: free
+  stack:
+  - vscode
+  last_commit: '2026-12-10'
+  verified: true
+  note: Agent in VS Code and the CLI that edits files and runs commands with approval steps.
+  search: Cline cline
+  repo: cline/cline
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 72173
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Continue
+  url: https://continue.dev
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: free
+  stack:
+  - vscode
+  - jetbrains
+  last_commit: '2026-12-09'
+  verified: true
+  note: Open source coding agent and CI checks for VS Code, JetBrains and terminal.
+  search: Continue continue
+  repo: continuedev/continue
+  npm: '@continuedev/cli'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 36653
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-06-18'
+    npm_error: 429
+- name: Goose
+  url: https://goose-docs.ai/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: free
+  stack:
+  - rust
+  last_commit: '2026-12-10'
+  verified: true
+  note: Extensible local agent with MCP extensions, now under the Agentic AI Foundation.
+  search: Goose goose
+  repo: aaif-goose/goose
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 57528
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: opencode
+  url: https://opencode.ai
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  install: npm i -g opencode-ai
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open source terminal coding agent supporting many providers.
+  search: opencode opencode
+  repo: anomalyco/opencode
+  npm: opencode-ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 232353
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-17'
+    npm_error: 429
+- name: Zed
+  url: https://zed.dev
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: GPL-3.0-or-later (editor), AGPL-3.0 (server), Apache-2.0 (GPUI)
+  cost: freemium
+  stack:
+  - rust
+  last_commit: '2026-12-11'
+  verified: true
+  note: Fast editor with a built-in agent panel, MCP and the Agent Client Protocol.
+  search: Zed zed
+  repo: zed-industries/zed
+  license_url: https://github.com/zed-industries/zed#licensing
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 96674
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Kilo Code
+  url: https://kilo.ai/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: freemium
+  stack:
+  - vscode
+  - jetbrains
+  last_commit: '2026-12-10'
+  verified: true
+  note: Agentic coding extension and CLI, fork of Roo Code and Cline lineage.
+  search: Kilo Code kilocode
+  repo: Kilo-Org/kilocode
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28275
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: SWE-agent
+  url: https://swe-agent.com
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-08'
+  verified: true
+  note: Research agent that tries to fix GitHub issues autonomously.
+  search: SWE-agent SWE-agent
+  repo: SWE-agent/SWE-agent
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20965
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: mini-SWE-agent
+  url: https://mini-swe-agent.com
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  install: pip install mini-swe-agent
+  stack:
+  - python
+  last_commit: '2026-12-08'
+  verified: true
+  note: 100-line agent that scores well on SWE-bench using only bash.
+  search: mini-SWE-agent mini-swe-agent
+  repo: SWE-agent/mini-swe-agent
+  npm: mini-swe-agent
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10491
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Qwen Code
+  url: https://qwenlm.github.io/qwen-code-docs/en/users/overview
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: free
+  install: npm i -g @qwen-code/qwen-code
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Terminal coding agent tuned for Qwen models, forked from Gemini CLI.
+  search: Qwen Code qwen-code
+  repo: QwenLM/qwen-code
+  npm: '@qwen-code/qwen-code'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31281
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: null
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Mistral Vibe
+  url: https://github.com/mistralai/mistral-vibe
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: freemium
+  install: uv tool install mistral-vibe
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Minimal CLI coding agent from Mistral.
+  search: Mistral Vibe mistral-vibe
+  repo: mistralai/mistral-vibe
+  npm: mistral-vibe
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5613
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: GitHub Copilot CLI
+  url: https://github.com/github/copilot-cli
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Proprietary (GitHub terms)
+  cost: paid
+  install: npm i -g @github/copilot
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: false
+  note: Copilot coding agent in the terminal; needs a Copilot plan.
+  search: GitHub Copilot CLI copilot-cli
+  repo: github/copilot-cli
+  npm: '@github/copilot'
+  license_url: https://github.com/github/copilot-cli/blob/main/LICENSE.md
+  problems:
+  - license says 'Proprietary (GitHub terms)' but npm_license is SEE LICENSE IN LICENSE.md
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 11562
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-12-11'
+    npm_weekly: 2561685
+- name: gptme
+  url: https://gptme.org/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  install: pipx install gptme
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Terminal agent with local tools for code, shell, browser and files.
+  search: gptme gptme
+  repo: gptme/gptme
+  npm: gptme
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4509
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: smol developer
+  url: https://github.com/smol-ai/developer
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2024-04-07'
+  verified: false
+  note: Early library that scaffolds a whole project from a prompt.
+  search: smol developer developer
+  repo: smol-ai/developer
+  problems:
+  - no updates for 978 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12165
+    pushed: '2024-04-07'
+    archived: false
+    gh_license: MIT
+- name: CodeCompanion.nvim
+  url: https://codecompanion.olimorris.dev
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: free
+  stack:
+  - neovim
+  last_commit: '2026-12-07'
+  verified: true
+  note: Neovim chat, inline edits and agents with MCP support.
+  search: CodeCompanion.nvim codecompanion.nvim
+  repo: olimorris/codecompanion.nvim
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6975
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: Apache-2.0
+- name: Open Interpreter
+  url: https://openinterpreter.com/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Agent that runs code and shell commands on your machine.
+  search: Open Interpreter openinterpreter
+  repo: openinterpreter/openinterpreter
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 69059
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Claude Squad
+  url: https://smtg-ai.github.io/claude-squad/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: AGPL-3.0
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-11-13'
+  verified: true
+  note: Manages several Claude Code, Codex and Aider sessions in tmux worktrees.
+  search: Claude Squad claude-squad
+  repo: smtg-ai/claude-squad
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8963
+    pushed: '2026-11-13'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Spec Kit
+  url: https://github.github.com/spec-kit/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  install: uvx --from git+https://github.com/github/spec-kit.git specify init
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: GitHub's toolkit for spec-driven development with coding agents.
+  search: Spec Kit spec-kit
+  repo: github/spec-kit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 155009
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: OpenSpec
+  url: https://openspec.dev/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  install: npm i -g @fission-ai/openspec
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Lightweight spec-driven workflow for AI coding assistants.
+  search: OpenSpec OpenSpec
+  repo: Fission-AI/OpenSpec
+  npm: '@fission-ai/openspec'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 76881
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: Claude Code GitHub Action
+  url: https://github.com/anthropics/claude-code-action
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  stack:
+  - github-actions
+  last_commit: '2026-12-10'
+  verified: true
+  note: Runs Claude Code in GitHub issues and pull requests.
+  search: Claude Code GitHub Action claude-code-action
+  repo: anthropics/claude-code-action
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10276
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Claude Code security review
+  url: https://github.com/anthropics/claude-code-security-review
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: MIT
+  cost: free
+  stack:
+  - github-actions
+  last_commit: '2026-02-11'
+  verified: true
+  note: GitHub Action that reviews pull request diffs for vulnerabilities with Claude.
+  search: Claude Code security review claude-code-security-review
+  repo: anthropics/claude-code-security-review
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7332
+    pushed: '2026-02-11'
+    archived: false
+    gh_license: MIT
+- name: Google agents-cli
+  url: https://google.github.io/agents-cli/
+  branch: agent-tooling
+  subcategory: Coding agents
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: CLI and skills that let coding agents build and deploy agents on Google Cloud.
+  search: Google agents-cli agents-cli
+  repo: google/agents-cli
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6554
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Claude Cookbooks
+  url: https://github.com/anthropics/claude-cookbooks
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Notebooks and recipes for tool use, agents, skills and RAG with Claude.
+  search: Claude Cookbooks claude-cookbooks
+  repo: anthropics/claude-cookbooks
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 56062
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Claude Quickstarts
+  url: https://github.com/anthropics/claude-quickstarts
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Starter projects including computer use and agent demos.
+  search: Claude Quickstarts claude-quickstarts
+  repo: anthropics/claude-quickstarts
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22344
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Superpowers
+  url: https://github.com/obra/superpowers
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-11'
+  verified: true
+  note: Skills framework and workflow for planning, TDD and subagent-driven development.
+  search: Superpowers superpowers
+  repo: obra/superpowers
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 336070
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: wshobson agents
+  url: https://github.com/wshobson/agents
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-08'
+  verified: true
+  note: Large set of Claude Code plugins, subagents, skills and commands.
+  search: wshobson agents agents
+  repo: wshobson/agents
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 43438
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: awesome-claude-code-subagents
+  url: https://github.com/VoltAgent/awesome-claude-code-subagents
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-11-02'
+  verified: true
+  note: 100+ specialised subagent definitions to copy into Claude Code.
+  search: awesome-claude-code-subagents awesome-claude-code-subagents
+  repo: VoltAgent/awesome-claude-code-subagents
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 27127
+    pushed: '2026-11-02'
+    archived: false
+    gh_license: MIT
+- name: awesome-claude-skills (ComposioHQ)
+  url: https://github.com/ComposioHQ/awesome-claude-skills
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: list
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-09-18'
+  verified: false
+  note: Curated list of Claude Skills and tools.
+  search: awesome-claude-skills (ComposioHQ) awesome-claude-skills
+  repo: ComposioHQ/awesome-claude-skills
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 81409
+    pushed: '2026-09-18'
+    archived: false
+    gh_license: null
+- name: awesome-claude-skills (travisvn)
+  url: https://github.com/travisvn/awesome-claude-skills
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: list
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-04-28'
+  verified: false
+  note: Curated list of Claude Skills, resources and tools.
+  search: awesome-claude-skills (travisvn) awesome-claude-skills
+  repo: travisvn/awesome-claude-skills
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16068
+    pushed: '2026-04-28'
+    archived: false
+    gh_license: null
+- name: Build with Claude
+  url: https://www.buildwithclaude.com
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-11'
+  verified: true
+  note: Hub for finding Claude skills, agents, commands, hooks and plugins.
+  search: Build with Claude buildwithclaude
+  repo: davepoon/buildwithclaude
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3852
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Notion skills
+  url: https://github.com/makenotion/skills
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-09-22'
+  verified: true
+  note: Official Notion skills for agents.
+  search: Notion skills skills
+  repo: makenotion/skills
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 191
+    pushed: '2026-09-22'
+    archived: false
+    gh_license: MIT
+- name: Vercel agent skills
+  url: https://skills.sh/vercel-labs/agent-skills
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: list
+  cost: free
+  stack:
+  - react
+  - next.js
+  last_commit: '2026-11-20'
+  verified: false
+  note: Vercel's collection of agent skills for React, Next.js and deployment.
+  search: Vercel agent skills agent-skills
+  repo: vercel-labs/agent-skills
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 35792
+    pushed: '2026-11-20'
+    archived: false
+    gh_license: null
+- name: Skill Seekers
+  url: https://skillseekersweb.com/
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Turns documentation sites, repos and PDFs into agent skills.
+  search: Skill Seekers Skill_Seekers
+  repo: yusufkaraaslan/Skill_Seekers
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15474
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Planning with files
+  url: https://planningwithfiles.tech/
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-09'
+  verified: true
+  note: Skill that keeps plans and progress in markdown files across a session.
+  search: Planning with files planning-with-files
+  repo: OthmanAdi/planning-with-files
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28483
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Marketing skills
+  url: https://marketing-skills.com
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-11'
+  verified: true
+  note: Marketing-focused skills for Claude Code and other agents.
+  search: Marketing skills marketingskills
+  repo: coreyhaines31/marketingskills
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 65677
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Motion skills
+  url: https://www.iart.ai/skills
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-09'
+  verified: true
+  note: Skills that teach coding agents to make motion graphics.
+  search: Motion skills motion-skills
+  repo: iart-ai/motion-skills
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2914
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: PM Claude skills
+  url: https://mohitagw15856.github.io/pm-claude-skills/
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-10'
+  verified: true
+  note: Large set of product-management skills.
+  search: PM Claude skills pm-claude-skills
+  repo: mohitagw15856/pm-claude-skills
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1666
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: draw.io skill
+  url: https://agents365-ai.github.io/drawio-skill/
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-11'
+  verified: true
+  note: Skill that produces draw.io diagrams from text or code.
+  search: draw.io skill drawio-skill
+  repo: Agents365-ai/drawio-skill
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11239
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Claude Code system prompts
+  url: https://github.com/Piebald-AI/claude-code-system-prompts
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-04'
+  verified: true
+  note: Extracted pieces of Claude Code's system prompt and tool descriptions, tracked by version.
+  search: Claude Code system prompts claude-code-system-prompts
+  repo: Piebald-AI/claude-code-system-prompts
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13313
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+- name: SkillHub (iflytek)
+  url: https://skill.xfyun.cn
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: Apache-2.0
+  cost: free
+  stack:
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted registry for agent skills.
+  search: SkillHub (iflytek) skillhub
+  repo: iflytek/skillhub
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5569
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Agent Skills eval
+  url: https://darkrishabh.github.io/agent-skills-eval/
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Test runner that checks whether agents use skills correctly.
+  search: Agent Skills eval agent-skills-eval
+  repo: darkrishabh/agent-skills-eval
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 825
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: e2b awesome-ai-agents
+  url: https://github.com/e2b-dev/awesome-ai-agents
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: list
+  cost: free
+  stack:
+  - list
+  last_commit: '2026-12-05'
+  verified: false
+  note: List of AI agents and agent projects.
+  search: e2b awesome-ai-agents awesome-ai-agents
+  repo: e2b-dev/awesome-ai-agents
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31288
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: NOASSERTION
+- name: awesome-agents
+  url: https://github.com/kyrolabs/awesome-agents
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: list
+  cost: free
+  stack:
+  - list
+  last_commit: '2026-12-09'
+  verified: false
+  note: Awesome list of AI agents.
+  search: awesome-agents awesome-agents
+  repo: kyrolabs/awesome-agents
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3045
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: null
+- name: awesome-mcp-servers (wong2)
+  url: https://mcpservers.org
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - list
+  last_commit: '2026-07-13'
+  verified: true
+  note: Curated MCP server list that also feeds mcpservers.org.
+  search: awesome-mcp-servers (wong2) awesome-mcp-servers
+  repo: wong2/awesome-mcp-servers
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4423
+    pushed: '2026-07-13'
+    archived: false
+    gh_license: MIT
+- name: Awesome-MCP-ZH
+  url: https://github.com/yzfly/Awesome-MCP-ZH
+  branch: agent-tooling
+  subcategory: Skills and plugin collections
+  license: MIT
+  cost: free
+  stack:
+  - list
+  last_commit: '2026-12-11'
+  verified: true
+  note: Chinese-language curated MCP guide, clients and servers.
+  search: Awesome-MCP-ZH Awesome-MCP-ZH
+  repo: yzfly/Awesome-MCP-ZH
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7909
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Mem0
+  url: https://mem0.ai
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: freemium
+  install: pip install mem0ai
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Memory layer for agents with a hosted platform and open source library.
+  search: Mem0 mem0
+  repo: mem0ai/mem0
+  npm: mem0ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 70327
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-10-12'
+    npm_weekly: 239027
+- name: Letta
+  url: https://docs.letta.com/
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: freemium
+  install: pip install letta
+  stack:
+  - python
+  last_commit: '2026-10-18'
+  verified: true
+  note: Platform for stateful agents with self-editing memory (formerly MemGPT).
+  search: Letta letta
+  repo: letta-ai/letta
+  npm: letta
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 25708
+    pushed: '2026-10-18'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2022-06-19'
+    npm_weekly: 27
+- name: Zep
+  url: https://help.getzep.com
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-04'
+  verified: true
+  note: Context engineering platform that builds a temporal knowledge graph from chats and data.
+  search: Zep zep
+  repo: getzep/zep
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5043
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: Apache-2.0
+- name: Graphiti
+  url: https://help.getzep.com/graphiti
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: free
+  install: pip install graphiti-core
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Real-time temporal knowledge graphs for agents, with an MCP server.
+  search: Graphiti graphiti
+  repo: getzep/graphiti
+  npm: graphiti-core
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 33460
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: Cognee
+  url: https://www.cognee.ai
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: freemium
+  install: pip install cognee
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Memory SDK that turns data into a graph plus vectors for agent recall.
+  search: Cognee cognee
+  repo: topoteretes/cognee
+  npm: cognee
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 33941
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: Supermemory
+  url: https://supermemory.ai/docs
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Memory and context engine with API, MCP server and app.
+  search: Supermemory supermemory
+  repo: supermemoryai/supermemory
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 32168
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: MemOS
+  url: https://memos.openmem.net
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Memory operating system for LLM agents with long-term and skill memory.
+  search: MemOS MemOS
+  repo: MemTensor/MemOS
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12620
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: LangMem
+  url: https://langchain-ai.github.io/langmem/
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: MIT
+  cost: free
+  install: pip install -U langmem
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: 'Memory tools for LangGraph agents: extraction, prompt refinement and stores.'
+  search: LangMem langmem
+  repo: langchain-ai/langmem
+  npm: langmem
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1819
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Basic Memory
+  url: https://basicmemory.com
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: AGPL-3.0
+  cost: freemium
+  install: uvx basic-memory
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Persistent memory as local markdown notes shared with Claude via MCP.
+  search: Basic Memory basic-memory
+  repo: basicmachines-co/basic-memory
+  npm: basic-memory
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4908
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_error: 404
+- name: MCP Memory Service
+  url: https://github.com/doobidoo/mcp-memory-service
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Persistent memory for agent pipelines with MCP and REST access.
+  search: MCP Memory Service mcp-memory-service
+  repo: doobidoo/mcp-memory-service
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2204
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Honcho
+  url: https://honcho.dev/docs
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: AGPL-3.0
+  cost: freemium
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Memory library for stateful agents that models users over time.
+  search: Honcho honcho
+  repo: plastic-labs/honcho
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8456
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: claude-mem
+  url: https://claude-mem.ai
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: free
+  stack:
+  - claude-code
+  last_commit: '2026-12-11'
+  verified: true
+  note: Captures Claude Code sessions and injects relevant context into later ones.
+  search: claude-mem claude-mem
+  repo: thedotmack/claude-mem
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 122526
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: memsearch
+  url: https://zilliztech.github.io/memsearch/
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Persistent markdown-based memory layer for coding agents backed by Milvus.
+  search: memsearch memsearch
+  repo: zilliztech/memsearch
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3035
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Agentic Context Engine
+  url: https://www.kayba.ai
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-09-24'
+  verified: true
+  note: Lets agents learn from their own runs by evolving a playbook.
+  search: Agentic Context Engine agentic-context-engine
+  repo: kayba-ai/agentic-context-engine
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2619
+    pushed: '2026-09-24'
+    archived: false
+    gh_license: Apache-2.0
+- name: EverOS
+  url: https://evermind.ai/everos
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Portable memory layer shared across AI apps.
+  search: EverOS EverOS
+  repo: EverMind-AI/EverOS
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14086
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: OpenViking
+  url: https://openviking.ai
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: AGPL-3.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Context database for agents that organises memory, resources and skills as files.
+  search: OpenViking OpenViking
+  repo: volcengine/OpenViking
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 43512
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: LeanCTX
+  url: https://leanctx.com
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: Apache-2.0
+  cost: free
+  stack:
+  - rust
+  last_commit: '2026-12-09'
+  verified: true
+  note: Context gateway that selects task-relevant code to cut token use.
+  search: LeanCTX lean-ctx
+  repo: yvgude/lean-ctx
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3984
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Semble
+  url: https://minish.ai/packages/semble/introduction/
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-05'
+  verified: true
+  note: Fast code search for agents that returns small, relevant snippets.
+  search: Semble semble
+  repo: MinishLab/semble
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6556
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+- name: Context Plus
+  url: https://contextplus.vercel.app
+  branch: agent-tooling
+  subcategory: Memory and context
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-07-13'
+  verified: true
+  note: Semantic code intelligence MCP server for large codebases.
+  search: Context Plus contextplus
+  repo: forloopcodes/contextplus
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1988
+    pushed: '2026-07-13'
+    archived: false
+    gh_license: MIT
+- name: Langfuse
+  url: https://langfuse.com
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT (enterprise directories separate)
+  cost: freemium
+  install: pip install langfuse
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open source LLM tracing, prompt management and evals; self-host or cloud.
+  search: Langfuse langfuse
+  repo: langfuse/langfuse
+  npm: langfuse
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 38483
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-03'
+    npm_weekly: 1940547
+- name: Promptfoo
+  url: https://promptfoo.dev
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  install: npx promptfoo@latest init
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Test prompts, agents and RAG with declarative evals and red teaming.
+  search: Promptfoo promptfoo
+  repo: promptfoo/promptfoo
+  npm: promptfoo
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28254
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: Arize Phoenix
+  url: https://arize.com/docs/phoenix
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Elastic-2.0
+  cost: freemium
+  install: pip install arize-phoenix
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Tracing and evaluation UI built on OpenTelemetry and OpenInference.
+  search: Arize Phoenix phoenix
+  repo: Arize-ai/phoenix
+  npm: arize-phoenix
+  license_url: https://github.com/Arize-ai/phoenix/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 12621
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_error: 404
+- name: Inspect AI
+  url: https://inspect.aisi.org.uk/
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  install: pip install inspect-ai
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Evaluation framework from the UK AI Security Institute with agent and sandbox support.
+  search: Inspect AI inspect_ai
+  repo: UKGovernmentBEIS/inspect_ai
+  npm: inspect-ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3498
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Inspect Evals
+  url: https://ukgovernmentbeis.github.io/inspect_evals/
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Community collection of benchmark implementations for Inspect.
+  search: Inspect Evals inspect_evals
+  repo: UKGovernmentBEIS/inspect_evals
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 779
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: OpenLLMetry
+  url: https://www.traceloop.com/openllmetry
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: free
+  install: pip install traceloop-sdk
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: OpenTelemetry instrumentation for LLM apps and agents.
+  search: OpenLLMetry openllmetry
+  repo: traceloop/openllmetry
+  npm: traceloop-sdk
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7571
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: OpenInference
+  url: https://openinf.dev/
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: OpenTelemetry conventions and instrumentors for AI observability.
+  search: OpenInference openinference
+  repo: Arize-ai/openinference
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1361
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Opik
+  url: https://www.comet.com/docs/opik/
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: freemium
+  install: pip install opik
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Trace, evaluate and monitor LLM apps and agents.
+  search: Opik opik
+  repo: comet-ml/opik
+  npm: opik
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 23605
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_weekly: 58539
+- name: MLflow
+  url: https://mlflow.org
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: free
+  install: pip install mlflow
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Platform with tracing, evals and prompt registry for agents and ML.
+  search: MLflow mlflow
+  repo: mlflow/mlflow
+  npm: mlflow
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 29185
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2025-07-08'
+    npm_error: 429
+- name: Helicone
+  url: https://www.helicone.ai
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: LLM observability and gateway through a proxy URL.
+  search: Helicone helicone
+  repo: Helicone/helicone
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6314
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: DeepEval
+  url: https://deepeval.com
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: freemium
+  install: pip install -U deepeval
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Pytest-style LLM evaluation framework with many metrics.
+  search: DeepEval deepeval
+  repo: confident-ai/deepeval
+  npm: deepeval
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20177
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: null
+    npm_modified: '2026-11-11'
+    npm_weekly: 57776
+- name: Ragas
+  url: https://docs.ragas.io
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: free
+  install: pip install ragas
+  stack:
+  - python
+  last_commit: '2026-11-14'
+  verified: true
+  note: Evaluation metrics and test data for LLM apps and RAG.
+  search: Ragas ragas
+  repo: vibrantlabsai/ragas
+  npm: ragas
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16588
+    pushed: '2026-11-14'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: TruLens
+  url: https://www.trulens.org/
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  install: pip install trulens
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Evaluate and trace agent and RAG apps with feedback functions.
+  search: TruLens trulens
+  repo: truera/trulens
+  npm: trulens
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3719
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: OpenLIT
+  url: https://openlit.io
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: free
+  install: pip install openlit
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: OpenTelemetry-native observability for LLMs, agents and GPUs.
+  search: OpenLIT openlit
+  repo: openlit/openlit
+  npm: openlit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3151
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: ISC
+    npm_modified: '2026-08-03'
+    npm_weekly: 1554
+- name: Laminar
+  url: https://laminar.sh
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: freemium
+  install: pip install lmnr
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open source observability platform built for agents.
+  search: Laminar lmnr
+  repo: lmnr-ai/lmnr
+  npm: lmnr
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3569
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: AgentOps
+  url: https://agentops.ai
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: freemium
+  install: pip install agentops
+  stack:
+  - python
+  last_commit: '2026-06-25'
+  verified: true
+  note: Session replay, cost tracking and monitoring for agents.
+  search: AgentOps agentops
+  repo: AgentOps-AI/agentops
+  npm: agentops
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6001
+    pushed: '2026-06-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-06-05'
+    npm_error: 429
+- name: W&B Weave
+  url: https://wandb.me/weave
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: freemium
+  install: pip install weave
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Tracing and evals toolkit from Weights and Biases.
+  search: W&B Weave weave
+  repo: wandb/weave
+  npm: weave
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1153
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-05'
+    npm_weekly: 287051
+- name: Pydantic Logfire
+  url: https://pydantic.dev/logfire/
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: freemium
+  install: pip install logfire
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: OpenTelemetry observability that understands Pydantic AI and LLM calls.
+  search: Pydantic Logfire logfire
+  repo: pydantic/logfire
+  npm: logfire
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4584
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Evidently
+  url: https://github.com/evidentlyai/evidently
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: freemium
+  install: pip install evidently
+  stack:
+  - python
+  last_commit: '2026-09-29'
+  verified: true
+  note: Evaluation and monitoring for ML and LLM systems.
+  search: Evidently evidently
+  repo: evidentlyai/evidently
+  npm: evidently
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8128
+    pushed: '2026-09-29'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: Giskard
+  url: https://docs.giskard.ai
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Testing and evaluation library for LLM agents and RAG.
+  search: Giskard giskard-oss
+  repo: Giskard-AI/giskard-oss
+  npm: giskard
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6001
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: null
+    npm_modified: '2022-06-18'
+    npm_error: 429
+- name: Latitude
+  url: https://latitude.so
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Observability and prompt tooling that surfaces where agents fail.
+  search: Latitude latitude-llm
+  repo: latitude-dev/latitude-llm
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4771
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Judgeval
+  url: https://judgmentlabs.ai/
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Tracing and evals for agent improvement loops.
+  search: Judgeval judgeval
+  repo: JudgmentLabs/judgeval
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1073
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: lm-evaluation-harness
+  url: https://www.eleuther.ai
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  install: pip install lm-eval
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Standard harness to benchmark language models on hundreds of tasks.
+  search: lm-evaluation-harness lm-evaluation-harness
+  repo: EleutherAI/lm-evaluation-harness
+  npm: lm-eval
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14646
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: OpenAI Evals
+  url: https://github.com/openai/evals
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-04-14'
+  verified: false
+  note: Framework and registry of evals for LLMs.
+  search: OpenAI Evals evals
+  repo: openai/evals
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 19872
+    pushed: '2026-04-14'
+    archived: false
+    gh_license: NOASSERTION
+- name: simple-evals
+  url: https://github.com/openai/simple-evals
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-04-22'
+  verified: true
+  note: Small reference implementations of common LLM benchmarks.
+  search: simple-evals simple-evals
+  repo: openai/simple-evals
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4722
+    pushed: '2026-04-22'
+    archived: false
+    gh_license: MIT
+- name: OpenEvals
+  url: https://github.com/langchain-ai/openevals
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  install: pip install openevals
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Readymade evaluators such as LLM-as-judge for LLM apps.
+  search: OpenEvals openevals
+  repo: langchain-ai/openevals
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1268
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: SWE-bench
+  url: https://www.swebench.com
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-09-18'
+  verified: true
+  note: Benchmark of real GitHub issues for coding agents.
+  search: SWE-bench SWE-bench
+  repo: SWE-bench/SWE-bench
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6321
+    pushed: '2026-09-18'
+    archived: false
+    gh_license: MIT
+- name: garak
+  url: https://github.com/NVIDIA/garak
+  branch: agent-tooling
+  subcategory: Evals and observability
+  license: Apache-2.0
+  cost: free
+  install: python -m pip install -U garak
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: LLM vulnerability scanner that probes for jailbreaks and leaks.
+  search: garak garak
+  repo: NVIDIA/garak
+  npm: garak
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10396
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+- name: E2B
+  url: https://docs.e2b.dev/
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: freemium
+  install: npm i e2b
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Cloud sandboxes for agent-generated code with SDKs.
+  search: E2B E2B
+  repo: e2b-dev/E2B
+  npm: e2b
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15205
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2026-11-30'
+    npm_error: 429
+- name: E2B Code Interpreter
+  url: https://e2b.dev/
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: freemium
+  install: pip install e2b-code-interpreter
+  stack:
+  - python
+  - node
+  last_commit: '2026-11-25'
+  verified: true
+  note: SDK for running AI-generated Python in E2B sandboxes with Jupyter-style results.
+  search: E2B Code Interpreter code-interpreter
+  repo: e2b-dev/code-interpreter
+  npm: '@e2b/code-interpreter'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2436
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2026-11-02'
+    npm_error: 429
+- name: Daytona
+  url: https://daytona.io
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: AGPL-3.0
+  cost: freemium
+  install: pip install daytona
+  stack:
+  - python
+  - node
+  last_commit: '2026-07-24'
+  verified: false
+  note: Secure, elastic sandboxes for running AI-generated code.
+  search: Daytona daytona
+  repo: daytonaio/daytona
+  npm: '@daytonaio/sdk'
+  license_url: https://github.com/daytonaio/daytona/blob/main/LICENSE
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+    stars: 71160
+    pushed: '2026-07-24'
+    archived: true
+    gh_license: null
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: Modal
+  url: https://modal.com/docs
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: freemium
+  install: pip install modal
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Serverless compute with sandboxes for untrusted agent code; SDK is open, service is hosted.
+  search: Modal modal-client
+  repo: modal-labs/modal-client
+  npm: modal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 543
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Cloudflare Sandbox SDK
+  url: https://sandbox.cloudflare.com/
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: freemium
+  install: npm i @cloudflare/sandbox
+  stack:
+  - cloudflare
+  last_commit: '2026-12-07'
+  verified: true
+  note: Run sandboxed code environments from Workers.
+  search: Cloudflare Sandbox SDK sandbox-sdk
+  repo: cloudflare/sandbox-sdk
+  npm: '@cloudflare/sandbox'
+  license_url: https://github.com/cloudflare/sandbox-sdk/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1180
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-10-23'
+    npm_error: 429
+- name: Vercel Sandbox
+  url: https://vercel.com/docs/vercel-sandbox
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: freemium
+  install: npm i @vercel/sandbox
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Ephemeral compute for running untrusted or AI-generated code on Vercel.
+  search: Vercel Sandbox sandbox
+  repo: vercel/sandbox
+  npm: '@vercel/sandbox'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 245
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_weekly: 7061547
+- name: LLM Sandbox
+  url: https://vndee.github.io/llm-sandbox/
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: MIT
+  cost: free
+  install: pip install llm-sandbox
+  stack:
+  - python
+  last_commit: '2026-11-17'
+  verified: true
+  note: Local sandbox on Docker, Podman or Kubernetes for LLM-generated code.
+  search: LLM Sandbox llm-sandbox
+  repo: vndee/llm-sandbox
+  npm: llm-sandbox
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1152
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: AIO Sandbox
+  url: https://sandbox.agent-infra.com
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: free
+  stack:
+  - docker
+  last_commit: '2026-09-14'
+  verified: true
+  note: All-in-one container with browser, shell, file system and MCP for agents.
+  search: AIO Sandbox sandbox
+  repo: agent-infra/sandbox
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6445
+    pushed: '2026-09-14'
+    archived: false
+    gh_license: Apache-2.0
+- name: Firecracker
+  url: https://firecracker-microvm.io
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: free
+  stack:
+  - rust
+  last_commit: '2026-12-10'
+  verified: true
+  note: MicroVM monitor that many agent sandboxes build on.
+  search: Firecracker firecracker
+  repo: firecracker-microvm/firecracker
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 38451
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Tensorlake
+  url: https://tensorlake.ai
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Serverless runtime for agent workloads and sandboxes.
+  search: Tensorlake tensorlake
+  repo: tensorlakeai/tensorlake
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1054
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Celesto
+  url: https://celesto.ai
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Sandboxes for coding agents.
+  search: Celesto celesto
+  repo: CelestoAI/celesto
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2280
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: E2B Fragments
+  url: https://fragments.e2b.dev
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: Apache-2.0
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Next.js template for building Claude Artifacts-style apps on E2B.
+  search: E2B Fragments fragments
+  repo: e2b-dev/fragments
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6422
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: TaskWeaver
+  url: https://microsoft.github.io/TaskWeaver/
+  branch: agent-tooling
+  subcategory: Sandboxes
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-03-23'
+  verified: false
+  note: Code-first agent framework that plans and runs Python snippets.
+  search: TaskWeaver TaskWeaver
+  repo: microsoft/TaskWeaver
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6154
+    pushed: '2026-03-23'
+    archived: true
+    gh_license: MIT
+- name: Browser Use
+  url: https://browser-use.com
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: MIT
+  cost: freemium
+  install: pip install browser-use
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Library that lets LLM agents control a web browser.
+  search: Browser Use browser-use
+  repo: browser-use/browser-use
+  npm: browser-use
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 123213
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-08'
+    npm_error: 429
+- name: Stagehand
+  url: https://stagehand.dev
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: MIT
+  cost: freemium
+  install: npm i @browserbasehq/stagehand
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Browser automation SDK mixing code with natural-language steps.
+  search: Stagehand stagehand
+  repo: browserbase/stagehand
+  npm: '@browserbasehq/stagehand'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26298
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-11'
+    npm_weekly: 2405239
+- name: Skyvern
+  url: https://www.skyvern.com
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: AGPL-3.0
+  cost: freemium
+  install: pip install skyvern
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Browser workflow automation with vision models.
+  search: Skyvern skyvern
+  repo: Skyvern-AI/skyvern
+  npm: skyvern
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 23658
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_error: 404
+- name: Cua
+  url: https://cua.ai
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: MIT
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open source drivers and sandboxes for computer-use agents on macOS, Linux and Windows.
+  search: Cua cua
+  repo: trycua/cua
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 35416
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: OmniParser
+  url: https://github.com/microsoft/OmniParser
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: CC-BY-4.0 (model weights have separate licenses)
+  cost: free
+  stack:
+  - python
+  last_commit: '2026-11-25'
+  verified: true
+  note: Screen parsing tool that turns screenshots into structured elements for GUI agents.
+  search: OmniParser OmniParser
+  repo: microsoft/OmniParser
+  license_url: https://github.com/microsoft/OmniParser/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 25680
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: CC-BY-4.0
+- name: Nanobrowser
+  url: https://nanobrowser.ai
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: Apache-2.0
+  cost: free
+  stack:
+  - chrome
+  last_commit: '2026-12-04'
+  verified: true
+  note: Chrome extension with a multi-agent web automation team using your own keys.
+  search: Nanobrowser nanobrowser
+  repo: nanobrowser/nanobrowser
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14531
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: Apache-2.0
+- name: LaVague
+  url: https://docs.lavague.ai/en/latest/
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: Apache-2.0
+  cost: free
+  stack:
+  - python
+  last_commit: '2025-01-21'
+  verified: false
+  note: Framework to build web agents that turn objectives into Selenium or Playwright code.
+  search: LaVague LaVague
+  repo: lavague-ai/LaVague
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6404
+    pushed: '2025-01-21'
+    archived: false
+    gh_license: Apache-2.0
+- name: Terminator
+  url: https://t8r.tech/
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: MIT
+  cost: free
+  stack:
+  - rust
+  - node
+  last_commit: '2026-06-02'
+  verified: true
+  note: Desktop UI automation for Windows aimed at computer-use agents.
+  search: Terminator terminator
+  repo: mediar-ai/terminator
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1679
+    pushed: '2026-06-02'
+    archived: false
+    gh_license: MIT
+- name: Scrapling
+  url: https://scrapling.readthedocs.io/en/latest/
+  branch: agent-tooling
+  subcategory: Browser and computer use
+  license: BSD-3-Clause
+  cost: free
+  install: pip install scrapling
+  stack:
+  - python
+  last_commit: '2026-12-08'
+  verified: true
+  note: Adaptive web scraping framework with an MCP server.
+  search: Scrapling Scrapling
+  repo: D4Vinci/Scrapling
+  npm: scrapling
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 108963
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: BSD-3-Clause
+    npm_license: null
+    npm_modified: '2014-07-16'
+    npm_error: 429
+- name: llms.txt
+  url: https://llmstxt.org/
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: Apache-2.0
+  cost: free
+  stack:
+  - markdown
+  last_commit: '2026-12-03'
+  verified: true
+  note: Spec and tooling for the /llms.txt file that gives models a site's docs index.
+  search: llms.txt llms-txt
+  repo: AnswerDotAI/llms-txt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2731
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: Apache-2.0
+- name: Repomix
+  url: https://repomix.com
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: MIT
+  cost: free
+  install: npx repomix@latest
+  stack:
+  - node
+  last_commit: '2026-12-06'
+  verified: true
+  note: Packs a repository into one AI-friendly file.
+  search: Repomix repomix
+  repo: yamadashy/repomix
+  npm: repomix
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 29820
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-08'
+    npm_error: 429
+- name: Gitingest
+  url: https://gitingest.com
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: MIT
+  cost: free
+  install: pip install gitingest
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Turns a GitHub repo into a prompt-friendly text digest; swap hub for ingest in the URL.
+  search: Gitingest gitingest
+  repo: coderamp-labs/gitingest
+  npm: gitingest
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16307
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: code2prompt
+  url: https://code2prompt.dev
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: MIT
+  cost: free
+  install: cargo install code2prompt
+  stack:
+  - rust
+  last_commit: '2026-11-27'
+  verified: true
+  note: CLI that converts a codebase into a single prompt with templates.
+  search: code2prompt code2prompt
+  repo: mufeedvh/code2prompt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7784
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: files-to-prompt
+  url: https://github.com/simonw/files-to-prompt
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: Apache-2.0
+  cost: free
+  install: pip install files-to-prompt
+  stack:
+  - python
+  last_commit: '2025-02-19'
+  verified: false
+  note: Concatenates a directory of files into one prompt.
+  search: files-to-prompt files-to-prompt
+  repo: simonw/files-to-prompt
+  npm: files-to-prompt
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2809
+    pushed: '2025-02-19'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2025-05-22'
+    npm_weekly: 8
+- name: Jina Reader
+  url: https://jina.ai/reader
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: Apache-2.0
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Prefix a URL to get LLM-friendly markdown of any page.
+  search: Jina Reader reader
+  repo: jina-ai/reader
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12329
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: MarkItDown
+  url: https://github.com/microsoft/markitdown
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: MIT
+  cost: free
+  install: pip install 'markitdown[all]'
+  stack:
+  - python
+  last_commit: '2026-12-03'
+  verified: true
+  note: Converts Office files, PDFs, HTML and more to markdown for LLMs.
+  search: MarkItDown markitdown
+  repo: microsoft/markitdown
+  npm: markitdown
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 200840
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: null
+    npm_modified: '2022-06-19'
+    npm_weekly: 171
+- name: Crawl4AI
+  url: https://crawl4ai.com
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: Apache-2.0
+  cost: free
+  install: pip install -U crawl4ai
+  stack:
+  - python
+  last_commit: '2026-11-30'
+  verified: true
+  note: Crawler that outputs LLM-ready markdown.
+  search: Crawl4AI crawl4ai
+  repo: unclecode/crawl4ai
+  npm: crawl4ai
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 88836
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2026-01-18'
+    npm_error: 429
+- name: Firecrawl
+  url: https://firecrawl.dev
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: AGPL-3.0
+  cost: freemium
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Web search, scrape and crawl API that returns markdown for agents; self-hostable.
+  search: Firecrawl firecrawl
+  repo: firecrawl/firecrawl
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 219117
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: llms.txt hub
+  url: https://llmstxthub.com
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: list
+  cost: free
+  stack:
+  - list
+  last_commit: '2026-12-11'
+  verified: false
+  note: Directory of sites that publish llms.txt files.
+  search: llms.txt hub llms-txt-hub
+  repo: thedaviddias/llms-txt-hub
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 934
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Fabric
+  url: https://github.com/danielmiessler/Fabric
+  branch: agent-tooling
+  subcategory: Prompt and context tooling
+  license: MIT
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-12-09'
+  verified: true
+  note: Collection of reusable AI prompts (patterns) run from the CLI.
+  search: Fabric Fabric
+  repo: danielmiessler/Fabric
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 44898
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Prompty
+  url: https://prompty.ai
+  branch: agent-tooling
+  subcategory: Prompt and context tooling
+  license: MIT
+  cost: free
+  stack:
+  - vscode
+  last_commit: '2026-12-10'
+  verified: true
+  note: Markdown-based prompt asset format with tooling to run and trace it.
+  search: Prompty prompty
+  repo: microsoft/prompty
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1288
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: GEPA
+  url: https://gepa-ai.github.io/gepa/
+  branch: agent-tooling
+  subcategory: Prompt and context tooling
+  license: MIT
+  cost: free
+  install: pip install gepa
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Optimises prompts and code with reflective evolution.
+  search: GEPA gepa
+  repo: gepa-ai/gepa
+  npm: gepa
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7786
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: Agenta
+  url: https://www.agenta.ai
+  branch: agent-tooling
+  subcategory: Prompt and context tooling
+  license: MIT (enterprise directory separate)
+  cost: freemium
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: false
+  note: Prompt management, evals and observability workspace.
+  search: Agenta agenta
+  repo: Agenta-AI/agenta
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4987
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: llm (Simon Willison)
+  url: https://llm.datasette.io
+  branch: agent-tooling
+  subcategory: Prompt and context tooling
+  license: Apache-2.0
+  cost: free
+  install: pip install llm
+  stack:
+  - python
+  last_commit: '2026-12-05'
+  verified: true
+  note: CLI and Python library for many models with a plugin system and tool use.
+  search: llm (Simon Willison) llm
+  repo: simonw/llm
+  npm: llm
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13007
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: CC-BY-4.0
+    npm_modified: '2024-02-21'
+    npm_error: 429
+- name: AIChat
+  url: https://github.com/sigoden/aichat
+  branch: agent-tooling
+  subcategory: Prompt and context tooling
+  license: Apache-2.0
+  cost: free
+  stack:
+  - rust
+  last_commit: '2026-02-23'
+  verified: true
+  note: All-in-one LLM CLI with shell assistant, RAG and function calling.
+  search: AIChat aichat
+  repo: sigoden/aichat
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10651
+    pushed: '2026-02-23'
+    archived: false
+    gh_license: Apache-2.0
+- name: Prompt Engineering Guide
+  url: https://www.promptingguide.ai/
+  branch: agent-tooling
+  subcategory: Prompt and context tooling
+  license: MIT
+  cost: free
+  stack:
+  - list
+  last_commit: '2026-03-11'
+  verified: true
+  note: Guides and papers on prompting and agents.
+  search: Prompt Engineering Guide Prompt-Engineering-Guide
+  repo: dair-ai/Prompt-Engineering-Guide
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 80684
+    pushed: '2026-03-11'
+    archived: false
+    gh_license: MIT
+- name: ai-rulez
+  url: https://goldziher.github.io/ai-rulez/
+  branch: agent-tooling
+  subcategory: Prompt and context tooling
+  license: MIT
+  cost: free
+  stack:
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Write agent rules once and generate configs for several coding agents.
+  search: 'AGENTS.md rules: ai-rulez ai-rulez'
+  repo: Goldziher/ai-rulez
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 183
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Context Awesome
+  url: https://context-awesome.com/
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: MIT
+  cost: free
+  install: claude mcp add --transport http context-awesome https://www.context-awesome.com/api/mcp
+  last_commit: '2026-06-10'
+  verified: false
+  note: you want the agent to look up tools from community awesome lists instead of a general web search
+  search: Context Awesome MCP awesome lists
+  repo: bh-rat/context-awesome
+  npm: context-awesome
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 69
+    pushed: '2026-06-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-10'
+    npm_weekly: 68
+- name: Spline MCP Server
+  url: https://docs.spline.design/generate/spline-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: Spline account required; daily tool-call allowance set by your Spline plan
+  cost: paid
+  install: claude mcp add --transport http --scope user spline https://mcp.spline.design/mcp
+  verified: false
+  note: 'Official, hosted. Some tools are paid-plan only. Free option: three.js / react-three-fiber by code.'
+  search: Spline MCP server docs
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Mobbin MCP
+  url: https://github.com/mobbin/mobbin-mcp-server
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: repo MIT; Mobbin content needs a Mobbin account (paid plans)
+  cost: paid
+  install: remote https://api.mobbin.com/mcp (OAuth sign-in)
+  last_commit: '2026-10-27'
+  verified: false
+  note: 'Gives the agent real app screens and flows as references. Free option: browse public design galleries by hand.'
+  search: Mobbin MCP server
+  repo: mobbin/mobbin-mcp-server
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 78
+    pushed: '2026-10-27'
+    archived: false
+    gh_license: MIT
+- name: Official MCP Registry
+  url: https://registry.modelcontextprotocol.io/
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: list (registry in preview)
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  search: official MCP Registry modelcontextprotocol
+  repo: modelcontextprotocol/registry
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 7553
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: best-of-mcp-servers
+  url: https://github.com/tolkonepiu/best-of-mcp-servers
+  branch: agent-tooling
+  subcategory: MCP servers and connectors
+  license: list
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  search: tolkonepiu best-of-mcp-servers ranked list
+  repo: tolkonepiu/best-of-mcp-servers
+  problems:
+  - license says 'list' but gh_license is CC-BY-SA-4.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 292
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: CC-BY-SA-4.0
+- name: Anthropic skills
+  url: https://github.com/anthropics/skills
+  branch: agent-tooling
+  subcategory: Skills
+  license: Apache-2.0 for many skills (check each skill folder)
+  cost: free
+  install: /plugin marketplace add anthropics/skills, then /plugin install example-skills@anthropic-agent-skills
+  last_commit: '2026-12-04'
+  verified: false
+  note: you want official example skills (docx, pdf, pptx, xlsx and more) and a template to copy
+  search: anthropics skills repo Agent Skills examples
+  repo: anthropics/skills
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 206837
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: null
+- name: Claude Code official plugin marketplace
+  url: https://github.com/anthropics/claude-plugins-official
+  branch: agent-tooling
+  subcategory: Plugins and marketplaces
+  license: per plugin (check each)
+  cost: free
+  install: claude plugin install <name>@claude-plugins-official
+  last_commit: '2026-12-11'
+  verified: false
+  note: you want vetted Claude Code plugins (Figma, Context7, Playwright, GitHub and more) installed by name
+  search: anthropics claude-plugins-official marketplace
+  repo: anthropics/claude-plugins-official
+  problems:
+  - license says 'per plugin (check each)' but gh_license is Apache-2.0
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 49608
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Claude plugins directory
+  url: https://claude.com/marketplace/plugins
+  branch: agent-tooling
+  subcategory: Plugins and marketplaces
+  license: list
+  cost: free
+  verified: false
+  search: Claude marketplace plugins directory
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Agent Skills llms.txt (example)
+  url: https://agentskills.io/llms.txt
+  branch: agent-tooling
+  subcategory: Docs for agents
+  license: CC-BY-4.0
+  cost: free
+  verified: false
+  note: you want a working example of a docs site exposing an llms.txt index and .md pages for agents
+  search: agentskills.io llms.txt documentation index
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200

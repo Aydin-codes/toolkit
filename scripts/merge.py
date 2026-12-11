@@ -59,6 +59,11 @@ def main():
                 rejected.append({**prop, "rejected": today(), "reasons": [f"missing/invalid {', '.join(missing)}"]})
                 rej += 1
                 continue
+            link = (prop.get("facts") or {}).get("link")
+            if link in (404, 410) or isinstance(link, str) and link != "?":
+                rejected.append({**prop, "rejected": today(), "reasons": [f"dead link ({link})"]})
+                rej += 1
+                continue
             if not str(prop["url"]).startswith("https://"):
                 prop["url"] = "https://" + str(prop["url"]).split("://")[-1]
             nk = (prop["branch"].strip("/"), norm_name(prop["name"]))

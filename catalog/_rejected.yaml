@@ -548,3 +548,604 @@ rejected:
   attempts: 1
   rejected: '2026-11-27'
   reasons: *id021
+- branch: 3d
+  subcategory: 3D models
+  name: Ready Player Me
+  url: https://readyplayer.me
+  search: Ready Player Me
+  license: Service terms
+  license_url: https://readyplayer.me/terms
+  cost: freemium
+  note: Avatar creator exporting rigged glTF avatars
+  facts:
+    checked: '2026-12-11'
+    link: URLError
+    license_link: URLError
+  verified: false
+  problems:
+  - link returned URLError
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: 3d
+  subcategory: Textures and HDRIs
+  name: Material Maker
+  url: https://rodzill4.github.io/material-maker/
+  repo: RodZill4/material-maker
+  search: Material Maker
+  license: MIT
+  license_url: https://github.com/RodZill4/material-maker/blob/master/LICENSE
+  cost: free
+  note: Procedural PBR material authoring tool built on Godot
+  facts:
+    checked: '2026-12-11'
+    link: 404
+    license_link: 404
+    stars: 6461
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+  last_commit: '2026-12-05'
+  verified: false
+  problems:
+  - link returned 404
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: 3d
+  subcategory: Three.js ecosystem
+  name: lygia
+  url: https://lygia.xyz
+  repo: patriciogonzalezvivo/lygia
+  search: lygia
+  license: Prosperity and Patron licences
+  license_url: https://github.com/patriciogonzalezvivo/lygia/blob/main/LICENSE.md
+  cost: free
+  note: Cross-language shader function library
+  facts:
+    checked: '2026-12-11'
+    link: URLError
+    license_link: 200
+    stars: 3569
+    pushed: '2026-10-24'
+    archived: false
+    gh_license: NOASSERTION
+  last_commit: '2026-10-24'
+  verified: false
+  problems:
+  - link returned URLError
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: 3d
+  subcategory: Model tools and compression
+  name: Online 3D Viewer
+  url: https://3dviewer.net
+  repo: kovacsv/Online3DViewer
+  npm: online-3d-viewer
+  search: Online 3D Viewer
+  license: MIT
+  cost: free
+  install: npm i online-3d-viewer
+  note: Browser viewer for many 3D formats
+  facts:
+    checked: '2026-12-11'
+    link: URLError
+    stars: 3792
+    pushed: '2026-06-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-12-18'
+    npm_weekly: 237496
+  last_commit: '2026-06-24'
+  verified: false
+  problems:
+  - link returned URLError
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: 3d
+  subcategory: Motion capture and animation
+  name: Rigify
+  url: https://docs.blender.org/manual/en/latest/addons/rigging/rigify/index.html
+  search: Rigify
+  license: GPL-3.0
+  cost: free
+  note: Auto-rigging add-on bundled with Blender
+  facts:
+    checked: '2026-12-11'
+    link: 404
+  verified: false
+  problems:
+  - link returned 404
+  - license has no evidence (add license_url)
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: agent-tooling
+  subcategory: MCP gateways and registries
+  name: mcpo
+  url: https://docs.openwebui.com/features/plugin/tools/openapi-servers/mcp
+  repo: open-webui/mcpo
+  search: mcpo mcpo
+  license: MIT
+  cost: free
+  install: uvx mcpo
+  stack:
+  - python
+  note: Turns an MCP server into an OpenAPI HTTP server.
+  facts:
+    checked: '2026-12-11'
+    link: 404
+    stars: 4443
+    pushed: '2026-11-29'
+    archived: false
+    gh_license: MIT
+  last_commit: '2026-11-29'
+  verified: false
+  problems:
+  - link returned 404
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: agent-tooling
+  subcategory: Coding agents
+  name: Plandex
+  url: https://plandex.ai
+  repo: plandex-ai/plandex
+  search: Plandex plandex
+  license: MIT
+  cost: free
+  stack:
+  - go
+  note: Terminal agent built for large multi-file tasks with a diff sandbox.
+  facts:
+    checked: '2026-12-11'
+    link: URLError
+    stars: 15939
+    pushed: '2025-10-03'
+    archived: false
+    gh_license: MIT
+  last_commit: '2025-10-03'
+  verified: false
+  problems:
+  - link returned URLError
+  - no updates in the last year
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: agent-tooling
+  subcategory: Evals and observability
+  name: Guardrails AI
+  url: https://www.guardrailsai.com/docs
+  repo: guardrails-ai/guardrails
+  npm: guardrails-ai
+  search: Guardrails AI guardrails
+  license: Apache-2.0
+  cost: freemium
+  install: pip install guardrails-ai
+  stack:
+  - python
+  note: Input and output validators for LLM apps.
+  facts:
+    checked: '2026-12-11'
+    link: 404
+    stars: 7677
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: Apache-2.0
+    npm_error: 404
+  last_commit: '2026-12-08'
+  verified: false
+  problems:
+  - link returned 404
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  name: Spring Authorization Server
+  url: https://spring.io/projects/spring-authorization-server
+  repo: spring-projects/spring-authorization-server
+  search: Spring Authorization Server
+  license: Apache-2.0
+  cost: free
+  install: see Spring docs
+  stack:
+  - java
+  - spring
+  note: OAuth 2.1 and OIDC authorization server framework for Spring.
+  facts:
+    checked: '2026-12-11'
+    link: 404
+    stars: 5087
+    pushed: '2026-08-26'
+    archived: true
+    gh_license: Apache-2.0
+  last_commit: '2026-08-26'
+  verified: false
+  problems:
+  - archived on GitHub
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: back-ends
+  subcategory: Feature flags
+  name: Abby
+  url: https://www.tryabby.com
+  repo: tryabby/abby
+  search: Abby feature flags
+  license: MIT
+  cost: freemium
+  note: Open source feature flags and A/B testing for TypeScript
+  facts:
+    checked: '2026-12-11'
+    link: TimeoutError
+    stars: 166
+    pushed: '2025-07-24'
+    archived: false
+    gh_license: AGPL-3.0
+  last_commit: '2025-07-24'
+  verified: false
+  problems:
+  - link returned TimeoutError
+  - license says 'MIT' but gh_license is AGPL-3.0
+  - no updates in the last year
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (TimeoutError)
+- branch: frameworks
+  subcategory: Browser extensions
+  name: CRXJS Vite Plugin
+  url: https://crxjs.dev/vite-plugin
+  repo: crxjs/chrome-extension-tools
+  npm: '@crxjs/vite-plugin'
+  search: CRXJS Vite Plugin Browser extensions
+  license: MIT
+  cost: free
+  install: npm i -D @crxjs/vite-plugin
+  stack:
+  - vite
+  note: Chrome extension development with HMR on Vite
+  facts:
+    checked: '2026-12-11'
+    link: URLError
+    stars: 4191
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-09-24'
+    npm_weekly: 602876
+  last_commit: '2026-12-10'
+  verified: false
+  problems:
+  - link returned URLError
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: dataviz
+  section: Diagrams
+  tier: more
+  name: AntV X6
+  url: https://x6.antv.antgroup.com/tutorial/about
+  repo: antvis/x6
+  npm: '@antv/x6'
+  search: AntV X6 graph editing engine
+  license: MIT
+  install: npm i @antv/x6
+  facts:
+    checked: '2026-12-10'
+    link: 404
+    stars: 6785
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-21'
+    npm_weekly: 209545
+  problems:
+  - link returned 404
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-10'
+  subcategory: Diagrams
+  note: you build a diagram editor (flowchart, ER, DAG) outside React or across frameworks
+  cost: free
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: frameworks
+  branch_title: Frameworks and front-end libraries
+  section: Web frameworks
+  tier: alternatives
+  name: SolidStart
+  url: https://docs.solidjs.com/solid-start
+  repo: solidjs/solid-start
+  npm: '@solidjs/start'
+  search: SolidStart SolidJS meta-framework
+  license: MIT
+  install: npm init solid@latest
+  facts:
+    checked: '2026-12-10'
+    link: 404
+    stars: 5927
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: null
+    npm_modified: '2026-12-08'
+    npm_weekly: 288947
+  problems:
+  - link returned 404
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-08'
+  subcategory: Web frameworks
+  note: you want fine-grained reactivity with Solid and a full-stack starter
+  cost: free
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: learning
+  subcategory: Build your own X
+  name: 500 Lines or Less
+  url: https://aosabook.org/en/500L/
+  repo: aosabook/500lines
+  search: 500 Lines or Less learning
+  license: varies
+  cost: free
+  note: Short chapters building real small programs
+  license_url: https://aosabook.org/en/500L/
+  facts:
+    checked: '2026-12-11'
+    link: 404
+    license_link: 404
+    stars: 29576
+    pushed: '2023-08-19'
+    archived: false
+    gh_license: NOASSERTION
+  last_commit: '2023-08-19'
+  verified: false
+  problems:
+  - no updates for 1210 days
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: learning
+  subcategory: System design and architecture
+  name: Patterns.dev
+  url: https://www.patterns.dev
+  repo: PatternsDev/patterns.dev
+  search: Patterns.dev learning
+  license: MIT
+  cost: free
+  note: JavaScript and React design patterns
+  facts:
+    checked: '2026-12-11'
+    link: URLError
+    github_error: 404
+  verified: false
+  problems:
+  - link returned URLError
+  - license has no evidence (add license_url)
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: frameworks
+  section: Browser extensions
+  tier: alternatives
+  name: CRXJS Vite plugin
+  url: https://crxjs.dev/vite-plugin
+  repo: crxjs/chrome-extension-tools
+  npm: '@crxjs/vite-plugin'
+  search: CRXJS Vite plugin Chrome extension
+  license: MIT
+  install: npm i -D @crxjs/vite-plugin
+  facts:
+    checked: '2026-12-10'
+    link: URLError
+    stars: 4191
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-09-24'
+    npm_weekly: 602876
+  problems:
+  - link returned URLError
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-10'
+  subcategory: Browser extensions
+  note: you have an existing Vite setup and only want extension build support with HMR
+  cost: free
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: pdf-print
+  section: Make PDFs
+  tier: alternatives
+  name: Paged.js
+  url: https://pagedjs.org/about
+  repo: pagedjs/pagedjs
+  npm: pagedjs
+  search: Paged.js paged media polyfill
+  license: MIT
+  install: npm i pagedjs
+  note: you want CSS Paged Media (running headers, page counters, margin boxes) in a browser, then print to PDF Main development has moved to gitlab.coko.foundation/pagedjs/pagedjs; the GitHub repo is a
+    mirror.
+  facts:
+    checked: '2026-12-10'
+    link: 404
+    stars: 1583
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-10-04'
+    npm_weekly: 406156
+  problems:
+  - link returned 404
+  attempts: 2
+  verified: false
+  last_commit: '2026-12-09'
+  subcategory: Make PDFs
+  cost: free
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: pdf-print
+  section: Print and layout tools
+  tier: alternatives
+  name: Paged.js cheatsheet
+  url: https://pagedjs.org/documentation/cheatsheet
+  search: Paged.js paged media cheatsheet
+  license: docs page, link only
+  license_url: https://pagedjs.org/about
+  facts:
+    checked: '2026-12-10'
+    link: 404
+    license_link: 404
+  problems:
+  - link returned 404
+  - license has no evidence (add license_url)
+  attempts: 2
+  verified: false
+  subcategory: Print and layout tools
+  note: you want a short reference of Paged Media CSS properties with working examples
+  cost: free
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: pdf-print
+  section: Print and layout tools
+  tier: more
+  name: FLOSS Manuals Scribus - The final output
+  url: https://archive.flossmanuals.net/scribus-2/the-final-output.html
+  search: FLOSS Manuals Scribus final output PDF print
+  license: not stated on the page (FLOSS Manuals books are usually GPL); link only
+  license_url: https://archive.flossmanuals.net/scribus-2/the-final-output.html
+  facts:
+    checked: '2026-12-10'
+    link: URLError
+    license_link: URLError
+  problems:
+  - link returned URLError
+  - license has no evidence (add license_url)
+  attempts: 2
+  verified: false
+  subcategory: Print and layout tools
+  note: you need a step-by-step checklist for bleed, crop marks and PDF/X export for commercial print
+  cost: free
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: public-domain-art
+  subcategory: Space and science
+  name: ESO Public Images
+  url: https://www.eso.org/public/
+  search: ESO public images copyright
+  license: CC BY 4.0
+  license_url: https://www.eso.org/public/outreach/copyright/
+  cost: free
+  install: web download, credit required
+  note: European Southern Observatory images and videos; no commercial use of identifiable people.
+  facts:
+    checked: '2026-12-11'
+    link: URLError
+    license_link: URLError
+  verified: false
+  problems:
+  - link returned URLError
+  - license has no evidence (add license_url)
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (URLError)
+- branch: public-domain-art
+  subcategory: Libraries and archives
+  name: internetarchive Python library
+  url: https://github.com/internetarchive/internetarchive
+  repo: internetarchive/internetarchive
+  npm: ''
+  search: internetarchive python ia CLI
+  license: see repo license
+  license_url: https://github.com/internetarchive/internetarchive
+  cost: free
+  install: pip install internetarchive
+  stack:
+  - python
+  note: Official Python client and ia command line tool.
+  facts:
+    checked: '2026-12-11'
+    link: 404
+    license_link: 404
+    github_error: 404
+  verified: false
+  problems:
+  - link returned 404
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: deploy
+  section: SEO and sharing
+  tier: alternatives
+  name: '@vercel/og'
+  url: https://github.com/vercel/og
+  repo: vercel/og
+  npm: '@vercel/og'
+  search: vercel og ImageResponse Open Graph images
+  license: MPL-2.0
+  install: npm i @vercel/og
+  facts:
+    checked: '2026-12-10'
+    link: 404
+    github_error: 404
+    npm_license: MPL-2.0
+    npm_modified: '2026-09-22'
+    npm_weekly: 3321936
+  problems:
+  - link returned 404
+  attempts: 2
+  verified: false
+  subcategory: SEO and sharing
+  note: you want dynamic OG images as PNG from an edge or serverless route (built on Satori)
+  cost: free
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)
+- branch: ui-kits
+  subcategory: Base kits
+  name: Skeleton
+  url: https://www.skeleton.dev/docs/get-started
+  npm: '@skeletonlabs/skeleton'
+  search: Skeleton base kits
+  license: MIT
+  cost: free
+  install: npm i @skeletonlabs/skeleton
+  stack:
+  - svelte
+  - tailwind
+  note: Tailwind-based design system and components for Svelte
+  facts:
+    checked: '2026-12-11'
+    link: 404
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_weekly: 180244
+  verified: false
+  problems:
+  - link returned 404
+  rejected: '2026-12-11'
+  reasons:
+  - dead link (404)

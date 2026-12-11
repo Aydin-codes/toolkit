@@ -85,3 +85,1079 @@ entries:
     checked: '2026-11-27'
     link: 200
     license_link: 200
+- name: The Met Open Access
+  url: https://www.metmuseum.org/openaccess
+  branch: public-domain-art
+  subcategory: Public domain and open collections
+  license: CC0 (for works marked Open Access)
+  cost: free
+  install: download from object pages, the Met Collection API, or the CSV in metmuseum/openaccess
+  last_commit: '2026-12-07'
+  verified: false
+  note: you want high-resolution art and artifact images with no credit needed Only objects with the Open Access mark are CC0.
+  search: Metropolitan Museum Open Access CC0 images
+  repo: metmuseum/openaccess
+  license_url: https://www.metmuseum.org/en/policies/image-resources
+  problems:
+  - license says 'CC0 (for works marked Open Access)' but gh_license is CC0-1.0
+  facts:
+    checked: '2026-12-10'
+    link: 429
+    license_link: 429
+    stars: 1474
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: CC0-1.0
+- name: Smithsonian Open Access
+  url: https://www.si.edu/openaccess
+  branch: public-domain-art
+  subcategory: Public domain and open collections
+  license: CC0 (for items marked CC0)
+  cost: free
+  install: download, API and bulk data (https://www.si.edu/openaccess/devtools)
+  verified: false
+  note: you want natural history, science and American history images, plus 3D models, as CC0 Only items labelled CC0 are free; others keep their rights.
+  search: Smithsonian Open Access CC0
+  license_url: https://dashboard.si.edu/openaccess/faq
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 403
+    license_link: 403
+- name: Art Institute of Chicago Open Access
+  url: https://www.artic.edu/open-access/open-access-images
+  branch: public-domain-art
+  subcategory: Public domain and open collections
+  license: CC0 (for public-domain works)
+  cost: free
+  install: public API (https://www.artic.edu/collection-information/open-access/public-api)
+  verified: true
+  note: you want art images with a clean public JSON API and IIIF image server
+  search: Art Institute of Chicago open access CC0 images API
+  license_url: https://www.artic.edu/open-access/open-access-images
+  verified_by: auto
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+- name: NASA Open APIs (APOD and Image Library)
+  url: https://api.nasa.gov
+  branch: public-domain-art
+  subcategory: Space and science
+  license: NASA media guidelines (mostly not copyrighted in the US; some third-party items)
+  cost: free
+  install: free API key at https://api.nasa.gov
+  stack:
+  - rest
+  verified: false
+  note: Key signup for NASA's REST APIs including Astronomy Picture of the Day.
+  search: NASA open APIs APOD key
+  license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Astronomy Picture of the Day
+  url: https://science.nasa.gov/apod/apod-about
+  branch: public-domain-art
+  subcategory: Space and science
+  license: NASA images public domain; some APOD images copyrighted by their owners
+  cost: free
+  install: API via https://api.nasa.gov (free key)
+  stack:
+  - rest
+  verified: true
+  note: Daily space image with caption; check each image credit for copyright.
+  search: Astronomy Picture of the Day APOD
+  license_url: https://science.nasa.gov/apod/apod-about
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: NASA apod-api
+  url: https://github.com/nasa/apod-api
+  branch: public-domain-art
+  subcategory: Space and science
+  license: Apache-2.0
+  cost: free
+  install: see README (uv sync, docker compose)
+  stack:
+  - python
+  - flask
+  last_commit: '2026-10-06'
+  verified: true
+  note: Self-hostable Flask service that serves APOD data as JSON.
+  search: nasa apod-api flask
+  repo: nasa/apod-api
+  license_url: https://github.com/nasa/apod-api
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1105
+    pushed: '2026-10-06'
+    archived: false
+    gh_license: Apache-2.0
+- name: NASA Media Usage Guidelines
+  url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  branch: public-domain-art
+  subcategory: Space and science
+  license: NASA media guidelines
+  cost: free
+  install: rights page, no install
+  verified: false
+  note: Rules for reusing NASA images, including logos, people and third-party items.
+  search: NASA media usage guidelines
+  license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: NASA Photojournal
+  url: https://science.nasa.gov/photojournal
+  branch: public-domain-art
+  subcategory: Space and science
+  license: NASA media guidelines
+  cost: free
+  install: web archive, no key
+  verified: false
+  note: Image archive from Solar System missions run by JPL and the PDS.
+  search: NASA Photojournal planetary images
+  license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: NASA Earth Observatory
+  url: https://science.nasa.gov/earth/earth-observatory
+  branch: public-domain-art
+  subcategory: Space and science
+  license: NASA media guidelines
+  cost: free
+  install: web, no key
+  verified: false
+  note: Daily satellite imagery of Earth with articles.
+  search: NASA Earth Observatory image of the day
+  license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: ESA/Hubble
+  url: https://esahubble.org
+  branch: public-domain-art
+  subcategory: Space and science
+  license: CC BY 4.0
+  cost: free
+  install: web download, credit required
+  verified: true
+  note: Hubble images and videos; credit line must stay visible; logos excluded.
+  search: ESA Hubble images
+  license_url: https://esahubble.org/copyright/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: USGS Data
+  url: https://www.usgs.gov/products/data
+  branch: public-domain-art
+  subcategory: Space and science
+  license: US public domain for USGS-authored content; third-party items marked
+  cost: free
+  install: web search and downloads
+  verified: true
+  note: Geology, water, biology data; credit USGS and check marked third-party items.
+  search: USGS data releases
+  license_url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: NOAA Open Data Dissemination
+  url: https://www.noaa.gov/information-technology/open-data-dissemination
+  branch: public-domain-art
+  subcategory: Space and science
+  license: US government open data
+  cost: free
+  install: access through partner cloud buckets, see page
+  verified: false
+  note: NOAA data hosted on commercial cloud platforms for public access.
+  search: NOAA NODD open data cloud
+  license_url: https://www.noaa.gov/information-technology/open-data-dissemination
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Biodiversity Heritage Library
+  url: https://www.biodiversitylibrary.org
+  branch: public-domain-art
+  subcategory: Space and science
+  license: varies per item, check rights label
+  cost: free
+  install: free API key, docs https://www.biodiversitylibrary.org/api3
+  stack:
+  - rest
+  verified: false
+  note: Scanned natural history books and illustrations with an API.
+  search: Biodiversity Heritage Library API
+  license_url: https://www.biodiversitylibrary.org/api3
+  problems:
+  - link returned 403
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 200
+- name: Cleveland Museum of Art Open Access API
+  url: https://openaccess-api.clevelandart.org/
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC0 for data and CC0-status artworks; others marked Copyrighted or Other
+  cost: free
+  install: no key in the docs examples
+  stack:
+  - rest
+  verified: true
+  note: Check share_license_status per artwork before using images.
+  search: Cleveland Museum of Art open access API
+  license_url: https://openaccess-api.clevelandart.org/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: National Gallery of Art Open Data
+  url: https://github.com/NationalGalleryOfArt/opendata
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC0-1.0
+  cost: free
+  install: download CSV from the repo
+  last_commit: '2026-12-10'
+  verified: true
+  note: Records for 130,000+ artworks; images linked, not included.
+  search: National Gallery of Art open data CSV
+  repo: NationalGalleryOfArt/opendata
+  license_url: https://github.com/NationalGalleryOfArt/opendata
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 889
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: CC0-1.0
+- name: Harvard Art Museums API
+  url: https://github.com/harvardartmuseums/api-docs
+  branch: public-domain-art
+  subcategory: Museums
+  license: 'API terms: non-commercial use, 2500 calls per day'
+  cost: free
+  install: free API key by request form, docs in the repo
+  stack:
+  - rest
+  last_commit: '2026-12-10'
+  verified: true
+  note: Non-commercial only; do not cache beyond two weeks.
+  search: Harvard Art Museums API key
+  repo: harvardartmuseums/api-docs
+  license_url: https://github.com/harvardartmuseums/api-docs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 428
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+- name: Wellcome Collection Developers
+  url: https://developers.wellcomecollection.org
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC BY 4.0 for site content; image rights vary per item
+  cost: free
+  install: Catalogue and IIIF APIs, docs at the URL
+  stack:
+  - rest
+  - iiif
+  verified: true
+  note: Health and medical history images and catalogue records.
+  search: Wellcome Collection API catalogue IIIF
+  license_url: https://developers.wellcomecollection.org
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Getty Open Content Program
+  url: https://www.getty.edu/projects/open-content-program/
+  branch: public-domain-art
+  subcategory: Museums
+  license: Open Content (check rights per image)
+  cost: free
+  install: web download
+  verified: false
+  note: Getty's program for free use of selected images; confirm terms on the page.
+  search: Getty Open Content Program
+  license_url: https://www.getty.edu/projects/open-content-program/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Getty Museum Collection API
+  url: https://data.getty.edu/museum/collection/docs/
+  branch: public-domain-art
+  subcategory: Museums
+  license: see Getty Open Content terms
+  cost: free
+  install: docs at the URL
+  stack:
+  - rest
+  - sparql
+  verified: false
+  note: Linked-data API for the Getty Museum collection.
+  search: Getty museum collection linked data
+  license_url: https://www.getty.edu/projects/open-content-program/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Paris Musees Collections
+  url: https://parismuseescollections.paris.fr
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC0 for Open Content images; check each item
+  cost: free
+  install: collections API at https://apicollections.parismusees.paris.fr
+  stack:
+  - rest
+  verified: true
+  note: 421,556 images listed as free of rights; terms of use linked in the site footer.
+  search: Paris Musees collections open content CC0
+  license_url: https://parismuseescollections.paris.fr
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Nationalmuseum Sweden
+  url: https://www.nationalmuseum.se/en
+  branch: public-domain-art
+  subcategory: Museums
+  license: varies per item, check rights page
+  cost: free
+  install: image portal media.nationalmuseum.se
+  verified: false
+  note: Free images are also on Wikimedia Commons; read the rights page first.
+  search: Nationalmuseum Stockholm free images
+  license_url: https://www.nationalmuseum.se/en
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: SMK Open (Statens Museum for Kunst)
+  url: https://open.smk.dk/en/
+  branch: public-domain-art
+  subcategory: Museums
+  license: check per item, SMK open data terms
+  cost: free
+  install: API docs https://api.smk.dk/api/v1/docs/
+  stack:
+  - rest
+  verified: false
+  note: Danish national gallery open collection and API; confirm per-item rights.
+  search: SMK Open API Statens Museum for Kunst
+  license_url: https://open.smk.dk/en/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: MoMA collection data
+  url: https://github.com/MuseumofModernArt/collection
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC0-1.0
+  cost: free
+  install: download CSV or JSON
+  last_commit: '2026-12-08'
+  verified: true
+  note: 161,000 artwork records and 16,000 artists; no images.
+  search: MoMA collection dataset
+  repo: MuseumofModernArt/collection
+  license_url: https://github.com/MuseumofModernArt/collection
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1575
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: CC0-1.0
+- name: Tate collection data
+  url: https://github.com/tategallery/collection
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC0-1.0
+  cost: free
+  install: download JSON or CSV
+  last_commit: '2021-11-02'
+  verified: false
+  note: 70,000 artwork records, last updated 2014, not maintained; images excluded.
+  search: Tate collection metadata github
+  repo: tategallery/collection
+  license_url: https://github.com/tategallery/collection
+  problems:
+  - no updates for 1865 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 526
+    pushed: '2021-11-02'
+    archived: false
+    gh_license: CC0-1.0
+- name: Cooper Hewitt collection data
+  url: https://github.com/cooperhewitt/collection
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC0-1.0
+  cost: free
+  install: download JSON files
+  last_commit: '2018-01-10'
+  verified: false
+  note: About 75 percent of the collection as JSON; images are not covered by CC0.
+  search: Cooper Hewitt collection data github
+  repo: cooperhewitt/collection
+  license_url: https://github.com/cooperhewitt/collection
+  problems:
+  - no updates for 3257 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 238
+    pushed: '2018-01-10'
+    archived: false
+    gh_license: null
+- name: Met Open Access dataset
+  url: https://github.com/metmuseum/openaccess
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC0-1.0
+  cost: free
+  install: download MetObjects.csv
+  last_commit: '2026-12-07'
+  verified: true
+  note: 470,000+ object records; image rights follow the Met Open Access policy.
+  search: Met Museum openaccess MetObjects csv
+  repo: metmuseum/openaccess
+  license_url: https://github.com/metmuseum/openaccess
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1474
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: CC0-1.0
+- name: Smithsonian Open Access metadata
+  url: https://github.com/Smithsonian/OpenAccess
+  branch: public-domain-art
+  subcategory: Museums
+  license: CC0-1.0
+  cost: free
+  install: repo is archived; data now on AWS Registry of Open Data
+  last_commit: '2021-12-21'
+  verified: false
+  note: 11 million line-delimited JSON records by unit.
+  search: Smithsonian OpenAccess metadata repository
+  repo: Smithsonian/OpenAccess
+  license_url: https://github.com/Smithsonian/OpenAccess
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 443
+    pushed: '2021-12-21'
+    archived: true
+    gh_license: CC0-1.0
+- name: Europeana APIs
+  url: https://pro.europeana.eu/page/apis
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: varies per item, check rights statement
+  cost: free
+  install: free API key, docs at the URL
+  stack:
+  - rest
+  - iiif
+  verified: false
+  note: European cultural heritage aggregator; filter by rights statement.
+  search: Europeana APIs search record IIIF
+  license_url: https://pro.europeana.eu/page/apis
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Internet Archive Developers
+  url: https://archive.org/developers/
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: varies per item, check item rights
+  cost: free
+  install: docs at the URL
+  stack:
+  - rest
+  verified: false
+  note: Item metadata, search and S3-like upload APIs; archive claims no new rights.
+  search: Internet Archive developers API metadata
+  license_url: https://archive.org/developers/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Digital Public Library of America
+  url: https://dp.la
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: metadata CC0; item rights vary, see rights statement
+  cost: free
+  install: free API key, docs https://pro.dp.la/developers
+  stack:
+  - rest
+  verified: false
+  note: Aggregates US library and archive items; rights come per item.
+  search: DPLA API developers
+  license_url: https://pro.dp.la/developers
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: NYPL Digital Collections
+  url: https://digitalcollections.nypl.org
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: public domain items marked; check per item
+  cost: free
+  install: web download
+  verified: true
+  note: Public-domain items are marked and downloadable.
+  search: NYPL Digital Collections public domain
+  license_url: https://www.nypl.org/research/digital-collections
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Library of Congress APIs
+  url: https://www.loc.gov/apis/
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: varies per item, check rights field
+  cost: free
+  install: docs at the URL
+  stack:
+  - rest
+  - iiif
+  verified: false
+  note: JSON API and microservices for text, IIIF images and streaming.
+  search: loc.gov API JSON IIIF
+  license_url: https://www.loc.gov/free-to-use/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Chronicling America
+  url: https://www.loc.gov/chroniclingamerica/
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: public domain newspapers, check LoC rights
+  cost: free
+  install: API listed at https://www.loc.gov/apis/
+  stack:
+  - rest
+  verified: false
+  note: Digitized US historic newspapers.
+  search: Chronicling America historic newspapers
+  license_url: https://www.loc.gov/free-to-use/
+  problems:
+  - link returned 403
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 200
+- name: British Library Flickr
+  url: https://www.flickr.com/people/britishlibrary/
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: Public Domain Mark or CC0; sensitive items have ethical terms
+  cost: free
+  install: Flickr web and API
+  verified: true
+  note: Millions of illustrations from 17th to 19th century books.
+  search: British Library Flickr Commons Mechanical Curator
+  license_url: https://www.flickr.com/people/britishlibrary/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Flickr Commons
+  url: https://www.flickr.com/commons
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: No known copyright restrictions, per-photo rights statement
+  cost: free
+  install: Flickr web and API
+  verified: false
+  note: Photo archives from 100+ institutions; run by the Flickr Foundation.
+  search: Flickr Commons institutions
+  license_url: https://www.flickr.com/commons
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: HathiTrust
+  url: https://www.hathitrust.org
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: public domain items only; varies per volume
+  cost: free
+  install: web
+  verified: false
+  note: Digitized library volumes; only public-domain items are fully downloadable.
+  search: HathiTrust public domain use terms
+  license_url: https://www.hathitrust.org/the-collection/terms-of-use/
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Trove API
+  url: https://trove.nla.gov.au/about/create-something/using-api
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: varies per item
+  cost: free
+  install: API key, see page
+  stack:
+  - rest
+  verified: false
+  note: Australian library, archive and museum aggregator.
+  search: Trove API National Library of Australia
+  license_url: https://trove.nla.gov.au/about/create-something/using-api
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Gallica (BnF)
+  url: https://gallica.bnf.fr/accueil/en/content/accueil-en
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: varies per item, see BnF reuse terms
+  cost: free
+  install: web
+  verified: false
+  note: French national library digital collection.
+  search: Gallica BnF digital library reuse
+  license_url: https://gallica.bnf.fr/accueil/en/content/accueil-en
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Open Library API
+  url: https://openlibrary.org/developers/api
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: varies per item
+  cost: free
+  install: set User-Agent with email; 3 req/s when identified
+  stack:
+  - rest
+  verified: false
+  note: Book, author, subject and cover endpoints.
+  search: Open Library API search covers
+  license_url: https://openlibrary.org/developers/api
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Project Gutenberg
+  url: https://www.gutenberg.org
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: mostly US public domain; trademark restricted
+  cost: free
+  install: web, feeds at https://www.gutenberg.org/ebooks/feeds.html
+  verified: true
+  note: 79,000+ free ebooks; the Project Gutenberg name is a trademark.
+  search: Project Gutenberg ebooks
+  license_url: https://www.gutenberg.org/policy/permission.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Wikisource
+  url: https://wikisource.org
+  branch: public-domain-art
+  subcategory: Libraries and archives
+  license: CC BY-SA 4.0 (texts often public domain)"
+  cost: free
+  install: MediaWiki API
+  stack:
+  - rest
+  verified: true
+  note: Volunteer-transcribed source texts in all languages.
+  search: Wikisource free library
+  license_url: https://wikisource.org
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Wikimedia Commons API
+  url: https://commons.wikimedia.org/wiki/Commons:API
+  branch: public-domain-art
+  subcategory: Aggregators
+  license: varies per file, check license template
+  cost: free
+  install: https://commons.wikimedia.org/w/api.php
+  stack:
+  - rest
+  verified: true
+  note: MediaWiki API; read the per-file license before reuse.
+  search: Wikimedia Commons MediaWiki API
+  license_url: https://commons.wikimedia.org/wiki/Commons:API
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Wikidata
+  url: https://www.wikidata.org/wiki/Wikidata:Licensing
+  branch: public-domain-art
+  subcategory: Aggregators
+  license: CC0 for structured data
+  cost: free
+  install: SPARQL and REST APIs
+  stack:
+  - sparql
+  verified: true
+  note: Structured data is CC0; other namespaces are CC BY-SA 4.0.
+  search: Wikidata licensing CC0
+  license_url: https://www.wikidata.org/wiki/Wikidata:Licensing
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Rawpixel Public Domain
+  url: https://www.rawpixel.com/public-domain
+  branch: public-domain-art
+  subcategory: Aggregators
+  license: CC0 public domain collection; check each item
+  cost: free
+  install: web download
+  verified: false
+  note: Enhanced public-domain art; premium content on the same site is separate.
+  search: rawpixel public domain images
+  license_url: https://www.rawpixel.com/public-domain
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: David Rumsey Map Collection
+  url: https://www.davidrumsey.com
+  branch: public-domain-art
+  subcategory: Maps
+  license: CC BY-NC-SA 3.0 badge in site footer; see copyright page
+  cost: free
+  install: LUNA viewer, no API found
+  verified: true
+  note: Historic maps; check the copyright page before commercial use.
+  search: David Rumsey Map Collection license
+  license_url: https://www.davidrumsey.com/about/copyright-and-permissions
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Natural Earth
+  url: https://www.naturalearthdata.com
+  branch: public-domain-art
+  subcategory: Maps
+  license: Public Domain
+  cost: free
+  install: download shapefiles and rasters
+  verified: true
+  note: Vector and raster base maps; no credit required.
+  search: Natural Earth map data
+  license_url: https://www.naturalearthdata.com/about/terms-of-use/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: OpenSeadragon
+  url: https://openseadragon.github.io
+  branch: public-domain-art
+  subcategory: Viewers and tools
+  license: BSD-3-Clause
+  cost: free
+  install: npm install openseadragon
+  stack:
+  - javascript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Deep-zoom image viewer in pure JavaScript.
+  search: OpenSeadragon zoomable image viewer
+  repo: openseadragon/openseadragon
+  npm: openseadragon
+  license_url: https://openseadragon.github.io
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3549
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-09-09'
+    npm_error: 429
+- name: Mirador
+  url: https://projectmirador.org
+  branch: public-domain-art
+  subcategory: Viewers and tools
+  license: Apache-2.0
+  cost: free
+  install: npm install mirador
+  stack:
+  - javascript
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Multi-window IIIF viewer with annotation and comparison.
+  search: Mirador IIIF viewer
+  repo: ProjectMirador/mirador
+  npm: mirador
+  license_url: https://github.com/ProjectMirador/mirador
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 627
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-10-12'
+    npm_weekly: 7734
+- name: Universal Viewer
+  url: https://github.com/UniversalViewer/universalviewer
+  branch: public-domain-art
+  subcategory: Viewers and tools
+  license: MIT
+  cost: free
+  install: npm install universalviewer --save
+  stack:
+  - javascript
+  last_commit: '2026-12-09'
+  verified: true
+  note: Viewer for images, PDF, 3D, audio and video.
+  search: Universal Viewer IIIF
+  repo: UniversalViewer/universalviewer
+  npm: universalviewer
+  license_url: https://github.com/UniversalViewer/universalviewer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 575
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-08-19'
+    npm_error: 429
+- name: IIIF specifications
+  url: https://iiif.io/api/
+  branch: public-domain-art
+  subcategory: Viewers and tools
+  license: open specifications
+  cost: free
+  install: specs at the URL
+  verified: false
+  note: Image, Presentation, Content Search and other APIs used by most museum viewers.
+  search: IIIF image presentation API
+  license_url: https://iiif.io/api/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cantaloupe
+  url: https://github.com/cantaloupe-project/cantaloupe
+  branch: public-domain-art
+  subcategory: Viewers and tools
+  license: NCSA
+  cost: free
+  install: see README
+  stack:
+  - java
+  last_commit: '2026-11-23'
+  verified: false
+  note: Open-source IIIF image server.
+  search: Cantaloupe IIIF image server
+  repo: cantaloupe-project/cantaloupe
+  license_url: https://github.com/cantaloupe-project/cantaloupe
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 310
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: NOASSERTION
+- name: Color Thief
+  url: https://github.com/lokesh/color-thief
+  branch: public-domain-art
+  subcategory: Viewers and tools
+  license: MIT
+  cost: free
+  install: npm install colorthief
+  stack:
+  - javascript
+  - node
+  last_commit: '2026-08-03'
+  verified: true
+  note: Dominant color and palette extraction from images.
+  search: color thief palette from image
+  repo: lokesh/color-thief
+  npm: colorthief
+  license_url: https://github.com/lokesh/color-thief
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 13676
+    pushed: '2026-08-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-02'
+    npm_error: 429
+- name: node-vibrant
+  url: https://github.com/Vibrant-Colors/node-vibrant
+  branch: public-domain-art
+  subcategory: Viewers and tools
+  license: see repo license
+  cost: free
+  install: npm install node-vibrant
+  stack:
+  - javascript
+  - node
+  last_commit: '2026-01-27'
+  verified: false
+  note: Extracts prominent colors for browser, Node and workers.
+  search: node-vibrant palette image
+  repo: Vibrant-Colors/node-vibrant
+  npm: node-vibrant
+  license_url: https://github.com/Vibrant-Colors/node-vibrant
+  problems:
+  - license says 'see repo license' but npm_license is MIT
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2456
+    pushed: '2026-01-27'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-01-27'
+    npm_error: 429
+- name: Old Book Illustrations
+  url: https://www.oldbookillustrations.com
+  branch: public-domain-art
+  subcategory: Images
+  license: see site terms of use
+  cost: free
+  install: web
+  verified: false
+  note: Browse old book illustrations by artist, subject and technique; read terms first.
+  search: Old Book Illustrations
+  license_url: https://www.oldbookillustrations.com
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
