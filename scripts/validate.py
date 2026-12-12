@@ -5,8 +5,9 @@
   python scripts/validate.py --links               also HEAD every url and license_url
   python scripts/validate.py --links --since REF   only urls added or changed since git ref REF (for pull requests)
 
-Exit 1 on any error. Links: 404, 410 and DNS/connection failures are errors;
-403, 429 and timeouts are warnings (sites that block bots).
+Exit 1 on any error. Links: only 404 and 410 are errors. Everything else (403, 429, 5xx,
+timeouts, DNS or connection failures, SSL) is a warning, because CI runners get blocked or
+fail DNS on sites that are fine. The weekly link job re-checks the whole catalog.
 """
 import re
 import subprocess
@@ -112,7 +113,7 @@ def link_errors(since=None):
             if st in (200, 206):
                 continue
             msg = f"{targets[u]}: {u} -> {st}"
-            if st in (404, 410) or str(st).startswith("conn:") and not re.search(r"timeout|ssl|certificate", str(st), re.I):
+            if st in (404, 410):
                 errs.append(msg)
             else:
                 warns.append(msg)

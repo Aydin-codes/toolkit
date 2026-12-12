@@ -23,6 +23,6 @@ jobs:
       - name: Dead links (changed entries on pull requests)
         if: github.event_name == 'pull_request'
         run: python scripts/validate.py --links --since "origin/${{ github.base_ref }}"
-      - name: Dead links (every entry on push)
+      - name: Dead links (entries changed by this push)
         if: github.event_name == 'push'
-        run: python scripts/validate.py --links
+        run: python scripts/validate.py --links --since HEAD^1
