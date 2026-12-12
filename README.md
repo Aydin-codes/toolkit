@@ -25,7 +25,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.png">
-    <img src=".github/assets/hero-light.png" width="838" alt="What's in the toolkit. In the middle, SKILL.md, the index: your AI reads it first, then opens only the page it needs; it holds 12 project stacks, 12 rules, a quality checklist and license rules. Around it, ten categories. Written: Front end (2,083 fonts, 39 UI kits and icons, 36 frameworks, 34 charts, 24 3D, 19 motion), with Astro, Next.js, shadcn/ui and Google Fonts logos; Assets (22 sources, 14 apps), with Blender, Krita and Inkscape; Platforms (26 entries), with Expo, Tauri and Electron; Print and PDF (39 entries); Ship (19 entries), with Vercel and Netlify; Agent tools (12 entries). Coming soon: Plan, Back end (Supabase and Stripe), Quality (Lighthouse) and Learn.">
+    <img src=".github/assets/hero-light.png" width="838" alt="What's in the toolkit. In the middle, SKILL.md, the index: your AI reads it first, then opens only the page it needs; it holds 12 project stacks, 12 rules, a quality checklist and license rules. Around it, ten categories with entry counts out of 4,246 in all: Front end 626 (frameworks, UI kits, motion, charts), Fonts 2,073 (Google Fonts, Fontshare), Icons and art 195, Photos and video 177, 3D 145, Back end 312 (databases, auth, payments), Deploy 118, PDF and print 90, Agent tools 342, Learn 168. 3,142 entries are verified.">
   </picture>
 </p>
 
@@ -53,7 +53,7 @@ It works with any tool that reads `SKILL.md`: Claude Code, Codex, Cursor, Gemini
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/how-it-works-dark.png">
-    <img src=".github/assets/how-it-works-light.png" width="760" alt="Diagram, How the toolkit works: four numbered stages on a winding path. 1. Read SKILL.md: stack for 12 kinds of project, 12 rules to follow, license rules, which page to open. 2. Open one page: fonts (2,083), UI kits and icons (39) and photos, 3D and sound (36) are written; back end and hosting is shown dashed as not written yet. 3. Pick 1 to 3: fits your stack, free first, license allows it, still maintained, the AI can install it. 4. Check the work: screenshots at 375 and 1440 px, keyboard and contrast, speed on mobile, no placeholders or fake claims.">
+    <img src=".github/assets/how-it-works-light.png" width="760" alt="Diagram, How the toolkit works: four numbered stages on a winding path. 1. Read SKILL.md: stack for 12 kinds of project, 12 rules to follow, license rules, which page to open. 2. Open one page: fonts (2,073), front end (626), assets such as icons, photos and 3D (517), back end, deploy and print (520), agent tools and learning (510). 3. Pick 1 to 3: fits your stack, free first, license allows it, verified first, the AI can install it. 4. Check the work: screenshots at 375 and 1440 px, keyboard and contrast, speed on mobile, no placeholders or fake claims.">
   </picture>
 </p>
 
@@ -169,7 +169,6 @@ toolkit/
 
 - 1,104 of 4,246 entries are still unverified (a few hundred have an unclear license). Treat those as leads and check the source first.
 - Entries were harvested from awesome lists and checked by script. `install` commands are not tested, and some `SKILL.md` rows are still marked coming soon.
-- The two diagrams near the top were drawn before the catalog grew, so their counts are out of date.
 - Licenses change. Check anything you'll sell or ship against the source before relying on it.
 
 ## Add a tool

@@ -10,7 +10,7 @@
     chrome --headless=new --force-device-scale-factor=2 --window-size=960,1706 --virtual-time-budget=5000 --screenshot=../how-it-works-light.png "file:///<abs path>/how-it-works.html"
     chrome --headless=new --force-device-scale-factor=2 --window-size=960,1706 --virtual-time-budget=5000 --screenshot=../how-it-works-dark.png "file:///<abs path>/how-it-works.html#dark"
   Stage icons are Fluent Emoji 3D (MIT), in ../icons/.
-  Sub-boxes marked "planned" are drawn dashed; the rest are solid (written).
+  Counts come from catalog/index.json. A sub-box can be marked 'planned' to draw it dashed.
 -->
 <style>
   html, body { margin:0; background:#ffffff; }
@@ -30,13 +30,13 @@
       { title: 'Read SKILL.md', icon: '../icons/books.png',
         subs: ['Stack for 12 kinds of project', '12 rules to follow', 'License rules', 'Which page to open'] },
       { title: 'Open one page', icon: '../icons/open-file-folder.png',
-        subs: ['Fonts (2,083)', 'UI kits and icons (39)', 'Photos, 3D and sound (36)', ['Back end and hosting', 'planned']] },
+        subs: ['Fonts (2,073)', 'Front end (626)', 'Assets: icons, photos, 3D (517)', 'Back end, deploy, print (520)', 'Agent tools, learning (510)'] },
       { title: 'Pick 1 to 3', icon: '../icons/balance-scale.png',
-        subs: ['Fits your stack', 'Free first', 'License allows it', 'Still maintained', 'The AI can install it'] },
+        subs: ['Fits your stack', 'Free first', 'License allows it', 'Verified first', 'The AI can install it'] },
       { title: 'Check the work', icon: '../icons/check-mark-button.png',
         subs: ['Screenshots at 375 and 1440 px', 'Keyboard and contrast', 'Speed on mobile', 'No placeholders or fake claims'] },
     ],
-    legend: ['Written', 'Not written yet'],
+    legend: ['4,246 entries, 3,142 verified', null],
   };
 
   const C = {
@@ -88,11 +88,7 @@
   });
 
   const H = y - STAGE_GAP + 60 + 40, lx = W / 2 - 200;
-  const legend =
-    `<rect x="${lx}" y="${H - 62}" width="26" height="18" rx="4" fill="${C.sub}"/>` +
-    `<text x="${lx + 36}" y="${H - 48}" font-size="15" fill="${C.muted}">${SPEC.legend[0]}</text>` +
-    `<rect x="${lx + 210}" y="${H - 62}" width="26" height="18" rx="4" fill="${C.planned_fill}" stroke="${C.planned_line}" stroke-width="1.5" stroke-dasharray="5 4"/>` +
-    `<text x="${lx + 246}" y="${H - 48}" font-size="15" fill="${C.muted}">${SPEC.legend[1]}</text>`;
+  const legend = `<text x="${W / 2}" y="${H - 48}" text-anchor="middle" font-size="15" fill="${C.muted}">${SPEC.legend[0]}</text>`;
   const title = `<text x="${W / 2}" y="68" text-anchor="middle" font-size="34" font-weight="800" fill="${C.ink}">${esc(SPEC.title)}</text>`;
 
   const svg = document.getElementById('d');
