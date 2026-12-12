@@ -111,6 +111,27 @@ A full list, with sources, is coming soon on its own page.
 - NEVER: Disable browser zoom. ([Vercel](https://github.com/vercel-labs/web-interface-guidelines))
 - NEVER: Block paste in inputs. ([Vercel](https://github.com/vercel-labs/web-interface-guidelines))
 - NEVER: Ship placeholder images, lorem ipsum, fake testimonials or invented numbers.
+- NEVER: Build auth or payments by hand. Use a provider (see `reference/auth-payments.md`).
+- NEVER: Commit secrets. Use `.env` and a complete `.env.example`.
+
+## Anti-slop design rules
+
+- One clear focal point per screen; real hierarchy (size, weight, spacing), not everything bold.
+- Consistent spacing scale (4/8 px), at most 2 radius values, restrained shadows.
+- Specific copy: concrete nouns, numbers, the actual product. Delete any sentence that could describe any product.
+- No gradient-blob hero + generic 3-card feature grid + emoji bullets by default. Start from a reference the user likes.
+- Real screenshots and demos of the product beat illustrations.
+- Motion should explain (state change, hierarchy, spatial continuity): 150-300 ms for UI, and respect `prefers-reduced-motion`.
+- Dark mode comes from tokens, not from inverting colours.
+- Design at 375 px wide first; no horizontal scroll.
+
+## 3D performance rules
+
+- Use glTF/GLB. Compress with glTF-Transform (`gltf-transform optimize`): Draco or Meshopt geometry, KTX2 or WebP textures, sized to what's visible (1k-2k usually).
+- Aim for under 5 MB initial download for a page scene; lazy-load the rest and show a loading state.
+- Instance repeated objects, merge static meshes, bake lighting into textures where possible, and cap device pixel ratio (`dpr={[1, 2]}`), lower on mobile.
+- Test on a mid-range phone or Chromebook, not just a desktop GPU. Handle WebGL context loss.
+- Serve big assets from a CDN (Cloudflare R2, Vercel Blob) with long cache headers.
 
 ## Quality gate (run before saying "done")
 
