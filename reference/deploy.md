@@ -6,6 +6,13 @@ Hosting, CI, SEO and sharing.
 
 ★ = pick first. Within a group: free, then freemium, then paid.
 
+## CI
+
+- [Buildbot](https://www.buildbot.net) (search: Buildbot Python CI framework): Python framework for building custom CI pipelines on your own workers. Free. License: GPL-2.0. **Install only; never copy its files or code into another repo.** Install: `pip install buildbot`. (5.5k stars, last commit 2026-12)
+- [Concourse](https://concourse-ci.org) (search: Concourse CI pipelines): Container-based CI/CD system with pipelines defined in YAML. Free. License: Apache-2.0. (7.9k stars, last commit 2026-12)
+- [Gitea Actions](https://gitea.com) (search: Gitea Actions CI runner): GitHub Actions compatible workflows built into the self-hosted Gitea forge. Free. License: MIT. (59.6k stars, last commit 2026-12)
+- [Tekton](https://tekton.dev) (search: Tekton pipelines Kubernetes CI/CD): Kubernetes-native CI/CD building blocks defined as custom resources. Free. License: Apache-2.0. (9.1k stars, last commit 2026-12)
+
 ## CI and automation
 
 - [act](https://nektosact.com) (search: act run GitHub Actions locally): Run GitHub Actions workflows locally in Docker. Free. License: MIT. Install: `brew install act`. Stack: docker. (72.9k stars, last commit 2026-12)
@@ -28,6 +35,18 @@ Hosting, CI, SEO and sharing.
 - [n8n](https://n8n.io) (search: n8n workflow automation): Self-hostable workflow automation; fair-code licence limits commercial resale. Freemium. License: Sustainable Use License. **Licence unclear; check before use.** Install: `npx n8n`. Stack: node. (213.8k stars, 126.7k npm/week, last commit 2026-12) *(unverified)*
 - [Nx Cloud](https://nx.dev/ci) (search: Nx Cloud remote cache): Remote caching and distributed task execution for monorepos. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** Install: `npx nx connect`. Stack: monorepo, javascript.
 - [GitLab CI/CD](https://about.gitlab.com/) (search: GitLab CI/CD pipelines): your code lives on GitLab and you want built-in pipelines Free tier compute minutes not checked yet. Paid. License: free tier, then paid. **Install only; never copy its files or code into another repo.** *(unverified)*
+
+## Containers
+
+- [Buildah](https://buildah.io) (search: Buildah OCI image build): Builds OCI images without a daemon. Free. License: Apache-2.0. (9.2k stars, last commit 2026-12)
+- [BuildKit](https://github.com/moby/buildkit) (search: BuildKit Docker builder): Cache-efficient concurrent image builder behind docker build. Free. License: Apache-2.0. (10.5k stars, last commit 2026-12)
+- [Cloud Native Buildpacks](https://buildpacks.io) (search: Cloud Native Buildpacks pack CLI): Build OCI images from source without writing a Dockerfile. Free. License: Apache-2.0. (3k stars, last commit 2026-12)
+- [Colima](https://colima.run) (search: Colima container runtime macOS Linux): Run Docker or containerd in a lightweight VM on macOS and Linux. Free. License: MIT. Install: `brew install colima`. (32k stars, last commit 2026-10)
+- [containerd](https://containerd.io) (search: containerd container runtime): Container runtime used under Docker and Kubernetes. Free. License: Apache-2.0. (21.6k stars, last commit 2026-12)
+- [Harbor](https://goharbor.io) (search: Harbor container registry): Self-hosted container image registry with scanning and access control. Free. License: Apache-2.0. (30.2k stars, last commit 2026-12)
+- [Nixpacks](https://nixpacks.com) (search: Nixpacks image builder): Auto-detects an app and builds an OCI image without a Dockerfile. Free. License: MIT. (3.6k stars, last commit 2026-10)
+- [Rancher](https://rancher.com) (search: Rancher Kubernetes management): Web UI for managing many Kubernetes clusters. Free. License: Apache-2.0. (26.4k stars, last commit 2026-12)
+- [Rancher Desktop](https://rancherdesktop.io) (search: Rancher Desktop containers Kubernetes): Desktop app with local Kubernetes and a Docker or containerd runtime. Free. License: Apache-2.0. (7.4k stars, last commit 2026-12)
 
 ## Containers and orchestration
 
@@ -113,6 +132,14 @@ Hosting, CI, SEO and sharing.
 - [Unhead](https://unhead.unjs.io) (search: Unhead head manager): Framework-agnostic manager for head tags and SEO meta. Free. License: MIT. Install: `npm i unhead`. Stack: vue, react, svelte. (1.3k stars, last commit 2026-12)
 - [unlighthouse](https://unlighthouse.dev) (search: unlighthouse): Runs Lighthouse across every page of a site and reports in one view. Free. License: MIT. Install: `npx unlighthouse --site https://example.com`. Stack: lighthouse. (5k stars, 40.2k npm/week, last commit 2026-12)
 
+## Serverless
+
+- [Apache OpenWhisk](https://openwhisk.apache.org/) (search: Apache OpenWhisk serverless platform): Open source serverless platform that runs functions in response to events. Free. License: Apache-2.0. (6.8k stars, last commit 2026-11)
+- [Fission](https://fission.io) (search: Fission serverless functions Kubernetes): Serverless functions on Kubernetes with fast cold starts. Free. License: Apache-2.0. (9k stars, last commit 2026-12)
+- [Knative](https://knative.dev/docs/serving/) (search: Knative Serving serverless Kubernetes): Scale-to-zero serverless workloads on Kubernetes. Free. License: Apache-2.0. (6.1k stars, last commit 2026-12)
+- [OpenFaaS](https://www.openfaas.com) (search: OpenFaaS serverless functions Kubernetes): Functions on Kubernetes; Community Edition has terms limiting commercial use. Freemium. License: OpenFaaS CE EULA. **Install only; never copy its files or code into another repo.** (26.3k stars, last commit 2026-10)
+- [Railway](https://railway.com) (search: Railway app deploy platform): Hosted platform that builds and runs apps. Freemium. License: Proprietary service. **Install only; never copy its files or code into another repo.** *(unverified)*
+
 ## Serverless and edge
 
 - [Deno](https://deno.com) (search: Deno runtime): TypeScript runtime with permissions and built-in tooling. Free. License: MIT. Install: `curl -fsSL https://deno.land/install.sh | sh`. Stack: typescript. (109.2k stars, last commit 2026-12)
@@ -150,6 +177,11 @@ Hosting, CI, SEO and sharing.
 - [Zeabur](https://zeabur.com) (search: Zeabur deploy): Deploy from Git with automatic framework detection. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** Install: `connect a Git repo`. Stack: node, docker. *(unverified)*
 - [Zoho Catalyst](https://catalyst.zoho.com) (search: Catalyst by Zoho): Full-stack serverless platform with a free tier. Freemium. License: proprietary. **Install only; never copy its files or code into another repo.** Install: `npm i -g zcatalyst-cli`. Stack: node, java.
 - [Heroku](https://www.heroku.com) (search: Heroku PaaS): Original buildpack PaaS; no free tier now. Paid. License: proprietary. **Install only; never copy its files or code into another repo.** Install: `npm i -g heroku`. Stack: node, python, ruby. (888 stars, last commit 2026-12) *(unverified)*
+
+## Static hosting
+
+- [Nginx](https://nginx.org) (search: nginx web server reverse proxy): Web server and reverse proxy for serving static sites and proxying apps. Free. License: BSD-2-Clause. (34.5k stars, last commit 2026-12)
+- [Neocities](https://neocities.org) (search: Neocities static site hosting): Hand-built static site hosting with a web editor and file upload. Freemium. License: Proprietary service. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Uptime and status
 

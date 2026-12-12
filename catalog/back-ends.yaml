@@ -3576,3 +3576,1339 @@ entries:
     npm_license: Apache-2.0
     npm_modified: '2026-07-17'
     npm_weekly: 9011
+- name: Meilisearch
+  url: https://www.meilisearch.com
+  branch: back-ends
+  subcategory: Search
+  license: MIT
+  cost: free
+  install: docker run -p 7700:7700 getmeili/meilisearch
+  last_commit: '2026-12-10'
+  verified: true
+  note: Typo-tolerant search engine with a simple REST API; community edition is MIT
+  pick_first: true
+  search: Meilisearch search self-hosted
+  repo: meilisearch/meilisearch
+  license_url: https://github.com/meilisearch/meilisearch/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 60198
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Typesense
+  url: https://typesense.org
+  branch: back-ends
+  subcategory: Search
+  license: GPL-3.0
+  cost: free
+  install: docker run -p 8108:8108 typesense/typesense
+  last_commit: '2026-11-27'
+  verified: true
+  note: In-memory typo-tolerant search engine, simple self-host alternative to Algolia
+  pick_first: false
+  search: Typesense search self-hosted
+  repo: typesense/typesense
+  license_url: https://github.com/typesense/typesense/blob/v31/LICENSE.txt
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 27234
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: GPL-3.0
+- name: Elasticsearch
+  url: https://www.elastic.co/products/elasticsearch
+  branch: back-ends
+  subcategory: Search
+  license: AGPL-3.0, SSPL-1.0 or Elastic-2.0 (choose one)
+  cost: freemium
+  last_commit: '2026-12-12'
+  verified: true
+  note: Distributed search and analytics engine; self-host or Elastic Cloud
+  pick_first: false
+  search: Elasticsearch search self-hosted
+  repo: elastic/elasticsearch
+  license_url: https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 79490
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: NOASSERTION
+- name: OpenSearch
+  url: https://opensearch.org
+  branch: back-ends
+  subcategory: Search
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Apache-licensed Elasticsearch fork run under the Linux Foundation
+  pick_first: false
+  search: OpenSearch search self-hosted
+  repo: opensearch-project/OpenSearch
+  license_url: https://github.com/opensearch-project/OpenSearch/blob/main/LICENSE.txt
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 14140
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: Orama
+  url: https://github.com/oramasearch/orama
+  branch: back-ends
+  subcategory: Search
+  license: Apache-2.0
+  cost: free
+  install: npm i @orama/orama
+  last_commit: '2026-10-18'
+  verified: true
+  note: Full-text and vector search in JavaScript that runs in the browser or on the server
+  pick_first: false
+  search: Orama search self-hosted
+  repo: oramasearch/orama
+  npm: '@orama/orama'
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 10635
+    pushed: '2026-10-18'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-07-27'
+    npm_weekly: 2275063
+- name: Pagefind
+  url: https://github.com/CloudCannon/pagefind
+  branch: back-ends
+  subcategory: Search
+  license: MIT
+  cost: free
+  install: npx pagefind --site public
+  last_commit: '2026-12-09'
+  verified: true
+  note: Static search index built after your site build, no server needed
+  pick_first: false
+  search: Pagefind search self-hosted
+  repo: CloudCannon/pagefind
+  npm: pagefind
+  license_url: https://github.com/CloudCannon/pagefind/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 5620
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-01'
+    npm_weekly: 4893052
+- name: Quickwit
+  url: https://github.com/quickwit-oss/quickwit
+  branch: back-ends
+  subcategory: Search
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Search engine for logs and traces that stores indexes on object storage
+  pick_first: false
+  search: Quickwit search self-hosted
+  repo: quickwit-oss/quickwit
+  license_url: https://github.com/quickwit-oss/quickwit/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 11865
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Apache Solr
+  url: https://github.com/apache/solr
+  branch: back-ends
+  subcategory: Search
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Mature Lucene-based search server with faceting and a REST API
+  pick_first: false
+  search: Apache Solr search self-hosted
+  repo: apache/solr
+  license_url: https://github.com/apache/solr/blob/main/LICENSE.txt
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 1715
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: Ghost
+  url: https://ghost.org
+  branch: back-ends
+  subcategory: CMS
+  license: MIT
+  cost: freemium
+  install: npm i -g ghost-cli
+  last_commit: '2026-12-12'
+  verified: true
+  note: Publishing platform with memberships and newsletters; self-host or Ghost(Pro)
+  pick_first: true
+  search: Ghost cms self-hosted
+  repo: TryGhost/Ghost
+  npm: ghost
+  license_url: https://github.com/TryGhost/Ghost/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 56024
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 31265
+- name: Decap CMS
+  url: https://github.com/decaporg/decap-cms
+  branch: back-ends
+  subcategory: CMS
+  license: MIT
+  cost: free
+  last_commit: '2026-12-06'
+  verified: true
+  note: Git-based CMS with an editor UI for static sites
+  pick_first: false
+  search: Decap CMS cms self-hosted
+  repo: decaporg/decap-cms
+  npm: decap-cms-app
+  license_url: https://github.com/decaporg/decap-cms/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 19514
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-03'
+    npm_weekly: 25706
+- name: Wagtail
+  url: https://github.com/wagtail/wagtail
+  branch: back-ends
+  subcategory: CMS
+  license: BSD-3-Clause
+  cost: free
+  install: pip install wagtail
+  last_commit: '2026-12-11'
+  verified: true
+  note: Django CMS with a flexible page editor and StreamField content blocks
+  pick_first: false
+  search: Wagtail cms self-hosted
+  repo: wagtail/wagtail
+  npm: wagtail
+  license_url: https://github.com/wagtail/wagtail/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 20734
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: BSD-3-Clause
+    npm_license: BSD-3-Clause
+    npm_modified: '2025-07-04'
+    npm_weekly: 45
+- name: Appwrite
+  url: https://appwrite.io
+  branch: back-ends
+  subcategory: BaaS
+  license: BSD-3-Clause
+  cost: freemium
+  install: docker run appwrite/appwrite
+  last_commit: '2026-12-12'
+  verified: true
+  note: Self-hostable backend with auth, databases, storage and functions; cloud tier available
+  pick_first: true
+  search: Appwrite baas self-hosted
+  repo: appwrite/appwrite
+  license_url: https://github.com/appwrite/appwrite/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 58881
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Hasura
+  url: https://github.com/hasura/graphql-engine
+  branch: back-ends
+  subcategory: BaaS
+  license: Apache-2.0
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: true
+  note: Instant GraphQL API over your databases; enterprise features are paid
+  pick_first: false
+  search: Hasura baas self-hosted
+  repo: hasura/graphql-engine
+  license_url: https://github.com/hasura/graphql-engine/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 32122
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Nakama
+  url: https://github.com/heroiclabs/nakama
+  branch: back-ends
+  subcategory: BaaS
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Game backend server with accounts, matchmaking, chat and leaderboards
+  pick_first: false
+  search: Nakama baas self-hosted
+  repo: heroiclabs/nakama
+  license_url: https://github.com/heroiclabs/nakama/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 13862
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: Centrifugo
+  url: https://centrifugal.dev
+  branch: back-ends
+  subcategory: Realtime
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Self-hosted realtime messaging server over WebSocket, SSE and more
+  pick_first: false
+  search: Centrifugo realtime self-hosted
+  repo: centrifugal/centrifugo
+  license_url: https://github.com/centrifugal/centrifugo/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 11092
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: PartyKit
+  url: https://github.com/cloudflare/partykit
+  branch: back-ends
+  subcategory: Realtime
+  license: ISC
+  cost: free
+  install: npm i partykit
+  last_commit: '2026-08-03'
+  verified: true
+  note: Stateful realtime servers on Cloudflare Durable Objects
+  pick_first: false
+  search: PartyKit realtime self-hosted
+  repo: cloudflare/partykit
+  npm: partykit
+  license_url: https://github.com/cloudflare/partykit/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 1331
+    pushed: '2026-08-03'
+    archived: false
+    gh_license: ISC
+    npm_license: MIT
+    npm_modified: '2026-10-09'
+    npm_weekly: 30938
+- name: Mercure
+  url: https://github.com/dunglas/mercure
+  branch: back-ends
+  subcategory: Realtime
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Server-sent-events hub for pushing updates to browsers
+  pick_first: false
+  search: Mercure realtime self-hosted
+  repo: dunglas/mercure
+  license_url: https://github.com/dunglas/mercure/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 5376
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Yjs
+  url: https://github.com/yjs/yjs
+  branch: back-ends
+  subcategory: Realtime
+  license: MIT
+  cost: free
+  install: npm i yjs
+  last_commit: '2026-12-09'
+  verified: true
+  note: CRDT library for shared editing and offline-first sync
+  pick_first: false
+  search: Yjs realtime self-hosted
+  repo: yjs/yjs
+  npm: yjs
+  license_url: https://github.com/yjs/yjs/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 23171
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-09-23'
+    npm_weekly: 19408861
+- name: Hocuspocus
+  url: https://github.com/ueberdosis/hocuspocus
+  branch: back-ends
+  subcategory: Realtime
+  license: MIT
+  cost: free
+  install: npm i @hocuspocus/server
+  last_commit: '2026-12-10'
+  verified: true
+  note: WebSocket backend for Yjs documents with persistence hooks
+  pick_first: false
+  search: Hocuspocus realtime self-hosted
+  repo: ueberdosis/hocuspocus
+  npm: '@hocuspocus/server'
+  license_url: https://github.com/ueberdosis/hocuspocus/blob/main/LICENSE.md
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 2692
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_weekly: 2972052
+- name: Temporal
+  url: https://temporal.io
+  branch: back-ends
+  subcategory: Jobs
+  license: MIT
+  cost: freemium
+  install: brew install temporal
+  last_commit: '2026-12-12'
+  verified: true
+  note: Durable workflow engine with SDKs for TypeScript, Go, Python and more; Temporal Cloud is paid
+  pick_first: true
+  search: Temporal jobs self-hosted
+  repo: temporalio/temporal
+  license_url: https://github.com/temporalio/temporal/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 25033
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+- name: Inngest
+  url: https://www.inngest.com
+  branch: back-ends
+  subcategory: Jobs
+  license: SSPL-1.0 with Apache-2.0 future license
+  cost: freemium
+  install: npm i inngest
+  last_commit: '2026-12-12'
+  verified: true
+  note: Event-driven background jobs and workflows with step functions
+  pick_first: false
+  search: Inngest jobs self-hosted
+  repo: inngest/inngest
+  npm: inngest
+  license_url: https://github.com/inngest/inngest/blob/main/LICENSE.md
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 6124
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-11'
+    npm_weekly: 3302698
+- name: Hatchet
+  url: https://hatchet.run
+  branch: back-ends
+  subcategory: Jobs
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-12'
+  verified: true
+  note: Task queue and workflow engine on Postgres; self-host or cloud
+  pick_first: false
+  search: Hatchet jobs self-hosted
+  repo: hatchet-dev/hatchet
+  license_url: https://github.com/hatchet-dev/hatchet/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 8446
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+- name: pg-boss
+  url: https://github.com/timgit/pg-boss
+  branch: back-ends
+  subcategory: Jobs
+  license: MIT
+  cost: free
+  install: npm i pg-boss
+  last_commit: '2026-12-12'
+  verified: true
+  note: Job queue for Node.js that stores jobs in PostgreSQL
+  pick_first: false
+  search: pg-boss jobs self-hosted
+  repo: timgit/pg-boss
+  npm: pg-boss
+  license_url: https://github.com/timgit/pg-boss/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 4206
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-04'
+    npm_weekly: 6160350
+- name: Kestra
+  url: https://github.com/kestra-io/kestra
+  branch: back-ends
+  subcategory: Jobs
+  license: Apache-2.0
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: true
+  note: Declarative workflow orchestration in YAML; enterprise edition is paid
+  pick_first: false
+  search: Kestra jobs self-hosted
+  repo: kestra-io/kestra
+  license_url: https://github.com/kestra-io/kestra/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 30495
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Faktory
+  url: https://github.com/contribsys/faktory
+  branch: back-ends
+  subcategory: Jobs
+  license: AGPL-3.0
+  cost: freemium
+  last_commit: '2026-11-11'
+  verified: true
+  note: Language-agnostic background job server; Enterprise edition is paid
+  pick_first: false
+  search: Faktory jobs self-hosted
+  repo: contribsys/faktory
+  license_url: https://github.com/contribsys/faktory/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 6155
+    pushed: '2026-11-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: FastAPI
+  url: https://fastapi.tiangolo.com/
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: pip install fastapi
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Typed Python API framework with automatic OpenAPI docs
+  pick_first: true
+  search: FastAPI Python API framework
+  repo: fastapi/fastapi
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 105349
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Django
+  url: https://www.djangoproject.com/
+  branch: back-ends
+  subcategory: API frameworks
+  license: BSD-3-Clause
+  cost: free
+  install: pip install django
+  stack:
+  - python
+  last_commit: '2026-12-12'
+  verified: true
+  note: Batteries-included Python framework with ORM, admin and auth
+  search: Django Python web framework
+  repo: django/django
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 91309
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Flask
+  url: https://flask.palletsprojects.com
+  branch: back-ends
+  subcategory: API frameworks
+  license: BSD-3-Clause
+  cost: free
+  install: pip install flask
+  stack:
+  - python
+  last_commit: '2026-10-30'
+  verified: true
+  note: Minimal Python web framework you extend as needed
+  search: Flask Python micro framework
+  repo: pallets/flask
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 74616
+    pushed: '2026-10-30'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Elysia
+  url: https://elysiajs.com
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: bun add elysia
+  stack:
+  - bun
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Bun-first TypeScript framework with end-to-end types
+  search: Elysia Bun web framework
+  repo: elysiajs/elysia
+  npm: elysia
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 19550
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 2318998
+- name: Ruby on Rails
+  url: https://rubyonrails.org
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: gem install rails
+  stack:
+  - ruby
+  last_commit: '2026-12-12'
+  verified: true
+  note: Full-stack Ruby framework with ActiveRecord and conventions
+  search: Ruby on Rails framework
+  repo: rails/rails
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 59063
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+- name: Laravel
+  url: https://laravel.com
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: composer create-project laravel/laravel app
+  stack:
+  - php
+  last_commit: '2026-12-12'
+  verified: true
+  note: Full-stack PHP framework with Eloquent ORM, queues and auth
+  search: Laravel PHP framework
+  repo: laravel/framework
+  license_url: https://github.com/laravel/framework/blob/master/LICENSE.md
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 35415
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+- name: Spring Boot
+  url: https://spring.io/projects/spring-boot
+  branch: back-ends
+  subcategory: API frameworks
+  license: Apache-2.0
+  cost: free
+  stack:
+  - java
+  - kotlin
+  last_commit: '2026-12-12'
+  verified: true
+  note: Opinionated Java and Kotlin framework for production services
+  search: Spring Boot Java framework
+  repo: spring-projects/spring-boot
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 81902
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: Gin
+  url: https://gin-gonic.com/
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: go get -u github.com/gin-gonic/gin
+  stack:
+  - go
+  last_commit: '2026-11-28'
+  verified: true
+  note: Fast Go HTTP framework with a router and middleware
+  search: Gin Go web framework
+  repo: gin-gonic/gin
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 89766
+    pushed: '2026-11-28'
+    archived: false
+    gh_license: MIT
+- name: Fiber
+  url: https://gofiber.io
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: go get github.com/gofiber/fiber/v3
+  stack:
+  - go
+  last_commit: '2026-12-12'
+  verified: true
+  note: Express-style Go framework built on fasthttp
+  search: Fiber Go web framework
+  repo: gofiber/fiber
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 40476
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+- name: Phoenix
+  url: https://www.phoenixframework.org
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: mix archive.install hex phx_new
+  stack:
+  - elixir
+  last_commit: '2026-12-12'
+  verified: true
+  note: Elixir framework with channels and LiveView for real-time apps
+  search: Phoenix Elixir web framework
+  repo: phoenixframework/phoenix
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 23239
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+- name: SQLAlchemy
+  url: https://www.sqlalchemy.org
+  branch: back-ends
+  subcategory: ORMs
+  license: MIT
+  cost: free
+  install: pip install sqlalchemy
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Python SQL toolkit and ORM with Core and ORM layers
+  pick_first: true
+  search: SQLAlchemy Python ORM
+  repo: sqlalchemy/sqlalchemy
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 12343
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Kysely
+  url: https://kysely.dev
+  branch: back-ends
+  subcategory: ORMs
+  license: MIT
+  cost: free
+  install: npm i kysely
+  stack:
+  - typescript
+  last_commit: '2026-12-12'
+  verified: true
+  note: Type-safe SQL query builder for TypeScript
+  search: Kysely TypeScript SQL query builder
+  repo: kysely-org/kysely
+  npm: kysely
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 14414
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_weekly: 33164350
+- name: GORM
+  url: https://gorm.io
+  branch: back-ends
+  subcategory: ORMs
+  license: MIT
+  cost: free
+  install: go get -u gorm.io/gorm
+  stack:
+  - go
+  last_commit: '2026-12-09'
+  verified: true
+  note: Go ORM with migrations, hooks and associations
+  search: GORM Go ORM
+  repo: go-gorm/gorm
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 40027
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Ent
+  url: https://entgo.io
+  branch: back-ends
+  subcategory: ORMs
+  license: Apache-2.0
+  cost: free
+  install: go get entgo.io/ent/cmd/ent
+  stack:
+  - go
+  last_commit: '2026-12-01'
+  verified: true
+  note: Go entity framework with schema-as-code and generated types
+  search: Ent Go entity framework
+  repo: ent/ent
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 17254
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: Apache-2.0
+- name: Diesel
+  url: https://diesel.rs
+  branch: back-ends
+  subcategory: ORMs
+  license: Apache-2.0
+  cost: free
+  install: cargo add diesel
+  stack:
+  - rust
+  last_commit: '2026-12-12'
+  verified: true
+  note: Rust ORM and query builder with compile-time checked queries
+  search: Diesel Rust ORM
+  repo: diesel-rs/diesel
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 14302
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: SQLite
+  url: https://sqlite.org
+  branch: back-ends
+  subcategory: Databases
+  license: Public domain
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Serverless single-file SQL database, public domain
+  search: SQLite embedded database
+  repo: sqlite/sqlite
+  license_url: https://sqlite.org/copyright.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 11376
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: NOASSERTION
+- name: MariaDB
+  url: https://mariadb.org
+  branch: back-ends
+  subcategory: Databases
+  license: GPL-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: MySQL-compatible relational database, community developed
+  search: MariaDB MySQL compatible database
+  repo: MariaDB/server
+  license_url: https://github.com/mariadb/server/blob/main/COPYING
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 8751
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: GPL-2.0
+- name: Redis
+  url: https://redis.io
+  branch: back-ends
+  subcategory: Databases
+  license: RSALv2, SSPL-1.0 or AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: In-memory store for caches, queues and sessions; licence changed in 2024 and 2025
+  search: Redis in-memory data store
+  repo: redis/redis
+  license_url: https://github.com/redis/redis/blob/unstable/LICENSE.txt
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 77934
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+  never_copy: true
+- name: Valkey
+  url: https://valkey.io
+  branch: back-ends
+  subcategory: Databases
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Linux Foundation fork of Redis under a permissive licence
+  search: Valkey Redis fork key-value store
+  repo: valkey-io/valkey
+  license_url: https://github.com/valkey-io/valkey/blob/unstable/COPYING
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 28107
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: ClickHouse
+  url: https://clickhouse.com
+  branch: back-ends
+  subcategory: Databases
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Column-oriented database for fast analytical queries
+  search: ClickHouse columnar analytics database
+  repo: ClickHouse/ClickHouse
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 51526
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: DuckDB
+  url: https://duckdb.org
+  branch: back-ends
+  subcategory: Databases
+  license: MIT
+  cost: free
+  install: pip install duckdb
+  stack:
+  - python
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: In-process analytical SQL database for local files and data work
+  search: DuckDB embedded analytics database
+  repo: duckdb/duckdb
+  npm: duckdb
+  license_url: https://github.com/duckdb/duckdb/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 43945
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-01-30'
+    npm_weekly: 260687
+- name: MongoDB
+  url: https://www.mongodb.com/
+  branch: back-ends
+  subcategory: Databases
+  license: SSPL-1.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Document database; server source is under SSPL
+  search: MongoDB document database
+  repo: mongodb/mongo
+  license_url: https://github.com/mongodb/mongo/blob/master/LICENSE-Community.txt
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 28744
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+  never_copy: true
+- name: SeaweedFS
+  url: https://seaweedfs.com
+  branch: back-ends
+  subcategory: Storage
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Distributed file and S3-compatible object storage
+  search: SeaweedFS distributed object storage
+  repo: seaweedfs/seaweedfs
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 36550
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: Listmonk
+  url: https://listmonk.app
+  branch: back-ends
+  subcategory: Email
+  license: AGPL-3.0
+  cost: free
+  stack:
+  - go
+  last_commit: '2026-12-06'
+  verified: true
+  note: Self-hosted newsletter and mailing list manager
+  search: Listmonk newsletter mailing list manager
+  repo: knadh/listmonk
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 24673
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: AGPL-3.0
+  never_copy: true
+- name: Postal
+  url: https://postalserver.io
+  branch: back-ends
+  subcategory: Email
+  license: MIT
+  cost: free
+  stack:
+  - ruby
+  last_commit: '2026-12-07'
+  verified: true
+  note: Self-hosted mail server for sending and tracking transactional email
+  search: Postal self-hosted mail delivery platform
+  repo: postalserver/postal
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 17025
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: ZincSearch
+  url: https://github.com/zincsearch/zincsearch
+  branch: back-ends
+  subcategory: Search
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-09-16'
+  verified: false
+  note: Lightweight single-binary search server with an Elasticsearch-style API
+  pick_first: false
+  search: ZincSearch search self-hosted
+  repo: zincsearch/zincsearch
+  license_url: https://github.com/zincsearch/zincsearch/blob/main/LICENSE
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 17924
+    pushed: '2026-09-16'
+    archived: true
+    gh_license: NOASSERTION
+- name: Directus
+  url: https://directus.com
+  branch: back-ends
+  subcategory: CMS
+  license: BUSL-1.1
+  cost: freemium
+  install: npx directus-template-cli@latest init
+  last_commit: '2026-12-11'
+  verified: false
+  note: Wraps any SQL database with an API and admin app; free for small organizations under BSL
+  pick_first: false
+  search: Directus cms self-hosted
+  repo: directus/directus
+  npm: directus
+  problems:
+  - license says 'BUSL-1.1' but npm_license is SEE LICENSE IN license
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 39006
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN license
+    npm_modified: '2026-11-18'
+    npm_weekly: 28811
+- name: PocketBase
+  url: https://pocketbase.io
+  branch: back-ends
+  subcategory: BaaS
+  license: MIT
+  cost: free
+  last_commit: '2026-10-26'
+  verified: false
+  note: Single-binary backend with SQLite, auth, file storage and realtime
+  pick_first: false
+  search: PocketBase baas self-hosted
+  repo: pocketbase/pocketbase
+  license_url: https://github.com/pocketbase/pocketbase/blob/master/LICENSE.md
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 61535
+    pushed: '2026-10-26'
+    archived: true
+    gh_license: MIT
+- name: Soketi
+  url: https://soketi.app
+  branch: back-ends
+  subcategory: Realtime
+  license: AGPL-3.0
+  cost: free
+  install: npm i -g @soketi/soketi
+  last_commit: '2025-03-03'
+  verified: false
+  note: Pusher-compatible WebSocket server you host yourself
+  pick_first: false
+  search: Soketi realtime self-hosted
+  repo: soketi/soketi
+  npm: '@soketi/soketi'
+  license_url: https://github.com/soketi/soketi/blob/1.x/LICENSE
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 5637
+    pushed: '2025-03-03'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_license: AGPL-3.0
+    npm_modified: '2024-03-25'
+    npm_weekly: 1695
+- name: Liveblocks
+  url: https://liveblocks.io
+  branch: back-ends
+  subcategory: Realtime
+  license: Mixed, see LICENSE
+  cost: freemium
+  install: npm i @liveblocks/client
+  last_commit: '2026-12-11'
+  verified: false
+  note: Hosted presence, comments and collaborative editing with client SDKs
+  pick_first: false
+  search: Liveblocks realtime self-hosted
+  repo: liveblocks/liveblocks
+  npm: '@liveblocks/client'
+  license_url: https://github.com/liveblocks/liveblocks/blob/main/LICENSE
+  problems:
+  - license says 'Mixed, see LICENSE' but npm_license is Apache-2.0
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 4801
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-20'
+    npm_weekly: 582454
+- name: PostgreSQL
+  url: https://www.postgresql.org/
+  branch: back-ends
+  subcategory: Databases
+  license: PostgreSQL
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: General-purpose relational database with strong SQL and extensions
+  pick_first: true
+  search: PostgreSQL relational database
+  repo: postgres/postgres
+  license_url: https://www.postgresql.org/about/licence/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 23181
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: MinIO
+  url: https://min.io
+  branch: back-ends
+  subcategory: Storage
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-04-24'
+  verified: false
+  note: S3-compatible object store; the community repo is archived, check current status
+  search: MinIO S3 compatible object storage
+  repo: minio/minio
+  license_url: https://github.com/minio/minio/blob/master/LICENSE
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 61212
+    pushed: '2026-04-24'
+    archived: true
+    gh_license: AGPL-3.0
+  never_copy: true

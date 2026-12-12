@@ -2653,3 +2653,378 @@ entries:
   facts:
     checked: '2026-12-10'
     link: 200
+- name: Nginx
+  url: https://nginx.org
+  branch: deploy
+  subcategory: Static hosting
+  license: BSD-2-Clause
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Web server and reverse proxy for serving static sites and proxying apps
+  search: nginx web server reverse proxy
+  repo: nginx/nginx
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 34480
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-2-Clause
+- name: Gitea Actions
+  url: https://gitea.com
+  branch: deploy
+  subcategory: CI
+  license: MIT
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: GitHub Actions compatible workflows built into the self-hosted Gitea forge
+  search: Gitea Actions CI runner
+  repo: go-gitea/gitea
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 59604
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: MIT
+- name: Concourse
+  url: https://concourse-ci.org
+  branch: deploy
+  subcategory: CI
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Container-based CI/CD system with pipelines defined in YAML
+  search: Concourse CI pipelines
+  repo: concourse/concourse
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 7946
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Buildbot
+  url: https://www.buildbot.net
+  branch: deploy
+  subcategory: CI
+  license: GPL-2.0
+  cost: free
+  install: pip install buildbot
+  last_commit: '2026-12-11'
+  verified: true
+  note: Python framework for building custom CI pipelines on your own workers
+  search: Buildbot Python CI framework
+  repo: buildbot/buildbot
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 5495
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: GPL-2.0
+- name: Tekton
+  url: https://tekton.dev
+  branch: deploy
+  subcategory: CI
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Kubernetes-native CI/CD building blocks defined as custom resources
+  search: Tekton pipelines Kubernetes CI/CD
+  repo: tektoncd/pipeline
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 9129
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: OpenFaaS
+  url: https://www.openfaas.com
+  branch: deploy
+  subcategory: Serverless
+  license: OpenFaaS CE EULA
+  cost: freemium
+  last_commit: '2026-10-23'
+  verified: true
+  note: Functions on Kubernetes; Community Edition has terms limiting commercial use
+  search: OpenFaaS serverless functions Kubernetes
+  repo: openfaas/faas
+  license_url: https://github.com/openfaas/faas/blob/master/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    license_link: 200
+    stars: 26275
+    pushed: '2026-10-23'
+    archived: false
+    gh_license: NOASSERTION
+  never_copy: true
+- name: Knative
+  url: https://knative.dev/docs/serving/
+  branch: deploy
+  subcategory: Serverless
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-08'
+  verified: true
+  note: Scale-to-zero serverless workloads on Kubernetes
+  search: Knative Serving serverless Kubernetes
+  repo: knative/serving
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 6135
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: Apache-2.0
+- name: Apache OpenWhisk
+  url: https://openwhisk.apache.org/
+  branch: deploy
+  subcategory: Serverless
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-11-13'
+  verified: true
+  note: Open source serverless platform that runs functions in response to events
+  search: Apache OpenWhisk serverless platform
+  repo: apache/openwhisk
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 6804
+    pushed: '2026-11-13'
+    archived: false
+    gh_license: Apache-2.0
+- name: Fission
+  url: https://fission.io
+  branch: deploy
+  subcategory: Serverless
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Serverless functions on Kubernetes with fast cold starts
+  search: Fission serverless functions Kubernetes
+  repo: fission/fission
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 8958
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: Rancher
+  url: https://rancher.com
+  branch: deploy
+  subcategory: Containers
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Web UI for managing many Kubernetes clusters
+  search: Rancher Kubernetes management
+  repo: rancher/rancher
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 26438
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: containerd
+  url: https://containerd.io
+  branch: deploy
+  subcategory: Containers
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-12'
+  verified: true
+  note: Container runtime used under Docker and Kubernetes
+  search: containerd container runtime
+  repo: containerd/containerd
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 21587
+    pushed: '2026-12-12'
+    archived: false
+    gh_license: Apache-2.0
+- name: Colima
+  url: https://colima.run
+  branch: deploy
+  subcategory: Containers
+  license: MIT
+  cost: free
+  install: brew install colima
+  last_commit: '2026-10-13'
+  verified: true
+  note: Run Docker or containerd in a lightweight VM on macOS and Linux
+  search: Colima container runtime macOS Linux
+  repo: abiosoft/colima
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 32024
+    pushed: '2026-10-13'
+    archived: false
+    gh_license: MIT
+- name: Rancher Desktop
+  url: https://rancherdesktop.io
+  branch: deploy
+  subcategory: Containers
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Desktop app with local Kubernetes and a Docker or containerd runtime
+  search: Rancher Desktop containers Kubernetes
+  repo: rancher-sandbox/rancher-desktop
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 7442
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Harbor
+  url: https://goharbor.io
+  branch: deploy
+  subcategory: Containers
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted container image registry with scanning and access control
+  search: Harbor container registry
+  repo: goharbor/harbor
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 30167
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Cloud Native Buildpacks
+  url: https://buildpacks.io
+  branch: deploy
+  subcategory: Containers
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Build OCI images from source without writing a Dockerfile
+  search: Cloud Native Buildpacks pack CLI
+  repo: buildpacks/pack
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 3033
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Nixpacks
+  url: https://nixpacks.com
+  branch: deploy
+  subcategory: Containers
+  license: MIT
+  cost: free
+  last_commit: '2026-10-02'
+  verified: true
+  note: Auto-detects an app and builds an OCI image without a Dockerfile
+  search: Nixpacks image builder
+  repo: railwayapp/nixpacks
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 3560
+    pushed: '2026-10-02'
+    archived: false
+    gh_license: MIT
+- name: BuildKit
+  url: https://github.com/moby/buildkit
+  branch: deploy
+  subcategory: Containers
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Cache-efficient concurrent image builder behind docker build
+  search: BuildKit Docker builder
+  repo: moby/buildkit
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 10480
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Buildah
+  url: https://buildah.io
+  branch: deploy
+  subcategory: Containers
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Builds OCI images without a daemon
+  search: Buildah OCI image build
+  repo: podman-container-tools/buildah
+  verified_by: auto
+  facts:
+    checked: '2026-12-12'
+    link: 200
+    stars: 9219
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Railway
+  url: https://railway.com
+  branch: deploy
+  subcategory: Serverless
+  license: Proprietary service
+  cost: freemium
+  verified: false
+  note: Hosted platform that builds and runs apps
+  search: Railway app deploy platform
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-12'
+    link: 200
+- name: Neocities
+  url: https://neocities.org
+  branch: deploy
+  subcategory: Static hosting
+  license: Proprietary service
+  cost: freemium
+  verified: false
+  note: Hand-built static site hosting with a web editor and file upload
+  search: Neocities static site hosting
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-12'
+    link: 200
