@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <title>toolkit hero</title>
 <!--
+  Counts come from catalog/index.json (4,246 entries, 3,142 verified).
   Source for hero-light.png and hero-dark.png (2000x1236: a 1000x618 page at 2x).
   Light is the default; add #dark to the URL for the dark version.
   Re-render from this folder with headless Chrome at 2x:
@@ -23,6 +24,7 @@
   .t.on { border-color:#FFC20E; box-shadow:0 0 0 3px #FFC20E55; }
   .h { display:flex; align-items:center; gap:10px; }
   .h img { width:38px; height:38px; }
+  .gl { width:38px; height:38px; border-radius:10px; background:#FFC20E; color:#111214; font-style:normal; font-weight:800; font-size:17px; display:grid; place-items:center; flex:none; }
   .h span { font-size:20px; font-weight:800; letter-spacing:-.01em; line-height:1.1; }
   .lg { display:flex; gap:5px; flex-wrap:nowrap; }
   .lg span { width:33px; height:33px; border-radius:9px; background:#fff; border:1px solid #dde1e6; display:grid; place-items:center; }
@@ -46,36 +48,38 @@
 <body>
 <svg id="lines" width="1000" height="618"></svg>
 <div class="g r1" id="r1"></div>
-<div class="hub"><img src="../../../docs/icons/compass.png" alt=""><div><b>SKILL.md, the index</b><p>Your AI reads it first, then opens only the page it needs.</p>
+<div class="hub"><img src="../../../docs/icons/compass.png" alt=""><div><b>SKILL.md, the index</b><p>Your AI reads it first, then opens only the page it needs. 4,246 entries.</p>
 <div class="chips"><span>12 project stacks</span><span>12 rules</span><span>Quality checklist</span><span>License rules</span></div></div></div>
 <div class="g r2" id="r2"></div>
 <script>
   if (location.hash === '#dark') document.documentElement.classList.add('dark');
-  // [name, icon, logos, text, written count line (null = coming soon)]
+  // [name, icon (null = glyph), glyph, logos, text, entries, verified]. Counts from catalog/index.json.
   const CATS = [
-    ['Plan', 'clipboard', [], 'Scoping questions', null],
-    ['Front end', 'desktop-computer', ['astro', 'nextdotjs', 'shadcnui', 'googlefonts'], '', '2,083 fonts, 39 UI kits and icons, 36 frameworks, 34 charts, 24 3D, 19 motion'],
-    ['Assets', 'framed-picture', ['blender', 'krita', 'inkscape'], '', '22 sources, 14 apps'],
-    ['Back end', 'gear', ['supabase', 'stripe'], '', null],
-    ['Platforms', 'mobile-phone', ['expo', 'tauri', 'electron'], '', '26 entries'],
-    ['Print & PDF', 'printer', [], 'Typst, Paged.js', '39 entries'],
-    ['Ship', 'rocket', ['vercel', 'netlify'], '', '19 entries'],
-    ['Quality', 'magnifying-glass-tilted-left', ['lighthouse'], '', null],
-    ['Agent tools', 'electric-plug', [], 'Connectors, skills', '12 entries'],
-    ['Learn', 'books', [], 'Repos, courses', null],
+    ['Front end', 'desktop-computer', '', ['astro', 'nextdotjs', 'shadcnui'], 'Frameworks, UI kits, motion, charts', 626, 390],
+    ['Fonts', null, 'Aa', ['googlefonts'], 'Google Fonts, Fontshare', 2073, 1856],
+    ['Icons & art', 'framed-picture', '', [], 'Icon sets, illustrations', 195, 99],
+    ['Photos & video', null, '\u25B6', [], 'Stock, video, public-domain art', 177, 69],
+    ['3D', null, '\u25A3', ['blender'], 'Models, engines, tools', 145, 63],
+    ['Back end', 'gear', '', ['supabase', 'stripe'], 'Databases, auth, payments', 312, 156],
+    ['Deploy', 'rocket', '', ['vercel', 'netlify'], 'Hosting, CI, platforms', 118, 93],
+    ['PDF & print', 'printer', '', [], 'Typst, Paged.js and more', 90, 56],
+    ['Agent tools', 'electric-plug', '', [], 'MCP servers, skills, agents', 342, 290],
+    ['Learn', 'books', '', [], 'Repos, courses, references', 168, 70],
   ];
-  const tile = ([name, icon, logos, txt, count]) => `
-    <div class="t${count ? ' on' : ''}">
-      <div class="h"><img src="../../../docs/icons/${icon}.png" alt=""><span>${name}</span></div>
-      ${logos.length ? `<div class="lg">${logos.map(l => `<span><img src="../../../docs/logos/${l}.svg" alt=""></span>`).join('')}</div>` : `<div class="tx">${txt}</div>`}
-      <div class="st">${count ? `<b>Written</b><small>${count}</small>` : '<b>Coming soon</b>'}</div>
+  const fmt = n => n.toLocaleString('en-US');
+  const tile = ([name, icon, glyph, logos, txt, n, v]) => `
+    <div class="t on">
+      <div class="h">${icon ? `<img src="../../../docs/icons/${icon}.png" alt="">` : `<i class="gl">${glyph}</i>`}<span>${name}</span></div>
+      ${logos.length ? `<div class="lg">${logos.map(l => `<span><img src="../../../docs/logos/${l}.svg" alt=""></span>`).join('')}</div>` : ''}
+      <div class="tx">${txt}</div>
+      <div class="st"><b>${fmt(n)} entries</b><small>${fmt(v)} verified</small></div>
     </div>`;
   document.getElementById('r1').innerHTML = CATS.slice(0, 5).map(tile).join('');
   document.getElementById('r2').innerHTML = CATS.slice(5).map(tile).join('');
   const w = (952 - 48) / 5, x = i => 24 + w * i + w / 2 + 12 * i;
   document.getElementById('lines').innerHTML =
-    CATS.slice(0, 5).map((c, i) => `<path class="${c[4] ? 'on' : ''}" d="M${x(i)},232 C${x(i)},244 500,242 500,250"/>`).join('') +
-    CATS.slice(5).map((c, i) => `<path class="${c[4] ? 'on' : ''}" d="M${x(i)},386 C${x(i)},374 500,376 500,368"/>`).join('');
+    CATS.slice(0, 5).map((c, i) => `<path class="${1 ? 'on' : ''}" d="M${x(i)},232 C${x(i)},244 500,242 500,250"/>`).join('') +
+    CATS.slice(5).map((c, i) => `<path class="${1 ? 'on' : ''}" d="M${x(i)},386 C${x(i)},374 500,376 500,368"/>`).join('');
 </script>
 </body>
 </html>
