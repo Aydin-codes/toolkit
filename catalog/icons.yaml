@@ -1,0 +1,3051 @@
+branch: icons
+title: Icons
+intro: Icon sets and icon tooling.
+entries:
+- name: Lucide
+  url: https://lucide.dev
+  branch: icons
+  subcategory: Icons
+  license: ISC
+  cost: free
+  install: npm i lucide-react
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a consistent stroke icon set with packages for every framework (shadcn's default) Very common in AI-built UIs; pick another set if you want to look less generic.
+  pick_first: true
+  search: Lucide icons
+  repo: lucide-icons/lucide
+  npm: lucide-react
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 26042
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Phosphor Icons
+  url: https://phosphoricons.com
+  branch: icons
+  subcategory: Icons
+  license: MIT
+  cost: free
+  install: npm i @phosphor-icons/react
+  last_commit: '2026-01-06'
+  verified: true
+  note: You want six weights per icon (thin to fill, duotone) from one set
+  search: Phosphor Icons
+  repo: phosphor-icons/react
+  npm: '@phosphor-icons/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1801
+    pushed: '2026-01-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-05-22'
+    npm_error: 429
+- name: Tabler Icons
+  url: https://tabler.io/icons
+  branch: icons
+  subcategory: Icons
+  license: MIT
+  cost: free
+  install: npm i @tabler/icons-react
+  last_commit: '2026-11-25'
+  verified: true
+  note: You need a very large free stroke set (5000+) with adjustable stroke width
+  search: Tabler Icons
+  repo: tabler/tabler-icons
+  npm: '@tabler/icons-react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 22853
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: Heroicons
+  url: https://github.com/tailwindlabs/heroicons
+  branch: icons
+  subcategory: Icons
+  license: MIT
+  cost: free
+  install: npm i @heroicons/react
+  last_commit: '2026-05-12'
+  verified: true
+  note: You want a small, clean set from the Tailwind team in outline, solid and mini sizes
+  search: Heroicons Tailwind Labs
+  repo: tailwindlabs/heroicons
+  npm: '@heroicons/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 23928
+    pushed: '2026-05-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-05-12'
+    npm_error: 429
+- name: Iconoir
+  url: https://iconoir.com
+  branch: icons
+  subcategory: Icons
+  license: MIT
+  cost: free
+  install: npm i iconoir-react
+  last_commit: '2026-11-21'
+  verified: true
+  note: You want a free stroke set with a slightly softer look than Lucide
+  search: Iconoir icons
+  repo: iconoir-icons/iconoir
+  npm: iconoir-react
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4702
+    pushed: '2026-11-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-04'
+    npm_error: 429
+- name: Material Symbols
+  url: https://github.com/google/material-design-icons
+  branch: icons
+  subcategory: Icons
+  license: Apache-2.0
+  cost: free
+  install: npm i material-symbols (self-hosted fonts by marella) or Google Fonts CDN
+  last_commit: '2026-10-23'
+  verified: true
+  note: You want Google's variable icon font (fill, weight, grade) or a Material look npm package material-symbols is a community repackage (marella/material-symbols, Apache-2.0).
+  search: Google Material Symbols icons
+  repo: google/material-design-icons
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 54379
+    pushed: '2026-10-23'
+    archived: false
+    gh_license: Apache-2.0
+- name: Remix Icon
+  url: https://remixicon.com
+  branch: icons
+  subcategory: Icons
+  license: Apache-2.0
+  cost: free
+  install: npm i remixicon
+  last_commit: '2026-04-28'
+  verified: true
+  note: You want a neutral set with matching line and fill versions of each icon
+  search: Remix Icon
+  repo: Remix-Design/remixicon
+  npm: remixicon
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8475
+    pushed: '2026-04-28'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-01-29'
+    npm_error: 429
+- name: Simple Icons
+  url: https://simpleicons.org
+  branch: icons
+  subcategory: Icons
+  license: CC0-1.0 (the SVG files); logos are trademarks of their owners
+  cost: free
+  install: npm i simple-icons
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need SVG brand logos (GitHub, Stripe, etc.) for footers, integrations or login buttons CC0 covers the files, not the trademarks; follow each brand's guidelines.
+  search: Simple Icons brand logos SVG
+  repo: simple-icons/simple-icons
+  npm: simple-icons
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 26289
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: CC0-1.0
+    npm_license: CC0-1.0
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: Iconify
+  url: https://iconify.design/
+  branch: icons
+  subcategory: Icons
+  license: MIT (framework); each icon set keeps its own license
+  cost: free
+  install: npm i @iconify/react
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want one API to load icons from 200+ open sets by name
+  search: Iconify icon framework
+  repo: iconify/iconify
+  npm: '@iconify/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 6420
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-01'
+    npm_error: 429
+- name: Hugeicons
+  url: https://hugeicons.com
+  branch: icons
+  subcategory: Icons
+  license: MIT (free set); Pro paid
+  cost: paid
+  install: npm i @hugeicons/react
+  last_commit: '2026-11-16'
+  verified: true
+  note: You want a large modern set with a free tier and several styles
+  search: Hugeicons free icons
+  repo: hugeicons/hugeicons
+  npm: '@hugeicons/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1244
+    pushed: '2026-11-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-21'
+    npm_error: 429
+- name: react-icons
+  url: https://github.com/react-icons/react-icons
+  branch: icons
+  subcategory: Icons
+  license: MIT (package); each bundled set keeps its own license
+  cost: free
+  install: npm i react-icons
+  last_commit: '2026-10-23'
+  verified: true
+  note: You want many popular icon sets in React through one package
+  search: react-icons
+  repo: react-icons/react-icons
+  npm: react-icons
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 12702
+    pushed: '2026-10-23'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-09-21'
+    npm_error: 429
+- name: Material Design Icons (Pictogrammers)
+  url: https://github.com/Templarian/MaterialDesign
+  branch: icons
+  subcategory: Icons
+  license: Pictogrammers Free License
+  cost: free
+  last_commit: '2025-01-20'
+  verified: false
+  note: you want a very large community icon set in Material style
+  search: Pictogrammers Material Design Icons
+  repo: Templarian/MaterialDesign
+  license_url: https://raw.githubusercontent.com/Templarian/MaterialDesign/HEAD/LICENSE
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    stars: 11315
+    pushed: '2025-01-20'
+    archived: false
+    gh_license: NOASSERTION
+- name: Iconify icon sets
+  url: https://iconify.design/icon-sets/
+  branch: icons
+  subcategory: Icons
+  license: list; license shown per set
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  search: Iconify icon sets browse
+  repo: iconify/icon-sets
+  npm: '@iconify/json'
+  problems:
+  - license says 'list; license shown per set' but npm_license is MIT
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 1101
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 464501
+- name: Feather
+  url: https://feathericons.com
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i feather-icons
+  stack:
+  - vanilla
+  last_commit: '2025-03-11'
+  verified: false
+  note: Simple 24px stroke icon set; repo is in maintenance mode, Lucide is its fork
+  search: Feather icons
+  repo: feathericons/feather
+  npm: feather-icons
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26047
+    pushed: '2025-03-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-05-01'
+    npm_error: 429
+- name: Bootstrap Icons
+  url: https://icons.getbootstrap.com
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i bootstrap-icons
+  stack:
+  - vanilla
+  last_commit: '2026-12-07'
+  verified: true
+  note: Official Bootstrap SVG icons, also as a web font and sprite
+  search: Bootstrap Icons icons
+  repo: twbs/icons
+  npm: bootstrap-icons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8200
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-08'
+    npm_error: 429
+- name: Material Icons (community mirror)
+  url: https://material-icons.github.io/material-icons
+  branch: icons
+  subcategory: Icon sets
+  license: Apache-2.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2022-08-13'
+  verified: false
+  note: Browsable mirror of Google Material icons with per-style SVG downloads
+  search: Material Icons (community mirror) icons
+  repo: material-icons/material-icons
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 197
+    pushed: '2022-08-13'
+    archived: true
+    gh_license: Apache-2.0
+- name: Font Awesome Free
+  url: https://fontawesome.com
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0 AND OFL-1.1 AND MIT
+  cost: freemium
+  install: npm i @fortawesome/fontawesome-free
+  stack:
+  - vanilla
+  last_commit: '2026-07-15'
+  verified: true
+  note: 'Free tier: icons CC BY 4.0, fonts OFL, code MIT; Pro set is paid and not included'
+  search: Font Awesome Free icons
+  repo: FortAwesome/Font-Awesome
+  npm: '@fortawesome/fontawesome-free'
+  license_url: https://fontawesome.com/license/free
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 77075
+    pushed: '2026-07-15'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: (CC-BY-4.0 AND OFL-1.1 AND MIT)
+    npm_modified: '2026-07-15'
+    npm_error: 429
+- name: Boxicons
+  url: https://boxicons.com
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0 OR OFL-1.1 OR MIT
+  cost: freemium
+  install: npm i boxicons
+  stack:
+  - vanilla
+  last_commit: '2026-12-09'
+  verified: true
+  note: Regular, solid and logo icons; npm package licence is a triple choice
+  search: Boxicons icons
+  repo: atisawd/boxicons
+  npm: boxicons
+  license_url: https://github.com/atisawd/boxicons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3179
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: (CC-BY-4.0 OR OFL-1.1 OR MIT)
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Ionicons
+  url: https://ionic.io/ionicons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i ionicons
+  stack:
+  - vanilla
+  - react
+  - vue
+  - angular
+  last_commit: '2026-11-19'
+  verified: true
+  note: Ionic's icon set as web components, outline, filled and sharp styles
+  search: Ionicons icons
+  repo: ionic-team/ionicons
+  npm: ionicons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18289
+    pushed: '2026-11-19'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: Carbon Icons
+  url: https://carbondesignsystem.com/elements/icons/library
+  branch: icons
+  subcategory: Icon sets
+  license: Apache-2.0
+  cost: free
+  install: npm i @carbon/icons
+  stack:
+  - vanilla
+  last_commit: '2026-12-11'
+  verified: true
+  note: IBM Carbon design system icons at several pixel sizes
+  search: Carbon Icons icons
+  repo: carbon-design-system/carbon
+  npm: '@carbon/icons'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9685
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Radix Icons
+  url: https://icons.radix-ui.com
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i @radix-ui/react-icons
+  stack:
+  - react
+  last_commit: '2026-04-02'
+  verified: true
+  note: 15x15 icon set from the Radix UI team, used by shadcn/ui
+  search: Radix Icons icons
+  repo: radix-ui/icons
+  npm: '@radix-ui/react-icons'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2718
+    pushed: '2026-04-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-14'
+    npm_error: 429
+- name: Octicons
+  url: https://primer.style/foundations/icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i @primer/octicons-react
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: GitHub's Primer icon set at 12 to 24 px
+  search: Octicons icons
+  repo: primer/octicons
+  npm: '@primer/octicons-react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8797
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_weekly: 224772
+- name: Game Icons
+  url: https://game-icons.net
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-3.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-04-23'
+  verified: true
+  note: Over 4000 RPG and game themed SVG icons, attribution required
+  search: Game Icons icons
+  repo: game-icons/icons
+  license_url: https://creativecommons.org/licenses/by/3.0/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1383
+    pushed: '2026-04-23'
+    archived: false
+    gh_license: NOASSERTION
+- name: Fluent UI System Icons
+  url: https://github.com/microsoft/fluentui-system-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i @fluentui/react-icons
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Microsoft Fluent icons in regular and filled styles, many sizes
+  search: Fluent UI System Icons icons
+  repo: microsoft/fluentui-system-icons
+  npm: '@fluentui/react-icons'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11041
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Fluent 2 iconography
+  url: https://fluent2.microsoft.design/iconography
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: see Fluent UI System Icons
+  stack:
+  - vanilla
+  verified: false
+  note: Official Fluent 2 guidance page for the same icon set
+  search: Fluent 2 iconography icons
+  license_url: https://github.com/microsoft/fluentui-system-icons
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: css.gg
+  url: https://css.gg
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i css.gg
+  stack:
+  - vanilla
+  last_commit: '2024-08-26'
+  verified: false
+  note: Pure CSS icons plus SVG, no font file needed
+  search: css.gg icons
+  repo: astrit/css.gg
+  npm: css.gg
+  license_url: https://github.com/astrit/css.gg
+  problems:
+  - no updates for 837 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 10059
+    pushed: '2024-08-26'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE
+    npm_modified: '2024-08-26'
+    npm_error: 429
+- name: Eva Icons
+  url: https://akveo.github.io/eva-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i eva-icons
+  stack:
+  - vanilla
+  last_commit: '2023-03-04'
+  verified: false
+  note: 480 fill and outline icons from Akveo
+  search: Eva Icons icons
+  repo: akveo/eva-icons
+  npm: eva-icons
+  problems:
+  - no updates for 1378 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8804
+    pushed: '2023-03-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-02-20'
+    npm_weekly: 30578
+- name: Majesticons
+  url: https://majesticons.com
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i majesticons
+  stack:
+  - vanilla
+  last_commit: '2026-07-12'
+  verified: true
+  note: Line and solid icons by Halfmage
+  search: Majesticons icons
+  repo: halfmage/majesticons
+  npm: majesticons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 191
+    pushed: '2026-07-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-12'
+    npm_error: 429
+- name: Pixelarticons
+  url: https://pixelarticons.com
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i pixelarticons
+  stack:
+  - vanilla
+  last_commit: '2026-10-06'
+  verified: true
+  note: 24px pixel-style icon set
+  search: Pixelarticons icons
+  repo: halfmage/pixelarticons
+  npm: pixelarticons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 918
+    pushed: '2026-10-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-06'
+    npm_error: 429
+- name: Streamline Free
+  url: https://github.com/webalys-hq/streamline-vectors
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: freemium
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2025-05-26'
+  verified: false
+  note: Free Streamline vector packs under CC BY 4.0; larger sets are paid
+  search: Streamline Free icons
+  repo: webalys-hq/streamline-vectors
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 110
+    pushed: '2025-05-26'
+    archived: false
+    gh_license: null
+- name: Untitled UI Icons
+  url: https://www.untitledui.com/free-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: freemium
+  install: npm i @untitled-ui/icons-react
+  stack:
+  - react
+  last_commit: '2026-09-22'
+  verified: false
+  note: Free subset of Untitled UI icons, full set is paid
+  search: Untitled UI Icons icons
+  repo: untitleduico/icons
+  npm: '@untitled-ui/icons-react'
+  license_url: https://github.com/untitleduico/icons
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 81
+    pushed: '2026-09-22'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2024-12-13'
+    npm_error: 429
+- name: Solar Icon Set
+  url: https://www.figma.com/community/file/1166831539721848736
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: free
+  install: npm i @iconify-json/solar
+  stack:
+  - vanilla
+  verified: false
+  note: Six-style Figma icon set, packaged for Iconify
+  search: Solar Icon Set icons
+  npm: '@iconify-json/solar'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - link returned 403
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 200
+    npm_license: CC-BY-4.0
+    npm_modified: '2026-11-30'
+    npm_error: 429
+- name: MingCute Icon
+  url: https://mingcute.com
+  branch: icons
+  subcategory: Icon sets
+  license: Apache-2.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-11-05'
+  verified: true
+  note: Line and fill icon set with Figma source
+  search: MingCute Icon icons
+  repo: Richard9394/MingCute
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1662
+    pushed: '2026-11-05'
+    archived: false
+    gh_license: Apache-2.0
+- name: IconaMoon
+  url: https://github.com/dariushhpg1/IconaMoon
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2021-10-16'
+  verified: false
+  note: Over 1000 icons, attribution required
+  search: IconaMoon icons
+  repo: dariushhpg1/IconaMoon
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - no updates for 1882 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 96
+    pushed: '2021-10-16'
+    archived: false
+    gh_license: null
+- name: Akar Icons
+  url: https://github.com/artcoholic/akar-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2024-03-21'
+  verified: false
+  note: Rounded stroke icon set
+  search: Akar Icons icons
+  repo: artcoholic/akar-icons
+  npm: akar-icons-fonts
+  problems:
+  - no updates for 995 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 421
+    pushed: '2024-03-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-03-21'
+    npm_error: 429
+- name: Lineicons
+  url: https://github.com/LineiconsHQ/Lineicons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: freemium
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2024-10-29'
+  verified: false
+  note: Free line icon set, a Pro set also exists
+  search: Lineicons icons
+  repo: LineiconsHQ/Lineicons
+  problems:
+  - no updates for 773 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 161
+    pushed: '2024-10-29'
+    archived: false
+    gh_license: MIT
+- name: Unicons
+  url: https://iconscout.com/unicons
+  branch: icons
+  subcategory: Icon sets
+  license: Apache-2.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-02-11'
+  verified: false
+  note: Iconscout line, monochrome and solid icons
+  search: Unicons icons
+  repo: Iconscout/unicons
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    stars: 1526
+    pushed: '2026-02-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Material Line Icons
+  url: https://github.com/cyberalien/line-md
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-03-03'
+  verified: true
+  note: Animated Material-style line icons as SVG
+  search: Material Line Icons icons
+  repo: cyberalien/line-md
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 383
+    pushed: '2026-03-03'
+    archived: false
+    gh_license: MIT
+- name: Mage Icons
+  url: https://github.com/Mage-Icons/mage-icons
+  branch: icons
+  subcategory: Icon sets
+  license: Apache-2.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2024-03-31'
+  verified: false
+  note: Free icon set with linear and solid styles
+  search: Mage Icons icons
+  repo: Mage-Icons/mage-icons
+  problems:
+  - no updates for 985 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 92
+    pushed: '2024-03-31'
+    archived: false
+    gh_license: Apache-2.0
+- name: IconPark
+  url: https://iconpark.oceanengine.com/official
+  branch: icons
+  subcategory: Icon sets
+  license: Apache-2.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  - react
+  - vue
+  last_commit: '2023-02-24'
+  verified: false
+  note: ByteDance set with adjustable stroke and colours
+  search: IconPark icons
+  repo: bytedance/IconPark
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9029
+    pushed: '2023-02-24'
+    archived: true
+    gh_license: Apache-2.0
+- name: Flowbite Icons
+  url: https://flowbite.com/icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2025-03-22'
+  verified: false
+  note: Tailwind friendly solid and outline icons
+  search: Flowbite Icons icons
+  repo: themesberg/flowbite-icons
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 239
+    pushed: '2025-03-22'
+    archived: false
+    gh_license: MIT
+- name: Ant Design Icons
+  url: https://ant.design/components/icon
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i @ant-design/icons
+  stack:
+  - react
+  - vue
+  last_commit: '2026-08-31'
+  verified: true
+  note: Icon set for Ant Design, outline, filled and two-tone
+  search: Ant Design Icons icons
+  repo: ant-design/ant-design-icons
+  npm: '@ant-design/icons'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1108
+    pushed: '2026-08-31'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-31'
+    npm_error: 429
+- name: TDesign Icons
+  url: https://tdesign.tencent.com/design/icon
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-12-04'
+  verified: true
+  note: Tencent design system icon set
+  search: TDesign Icons icons
+  repo: Tencent/tdesign-icons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 102
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+- name: Element Plus Icons
+  url: https://github.com/element-plus/element-plus-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i @element-plus/icons-vue
+  stack:
+  - vue
+  last_commit: '2026-01-22'
+  verified: true
+  note: Icons for the Element Plus Vue library
+  search: Element Plus Icons icons
+  repo: element-plus/element-plus-icons
+  npm: '@element-plus/icons-vue'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 175
+    pushed: '2026-01-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-08-05'
+    npm_weekly: 812491
+- name: PrimeIcons
+  url: https://github.com/primefaces/primeicons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i primeicons
+  stack:
+  - vanilla
+  last_commit: '2026-06-28'
+  verified: false
+  note: Icon font for PrimeFaces and PrimeNG
+  search: PrimeIcons icons
+  repo: primefaces/primeicons
+  npm: primeicons
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 328
+    pushed: '2026-06-28'
+    archived: true
+    gh_license: MIT
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-11-30'
+    npm_weekly: 1734683
+- name: Framework7 Icons
+  url: https://github.com/framework7io/framework7-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2025-03-03'
+  verified: false
+  note: iOS style icon font and SVG
+  search: Framework7 Icons icons
+  repo: framework7io/framework7-icons
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 232
+    pushed: '2025-03-03'
+    archived: false
+    gh_license: MIT
+- name: Myna UI Icons
+  url: https://github.com/praveenjuge/mynaui-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-11-19'
+  verified: true
+  note: Free set with outline and solid variants
+  search: Myna UI Icons icons
+  repo: praveenjuge/mynaui-icons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 179
+    pushed: '2026-11-19'
+    archived: false
+    gh_license: MIT
+- name: Basil Icons
+  url: https://www.figma.com/community/file/931906394678748246
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: free
+  install: download from Figma
+  stack:
+  - vanilla
+  verified: false
+  note: Outline and solid set on Figma Community
+  search: Basil Icons icons
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - link returned 403
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 200
+- name: Lets Icons
+  url: https://www.figma.com/community/file/886554014393250663
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: free
+  install: download from Figma
+  stack:
+  - vanilla
+  verified: false
+  note: Large Figma icon set under CC BY
+  search: Lets Icons icons
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - link returned 403
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 200
+- name: Quill Icons
+  url: https://www.figma.com/community/file/1034432054377533052/Quill-Iconset
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download from Figma
+  stack:
+  - vanilla
+  verified: false
+  note: Quill iconset from Figma Community
+  search: Quill Icons icons
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+- name: Humbleicons
+  url: https://github.com/zraly/humbleicons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-01-09'
+  verified: true
+  note: Small hand-picked set of 24px line icons
+  search: Humbleicons icons
+  repo: zraly/humbleicons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 190
+    pushed: '2026-01-09'
+    archived: false
+    gh_license: MIT
+- name: Bytesize Icons
+  url: https://github.com/danklammer/bytesize-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2022-10-10'
+  verified: false
+  note: Small 32px stroke icon set
+  search: Bytesize Icons icons
+  repo: danklammer/bytesize-icons
+  problems:
+  - no updates for 1523 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3912
+    pushed: '2022-10-10'
+    archived: false
+    gh_license: MIT
+- name: Zondicons
+  url: https://github.com/dukestreetstudio/zondicons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2022-12-06'
+  verified: false
+  note: Fill style set by Steve Schoger
+  search: Zondicons icons
+  problems:
+  - no updates for 1466 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 56
+    pushed: '2022-12-06'
+    archived: false
+    gh_license: MIT
+- name: System UIcons
+  url: https://github.com/CoreyGinnivan/system-uicons
+  branch: icons
+  subcategory: Icon sets
+  license: Unlicense
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2023-03-15'
+  verified: false
+  note: Minimal 21px interface icons
+  search: System UIcons icons
+  repo: CoreyGinnivan/system-uicons
+  problems:
+  - no updates for 1367 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 648
+    pushed: '2023-03-15'
+    archived: false
+    gh_license: Unlicense
+- name: Clarity Icons
+  url: https://github.com/vmware/clarity
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i @cds/core
+  stack:
+  - vanilla
+  last_commit: '2023-03-16'
+  verified: false
+  note: VMware Clarity design system icons
+  search: Clarity Icons icons
+  repo: vmware/clarity
+  npm: '@cds/core'
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6379
+    pushed: '2023-03-16'
+    archived: true
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-02-18'
+    npm_error: 429
+- name: CoreUI Icons
+  url: https://github.com/coreui/coreui-icons
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: free
+  install: npm i @coreui/icons
+  stack:
+  - vanilla
+  last_commit: '2026-10-18'
+  verified: false
+  note: CoreUI free icons are CC BY 4.0, brand icons are CC0
+  search: CoreUI Icons icons
+  repo: coreui/coreui-icons
+  npm: '@coreui/icons'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - license says 'CC-BY-4.0' but npm_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2151
+    pushed: '2026-10-18'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-04-16'
+    npm_error: 429
+- name: Pixel Icon Library
+  url: https://github.com/hackernoon/pixel-icon-library
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-10-22'
+  verified: false
+  note: Retro pixel icons by HackerNoon
+  search: Pixel Icon Library icons
+  repo: hackernoon/pixel-icon-library
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - license says 'CC-BY-4.0' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 442
+    pushed: '2026-10-22'
+    archived: false
+    gh_license: MIT
+- name: Line Awesome
+  url: https://github.com/icons8/line-awesome
+  branch: icons
+  subcategory: Icon sets
+  license: Apache-2.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-12-07'
+  verified: false
+  note: Drop-in line style replacement for Font Awesome icons
+  search: Line Awesome icons
+  repo: icons8/line-awesome
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1316
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: NOASSERTION
+- name: Typicons
+  url: https://github.com/stephenhutchings/typicons.font
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-SA-4.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2021-07-23'
+  verified: false
+  note: Vector icons as font and SVG, share-alike
+  search: Typicons icons
+  repo: stephenhutchings/typicons.font
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  problems:
+  - no updates for 1967 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1443
+    pushed: '2021-07-23'
+    archived: false
+    gh_license: NOASSERTION
+- name: Evil Icons
+  url: https://github.com/evil-icons/evil-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2021-10-19'
+  verified: false
+  note: Simple SVG icon pack, old and inactive
+  search: Evil Icons icons
+  repo: evil-icons/evil-icons
+  problems:
+  - no updates for 1879 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5006
+    pushed: '2021-10-19'
+    archived: false
+    gh_license: MIT
+- name: ProIcons
+  url: https://github.com/ProCode-Software/proicons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-11-21'
+  verified: false
+  note: Open-source stroke icon set
+  search: ProIcons icons
+  repo: ProCode-Software/proicons
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17
+    pushed: '2026-11-21'
+    archived: false
+    gh_license: MIT
+- name: FontAudio
+  url: https://github.com/fefanto/fontaudio
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-01-21'
+  verified: false
+  note: Icons for audio and music software UIs
+  search: FontAudio icons
+  repo: fefanto/fontaudio
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - license says 'CC-BY-4.0' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 422
+    pushed: '2026-01-21'
+    archived: false
+    gh_license: MIT
+- name: Health Icons
+  url: https://github.com/resolvetosavelives/healthicons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-11-26'
+  verified: false
+  note: Public health and medical icons
+  search: Health Icons icons
+  repo: resolvetosavelives/healthicons
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 890
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: NOASSERTION
+- name: Weather Icons
+  url: https://github.com/erikflowers/weather-icons
+  branch: icons
+  subcategory: Icon sets
+  license: OFL-1.1
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2023-03-19'
+  verified: false
+  note: Weather icon font; code under MIT, font under OFL
+  search: Weather Icons icons
+  repo: erikflowers/weather-icons
+  license_url: https://github.com/erikflowers/weather-icons
+  problems:
+  - no updates for 1363 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 7182
+    pushed: '2023-03-19'
+    archived: false
+    gh_license: null
+- name: Meteocons
+  url: https://github.com/basmilius/weather-icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-04-12'
+  verified: true
+  note: Animated weather icons
+  search: Meteocons icons
+  repo: basmilius/weather-icons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1705
+    pushed: '2026-04-12'
+    archived: false
+    gh_license: MIT
+- name: SVG Spinners
+  url: https://github.com/n3r4zzurr0/svg-spinners
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2023-05-05'
+  verified: false
+  note: Animated loading spinners as SVG
+  search: SVG Spinners icons
+  repo: n3r4zzurr0/svg-spinners
+  problems:
+  - no updates for 1316 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7038
+    pushed: '2023-05-05'
+    archived: false
+    gh_license: MIT
+- name: Arcticons
+  url: https://github.com/Arcticons-Team/Arcticons
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-SA-4.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-12-09'
+  verified: false
+  note: Line-art app icon pack, share-alike
+  search: Arcticons icons
+  repo: Arcticons-Team/Arcticons
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  problems:
+  - license says 'CC-BY-SA-4.0' but gh_license is GPL-3.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1662
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: GPL-3.0
+- name: Bitcoin Icons
+  url: https://github.com/BitcoinDesign/Bitcoin-Icons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-04-22'
+  verified: false
+  note: Icons for Bitcoin apps
+  search: Bitcoin Icons icons
+  repo: BitcoinDesign/Bitcoin-Icons
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 126
+    pushed: '2026-04-22'
+    archived: false
+    gh_license: NOASSERTION
+- name: Font-GIS
+  url: https://github.com/viglino/font-gis
+  branch: icons
+  subcategory: Icon sets
+  license: CC-BY-4.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2025-07-16'
+  verified: false
+  note: GIS and mapping icon font
+  search: Font-GIS icons
+  repo: viglino/font-gis
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 328
+    pushed: '2025-07-16'
+    archived: false
+    gh_license: NOASSERTION
+- name: Map Icons
+  url: https://github.com/scottdejonge/map-icons
+  branch: icons
+  subcategory: Icon sets
+  license: OFL-1.1
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2024-02-23'
+  verified: false
+  note: Icon font for map markers
+  search: Map Icons icons
+  repo: scottdejonge/map-icons
+  license_url: https://github.com/scottdejonge/map-icons
+  problems:
+  - no updates for 1022 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1041
+    pushed: '2024-02-23'
+    archived: false
+    gh_license: MIT
+- name: Maki
+  url: https://github.com/mapbox/maki
+  branch: icons
+  subcategory: Icon sets
+  license: CC0-1.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-06-24'
+  verified: true
+  note: Mapbox point of interest icons
+  search: Maki icons
+  repo: mapbox/maki
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1586
+    pushed: '2026-06-24'
+    archived: false
+    gh_license: CC0-1.0
+- name: Academicons
+  url: https://github.com/jpswalsh/academicons
+  branch: icons
+  subcategory: Icon sets
+  license: OFL-1.1
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-05-08'
+  verified: false
+  note: Icons for academic sites such as ORCID and arXiv
+  search: Academicons icons
+  repo: jpswalsh/academicons
+  license_url: https://github.com/jpswalsh/academicons
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 888
+    pushed: '2026-05-08'
+    archived: false
+    gh_license: null
+- name: FormKit Icons
+  url: https://github.com/formkit/formkit
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: npm i @formkit/icons
+  stack:
+  - vue
+  last_commit: '2026-11-24'
+  verified: true
+  note: Small icon set bundled with FormKit
+  search: FormKit Icons icons
+  repo: formkit/formkit
+  npm: '@formkit/icons'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4789
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_weekly: 40396
+- name: Nonicons
+  url: https://github.com/yamatsum/nonicons
+  branch: icons
+  subcategory: Icon sets
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-03-12'
+  verified: true
+  note: Language and file type icons in Octicons style
+  search: Nonicons icons
+  repo: yamatsum/nonicons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 205
+    pushed: '2026-03-12'
+    archived: false
+    gh_license: MIT
+- name: SVG Logos
+  url: https://github.com/gilbarbara/logos
+  branch: icons
+  subcategory: Brand logos
+  license: CC0-1.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-11-22'
+  verified: true
+  note: Large collection of company and tool logos as SVG; trademarks stay with owners
+  search: SVG Logos icons
+  repo: gilbarbara/logos
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6873
+    pushed: '2026-11-22'
+    archived: false
+    gh_license: CC0-1.0
+- name: svgl
+  url: https://svgl.app
+  branch: icons
+  subcategory: Brand logos
+  license: MIT
+  cost: free
+  install: download or API
+  stack:
+  - vanilla
+  - react
+  last_commit: '2026-12-06'
+  verified: true
+  note: Library of tech brand SVG logos with light and dark variants
+  search: svgl icons
+  repo: pheralb/svgl
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6434
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+- name: Devicon
+  url: https://devicon.dev
+  branch: icons
+  subcategory: Brand logos
+  license: MIT
+  cost: free
+  install: npm i devicon
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Programming language and tool logos as font and SVG
+  search: Devicon icons
+  repo: devicons/devicon
+  npm: devicon
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11890
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-25'
+    npm_weekly: 163976
+- name: Skill Icons
+  url: https://github.com/tandpfun/skill-icons
+  branch: icons
+  subcategory: Brand logos
+  license: MIT
+  cost: free
+  install: image URLs
+  stack:
+  - vanilla
+  last_commit: '2026-02-27'
+  verified: true
+  note: Tech icons for READMEs and portfolios
+  search: Skill Icons icons
+  repo: tandpfun/skill-icons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13521
+    pushed: '2026-02-27'
+    archived: false
+    gh_license: MIT
+- name: Cryptocurrency Icons
+  url: https://github.com/atomiclabs/cryptocurrency-icons
+  branch: icons
+  subcategory: Brand logos
+  license: CC0-1.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2024-08-19'
+  verified: false
+  note: SVG and PNG icons for cryptocurrencies
+  search: Cryptocurrency Icons icons
+  repo: atomiclabs/cryptocurrency-icons
+  problems:
+  - no updates for 844 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2757
+    pushed: '2024-08-19'
+    archived: false
+    gh_license: CC0-1.0
+- name: Web3 Icons
+  url: https://github.com/0xa3k5/web3icons
+  branch: icons
+  subcategory: Brand logos
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-12-08'
+  verified: true
+  note: Crypto token, network and wallet icons
+  search: Web3 Icons icons
+  repo: 0xa3k5/web3icons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 300
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: VSCode Icons
+  url: https://github.com/vscode-icons/vscode-icons
+  branch: icons
+  subcategory: Brand logos
+  license: MIT
+  cost: free
+  install: npm i vscode-icons-js
+  stack:
+  - vanilla
+  last_commit: '2026-12-08'
+  verified: true
+  note: File and folder icons from the VS Code extension
+  search: VSCode Icons icons
+  repo: vscode-icons/vscode-icons
+  npm: vscode-icons-js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5199
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-05-08'
+    npm_error: 429
+- name: File Icons
+  url: https://github.com/file-icons/icons
+  branch: icons
+  subcategory: Brand logos
+  license: ISC
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2024-01-20'
+  verified: false
+  note: File type icon font
+  search: File Icons icons
+  repo: file-icons/icons
+  problems:
+  - no updates for 1056 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 278
+    pushed: '2024-01-20'
+    archived: false
+    gh_license: ISC
+- name: Twemoji (jdecked fork)
+  url: https://github.com/jdecked/twemoji
+  branch: icons
+  subcategory: Emoji
+  license: MIT AND CC-BY-4.0
+  cost: free
+  install: npm i twemoji
+  stack:
+  - vanilla
+  last_commit: '2026-06-01'
+  verified: true
+  note: Maintained fork of Twitter emoji; code MIT, graphics CC BY 4.0
+  search: Twemoji (jdecked fork) icons
+  repo: jdecked/twemoji
+  npm: twemoji
+  license_url: https://github.com/jdecked/twemoji
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1957
+    pushed: '2026-06-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-28'
+    npm_weekly: 243897
+- name: Noto Emoji
+  url: https://github.com/googlefonts/noto-emoji
+  branch: icons
+  subcategory: Emoji
+  license: OFL-1.1
+  cost: free
+  install: npm i @fontsource/noto-emoji
+  stack:
+  - vanilla
+  last_commit: '2026-10-26'
+  verified: true
+  note: Google emoji fonts and images; images Apache-2.0, fonts OFL
+  search: Noto Emoji icons
+  repo: googlefonts/noto-emoji
+  npm: '@fontsource/noto-emoji'
+  license_url: https://github.com/googlefonts/noto-emoji
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 5196
+    pushed: '2026-10-26'
+    archived: false
+    gh_license: OFL-1.1
+    npm_license: OFL-1.1
+    npm_modified: '2026-12-06'
+    npm_error: 429
+- name: OpenMoji
+  url: https://openmoji.org
+  branch: icons
+  subcategory: Emoji
+  license: CC-BY-SA-4.0
+  cost: free
+  install: npm i openmoji
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open-source emoji and icon project, share-alike
+  search: OpenMoji icons
+  repo: hfg-gmuend/openmoji
+  npm: openmoji
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 4599
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: CC-BY-SA-4.0
+    npm_license: CC-BY-SA-4.0
+    npm_modified: '2026-04-23'
+    npm_error: 429
+- name: Fluent Emoji
+  url: https://github.com/microsoft/fluentui-emoji
+  branch: icons
+  subcategory: Emoji
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-08-24'
+  verified: true
+  note: Microsoft emoji in colour, flat and high contrast styles
+  search: Fluent Emoji icons
+  repo: microsoft/fluentui-emoji
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10286
+    pushed: '2026-08-24'
+    archived: false
+    gh_license: MIT
+- name: Emoji One (EmojiTwo)
+  url: https://github.com/EmojiTwo/emojitwo
+  branch: icons
+  subcategory: Emoji
+  license: CC-BY-4.0
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2025-03-15'
+  verified: false
+  note: Colour emoji set forked from EmojiOne 2.x
+  search: Emoji One (EmojiTwo) icons
+  repo: EmojiTwo/emojitwo
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 362
+    pushed: '2025-03-15'
+    archived: false
+    gh_license: NOASSERTION
+- name: flag-icons
+  url: https://flagicons.lipis.dev
+  branch: icons
+  subcategory: Flags and maps
+  license: MIT
+  cost: free
+  install: npm i flag-icons
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Country flags as CSS and SVG in 4x3 and 1x1
+  search: flag-icons icons
+  repo: lipis/flag-icons
+  npm: flag-icons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12584
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Circle Flags
+  url: https://circle-flags.js.org
+  branch: icons
+  subcategory: Flags and maps
+  license: MIT
+  cost: free
+  install: download
+  stack:
+  - vanilla
+  last_commit: '2026-12-01'
+  verified: true
+  note: Round country and region flag SVGs
+  search: Circle Flags icons
+  repo: HatScripts/circle-flags
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1646
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: MIT
+- name: lucide-react
+  url: https://lucide.dev/guide/packages/lucide-react
+  branch: icons
+  subcategory: Framework wrappers
+  license: ISC
+  cost: free
+  install: npm i lucide-react
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lucide icons as React components
+  search: lucide-react icons
+  repo: lucide-icons/lucide
+  npm: lucide-react
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26433
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: lucide-vue-next
+  url: https://lucide.dev/guide/packages/lucide-vue-next
+  branch: icons
+  subcategory: Framework wrappers
+  license: ISC
+  cost: free
+  install: npm i lucide-vue-next
+  stack:
+  - vue
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lucide icons as Vue 3 components
+  search: lucide-vue-next icons
+  repo: lucide-icons/lucide
+  npm: lucide-vue-next
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26433
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-05-15'
+    npm_error: 429
+- name: lucide-svelte
+  url: https://lucide.dev/guide/packages/lucide-svelte
+  branch: icons
+  subcategory: Framework wrappers
+  license: ISC
+  cost: free
+  install: npm i lucide-svelte
+  stack:
+  - svelte
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lucide icons as Svelte components
+  search: lucide-svelte icons
+  repo: lucide-icons/lucide
+  npm: lucide-svelte
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26433
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-05-15'
+    npm_error: 429
+- name: lucide-solid
+  url: https://lucide.dev/guide/packages/lucide-solid
+  branch: icons
+  subcategory: Framework wrappers
+  license: ISC
+  cost: free
+  install: npm i lucide-solid
+  stack:
+  - solid
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lucide icons as Solid components
+  search: lucide-solid icons
+  repo: lucide-icons/lucide
+  npm: lucide-solid
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26433
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: lucide-angular
+  url: https://lucide.dev/guide/packages/lucide-angular
+  branch: icons
+  subcategory: Framework wrappers
+  license: ISC
+  cost: free
+  install: npm i lucide-angular
+  stack:
+  - angular
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lucide icons for Angular
+  search: lucide-angular icons
+  repo: lucide-icons/lucide
+  npm: lucide-angular
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26433
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-05-15'
+    npm_error: 429
+- name: lucide-static
+  url: https://lucide.dev/guide/packages/lucide-static
+  branch: icons
+  subcategory: Framework wrappers
+  license: ISC
+  cost: free
+  install: npm i lucide-static
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lucide as plain SVG files, sprite and font
+  search: lucide-static icons
+  repo: lucide-icons/lucide
+  npm: lucide-static
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26433
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Lucide Lab
+  url: https://github.com/lucide-icons/lucide-lab
+  branch: icons
+  subcategory: Framework wrappers
+  license: ISC
+  cost: free
+  install: npm i @lucide/lab
+  stack:
+  - react
+  - vue
+  - svelte
+  last_commit: '2026-07-24'
+  verified: false
+  note: Community icons not yet in the main Lucide set
+  search: Lucide Lab icons
+  repo: lucide-icons/lucide-lab
+  npm: '@lucide/lab'
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 231
+    pushed: '2026-07-24'
+    archived: true
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: '@phosphor-icons/react'
+  url: https://github.com/phosphor-icons/react
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i @phosphor-icons/react
+  stack:
+  - react
+  last_commit: '2026-01-06'
+  verified: true
+  note: Phosphor icons as React components
+  search: '@phosphor-icons/react icons'
+  repo: phosphor-icons/react
+  npm: '@phosphor-icons/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1817
+    pushed: '2026-01-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-05-22'
+    npm_error: 429
+- name: '@phosphor-icons/vue'
+  url: https://github.com/phosphor-icons/vue
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i @phosphor-icons/vue
+  stack:
+  - vue
+  last_commit: '2026-01-06'
+  verified: true
+  note: Phosphor icons as Vue components
+  search: '@phosphor-icons/vue icons'
+  repo: phosphor-icons/vue
+  npm: '@phosphor-icons/vue'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 243
+    pushed: '2026-01-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-04-05'
+    npm_error: 429
+- name: '@tabler/icons-react'
+  url: https://github.com/tabler/tabler-icons
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i @tabler/icons-react
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Tabler icons as React components
+  search: '@tabler/icons-react icons'
+  repo: tabler/tabler-icons
+  npm: '@tabler/icons-react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22995
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: react-feather
+  url: https://github.com/feathericons/react-feather
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i react-feather
+  stack:
+  - react
+  last_commit: '2024-02-13'
+  verified: false
+  note: Feather icons as React components
+  search: react-feather icons
+  npm: react-feather
+  problems:
+  - no updates for 1032 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1946
+    pushed: '2024-02-13'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-05-30'
+    npm_error: 429
+- name: Font Awesome React component
+  url: https://fontawesome.com/docs/web/use-with/react
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i @fortawesome/react-fontawesome
+  stack:
+  - react
+  last_commit: '2026-10-22'
+  verified: true
+  note: Official React component for Font Awesome icons
+  search: Font Awesome React component icons
+  repo: FortAwesome/react-fontawesome
+  npm: '@fortawesome/react-fontawesome'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3742
+    pushed: '2026-10-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-20'
+    npm_error: 429
+- name: Vue Icons
+  url: https://github.com/vue-icons/vue-icons
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: see repo
+  stack:
+  - vue
+  last_commit: '2024-01-26'
+  verified: false
+  note: Vue port of the react-icons idea with several icon sets
+  search: Vue Icons icons
+  repo: vue-icons/vue-icons
+  problems:
+  - no updates for 1050 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12
+    pushed: '2024-01-26'
+    archived: false
+    gh_license: null
+- name: '@primer/octicons-react'
+  url: https://github.com/primer/octicons
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i @primer/octicons-react
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: Octicons as React components
+  search: '@primer/octicons-react icons'
+  repo: primer/octicons
+  npm: '@primer/octicons-react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8797
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: '@iconify/react'
+  url: https://iconify.design/docs/icon-components/react/
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i @iconify/react
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Iconify icons as a React component, loads icon data on demand
+  search: '@iconify/react icons'
+  repo: iconify/iconify
+  npm: '@iconify/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6443
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: '@iconify/vue'
+  url: https://iconify.design/docs/icon-components/vue/
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i @iconify/vue
+  stack:
+  - vue
+  last_commit: '2026-12-11'
+  verified: true
+  note: Iconify component for Vue 3
+  search: '@iconify/vue icons'
+  repo: iconify/iconify
+  npm: '@iconify/vue'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6443
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: '@iconify/svelte'
+  url: https://iconify.design/docs/icon-components/svelte/
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i @iconify/svelte
+  stack:
+  - svelte
+  last_commit: '2026-12-11'
+  verified: true
+  note: Iconify component for Svelte
+  search: '@iconify/svelte icons'
+  repo: iconify/iconify
+  npm: '@iconify/svelte'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6443
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: iconify-icon web component
+  url: https://iconify.design/docs/iconify-icon/
+  branch: icons
+  subcategory: Framework wrappers
+  license: MIT
+  cost: free
+  install: npm i iconify-icon
+  stack:
+  - vanilla
+  last_commit: '2026-12-11'
+  verified: true
+  note: Framework independent Iconify web component
+  search: iconify-icon web component icons
+  repo: iconify/iconify
+  npm: iconify-icon
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6443
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-01'
+    npm_error: 429
+- name: unplugin-icons
+  url: https://github.com/unplugin/unplugin-icons
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i -D unplugin-icons
+  stack:
+  - vite
+  - webpack
+  - rollup
+  last_commit: '2026-09-11'
+  verified: true
+  note: Import any Iconify icon on demand as a component at build time
+  search: unplugin-icons icons
+  repo: unplugin/unplugin-icons
+  npm: unplugin-icons
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4964
+    pushed: '2026-09-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-11'
+    npm_error: 429
+- name: Icônes
+  url: https://icones.js.org
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: web app
+  stack:
+  - vanilla
+  last_commit: '2026-12-11'
+  verified: true
+  note: Search and copy icons across all Iconify sets
+  search: Icônes icons
+  repo: antfu/icones
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7605
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Iconify icon sets browser
+  url: https://icon-sets.iconify.design
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: web app
+  stack:
+  - vanilla
+  verified: false
+  note: Searchable index of 200 plus open icon sets with licences listed
+  search: Iconify icon sets browser icons
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: '@iconify/json'
+  url: https://github.com/iconify/icon-sets
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i -D @iconify/json
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: All Iconify icon sets as JSON; each set keeps its own licence
+  search: '@iconify/json icons'
+  repo: iconify/icon-sets
+  npm: '@iconify/json'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1101
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: '@iconify/utils'
+  url: https://github.com/iconify/iconify
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i @iconify/utils
+  stack:
+  - vanilla
+  last_commit: '2026-12-11'
+  verified: true
+  note: Helpers for working with Iconify icon data
+  search: '@iconify/utils icons'
+  repo: iconify/iconify
+  npm: '@iconify/utils'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6443
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_weekly: 33064971
+- name: Iconify Tools
+  url: https://github.com/iconify/tools
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i @iconify/tools
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: false
+  note: Node tools to import, clean and export SVG icon sets
+  search: Iconify Tools icons
+  repo: iconify/tools
+  npm: '@iconify/tools'
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 99
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-25'
+    npm_error: 429
+- name: SVGR
+  url: https://react-svgr.com
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i -D @svgr/cli
+  stack:
+  - react
+  last_commit: '2026-03-01'
+  verified: true
+  note: Turns SVG files into React components
+  search: SVGR icons
+  repo: gregberge/svgr
+  npm: '@svgr/cli'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11064
+    pushed: '2026-03-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-08-15'
+    npm_weekly: 1279798
+- name: vite-plugin-svgr
+  url: https://github.com/pd4d10/vite-plugin-svgr
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i -D vite-plugin-svgr
+  stack:
+  - vite
+  - react
+  last_commit: '2026-04-02'
+  verified: true
+  note: Import SVG as React components in Vite
+  search: vite-plugin-svgr icons
+  repo: pd4d10/vite-plugin-svgr
+  npm: vite-plugin-svgr
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 759
+    pushed: '2026-04-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-02'
+    npm_error: 429
+- name: svg-sprite
+  url: https://github.com/svg-sprite/svg-sprite
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i -D svg-sprite
+  stack:
+  - vanilla
+  last_commit: '2026-02-28'
+  verified: true
+  note: Builds SVG sprites in several formats
+  search: svg-sprite icons
+  repo: svg-sprite/svg-sprite
+  npm: svg-sprite
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1991
+    pushed: '2026-02-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-02-20'
+    npm_error: 429
+- name: svgstore
+  url: https://github.com/svgstore/svgstore
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i svgstore
+  stack:
+  - vanilla
+  last_commit: '2022-07-18'
+  verified: false
+  note: Combines SVG files into one sprite with symbols
+  search: svgstore icons
+  repo: svgstore/svgstore
+  npm: svgstore
+  problems:
+  - no updates for 1607 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 192
+    pushed: '2022-07-18'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-27'
+    npm_error: 429
+- name: vite-plugin-svg-icons
+  url: https://github.com/vbenjs/vite-plugin-svg-icons
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i -D vite-plugin-svg-icons
+  stack:
+  - vite
+  last_commit: '2024-08-10'
+  verified: false
+  note: Generates an SVG sprite from a folder in Vite
+  search: vite-plugin-svg-icons icons
+  repo: vbenjs/vite-plugin-svg-icons
+  npm: vite-plugin-svg-icons
+  problems:
+  - no updates for 853 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 946
+    pushed: '2024-08-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-05-23'
+    npm_error: 429
+- name: svg-sprite-loader
+  url: https://github.com/JetBrains/svg-sprite-loader
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i -D svg-sprite-loader
+  stack:
+  - webpack
+  last_commit: '2023-10-13'
+  verified: false
+  note: Webpack loader that bundles SVGs into a sprite
+  search: svg-sprite-loader icons
+  repo: JetBrains/svg-sprite-loader
+  npm: svg-sprite-loader
+  problems:
+  - no updates for 1155 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2023
+    pushed: '2023-10-13'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-08-20'
+    npm_error: 429
+- name: Fontello
+  url: https://fontello.com
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: web app
+  stack:
+  - vanilla
+  last_commit: '2022-12-31'
+  verified: false
+  note: Builds custom icon fonts from selected open icon sets
+  search: Fontello icons
+  repo: fontello/fontello
+  problems:
+  - no updates for 1441 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7074
+    pushed: '2022-12-31'
+    archived: false
+    gh_license: MIT
+- name: IcoMoon
+  url: https://icomoon.io
+  branch: icons
+  subcategory: Tooling
+  license: CC-BY-4.0
+  cost: freemium
+  install: web app
+  stack:
+  - vanilla
+  last_commit: '2016-03-13'
+  verified: false
+  note: Icon font and SVG sprite generator; IcoMoon Free set is CC BY 4.0
+  search: IcoMoon icons
+  repo: Keyamoon/IcoMoon-Free
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  problems:
+  - no updates for 3925 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1307
+    pushed: '2016-03-13'
+    archived: false
+    gh_license: NOASSERTION
+- name: Icon Kitchen
+  url: https://icon.kitchen
+  branch: icons
+  subcategory: Tooling
+  license: Apache-2.0
+  cost: free
+  install: web app
+  stack:
+  - vanilla
+  verified: false
+  note: Generates Android, iOS and web app icons from an image or clipart
+  search: Icon Kitchen icons
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: SVG Repo
+  url: https://www.svgrepo.com
+  branch: icons
+  subcategory: Tooling
+  license: mixed per icon
+  cost: free
+  install: web app
+  stack:
+  - vanilla
+  verified: false
+  note: Searchable SVG library; each icon carries its own licence
+  search: SVG Repo icons
+  license_url: https://www.svgrepo.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: svgson
+  url: https://github.com/elrumordelaluz/svgson
+  branch: icons
+  subcategory: Tooling
+  license: MIT
+  cost: free
+  install: npm i svgson
+  stack:
+  - vanilla
+  last_commit: '2023-10-26'
+  verified: false
+  note: Converts SVG to JSON and back
+  search: svgson icons
+  repo: elrumordelaluz/svgson
+  npm: svgson
+  problems:
+  - no updates for 1142 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 473
+    pushed: '2023-10-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-07-17'
+    npm_error: 429

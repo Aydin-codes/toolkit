@@ -1,0 +1,3315 @@
+branch: learning
+title: Learning repos
+intro: Repos and courses to learn patterns from.
+entries:
+- name: The Odin Project
+  url: https://www.theodinproject.com
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-12-08'
+  verified: false
+  note: Free full-stack web curriculum with projects, JS or Ruby paths
+  search: The Odin Project learning
+  repo: TheOdinProject/curriculum
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13335
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: freeCodeCamp
+  url: https://www.freecodecamp.org
+  branch: learning
+  subcategory: Curricula and courses
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Free interactive courses and certifications from HTML to ML
+  search: freeCodeCamp learning
+  repo: freeCodeCamp/freeCodeCamp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 460161
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: CS50
+  url: https://cs50.harvard.edu/x
+  branch: learning
+  subcategory: Curricula and courses
+  license: varies
+  cost: free
+  verified: false
+  note: Harvard intro to computer science, lectures and problem sets free online
+  search: CS50 learning
+  license_url: https://cs50.harvard.edu/x
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Full Stack Open
+  url: https://fullstackopen.com
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-SA-3.0
+  cost: free
+  last_commit: '2026-10-17'
+  verified: false
+  note: University of Helsinki course on React, Node, GraphQL, TypeScript
+  search: Full Stack Open learning
+  repo: fullstack-hy2020/fullstack-hy2020.github.io
+  license_url: https://fullstackopen.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2259
+    pushed: '2026-10-17'
+    archived: false
+    gh_license: NOASSERTION
+- name: Open Source Society University CS
+  url: https://github.com/ossu/computer-science
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-12-09'
+  verified: true
+  note: Self-taught computer science degree path made of free courses
+  search: Open Source Society University CS learning
+  repo: ossu/computer-science
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 212465
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: roadmap.sh
+  url: https://roadmap.sh
+  branch: learning
+  subcategory: Curricula and courses
+  license: Custom
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Visual role and skill roadmaps for developers
+  search: roadmap.sh learning
+  repo: kamranahmedse/developer-roadmap
+  license_url: https://roadmap.sh
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 373657
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: MDN Learn Web Development
+  url: https://developer.mozilla.org/en-US/docs/Learn_web_development
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-SA-2.5
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Mozilla beginner to intermediate web development curriculum
+  search: MDN Learn Web Development learning
+  repo: mdn/content
+  license_url: https://developer.mozilla.org/en-US/docs/Learn_web_development
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 11198
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: javascript.info
+  url: https://javascript.info
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-NC-SA-4.0
+  cost: free
+  last_commit: '2026-07-25'
+  verified: false
+  note: Modern JavaScript tutorial from basics to advanced
+  search: javascript.info learning
+  repo: javascript-tutorial/en.javascript.info
+  license_url: https://javascript.info
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 25554
+    pushed: '2026-07-25'
+    archived: false
+    gh_license: NOASSERTION
+- name: web.dev Learn
+  url: https://web.dev/learn
+  branch: learning
+  subcategory: Curricula and courses
+  license: Apache-2.0
+  cost: free
+  last_commit: '2024-03-13'
+  verified: false
+  note: Google courses on CSS, HTML, forms, accessibility, PWA, performance
+  search: web.dev Learn learning
+  repo: GoogleChrome/web.dev
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3605
+    pushed: '2024-03-13'
+    archived: true
+    gh_license: NOASSERTION
+- name: A Tour of Go
+  url: https://go.dev/tour
+  branch: learning
+  subcategory: Curricula and courses
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2025-10-24'
+  verified: false
+  note: Official interactive Go introduction in the browser
+  search: A Tour of Go learning
+  repo: golang/tour
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1640
+    pushed: '2025-10-24'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: The Rust Programming Language book
+  url: https://doc.rust-lang.org/book
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-11-25'
+  verified: false
+  note: Official Rust book covering ownership through concurrency
+  search: The Rust Programming Language book learning
+  repo: rust-lang/book
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18723
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: NOASSERTION
+- name: Rust by Example
+  url: https://doc.rust-lang.org/rust-by-example
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-09-29'
+  verified: false
+  note: Runnable Rust examples, official
+  search: Rust by Example learning
+  repo: rust-lang/rust-by-example
+  problems:
+  - license says 'MIT' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8184
+    pushed: '2026-09-29'
+    archived: false
+    gh_license: Apache-2.0
+- name: Rustlings
+  url: https://github.com/rust-lang/rustlings
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-12-07'
+  verified: true
+  note: Small exercises for reading and writing Rust
+  search: Rustlings learning
+  repo: rust-lang/rustlings
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 64997
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: The Swift Programming Language
+  url: https://docs.swift.org/swift-book
+  branch: learning
+  subcategory: Curricula and courses
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-10-28'
+  verified: true
+  note: Official Swift language guide and reference
+  search: The Swift Programming Language learning
+  repo: swiftlang/swift-book
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2021
+    pushed: '2026-10-28'
+    archived: false
+    gh_license: Apache-2.0
+- name: Kotlin Koans and docs
+  url: https://kotlinlang.org/docs/koans.html
+  branch: learning
+  subcategory: Curricula and courses
+  license: Apache-2.0
+  cost: free
+  verified: false
+  note: Small Kotlin exercises from JetBrains
+  search: Kotlin Koans and docs learning
+  repo: JetBrains/kotlin-koans
+  problems:
+  - license has no evidence (add license_url)
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    github_error: 404
+- name: Practical Deep Learning for Coders
+  url: https://course.fast.ai
+  branch: learning
+  subcategory: Curricula and courses
+  license: Apache-2.0
+  cost: free
+  last_commit: '2024-10-08'
+  verified: false
+  note: fast.ai deep learning course with notebooks
+  search: Practical Deep Learning for Coders learning
+  repo: fastai/course22
+  problems:
+  - no updates for 794 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3776
+    pushed: '2024-10-08'
+    archived: false
+    gh_license: null
+- name: Python Tutorial (official)
+  url: https://docs.python.org/3/tutorial
+  branch: learning
+  subcategory: Curricula and courses
+  license: PSF-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Official Python tutorial
+  search: Python Tutorial (official) learning
+  repo: python/cpython
+  license_url: https://docs.python.org/3/tutorial
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 78015
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Exercism
+  url: https://exercism.org
+  branch: learning
+  subcategory: Curricula and courses
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Free coding exercises in 70+ languages with mentoring
+  search: Exercism learning
+  repo: exercism/website
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 553
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: The Missing Semester of Your CS Education
+  url: https://missing.csail.mit.edu
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-NC-SA-4.0
+  cost: free
+  last_commit: '2026-10-08'
+  verified: false
+  note: MIT course on shell, git, editors, debugging tools
+  search: The Missing Semester of Your CS Education learning
+  repo: missing-semester/missing-semester
+  license_url: https://missing.csail.mit.edu
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 6263
+    pushed: '2026-10-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: Eloquent JavaScript
+  url: https://eloquentjavascript.net
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-NC-3.0
+  cost: free
+  last_commit: '2026-07-28'
+  verified: false
+  note: Free JavaScript book with in-browser exercises
+  search: Eloquent JavaScript learning
+  repo: marijnh/Eloquent-JavaScript
+  license_url: https://eloquentjavascript.net
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3112
+    pushed: '2026-07-28'
+    archived: false
+    gh_license: null
+- name: You Don't Know JS Yet
+  url: https://github.com/getify/You-Dont-Know-JS
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-NC-ND-4.0
+  cost: free
+  last_commit: '2026-10-31'
+  verified: false
+  note: Deep-dive JavaScript book series
+  search: You Don't Know JS Yet learning
+  repo: getify/You-Dont-Know-JS
+  license_url: https://github.com/getify/You-Dont-Know-JS
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 184844
+    pushed: '2026-10-31'
+    archived: false
+    gh_license: NOASSERTION
+- name: TypeScript Handbook
+  url: https://www.typescriptlang.org/docs/handbook/intro.html
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-4.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Official TypeScript guide
+  search: TypeScript Handbook learning
+  repo: microsoft/TypeScript-Website
+  license_url: https://www.typescriptlang.org/docs/handbook/intro.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2566
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: CC-BY-4.0
+- name: React Learn
+  url: https://react.dev/learn
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-4.0
+  cost: free
+  last_commit: '2026-12-07'
+  verified: true
+  note: Official React tutorial and reference
+  search: React Learn learning
+  repo: reactjs/react.dev
+  license_url: https://react.dev/learn
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 11873
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: CC-BY-4.0
+- name: Next.js Learn
+  url: https://nextjs.org/learn
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-07-29'
+  verified: true
+  note: Official Next.js dashboard tutorial
+  search: Next.js Learn learning
+  repo: vercel/next-learn
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4807
+    pushed: '2026-07-29'
+    archived: false
+    gh_license: MIT
+- name: Svelte Tutorial
+  url: https://svelte.dev/tutorial
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Interactive Svelte and SvelteKit tutorial
+  search: Svelte Tutorial learning
+  repo: sveltejs/svelte
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 90289
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Vue Tutorial
+  url: https://vuejs.org/tutorial
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-12-08'
+  verified: false
+  note: Official in-browser Vue tutorial
+  search: Vue Tutorial learning
+  repo: vuejs/docs
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3247
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: Learn Git Branching
+  url: https://learngitbranching.js.org
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-12-07'
+  verified: true
+  note: Visual interactive git tutorial
+  search: Learn Git Branching learning
+  repo: pcottle/learnGitBranching
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 34323
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Pro Git
+  url: https://git-scm.com/book
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-NC-SA-3.0
+  cost: free
+  last_commit: '2026-05-25'
+  verified: false
+  note: Official Git book
+  search: Pro Git learning
+  repo: progit/progit2
+  license_url: https://git-scm.com/book
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 6645
+    pushed: '2026-05-25'
+    archived: false
+    gh_license: NOASSERTION
+- name: Comprehensive Rust
+  url: https://google.github.io/comprehensive-rust
+  branch: learning
+  subcategory: Curricula and courses
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-08'
+  verified: true
+  note: Google multi-day Rust course
+  search: 'The Rust Quiz style: Comprehensive Rust learning'
+  repo: google/comprehensive-rust
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 33700
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: Apache-2.0
+- name: Automate the Boring Stuff with Python
+  url: https://automatetheboringstuff.com
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-NC-SA-3.0
+  cost: free
+  verified: false
+  note: Python for practical scripting tasks, free online
+  search: 'Learn Python the Hard Way alternative: Automate the Boring Stuff learning'
+  license_url: https://automatetheboringstuff.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: The Linux Command Line
+  url: https://linuxcommand.org/tlcl.php
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-NC-ND-3.0
+  cost: free
+  verified: false
+  note: Free book on the Linux shell
+  search: The Linux Command Line learning
+  license_url: https://linuxcommand.org/tlcl.php
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Flexbox Froggy
+  url: https://flexboxfroggy.com
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-01-04'
+  verified: true
+  note: Game for learning CSS flexbox
+  search: Flexbox Froggy learning
+  repo: thomaspark/flexboxfroggy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7388
+    pushed: '2026-01-04'
+    archived: false
+    gh_license: MIT
+- name: CSS Grid Garden
+  url: https://cssgridgarden.com
+  branch: learning
+  subcategory: Curricula and courses
+  license: MIT
+  cost: free
+  last_commit: '2026-01-04'
+  verified: true
+  note: Game for learning CSS grid
+  search: CSS Grid Garden learning
+  repo: thomaspark/gridgarden
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3400
+    pushed: '2026-01-04'
+    archived: false
+    gh_license: MIT
+- name: SQLBolt
+  url: https://sqlbolt.com
+  branch: learning
+  subcategory: Curricula and courses
+  license: varies
+  cost: free
+  verified: false
+  note: Interactive SQL lessons
+  search: SQLBolt learning
+  license_url: https://sqlbolt.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Learn X in Y Minutes
+  url: https://learnxinyminutes.com
+  branch: learning
+  subcategory: Curricula and courses
+  license: CC-BY-SA-4.0
+  cost: free
+  last_commit: '2026-09-21'
+  verified: false
+  note: Quick syntax tours of many languages
+  search: Learn X in Y Minutes learning
+  repo: adambard/learnxinyminutes-docs
+  license_url: https://learnxinyminutes.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 12394
+    pushed: '2026-09-21'
+    archived: false
+    gh_license: NOASSERTION
+- name: Teach Yourself CS
+  url: https://teachyourselfcs.com
+  branch: learning
+  subcategory: Curricula and courses
+  license: varies
+  cost: free
+  verified: false
+  note: Opinionated list of CS books and courses
+  search: Teach Yourself CS learning
+  repo: ghoshbishakh/teachyourselfcs
+  license_url: https://teachyourselfcs.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    github_error: 404
+- name: Frontend Masters
+  url: https://frontendmasters.com/courses
+  branch: learning
+  subcategory: Curricula and courses
+  license: varies
+  cost: freemium
+  verified: false
+  note: Video courses, some free
+  search: 'Playwright Learn path: Frontend Masters free courses learning'
+  license_url: https://frontendmasters.com/courses
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: build-your-own-x
+  url: https://github.com/codecrafters-io/build-your-own-x
+  branch: learning
+  subcategory: Build your own X
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-11-19'
+  verified: false
+  note: Index of tutorials to rebuild databases, shells, engines, browsers
+  search: build-your-own-x learning
+  repo: codecrafters-io/build-your-own-x
+  license_url: https://github.com/codecrafters-io/build-your-own-x
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 568573
+    pushed: '2026-11-19'
+    archived: false
+    gh_license: null
+- name: CodeCrafters
+  url: https://codecrafters.io
+  branch: learning
+  subcategory: Build your own X
+  license: varies
+  cost: freemium
+  verified: false
+  note: Guided build-your-own Redis, Git, SQLite, Docker challenges
+  search: CodeCrafters learning
+  license_url: https://codecrafters.io
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Crafting Interpreters
+  url: https://craftinginterpreters.com
+  branch: learning
+  subcategory: Build your own X
+  license: MIT
+  cost: free
+  last_commit: '2024-08-07'
+  verified: false
+  note: Book building two interpreters from scratch
+  search: Crafting Interpreters learning
+  repo: munificent/craftinginterpreters
+  problems:
+  - no updates for 856 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11214
+    pushed: '2024-08-07'
+    archived: false
+    gh_license: NOASSERTION
+- name: Nand2Tetris
+  url: https://www.nand2tetris.org
+  branch: learning
+  subcategory: Build your own X
+  license: varies
+  cost: free
+  verified: false
+  note: Build a computer from logic gates to a compiler
+  search: Nand2Tetris learning
+  license_url: https://www.nand2tetris.org
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Let's Build a Compiler
+  url: https://compilers.iecc.com/crenshaw
+  branch: learning
+  subcategory: Build your own X
+  license: varies
+  cost: free
+  verified: false
+  note: Classic tutorial writing a small compiler
+  search: Let's Build a Compiler learning
+  license_url: https://compilers.iecc.com/crenshaw
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Ray Tracing in One Weekend
+  url: https://raytracing.github.io
+  branch: learning
+  subcategory: Build your own X
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-08-10'
+  verified: true
+  note: Build a path tracer step by step
+  search: Ray Tracing in One Weekend learning
+  repo: RayTracing/raytracing.github.io
+  license_url: https://raytracing.github.io
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 10791
+    pushed: '2026-08-10'
+    archived: false
+    gh_license: CC0-1.0
+- name: Build Your Own Lisp
+  url: https://buildyourownlisp.com
+  branch: learning
+  subcategory: Build your own X
+  license: CC-BY-NC-SA-4.0
+  cost: free
+  last_commit: '2025-12-28'
+  verified: false
+  note: Write a Lisp in C
+  search: Build Your Own Lisp learning
+  repo: orangeduck/BuildYourOwnLisp
+  license_url: https://buildyourownlisp.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3288
+    pushed: '2025-12-28'
+    archived: false
+    gh_license: NOASSERTION
+- name: Write Yourself a Git
+  url: https://wyag.thb.lt
+  branch: learning
+  subcategory: Build your own X
+  license: varies
+  cost: free
+  last_commit: '2026-11-30'
+  verified: false
+  note: Implement git in Python
+  search: Write Yourself a Git learning
+  repo: thblt/write-yourself-a-git
+  license_url: https://wyag.thb.lt
+  problems:
+  - license says 'varies' but gh_license is GPL-3.0
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 750
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: GPL-3.0
+- name: Build Your Own Redis
+  url: https://build-your-own.org/redis
+  branch: learning
+  subcategory: Build your own X
+  license: varies
+  cost: freemium
+  verified: false
+  note: Book on building a Redis-like server in C++
+  search: Build Your Own Redis learning
+  license_url: https://build-your-own.org/redis
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Tiny Renderer
+  url: https://github.com/ssloy/tinyrenderer
+  branch: learning
+  subcategory: Build your own X
+  license: varies
+  cost: free
+  last_commit: '2026-07-29'
+  verified: false
+  note: Software rasterizer in few hundred lines
+  search: Tiny Renderer learning
+  repo: ssloy/tinyrenderer
+  license_url: https://github.com/ssloy/tinyrenderer
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 24634
+    pushed: '2026-07-29'
+    archived: false
+    gh_license: NOASSERTION
+- name: Pintos and xv6 OS
+  url: https://github.com/mit-pdos/xv6-public
+  branch: learning
+  subcategory: Build your own X
+  license: MIT
+  cost: free
+  last_commit: '2024-08-13'
+  verified: false
+  note: Teaching Unix-like OS used in MIT 6.828
+  search: Pintos and xv6 OS learning
+  repo: mit-pdos/xv6-public
+  problems:
+  - no updates for 850 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9761
+    pushed: '2024-08-13'
+    archived: false
+    gh_license: NOASSERTION
+- name: Project-Based Learning
+  url: https://github.com/practical-tutorials/project-based-learning
+  branch: learning
+  subcategory: Build your own X
+  license: MIT
+  cost: free
+  last_commit: '2026-12-07'
+  verified: true
+  note: List of project tutorials by language
+  search: Project-Based Learning learning
+  repo: practical-tutorials/project-based-learning
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 291349
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Build a Text Editor (kilo)
+  url: https://viewsourcecode.org/snaptoken/kilo
+  branch: learning
+  subcategory: Build your own X
+  license: varies
+  cost: free
+  last_commit: '2022-11-21'
+  verified: false
+  note: Step-by-step text editor in C
+  search: Build a Text Editor (kilo) learning
+  repo: snaptoken/kilo-src
+  license_url: https://viewsourcecode.org/snaptoken/kilo
+  problems:
+  - no updates for 1481 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 300
+    pushed: '2022-11-21'
+    archived: false
+    gh_license: BSD-2-Clause
+- name: Learn OpenGL
+  url: https://learnopengl.com
+  branch: learning
+  subcategory: Build your own X
+  license: CC-BY-4.0
+  cost: free
+  last_commit: '2024-08-06'
+  verified: false
+  note: Modern OpenGL tutorial
+  search: Learn OpenGL learning
+  repo: JoeyDeVries/LearnOpenGL
+  license_url: https://learnopengl.com
+  problems:
+  - no updates for 857 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 12717
+    pushed: '2024-08-06'
+    archived: false
+    gh_license: NOASSERTION
+- name: RealWorld (Conduit)
+  url: https://github.com/gothinkster/realworld
+  branch: learning
+  subcategory: Real-world app repos
+  license: MIT
+  cost: free
+  last_commit: '2026-11-20'
+  verified: false
+  note: Same Medium-clone spec built in many stacks
+  search: RealWorld (Conduit) learning
+  repo: gothinkster/realworld
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 84443
+    pushed: '2026-11-20'
+    archived: false
+    gh_license: NOASSERTION
+- name: cal.com
+  url: https://github.com/calcom/cal.com
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-11-13'
+  verified: false
+  note: Scheduling app, Next.js and tRPC monorepo
+  search: cal.com learning
+  repo: calcom/cal.com
+  problems:
+  - license says 'AGPL-3.0' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 50741
+    pushed: '2026-11-13'
+    archived: false
+    gh_license: MIT
+- name: Immich
+  url: https://github.com/immich-app/immich
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: 'Self-hosted photo app: NestJS, Svelte, Flutter'
+  search: Immich learning
+  repo: immich-app/immich
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 121256
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Supabase
+  url: https://github.com/supabase/supabase
+  branch: learning
+  subcategory: Real-world app repos
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Postgres platform with dashboard in Next.js
+  search: Supabase learning
+  repo: supabase/supabase
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 115966
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Appsmith
+  url: https://github.com/appsmithorg/appsmith
+  branch: learning
+  subcategory: Real-world app repos
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Low-code internal tool builder in Java and React
+  search: Appsmith learning
+  repo: appsmithorg/appsmith
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 41357
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Mastodon
+  url: https://github.com/mastodon/mastodon
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Federated social network in Rails
+  search: Mastodon learning
+  repo: mastodon/mastodon
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 50653
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Discourse
+  url: https://github.com/discourse/discourse
+  branch: learning
+  subcategory: Real-world app repos
+  license: GPL-2.0-only
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Forum software in Rails and Ember
+  search: Discourse learning
+  repo: discourse/discourse
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 48185
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: GPL-2.0
+- name: Penpot
+  url: https://github.com/penpot/penpot
+  branch: learning
+  subcategory: Real-world app repos
+  license: MPL-2.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Design tool in Clojure and ClojureScript
+  search: Penpot learning
+  repo: penpot/penpot
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 63389
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MPL-2.0
+- name: Outline
+  url: https://github.com/outline/outline
+  branch: learning
+  subcategory: Real-world app repos
+  license: BUSL-1.1
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Team wiki in React, Node and Prosemirror
+  search: Outline learning
+  repo: outline/outline
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 41513
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Plausible Analytics
+  url: https://github.com/plausible/analytics
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Privacy-friendly analytics in Elixir
+  search: Plausible Analytics learning
+  repo: plausible/analytics
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 30068
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Umami
+  url: https://github.com/umami-software/umami
+  branch: learning
+  subcategory: Real-world app repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Analytics app in Next.js and Prisma
+  search: Umami learning
+  repo: umami-software/umami
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 40720
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Mattermost
+  url: https://github.com/mattermost/mattermost
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Team chat in Go and React
+  search: Mattermost learning
+  repo: mattermost/mattermost
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 39835
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Rocket.Chat
+  url: https://github.com/RocketChat/Rocket.Chat
+  branch: learning
+  subcategory: Real-world app repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Team chat in Meteor and TypeScript
+  search: Rocket.Chat learning
+  repo: RocketChat/Rocket.Chat
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 46562
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Nextcloud server
+  url: https://github.com/nextcloud/server
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: File sync and collaboration platform in PHP
+  search: Nextcloud server learning
+  repo: nextcloud/server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 37786
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Gitea
+  url: https://github.com/go-gitea/gitea
+  branch: learning
+  subcategory: Real-world app repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted git service in Go
+  search: Gitea learning
+  repo: go-gitea/gitea
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 59582
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Ghost
+  url: https://github.com/TryGhost/Ghost
+  branch: learning
+  subcategory: Real-world app repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Publishing platform in Node and Ember
+  search: Ghost learning
+  repo: TryGhost/Ghost
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 56020
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Directus
+  url: https://github.com/directus/directus
+  branch: learning
+  subcategory: Real-world app repos
+  license: BUSL-1.1
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Headless CMS and data platform in Node and Vue
+  search: Directus learning
+  repo: directus/directus
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 39074
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Strapi
+  url: https://github.com/strapi/strapi
+  branch: learning
+  subcategory: Real-world app repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Headless CMS in Node
+  search: Strapi learning
+  repo: strapi/strapi
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 73696
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: NocoDB
+  url: https://github.com/nocodb/nocodb
+  branch: learning
+  subcategory: Real-world app repos
+  license: varies
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Airtable-style database UI
+  search: NocoDB learning
+  repo: nocodb/nocodb
+  license_url: https://github.com/nocodb/nocodb
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 65715
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Memos
+  url: https://github.com/usememos/memos
+  branch: learning
+  subcategory: Real-world app repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Small note app in Go and React
+  search: Memos learning
+  repo: usememos/memos
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 65018
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: AFFiNE
+  url: https://github.com/toeverything/AFFiNE
+  branch: learning
+  subcategory: Real-world app repos
+  license: varies
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Local-first workspace with docs and whiteboard
+  search: AFFiNE learning
+  repo: toeverything/AFFiNE
+  license_url: https://github.com/toeverything/AFFiNE
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 82732
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Formbricks
+  url: https://github.com/formbricks/formbricks
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Survey app in Next.js
+  search: Formbricks learning
+  repo: formbricks/formbricks
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13356
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Dub
+  url: https://github.com/dubinc/dub
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-06'
+  verified: false
+  note: Link shortener and analytics in Next.js
+  search: Dub learning
+  repo: dubinc/dub
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 25273
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: NOASSERTION
+- name: Lobsters
+  url: https://github.com/lobsters/lobsters
+  branch: learning
+  subcategory: Real-world app repos
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Small readable Rails community site
+  search: Lobsters learning
+  repo: lobsters/lobsters
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4868
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Home Assistant core
+  url: https://github.com/home-assistant/core
+  branch: learning
+  subcategory: Real-world app repos
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Home automation platform in Python
+  search: Home Assistant core learning
+  repo: home-assistant/core
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 92769
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Bitwarden server
+  url: https://github.com/bitwarden/server
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Password manager server in C#
+  search: Bitwarden server learning
+  repo: bitwarden/server
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20820
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Vaultwarden
+  url: https://github.com/dani-garcia/vaultwarden
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Bitwarden-compatible server in Rust
+  search: Vaultwarden learning
+  repo: dani-garcia/vaultwarden
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 72420
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Jellyfin
+  url: https://github.com/jellyfin/jellyfin
+  branch: learning
+  subcategory: Real-world app repos
+  license: GPL-2.0-only
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Media server in C#
+  search: Jellyfin learning
+  repo: jellyfin/jellyfin
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 60374
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-2.0
+- name: Tldraw
+  url: https://github.com/tldraw/tldraw
+  branch: learning
+  subcategory: Real-world app repos
+  license: varies
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Canvas whiteboard SDK in React
+  search: Tldraw learning
+  repo: tldraw/tldraw
+  license_url: https://github.com/tldraw/tldraw
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 51813
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Lemmy
+  url: https://github.com/LemmyNet/lemmy
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Federated link aggregator in Rust
+  search: Lemmy learning
+  repo: LemmyNet/lemmy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14709
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: PostHog
+  url: https://github.com/PostHog/posthog
+  branch: learning
+  subcategory: Real-world app repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Product analytics in Python and React
+  search: PostHog learning
+  repo: PostHog/posthog
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 41484
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Metabase
+  url: https://github.com/metabase/metabase
+  branch: learning
+  subcategory: Real-world app repos
+  license: AGPL-3.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: BI tool in Clojure and React
+  search: Metabase learning
+  repo: metabase/metabase
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 50877
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: create-t3-app
+  url: https://create.t3.gg
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2025-12-13'
+  verified: true
+  note: Typed Next.js starter with tRPC, Prisma, Tailwind
+  search: create-t3-app learning
+  repo: t3-oss/create-t3-app
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 29260
+    pushed: '2025-12-13'
+    archived: false
+    gh_license: MIT
+- name: Next.js examples
+  url: https://github.com/vercel/next.js/tree/canary/examples
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Official example apps per integration
+  search: Next.js examples learning
+  repo: vercel/next.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 144060
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: SvelteKit templates
+  url: https://github.com/sveltejs/kit
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Official SvelteKit demos and create-svelte templates
+  search: SvelteKit templates learning
+  repo: sveltejs/kit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20940
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: create-vite templates
+  url: https://github.com/vitejs/vite/tree/main/packages/create-vite
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Vite starters for React, Vue, Svelte, Solid, Lit
+  search: create-vite templates learning
+  repo: vitejs/vite
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 84594
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: shadcn/ui examples
+  url: https://github.com/shadcn-ui/ui
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Reference blocks and templates for shadcn
+  search: shadcn/ui examples learning
+  repo: shadcn-ui/ui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 130449
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Expo templates
+  url: https://github.com/expo/expo/tree/main/templates
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Official Expo app templates
+  search: Expo templates learning
+  repo: expo/expo
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 54105
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Astro starter templates
+  url: https://github.com/withastro/astro/tree/main/examples
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Official Astro example projects
+  search: Astro starter templates learning
+  repo: withastro/astro
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 64695
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Remix examples
+  url: https://github.com/remix-run/examples
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-07'
+  verified: true
+  note: Official Remix example apps
+  search: Remix examples learning
+  repo: remix-run/examples
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1210
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Nuxt starter templates
+  url: https://github.com/nuxt/starter
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-09'
+  verified: true
+  note: Official Nuxt starters
+  search: Nuxt starter templates learning
+  repo: nuxt/starter
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 584
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Cloudflare templates
+  url: https://github.com/cloudflare/templates
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Starter projects for Workers and Pages
+  search: Cloudflare templates learning
+  repo: cloudflare/templates
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2191
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Vercel templates
+  url: https://github.com/vercel/examples
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Vercel example projects
+  search: Vercel templates learning
+  repo: vercel/examples
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5176
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Create React Native Library
+  url: https://github.com/callstack/react-native-builder-bob
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-07'
+  verified: false
+  note: Scaffold for React Native libraries
+  search: Create React Native Library learning
+  repo: callstack/react-native-builder-bob
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3229
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: null
+- name: Supabase examples
+  url: https://github.com/supabase/supabase/tree/master/examples
+  branch: learning
+  subcategory: Starter and template repos
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Example apps using Supabase
+  search: Supabase examples learning
+  repo: supabase/supabase
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 115966
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Next.js SaaS Starter
+  url: https://github.com/nextjs/saas-starter
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2025-12-11'
+  verified: true
+  note: Official SaaS starter with Stripe and auth
+  search: Next.js SaaS Starter learning
+  repo: nextjs/saas-starter
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16300
+    pushed: '2025-12-11'
+    archived: false
+    gh_license: MIT
+- name: Next.js Commerce
+  url: https://github.com/vercel/commerce
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-10-19'
+  verified: false
+  note: Storefront starter in Next.js
+  search: Next.js Commerce learning
+  repo: vercel/commerce
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14304
+    pushed: '2026-10-19'
+    archived: true
+    gh_license: MIT
+- name: Epic Stack
+  url: https://github.com/epicweb-dev/epic-stack
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-10-25'
+  verified: true
+  note: Opinionated Remix starter with SQLite and tests
+  search: Epic Stack learning
+  repo: epicweb-dev/epic-stack
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5550
+    pushed: '2026-10-25'
+    archived: false
+    gh_license: MIT
+- name: FastAPI full-stack template
+  url: https://github.com/fastapi/full-stack-fastapi-template
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-09'
+  verified: true
+  note: FastAPI, React and Postgres template
+  search: FastAPI full-stack template learning
+  repo: fastapi/full-stack-fastapi-template
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 46457
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Django cookiecutter
+  url: https://github.com/cookiecutter/cookiecutter-django
+  branch: learning
+  subcategory: Starter and template repos
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Production Django project template
+  search: Django cookiecutter learning
+  repo: cookiecutter/cookiecutter-django
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13642
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Jumpstart
+  url: https://github.com/excid3/jumpstart
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2025-02-07'
+  verified: false
+  note: Rails app templates with SaaS basics
+  search: 'Rails new templates: Jumpstart learning'
+  repo: excid3/jumpstart
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1195
+    pushed: '2025-02-07'
+    archived: true
+    gh_license: MIT
+- name: Laravel Breeze
+  url: https://github.com/laravel/breeze
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-12-09'
+  verified: true
+  note: Laravel auth starter kit
+  search: Laravel Breeze learning
+  repo: laravel/breeze
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3057
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: bulletproof-react
+  url: https://github.com/alan2207/bulletproof-react
+  branch: learning
+  subcategory: Starter and template repos
+  license: MIT
+  cost: free
+  last_commit: '2026-05-14'
+  verified: true
+  note: Scalable React project structure and example apps
+  search: 'Awesome starter kits: bulletproof-react learning'
+  repo: alan2207/bulletproof-react
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 36117
+    pushed: '2026-05-14'
+    archived: false
+    gh_license: MIT
+- name: Primer
+  url: https://primer.style
+  branch: learning
+  subcategory: Design systems to study
+  license: MIT
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: GitHub design system with React components
+  search: Primer learning
+  repo: primer/react
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3953
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Polaris
+  url: https://polaris.shopify.com
+  branch: learning
+  subcategory: Design systems to study
+  license: MIT
+  cost: free
+  last_commit: '2026-09-11'
+  verified: false
+  note: Shopify design system and guidelines
+  search: Polaris learning
+  repo: Shopify/polaris
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6143
+    pushed: '2026-09-11'
+    archived: true
+    gh_license: NOASSERTION
+- name: Carbon Design System
+  url: https://carbondesignsystem.com
+  branch: learning
+  subcategory: Design systems to study
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: IBM design system
+  search: Carbon Design System learning
+  repo: carbon-design-system/carbon
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9685
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Radix Themes
+  url: https://www.radix-ui.com/themes
+  branch: learning
+  subcategory: Design systems to study
+  license: MIT
+  cost: free
+  last_commit: '2026-04-11'
+  verified: true
+  note: Radix styled component set
+  search: Radix Themes learning
+  repo: radix-ui/themes
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8923
+    pushed: '2026-04-11'
+    archived: false
+    gh_license: MIT
+- name: GOV.UK Design System
+  url: https://design-system.service.gov.uk
+  branch: learning
+  subcategory: Design systems to study
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: UK government patterns and components
+  search: GOV.UK Design System learning
+  repo: alphagov/govuk-frontend
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1488
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: U.S. Web Design System
+  url: https://designsystem.digital.gov
+  branch: learning
+  subcategory: Design systems to study
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-12-09'
+  verified: false
+  note: US federal design system
+  search: U.S. Web Design System learning
+  repo: uswds/uswds
+  license_url: https://designsystem.digital.gov
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 7261
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+- name: Material Design 3
+  url: https://m3.material.io
+  branch: learning
+  subcategory: Design systems to study
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Google design system with Material Web components
+  search: Material Design 3 learning
+  repo: material-components/material-web
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11529
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Fluent 2
+  url: https://fluent2.microsoft.design
+  branch: learning
+  subcategory: Design systems to study
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Microsoft design system and React components
+  search: Fluent 2 learning
+  repo: microsoft/fluentui
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20468
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Atlassian Design System
+  url: https://atlassian.design
+  branch: learning
+  subcategory: Design systems to study
+  license: varies
+  cost: free
+  verified: false
+  note: Atlassian tokens, components and guidelines
+  search: Atlassian Design System learning
+  license_url: https://atlassian.design
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Spectrum
+  url: https://spectrum.adobe.com
+  branch: learning
+  subcategory: Design systems to study
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Adobe design system and React Aria hooks
+  search: Spectrum learning
+  repo: adobe/react-spectrum
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16128
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Base Web
+  url: https://baseweb.design
+  branch: learning
+  subcategory: Design systems to study
+  license: MIT
+  cost: free
+  last_commit: '2026-09-25'
+  verified: true
+  note: Uber design system in React
+  search: Base Web learning
+  repo: uber/baseweb
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9044
+    pushed: '2026-09-25'
+    archived: false
+    gh_license: MIT
+- name: Gestalt
+  url: https://gestalt.pinterest.systems
+  branch: learning
+  subcategory: Design systems to study
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-10-05'
+  verified: true
+  note: Pinterest design system
+  search: Gestalt learning
+  repo: pinterest/gestalt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4389
+    pushed: '2026-10-05'
+    archived: false
+    gh_license: Apache-2.0
+- name: Lightning Design System
+  url: https://www.lightningdesignsystem.com
+  branch: learning
+  subcategory: Design systems to study
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2026-06-02'
+  verified: false
+  note: Salesforce design system
+  search: Lightning Design System learning
+  repo: salesforce-ux/design-system
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3700
+    pushed: '2026-06-02'
+    archived: true
+    gh_license: NOASSERTION
+- name: Ant Design
+  url: https://ant.design
+  branch: learning
+  subcategory: Design systems to study
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Enterprise React design language
+  search: Ant Design learning
+  repo: ant-design/ant-design
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 100544
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Design Systems Gallery
+  url: https://designsystemsrepo.com
+  branch: learning
+  subcategory: Design systems to study
+  license: varies
+  cost: free
+  verified: false
+  note: Index of public design systems
+  search: Design Systems Gallery learning
+  license_url: https://designsystemsrepo.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: awesome
+  url: https://github.com/sindresorhus/awesome
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-09-02'
+  verified: true
+  note: Index of awesome lists by topic
+  search: awesome learning
+  repo: sindresorhus/awesome
+  license_url: https://github.com/sindresorhus/awesome
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 550734
+    pushed: '2026-09-02'
+    archived: false
+    gh_license: CC0-1.0
+- name: awesome-nodejs
+  url: https://github.com/sindresorhus/awesome-nodejs
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-09-02'
+  verified: true
+  note: Node.js packages and resources
+  search: awesome-nodejs learning
+  repo: sindresorhus/awesome-nodejs
+  license_url: https://github.com/sindresorhus/awesome-nodejs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 67787
+    pushed: '2026-09-02'
+    archived: false
+    gh_license: CC0-1.0
+- name: awesome-python
+  url: https://github.com/vinta/awesome-python
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Python frameworks and libraries index
+  search: awesome-python learning
+  repo: vinta/awesome-python
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 339285
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: awesome-selfhosted
+  url: https://github.com/awesome-selfhosted/awesome-selfhosted
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC-BY-SA-3.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Self-hosted software index
+  search: awesome-selfhosted learning
+  repo: awesome-selfhosted/awesome-selfhosted
+  license_url: https://github.com/awesome-selfhosted/awesome-selfhosted
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 345111
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: free-for-dev
+  url: https://github.com/ripienaar/free-for-dev
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC-BY-4.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: SaaS with free tiers for developers
+  search: free-for-dev learning
+  repo: ripienaar/free-for-dev
+  license_url: https://github.com/ripienaar/free-for-dev
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 145299
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+- name: public-apis
+  url: https://github.com/public-apis/public-apis
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: List of free public APIs
+  search: public-apis learning
+  repo: public-apis/public-apis
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 504197
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: awesome-claude-code
+  url: https://github.com/hesreallyhim/awesome-claude-code
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: varies
+  cost: free
+  last_commit: '2026-12-11'
+  verified: false
+  note: Claude Code commands, skills and tools index
+  search: awesome-claude-code learning
+  repo: hesreallyhim/awesome-claude-code
+  license_url: https://github.com/hesreallyhim/awesome-claude-code
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 59815
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: awesome-vue
+  url: https://github.com/vuejs/awesome-vue
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-11-03'
+  verified: false
+  note: Vue resources index
+  search: awesome-vue learning
+  repo: vuejs/awesome-vue
+  license_url: https://github.com/vuejs/awesome-vue
+  problems:
+  - license says 'CC0-1.0' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 73438
+    pushed: '2026-11-03'
+    archived: false
+    gh_license: MIT
+- name: awesome-svelte
+  url: https://github.com/TheComputerM/awesome-svelte
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-11-23'
+  verified: true
+  note: Svelte resources index
+  search: awesome-svelte learning
+  repo: TheComputerM/awesome-svelte
+  license_url: https://github.com/TheComputerM/awesome-svelte
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2184
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: CC0-1.0
+- name: awesome-css
+  url: https://github.com/awesome-css-group/awesome-css
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: CSS resources index
+  search: awesome-css learning
+  repo: awesome-css-group/awesome-css
+  license_url: https://github.com/awesome-css-group/awesome-css
+  problems:
+  - license says 'CC0-1.0' but gh_license is CC-BY-SA-4.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 5673
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: CC-BY-SA-4.0
+- name: awesome-typescript
+  url: https://github.com/dzharii/awesome-typescript
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-02-11'
+  verified: false
+  note: TypeScript resources index
+  search: awesome-typescript learning
+  repo: dzharii/awesome-typescript
+  license_url: https://github.com/dzharii/awesome-typescript
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 5107
+    pushed: '2026-02-11'
+    archived: true
+    gh_license: Unlicense
+- name: awesome-go
+  url: https://github.com/avelino/awesome-go
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: MIT
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Go frameworks and libraries index
+  search: awesome-go learning
+  repo: avelino/awesome-go
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 198873
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: awesome-rust
+  url: https://github.com/rust-unofficial/awesome-rust
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Rust crates and resources index
+  search: awesome-rust learning
+  repo: rust-unofficial/awesome-rust
+  license_url: https://github.com/rust-unofficial/awesome-rust
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 61286
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: CC0-1.0
+- name: awesome-docker
+  url: https://github.com/veggiemonk/awesome-docker
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-12-05'
+  verified: false
+  note: Docker resources index
+  search: awesome-docker learning
+  repo: veggiemonk/awesome-docker
+  license_url: https://github.com/veggiemonk/awesome-docker
+  problems:
+  - license says 'CC0-1.0' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 37362
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: Apache-2.0
+- name: awesome-design-systems
+  url: https://github.com/alexpate/awesome-design-systems
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-11-13'
+  verified: false
+  note: Public design systems index
+  search: awesome-design-systems learning
+  repo: alexpate/awesome-design-systems
+  license_url: https://github.com/alexpate/awesome-design-systems
+  problems:
+  - license says 'CC0-1.0' but gh_license is Unlicense
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 26531
+    pushed: '2026-11-13'
+    archived: false
+    gh_license: Unlicense
+- name: awesome-web-design
+  url: https://github.com/nicolesaidy/awesome-web-design
+  branch: learning
+  subcategory: Awesome lists as indexes
+  license: varies
+  cost: free
+  last_commit: '2023-10-19'
+  verified: false
+  note: Web design resources index
+  search: awesome-web-design learning
+  repo: nicolesaidy/awesome-web-design
+  license_url: https://github.com/nicolesaidy/awesome-web-design
+  problems:
+  - no updates for 1149 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2828
+    pushed: '2023-10-19'
+    archived: false
+    gh_license: null
+- name: system-design-primer
+  url: https://github.com/donnemartin/system-design-primer
+  branch: learning
+  subcategory: System design and architecture
+  license: CC-BY-4.0
+  cost: free
+  last_commit: '2026-09-15'
+  verified: false
+  note: Scalable system design study guide with interview prep
+  search: system-design-primer learning
+  repo: donnemartin/system-design-primer
+  license_url: https://github.com/donnemartin/system-design-primer
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 379985
+    pushed: '2026-09-15'
+    archived: false
+    gh_license: NOASSERTION
+- name: awesome-scalability
+  url: https://github.com/binhnguyennus/awesome-scalability
+  branch: learning
+  subcategory: System design and architecture
+  license: CC0-1.0
+  cost: free
+  last_commit: '2026-01-04'
+  verified: false
+  note: Articles on scalable architecture from real companies
+  search: awesome-scalability learning
+  repo: binhnguyennus/awesome-scalability
+  license_url: https://github.com/binhnguyennus/awesome-scalability
+  problems:
+  - license says 'CC0-1.0' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 76365
+    pushed: '2026-01-04'
+    archived: false
+    gh_license: MIT
+- name: ADR GitHub organization
+  url: https://adr.github.io
+  branch: learning
+  subcategory: System design and architecture
+  license: MIT
+  cost: free
+  verified: false
+  note: Architecture decision record templates and tooling
+  search: ADR GitHub organization learning
+  repo: adr/adr
+  problems:
+  - license has no evidence (add license_url)
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    github_error: 404
+- name: Microsoft Azure Architecture Center
+  url: https://learn.microsoft.com/azure/architecture
+  branch: learning
+  subcategory: System design and architecture
+  license: varies
+  cost: free
+  verified: false
+  note: Cloud patterns and reference architectures
+  search: Microsoft Azure Architecture Center learning
+  license_url: https://learn.microsoft.com/azure/architecture
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: The Twelve-Factor App
+  url: https://12factor.net
+  branch: learning
+  subcategory: System design and architecture
+  license: MIT
+  cost: free
+  last_commit: '2026-11-19'
+  verified: true
+  note: Method for building portable service apps
+  search: The Twelve-Factor App learning
+  repo: heroku/12factor
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3778
+    pushed: '2026-11-19'
+    archived: false
+    gh_license: MIT
+- name: Software Engineering at Google
+  url: https://abseil.io/resources/swe-book
+  branch: learning
+  subcategory: System design and architecture
+  license: CC-BY-NC-ND-4.0
+  cost: free
+  verified: false
+  note: Book on engineering practice at Google
+  search: Software Engineering at Google learning
+  license_url: https://abseil.io/resources/swe-book
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Refactoring Guru
+  url: https://refactoring.guru
+  branch: learning
+  subcategory: System design and architecture
+  license: varies
+  cost: freemium
+  verified: false
+  note: Design patterns and refactoring explained
+  search: Refactoring Guru learning
+  license_url: https://refactoring.guru
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Architecture of Open Source Applications
+  url: https://aosabook.org
+  branch: learning
+  subcategory: System design and architecture
+  license: CC-BY-3.0
+  cost: free
+  verified: false
+  note: Chapters on how real open-source systems are built
+  search: Architecture of Open Source Applications learning
+  repo: aosabook/aosabook.github.io
+  license_url: https://aosabook.org
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    github_error: 404
+- name: Tech Interview Handbook
+  url: https://www.techinterviewhandbook.org
+  branch: learning
+  subcategory: System design and architecture
+  license: MIT
+  cost: free
+  last_commit: '2026-08-07'
+  verified: true
+  note: Interview prep guide and algorithm cheatsheets
+  search: Tech Interview Handbook learning
+  repo: yangshun/tech-interview-handbook
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 143930
+    pushed: '2026-08-07'
+    archived: false
+    gh_license: MIT
+- name: Coding Interview University
+  url: https://github.com/jwasham/coding-interview-university
+  branch: learning
+  subcategory: System design and architecture
+  license: CC-BY-SA-4.0
+  cost: free
+  last_commit: '2026-11-07'
+  verified: true
+  note: Study plan for software engineering interviews
+  search: Coding Interview University learning
+  repo: jwasham/coding-interview-university
+  license_url: https://github.com/jwasham/coding-interview-university
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 365621
+    pushed: '2026-11-07'
+    archived: false
+    gh_license: CC-BY-SA-4.0
+- name: Big-O Cheat Sheet
+  url: https://www.bigocheatsheet.com
+  branch: learning
+  subcategory: System design and architecture
+  license: MIT
+  cost: free
+  last_commit: '2024-09-09'
+  verified: false
+  note: Complexity table for algorithms and structures
+  search: Big-O Cheat Sheet learning
+  repo: ericdrowell/bigocheatsheet
+  problems:
+  - no updates for 823 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1105
+    pushed: '2024-09-09'
+    archived: false
+    gh_license: null
+- name: VisuAlgo
+  url: https://visualgo.net
+  branch: learning
+  subcategory: System design and architecture
+  license: varies
+  cost: free
+  verified: false
+  note: Animated data structure and algorithm visualisations
+  search: VisuAlgo learning
+  license_url: https://visualgo.net
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Algorithms by Jeff Erickson
+  url: https://jeffe.cs.illinois.edu/teaching/algorithms
+  branch: learning
+  subcategory: System design and architecture
+  license: CC-BY-4.0
+  cost: free
+  verified: false
+  note: Free algorithms textbook
+  search: Algorithms by Jeff Erickson learning
+  license_url: https://jeffe.cs.illinois.edu/teaching/algorithms
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: WebGL Fundamentals
+  url: https://webglfundamentals.org
+  branch: learning
+  subcategory: Creative coding learning
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2025-02-26'
+  verified: false
+  note: WebGL tutorials from first principles
+  search: WebGL Fundamentals learning
+  repo: gfxfundamentals/webgl-fundamentals
+  problems:
+  - license has no evidence (add license_url)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5037
+    pushed: '2025-02-26'
+    archived: false
+    gh_license: NOASSERTION
+- name: Learn WebGL
+  url: https://learnwebgl.brown37.net
+  branch: learning
+  subcategory: Creative coding learning
+  license: varies
+  cost: free
+  verified: false
+  note: WebGL course notes
+  search: Learn WebGL learning
+  license_url: https://learnwebgl.brown37.net
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: The Nature of Code
+  url: https://natureofcode.com
+  branch: learning
+  subcategory: Creative coding learning
+  license: CC-BY-NC-4.0
+  cost: free
+  last_commit: '2026-05-06'
+  verified: false
+  note: Book on simulation and creative coding with p5.js
+  search: The Nature of Code learning
+  repo: nature-of-code/noc-book-2
+  license_url: https://natureofcode.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1996
+    pushed: '2026-05-06'
+    archived: false
+    gh_license: null
+- name: p5.js Learn
+  url: https://p5js.org/tutorials
+  branch: learning
+  subcategory: Creative coding learning
+  license: CC-BY-4.0
+  cost: free
+  last_commit: '2026-12-04'
+  verified: false
+  note: Official p5.js tutorials
+  search: p5.js Learn learning
+  repo: processing/p5.js-website
+  license_url: https://p5js.org/tutorials
+  problems:
+  - license says 'CC-BY-4.0' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 100
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+- name: Inigo Quilez articles
+  url: https://iquilezles.org/articles
+  branch: learning
+  subcategory: Creative coding learning
+  license: varies
+  cost: free
+  verified: false
+  note: Shader and SDF technique articles
+  search: Inigo Quilez articles learning
+  license_url: https://iquilezles.org/articles
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: WebGPU Fundamentals
+  url: https://webgpufundamentals.org
+  branch: learning
+  subcategory: Creative coding learning
+  license: BSD-3-Clause
+  cost: free
+  last_commit: '2026-11-19'
+  verified: true
+  note: WebGPU tutorials
+  search: WebGPU Fundamentals learning
+  repo: webgpu/webgpufundamentals
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1069
+    pushed: '2026-11-19'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: The A11y Project
+  url: https://www.a11yproject.com
+  branch: learning
+  subcategory: Accessibility and UX learning
+  license: MIT
+  cost: free
+  last_commit: '2026-11-09'
+  verified: false
+  note: Community accessibility resources and checklist
+  search: The A11y Project learning
+  repo: a11yproject/a11yproject.com
+  problems:
+  - license says 'MIT' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3915
+    pushed: '2026-11-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Inclusive Components
+  url: https://inclusive-components.design
+  branch: learning
+  subcategory: Accessibility and UX learning
+  license: varies
+  cost: free
+  verified: false
+  note: Accessible component pattern book
+  search: Inclusive Components learning
+  license_url: https://inclusive-components.design
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Laws of UX
+  url: https://lawsofux.com
+  branch: learning
+  subcategory: Accessibility and UX learning
+  license: varies
+  cost: free
+  verified: false
+  note: Collection of UX principles
+  search: Laws of UX learning
+  repo: jonyablonski/laws-of-ux
+  license_url: https://lawsofux.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    github_error: 404
+- name: WAI-ARIA Authoring Practices
+  url: https://www.w3.org/WAI/ARIA/apg
+  branch: learning
+  subcategory: Accessibility and UX learning
+  license: W3C-Software-and-Document
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Official ARIA patterns with keyboard behavior
+  search: WAI-ARIA Authoring Practices learning
+  repo: w3c/aria-practices
+  license_url: https://www.w3.org/WAI/ARIA/apg
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1372
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: WebAIM
+  url: https://webaim.org
+  branch: learning
+  subcategory: Accessibility and UX learning
+  license: varies
+  cost: free
+  verified: false
+  note: Accessibility articles and tools
+  search: WebAIM learning
+  license_url: https://webaim.org
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Web Accessibility by Google
+  url: https://web.dev/learn/accessibility
+  branch: learning
+  subcategory: Accessibility and UX learning
+  license: Apache-2.0
+  cost: free
+  last_commit: '2024-03-13'
+  verified: false
+  note: Free accessibility course
+  search: Web Accessibility by Google learning
+  repo: GoogleChrome/web.dev
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3605
+    pushed: '2024-03-13'
+    archived: true
+    gh_license: NOASSERTION
+- name: Refactoring UI
+  url: https://www.refactoringui.com
+  branch: learning
+  subcategory: Accessibility and UX learning
+  license: varies
+  cost: paid
+  verified: false
+  note: Design tips book for developers
+  search: Refactoring UI learning
+  license_url: https://www.refactoringui.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Nielsen Norman Group articles
+  url: https://www.nngroup.com/articles
+  branch: learning
+  subcategory: Accessibility and UX learning
+  license: varies
+  cost: free
+  verified: false
+  note: UX research articles
+  search: Nielsen Norman Group articles learning
+  license_url: https://www.nngroup.com/articles
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: OWASP Cheat Sheet Series
+  url: https://cheatsheetseries.owasp.org
+  branch: learning
+  subcategory: Security learning
+  license: CC-BY-SA-4.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Concise secure-coding guides
+  search: OWASP Cheat Sheet Series learning
+  repo: OWASP/CheatSheetSeries
+  license_url: https://cheatsheetseries.owasp.org
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 34407
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: CC-BY-SA-4.0
+- name: OWASP Juice Shop
+  url: https://owasp-juice.shop
+  branch: learning
+  subcategory: Security learning
+  license: MIT
+  cost: free
+  last_commit: '2026-12-08'
+  verified: true
+  note: Intentionally vulnerable web app for practice
+  search: OWASP Juice Shop learning
+  repo: juice-shop/juice-shop
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14732
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: OWASP Top 10
+  url: https://owasp.org/www-project-top-ten
+  branch: learning
+  subcategory: Security learning
+  license: CC-BY-SA-4.0
+  cost: free
+  last_commit: '2026-09-24'
+  verified: false
+  note: Most common web application risks
+  search: OWASP Top 10 learning
+  repo: OWASP/Top10
+  license_url: https://owasp.org/www-project-top-ten
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 6707
+    pushed: '2026-09-24'
+    archived: false
+    gh_license: NOASSERTION
+- name: PortSwigger Web Security Academy
+  url: https://portswigger.net/web-security
+  branch: learning
+  subcategory: Security learning
+  license: varies
+  cost: free
+  verified: false
+  note: Free web security labs and tutorials
+  search: PortSwigger Web Security Academy learning
+  license_url: https://portswigger.net/web-security
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: OWASP WebGoat
+  url: https://github.com/WebGoat/WebGoat
+  branch: learning
+  subcategory: Security learning
+  license: GPL-2.0-only
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  note: Deliberately insecure app for learning
+  search: OWASP WebGoat learning
+  repo: WebGoat/WebGoat
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9526
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: DVWA
+  url: https://github.com/digininja/DVWA
+  branch: learning
+  subcategory: Security learning
+  license: GPL-3.0-only
+  cost: free
+  last_commit: '2026-11-17'
+  verified: true
+  note: Damn Vulnerable Web App for practice
+  search: DVWA learning
+  repo: digininja/DVWA
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14160
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: GPL-3.0

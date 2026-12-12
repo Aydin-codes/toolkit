@@ -1,0 +1,3101 @@
+branch: dataviz
+title: Data visualisation
+intro: Charts, maps, diagrams, tables and grids.
+entries:
+- name: Recharts
+  url: https://github.com/recharts/recharts
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i recharts
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need standard line, bar, area and pie charts in a React app
+  pick_first: true
+  search: Recharts React chart library
+  repo: recharts/recharts
+  npm: recharts
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 27777
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Chart.js
+  url: https://www.chartjs.org
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i chart.js (React wrapper - npm i react-chartjs-2)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want simple canvas charts without a framework, or in plain HTML
+  search: Chart.js canvas charts
+  repo: chartjs/Chart.js
+  npm: chart.js
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 67829
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Apache ECharts
+  url: https://echarts.apache.org
+  branch: dataviz
+  subcategory: Charts
+  license: Apache-2.0
+  cost: free
+  install: npm i echarts (React wrapper - npm i echarts-for-react)
+  last_commit: '2026-11-25'
+  verified: true
+  note: You need many chart types, large datasets, or dashboards with zoom and brushing
+  search: Apache ECharts
+  repo: apache/echarts
+  npm: echarts
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 67817
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-05-19'
+    npm_error: 429
+- name: Observable Plot
+  url: https://github.com/observablehq/plot
+  branch: dataviz
+  subcategory: Charts
+  license: ISC
+  cost: free
+  install: npm i @observablehq/plot
+  last_commit: '2026-11-05'
+  verified: true
+  note: You want quick, concise exploratory charts from tabular data with little code
+  search: Observable Plot JavaScript library exploratory charts
+  repo: observablehq/plot
+  npm: '@observablehq/plot'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5437
+    pushed: '2026-11-05'
+    archived: false
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-11-05'
+    npm_error: 429
+- name: D3
+  url: https://d3js.org
+  branch: dataviz
+  subcategory: Charts
+  license: ISC
+  cost: free
+  install: npm i d3
+  last_commit: '2026-11-23'
+  verified: true
+  note: You need a custom or unusual visualization and full control over SVG
+  search: D3.js data-driven documents
+  repo: d3/d3
+  npm: d3
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 114031
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-11-03'
+    npm_weekly: 34118285
+- name: visx
+  url: https://github.com/airbnb/visx
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i @visx/visx (or single packages like @visx/shape)
+  last_commit: '2026-06-22'
+  verified: true
+  note: You want D3-style custom charts built from React components
+  search: visx airbnb React visualization primitives
+  repo: airbnb/visx
+  npm: '@visx/visx'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 21120
+    pushed: '2026-06-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-11'
+    npm_error: 429
+- name: Nivo
+  url: https://github.com/plouc/nivo
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i @nivo/core @nivo/<chart>, e.g. @nivo/bar
+  last_commit: '2026-07-21'
+  verified: true
+  note: You want ready-made React charts with themes, including heatmaps, sankey and treemaps
+  search: nivo React dataviz components
+  repo: plouc/nivo
+  npm: '@nivo/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 14144
+    pushed: '2026-07-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-05-23'
+    npm_error: 429
+- name: uPlot
+  url: https://github.com/leeoniya/uPlot
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i uplot
+  last_commit: '2026-11-27'
+  verified: true
+  note: You plot large time series and need a very small, fast library
+  search: uPlot fast time series chart
+  repo: leeoniya/uPlot
+  npm: uplot
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 10677
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-14'
+    npm_error: 429
+- name: Vega-Lite
+  url: https://vega.github.io/vega-lite/
+  branch: dataviz
+  subcategory: Charts
+  license: BSD-3-Clause
+  cost: free
+  install: npm i vega vega-lite vega-embed
+  last_commit: '2026-11-24'
+  verified: true
+  note: You want charts described as JSON specs that can be stored, generated or shared
+  search: Vega-Lite grammar of interactive graphics JSON spec
+  repo: vega/vega-lite
+  npm: vega-lite
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5568
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: BSD-3-Clause
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-10-08'
+    npm_error: 429
+- name: Plotly.js
+  url: https://github.com/plotly/plotly.js
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i plotly.js-dist-min
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need scientific or 3D charts, or match charts made with Plotly in Python
+  search: plotly.js scientific charts 3D
+  repo: plotly/plotly.js
+  npm: plotly.js
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 18392
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-10'
+    npm_error: 429
+- name: MapLibre GL JS
+  url: https://maplibre.org/
+  branch: dataviz
+  subcategory: Maps
+  license: BSD-3-Clause
+  cost: free
+  install: npm i maplibre-gl (React - npm i react-map-gl)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need an interactive vector map without a paid provider
+  pick_first: true
+  search: MapLibre GL JS vector maps
+  repo: maplibre/maplibre-gl-js
+  npm: maplibre-gl
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 12192
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Leaflet
+  url: https://leafletjs.com/
+  branch: dataviz
+  subcategory: Maps
+  license: BSD-2-Clause
+  cost: free
+  install: npm i leaflet
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a small, simple map with raster tiles and markers
+  search: Leaflet JavaScript map library
+  repo: Leaflet/Leaflet
+  npm: leaflet
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 46003
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: BSD-2-Clause
+    npm_license: BSD-2-Clause
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: deck.gl
+  url: https://deck.gl
+  branch: dataviz
+  subcategory: Maps
+  license: MIT
+  cost: free
+  install: npm i deck.gl
+  last_commit: '2026-11-27'
+  verified: true
+  note: You draw very large geo datasets (points, arcs, hexbins) on top of a map
+  search: deck.gl WebGL large data map layers
+  repo: visgl/deck.gl
+  npm: deck.gl
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 14831
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: OpenFreeMap
+  url: https://openfreemap.org
+  branch: dataviz
+  subcategory: Maps
+  license: free hosted tiles; map data from OpenStreetMap (ODbL), attribution required
+  cost: free
+  install: point MapLibre at an OpenFreeMap style URL (see openfreemap.org/quick_start)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need free hosted map tiles with no API key
+  search: OpenFreeMap free vector tiles
+  repo: hyperknot/openfreemap
+  license_url: https://www.openstreetmap.org/copyright
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 6532
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+- name: Protomaps
+  url: https://protomaps.com/
+  branch: dataviz
+  subcategory: Maps
+  license: BSD-3-Clause (code); map data from OpenStreetMap (ODbL)
+  cost: free
+  install: npm i pmtiles @protomaps/basemaps
+  last_commit: '2026-09-11'
+  verified: true
+  note: You want to self-host a basemap as one PMTiles file on static storage
+  search: Protomaps PMTiles basemaps self-host
+  repo: protomaps/basemaps
+  npm: pmtiles
+  license_url: https://www.openstreetmap.org/copyright
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 781
+    pushed: '2026-09-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-08-10'
+    npm_error: 429
+- name: OpenLayers
+  url: https://openlayers.org/
+  branch: dataviz
+  subcategory: Maps
+  license: BSD-2-Clause
+  cost: free
+  install: npm i ol
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need GIS features such as projections, WMS/WFS and many data formats
+  search: OpenLayers web mapping library
+  repo: openlayers/openlayers
+  npm: ol
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 12690
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: BSD-2-Clause
+    npm_license: BSD-2-Clause
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: react-map-gl
+  url: https://github.com/visgl/react-map-gl
+  branch: dataviz
+  subcategory: Maps
+  license: MIT
+  cost: free
+  install: npm i react-map-gl maplibre-gl
+  last_commit: '2026-10-24'
+  verified: true
+  note: You use MapLibre in React and want it as components
+  search: react-map-gl MapLibre React wrapper
+  repo: visgl/react-map-gl
+  npm: react-map-gl
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8512
+    pushed: '2026-10-24'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-09-02'
+    npm_error: 429
+- name: OpenStreetMap
+  url: https://www.openstreetmap.org/copyright
+  branch: dataviz
+  subcategory: Maps
+  license: ODbL (data); attribution required
+  cost: free
+  install: use through a tile provider or extracts; don't use the openstreetmap.org tile servers for heavy traffic
+  verified: false
+  note: You need the underlying free map data, or must check attribution rules
+  search: OpenStreetMap data ODbL attribution
+  license_url: https://www.openstreetmap.org/copyright
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: React Leaflet
+  url: https://react-leaflet.js.org
+  branch: dataviz
+  subcategory: Maps
+  license: Hippocratic-2.1
+  cost: free
+  install: npm i react-leaflet leaflet
+  last_commit: '2026-11-15'
+  verified: true
+  note: You use Leaflet in React Hippocratic License is not an OSI open-source license; read it before commercial use.
+  search: React Leaflet components
+  repo: PaulLeCam/react-leaflet
+  npm: react-leaflet
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5608
+    pushed: '2026-11-15'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Hippocratic-2.1
+    npm_modified: '2024-12-14'
+    npm_error: 429
+- name: Mermaid
+  url: https://github.com/mermaid-js/mermaid
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i mermaid (CLI - npm i @mermaid-js/mermaid-cli)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need flowcharts, sequence or ER diagrams written as text, in docs or a page
+  pick_first: true
+  search: Mermaid diagrams from text
+  repo: mermaid-js/mermaid
+  npm: mermaid
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 91290
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: React Flow (xyflow)
+  url: https://reactflow.dev
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i @xyflow/react
+  last_commit: '2026-11-23'
+  verified: true
+  note: You need interactive node graphs or editors that users drag and connect
+  search: React Flow xyflow node editor
+  repo: xyflow/xyflow
+  npm: '@xyflow/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 39193
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: D2
+  url: https://d2lang.com/
+  branch: dataviz
+  subcategory: Diagrams
+  license: MPL-2.0
+  cost: free
+  install: CLI install from d2lang.com, or npm i @terrastruct/d2 (WASM)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want text diagrams with better automatic layout and styling than Mermaid
+  search: D2 declarative diagramming language
+  repo: d2lang/d2
+  npm: '@terrastruct/d2'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 25976
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MPL-2.0
+    npm_license: MPL-2.0
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Viz.js (Graphviz in the browser)
+  url: https://github.com/mdaines/viz-js
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i @viz-js/viz
+  last_commit: '2026-11-16'
+  verified: true
+  note: You have Graphviz DOT graphs and want to render them in JavaScript Graphviz itself is the desktop/CLI tool; install it with the OS package manager.
+  search: Graphviz DOT viz-js WebAssembly
+  repo: mdaines/viz-js
+  npm: '@viz-js/viz'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4362
+    pushed: '2026-11-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-28'
+    npm_error: 429
+- name: Cytoscape.js
+  url: https://js.cytoscape.org
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i cytoscape
+  last_commit: '2026-11-10'
+  verified: true
+  note: You visualize and analyze network graphs with many nodes
+  search: Cytoscape.js graph network visualization
+  repo: cytoscape/cytoscape.js
+  npm: cytoscape
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 11315
+    pushed: '2026-11-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-10'
+    npm_error: 429
+- name: dagre
+  url: https://github.com/dagrejs/dagre
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i @dagrejs/dagre
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need automatic layered layout for nodes, e.g. with React Flow
+  search: dagre directed graph layout
+  repo: dagrejs/dagre
+  npm: '@dagrejs/dagre'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5867
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: ELK.js
+  url: https://github.com/kieler/elkjs
+  branch: dataviz
+  subcategory: Diagrams
+  license: EPL-2.0 OR GPL-3.0-or-later
+  cost: free
+  install: npm i elkjs
+  last_commit: '2026-11-25'
+  verified: true
+  note: You need more layout options than dagre, such as ports and nested groups
+  search: elkjs Eclipse Layout Kernel JavaScript
+  repo: kieler/elkjs
+  npm: elkjs
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2916
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: EPL-2.0 OR GPL-3.0-or-later
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: TanStack Table
+  url: https://tanstack.com/table
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i @tanstack/react-table
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need sorting, filtering and pagination with your own table markup and styles
+  pick_first: true
+  search: TanStack Table headless table
+  repo: TanStack/table
+  npm: '@tanstack/react-table'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 28639
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-12'
+    npm_error: 429
+- name: AG Grid Community
+  url: https://www.ag-grid.com/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT (Community); Enterprise features are paid
+  cost: paid
+  install: npm i ag-grid-community ag-grid-react
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need a full spreadsheet-like grid with editing and large row counts out of the box
+  search: AG Grid Community free data grid
+  repo: ag-grid/ag-grid
+  npm: ag-grid-community
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 15700
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-04'
+    npm_error: 429
+- name: Glide Data Grid
+  url: https://grid.glideapps.com
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i @glideapps/glide-data-grid
+  last_commit: '2026-11-21'
+  verified: true
+  note: You show millions of rows in React and need canvas rendering for speed
+  search: Glide Data Grid canvas React
+  repo: glideapps/glide-data-grid
+  npm: '@glideapps/glide-data-grid'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5459
+    pushed: '2026-11-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-16'
+    npm_error: 429
+- name: react-data-grid
+  url: https://github.com/Comcast/react-data-grid
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i react-data-grid
+  last_commit: '2026-11-25'
+  verified: true
+  note: You want a lightweight, virtualized editable grid in React v7 is still published as beta on npm.
+  search: react-data-grid Excel-like React grid
+  repo: Comcast/react-data-grid
+  npm: react-data-grid
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7690
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-05'
+    npm_error: 429
+- name: MUI X Data Grid
+  url: https://mui.com/x/react-data-grid/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT (free version); Pro and Premium are paid
+  cost: paid
+  install: npm i @mui/x-data-grid
+  last_commit: '2026-11-27'
+  verified: true
+  note: The project already uses Material UI
+  search: MUI X Data Grid
+  repo: mui/mui-x
+  npm: '@mui/x-data-grid'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5883
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-11-13'
+    npm_error: 429
+- name: Tabulator
+  url: https://tabulator.info/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i tabulator-tables
+  last_commit: '2026-11-19'
+  verified: true
+  note: You need an interactive table without a framework
+  search: Tabulator interactive tables JavaScript
+  repo: tabulator-tables/tabulator
+  npm: tabulator-tables
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7828
+    pushed: '2026-11-19'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-22'
+    npm_error: 429
+- name: Material React Table
+  url: https://www.material-react-table.com/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i material-react-table
+  last_commit: '2026-06-05'
+  verified: true
+  note: You want TanStack Table features with ready-made Material UI styling
+  search: Material React Table TanStack MUI
+  repo: KevinVandy/material-react-table
+  npm: material-react-table
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1808
+    pushed: '2026-06-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-01'
+    npm_error: 429
+- name: RevoGrid
+  url: https://rv-grid.com
+  branch: dataviz
+  subcategory: Tables and grids
+  license: MIT
+  cost: free
+  install: npm i @revolist/revogrid
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need a fast grid as a web component that works in any framework
+  search: RevoGrid web component data grid
+  repo: revolist/revogrid
+  npm: '@revolist/revogrid'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3467
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: ApexCharts
+  url: https://apexcharts.com/
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i apexcharts
+  stack:
+  - vanilla
+  - react
+  - vue
+  - angular
+  last_commit: '2026-12-08'
+  verified: false
+  note: SVG charts with animations and a wide chart type range
+  search: ApexCharts JavaScript charts
+  repo: apexcharts/apexcharts.js
+  npm: apexcharts
+  problems:
+  - license says 'MIT' but npm_license is SEE LICENSE IN LICENSE.md
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15201
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-11-30'
+    npm_weekly: 3085263
+- name: billboard.js
+  url: https://github.com/naver/billboard.js
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i billboard.js
+  stack:
+  - vanilla
+  last_commit: '2026-12-09'
+  verified: true
+  note: D3-based reusable chart library, a maintained successor to C3
+  search: billboard.js charts D3
+  repo: naver/billboard.js
+  npm: billboard.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6032
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_weekly: 73711
+- name: Dygraphs
+  url: https://dygraphs.com/
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i dygraphs
+  stack:
+  - vanilla
+  verified: true
+  note: Fast interactive charts for large time series
+  search: dygraphs time series chart
+  npm: dygraphs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: MIT
+    npm_modified: '2026-07-27'
+    npm_weekly: 25237
+- name: Frappe Charts
+  url: https://github.com/frappe/charts
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i frappe-charts
+  stack:
+  - vanilla
+  last_commit: '2026-11-23'
+  verified: true
+  note: Small dependency-free SVG charts including heatmap calendar
+  search: Frappe Charts GitHub-style charts
+  repo: frappe/charts
+  npm: frappe-charts
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15115
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-21'
+    npm_error: 429
+- name: Unovis
+  url: https://github.com/f5/unovis
+  branch: dataviz
+  subcategory: Charts
+  license: Apache-2.0
+  cost: free
+  install: npm i @unovis/ts
+  stack:
+  - react
+  - vue
+  - angular
+  - svelte
+  last_commit: '2026-12-10'
+  verified: true
+  note: Modular charts, graphs and maps with framework wrappers
+  search: Unovis data visualization framework
+  repo: f5/unovis
+  npm: '@unovis/ts'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2876
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-08'
+    npm_weekly: 473195
+- name: VChart
+  url: https://github.com/VisActor/VChart
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i @visactor/vchart
+  stack:
+  - vanilla
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Declarative chart library with a large chart type set and themes
+  search: VChart VisActor charts
+  repo: VisActor/VChart
+  npm: '@visactor/vchart'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1862
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Lightweight Charts
+  url: https://github.com/tradingview/lightweight-charts
+  branch: dataviz
+  subcategory: Charts
+  license: Apache-2.0
+  cost: free
+  install: npm i lightweight-charts
+  stack:
+  - vanilla
+  last_commit: '2026-12-09'
+  verified: true
+  note: Canvas candlestick and line charts for financial data, shows TradingView attribution
+  search: TradingView Lightweight Charts financial
+  repo: tradingview/lightweight-charts
+  npm: lightweight-charts
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18247
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-09'
+    npm_weekly: 1799605
+- name: Victory
+  url: https://formidable.com/open-source/victory/
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i victory
+  stack:
+  - react
+  - react-native
+  last_commit: '2026-12-08'
+  verified: true
+  note: Composable React and React Native chart components
+  search: Victory React charts
+  repo: FormidableLabs/victory
+  npm: victory
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11282
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-20'
+    npm_error: 429
+- name: react-chartjs-2
+  url: https://github.com/reactchartjs/react-chartjs-2
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i react-chartjs-2 chart.js
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: React wrapper components for Chart.js
+  search: react-chartjs-2
+  repo: reactchartjs/react-chartjs-2
+  npm: react-chartjs-2
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6942
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-30'
+    npm_weekly: 6656815
+- name: echarts-for-react
+  url: https://github.com/hustcc/echarts-for-react
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i echarts-for-react echarts
+  stack:
+  - react
+  last_commit: '2026-11-17'
+  verified: true
+  note: React wrapper component for Apache ECharts
+  search: echarts-for-react
+  repo: hustcc/echarts-for-react
+  npm: echarts-for-react
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5012
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_weekly: 2208577
+- name: vue-echarts
+  url: https://github.com/ecomfe/vue-echarts
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i vue-echarts echarts
+  stack:
+  - vue
+  last_commit: '2026-12-09'
+  verified: true
+  note: Vue component wrapper for Apache ECharts
+  search: vue-echarts
+  repo: ecomfe/vue-echarts
+  npm: vue-echarts
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10749
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-09'
+    npm_error: 429
+- name: AntV G2
+  url: https://github.com/antvis/G2
+  branch: dataviz
+  subcategory: Charts
+  license: MIT
+  cost: free
+  install: npm i @antv/g2
+  stack:
+  - vanilla
+  last_commit: '2026-12-06'
+  verified: true
+  note: Grammar-of-graphics chart library from the AntV family
+  search: AntV G2 grammar of graphics
+  repo: antvis/G2
+  npm: '@antv/g2'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12688
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_weekly: 510979
+- name: Vega
+  url: https://vega.github.io/vega/
+  branch: dataviz
+  subcategory: Charts
+  license: BSD-3-Clause
+  cost: free
+  install: npm i vega
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Declarative JSON grammar under Vega-Lite for fully custom charts
+  search: Vega visualization grammar
+  repo: vega/vega
+  npm: vega
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12070
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-12-10'
+    npm_weekly: 2683198
+- name: Matplotlib
+  url: https://matplotlib.org/
+  branch: dataviz
+  subcategory: Python plotting
+  license: PSF-based Matplotlib License
+  cost: free
+  install: pip install matplotlib
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: false
+  note: Standard Python 2D plotting library for static publication figures
+  pick_first: true
+  search: Matplotlib Python plotting
+  repo: matplotlib/matplotlib
+  license_url: https://github.com/matplotlib/matplotlib/blob/main/LICENSE/LICENSE
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 23629
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: null
+- name: seaborn
+  url: https://seaborn.pydata.org/
+  branch: dataviz
+  subcategory: Python plotting
+  license: BSD-3-Clause
+  cost: free
+  install: pip install seaborn
+  stack:
+  - python
+  last_commit: '2026-10-08'
+  verified: true
+  note: Statistical plots with good defaults on top of Matplotlib
+  search: seaborn statistical plots Python
+  repo: mwaskom/seaborn
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14145
+    pushed: '2026-10-08'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Plotly Python
+  url: https://plotly.com/python/
+  branch: dataviz
+  subcategory: Python plotting
+  license: MIT
+  cost: free
+  install: pip install plotly
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Interactive browser charts from Python, backed by Plotly.js
+  search: plotly.py interactive charts
+  repo: plotly/plotly.py
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18977
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Bokeh
+  url: https://bokeh.org/
+  branch: dataviz
+  subcategory: Python plotting
+  license: BSD-3-Clause
+  cost: free
+  install: pip install bokeh
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Interactive plots and small apps served to the browser from Python
+  search: Bokeh Python interactive visualization
+  repo: bokeh/bokeh
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20509
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Altair
+  url: https://altair-viz.github.io/
+  branch: dataviz
+  subcategory: Python plotting
+  license: BSD-3-Clause
+  cost: free
+  install: pip install altair
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Declarative Python API that emits Vega-Lite specs
+  search: Altair declarative Python Vega-Lite
+  repo: vega/altair
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10535
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: plotnine
+  url: https://github.com/has2k1/plotnine
+  branch: dataviz
+  subcategory: Python plotting
+  license: MIT
+  cost: free
+  install: pip install plotnine
+  stack:
+  - python
+  last_commit: '2026-11-03'
+  verified: true
+  note: ggplot2-style grammar of graphics for Python
+  search: plotnine ggplot Python
+  repo: has2k1/plotnine
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4786
+    pushed: '2026-11-03'
+    archived: false
+    gh_license: MIT
+- name: HoloViews
+  url: https://holoviews.org/
+  branch: dataviz
+  subcategory: Python plotting
+  license: BSD-3-Clause
+  cost: free
+  install: pip install holoviews
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Declarative high-level plotting over Bokeh, Matplotlib or Plotly
+  search: HoloViews Python
+  repo: holoviz/holoviews
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2921
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: hvPlot
+  url: https://github.com/holoviz/hvplot
+  branch: dataviz
+  subcategory: Python plotting
+  license: BSD-3-Clause
+  cost: free
+  install: pip install hvplot
+  stack:
+  - python
+  last_commit: '2026-11-10'
+  verified: true
+  note: One-line interactive .hvplot() on pandas, polars and xarray data
+  search: hvPlot pandas plot
+  repo: holoviz/hvplot
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1371
+    pushed: '2026-11-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Datashader
+  url: https://github.com/holoviz/datashader
+  branch: dataviz
+  subcategory: Python plotting
+  license: BSD-3-Clause
+  cost: free
+  install: pip install datashader
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Rasterises very large point sets into images without overplotting
+  search: Datashader big data rendering
+  repo: holoviz/datashader
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3575
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: pyecharts
+  url: https://github.com/pyecharts/pyecharts
+  branch: dataviz
+  subcategory: Python plotting
+  license: MIT
+  cost: free
+  install: pip install pyecharts
+  stack:
+  - python
+  last_commit: '2026-12-06'
+  verified: true
+  note: Python interface that generates Apache ECharts charts
+  search: pyecharts
+  repo: pyecharts/pyecharts
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15788
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+- name: Lets-Plot
+  url: https://github.com/JetBrains/lets-plot
+  branch: dataviz
+  subcategory: Python plotting
+  license: MIT
+  cost: free
+  install: pip install lets-plot
+  stack:
+  - python
+  - kotlin
+  last_commit: '2026-07-02'
+  verified: true
+  note: ggplot2-style plotting for Python and Kotlin notebooks
+  search: Lets-Plot JetBrains ggplot
+  repo: JetBrains/lets-plot
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1779
+    pushed: '2026-07-02'
+    archived: false
+    gh_license: MIT
+- name: PyQtGraph
+  url: https://www.pyqtgraph.org/
+  branch: dataviz
+  subcategory: Python plotting
+  license: MIT
+  cost: free
+  install: pip install pyqtgraph
+  stack:
+  - python
+  last_commit: '2026-11-30'
+  verified: false
+  note: Fast real-time plotting inside Qt desktop apps
+  search: PyQtGraph
+  repo: pyqtgraph/pyqtgraph
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4454
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: NOASSERTION
+- name: VisPy
+  url: https://vispy.org/
+  branch: dataviz
+  subcategory: Python plotting
+  license: BSD-3-Clause
+  cost: free
+  install: pip install vispy
+  stack:
+  - python
+  last_commit: '2026-12-08'
+  verified: false
+  note: OpenGL-based high-performance scientific visualization
+  search: VisPy GPU visualization
+  repo: vispy/vispy
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3611
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: PyVista
+  url: https://github.com/pyvista/pyvista
+  branch: dataviz
+  subcategory: Python plotting
+  license: MIT
+  cost: free
+  install: pip install pyvista
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: 3D plotting and mesh analysis on top of VTK
+  search: PyVista 3D plotting VTK
+  repo: pyvista/pyvista
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3908
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: napari
+  url: https://github.com/napari/napari
+  branch: dataviz
+  subcategory: Python plotting
+  license: BSD-3-Clause
+  cost: free
+  install: pip install napari
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Multi-dimensional image viewer for scientific data
+  search: napari n-dimensional image viewer
+  repo: napari/napari
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2828
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Plotext
+  url: https://github.com/piccolomo/plotext
+  branch: dataviz
+  subcategory: Python plotting
+  license: MIT
+  cost: free
+  install: pip install plotext
+  stack:
+  - python
+  last_commit: '2026-11-17'
+  verified: true
+  note: Plots drawn directly in the terminal
+  search: plotext terminal plots
+  repo: piccolomo/plotext
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2219
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+- name: Rerun
+  url: https://github.com/rerun-io/rerun
+  branch: dataviz
+  subcategory: Python plotting
+  license: MIT OR Apache-2.0
+  cost: free
+  install: pip install rerun-sdk
+  stack:
+  - python
+  - rust
+  - cpp
+  last_commit: '2026-12-11'
+  verified: true
+  note: Log and replay multimodal time series, images and 3D data
+  search: Rerun visualization SDK
+  repo: rerun-io/rerun
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11976
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: ggplot2
+  url: https://ggplot2.tidyverse.org/
+  branch: dataviz
+  subcategory: R plotting
+  license: MIT
+  cost: free
+  install: install.packages("ggplot2")
+  stack:
+  - r
+  last_commit: '2026-12-04'
+  verified: false
+  note: The standard grammar-of-graphics plotting package for R
+  pick_first: true
+  search: ggplot2 R grammar of graphics
+  repo: tidyverse/ggplot2
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7033
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: NOASSERTION
+- name: plotly for R
+  url: https://github.com/plotly/plotly.R
+  branch: dataviz
+  subcategory: R plotting
+  license: MIT
+  cost: free
+  install: install.packages("plotly")
+  stack:
+  - r
+  last_commit: '2026-07-25'
+  verified: false
+  note: Turns ggplot2 plots into interactive plotly charts
+  search: plotly R package
+  repo: plotly/plotly.R
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2686
+    pushed: '2026-07-25'
+    archived: false
+    gh_license: NOASSERTION
+- name: gganimate
+  url: https://github.com/thomasp85/gganimate
+  branch: dataviz
+  subcategory: R plotting
+  license: MIT
+  cost: free
+  install: install.packages("gganimate")
+  stack:
+  - r
+  last_commit: '2025-09-04'
+  verified: false
+  note: Animation grammar that extends ggplot2
+  search: gganimate
+  repo: thomasp85/gganimate
+  problems:
+  - license has no evidence (add license_url)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1986
+    pushed: '2025-09-04'
+    archived: false
+    gh_license: NOASSERTION
+- name: patchwork
+  url: https://github.com/thomasp85/patchwork
+  branch: dataviz
+  subcategory: R plotting
+  license: MIT
+  cost: free
+  install: install.packages("patchwork")
+  stack:
+  - r
+  last_commit: '2025-08-25'
+  verified: false
+  note: Combine several ggplot2 plots into one layout
+  search: patchwork ggplot2 layout
+  repo: thomasp85/patchwork
+  problems:
+  - license has no evidence (add license_url)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2622
+    pushed: '2025-08-25'
+    archived: false
+    gh_license: NOASSERTION
+- name: ggraph
+  url: https://github.com/thomasp85/ggraph
+  branch: dataviz
+  subcategory: R plotting
+  license: MIT
+  cost: free
+  install: install.packages("ggraph")
+  stack:
+  - r
+  last_commit: '2025-08-25'
+  verified: false
+  note: Network and tree layouts for ggplot2
+  search: ggraph network plots
+  repo: thomasp85/ggraph
+  problems:
+  - license has no evidence (add license_url)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1121
+    pushed: '2025-08-25'
+    archived: false
+    gh_license: NOASSERTION
+- name: gt
+  url: https://github.com/rstudio/gt
+  branch: dataviz
+  subcategory: R plotting
+  license: MIT
+  cost: free
+  install: install.packages("gt")
+  stack:
+  - r
+  last_commit: '2026-10-15'
+  verified: false
+  note: Build presentation tables in R and render to HTML, LaTeX or Word
+  search: gt R tables
+  repo: rstudio/gt
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2163
+    pushed: '2026-10-15'
+    archived: false
+    gh_license: NOASSERTION
+- name: ComplexHeatmap
+  url: https://github.com/jokergoo/ComplexHeatmap
+  branch: dataviz
+  subcategory: R plotting
+  license: MIT
+  cost: free
+  install: BiocManager::install("ComplexHeatmap")
+  stack:
+  - r
+  last_commit: '2026-12-08'
+  verified: false
+  note: Annotated, multi-panel heatmaps for R
+  search: ComplexHeatmap Bioconductor
+  repo: jokergoo/ComplexHeatmap
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1566
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: Grafana
+  url: https://grafana.com/
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: AGPL-3.0
+  cost: freemium
+  install: docker run -d -p 3000:3000 grafana/grafana
+  stack:
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Dashboards over metrics, logs and SQL sources, paid cloud and enterprise tiers
+  search: Grafana dashboards
+  repo: grafana/grafana
+  license_url: https://github.com/grafana/grafana/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 78591
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Evidence
+  url: https://evidence.dev/
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: MIT
+  cost: free
+  install: npx degit evidence-dev/template my-project
+  stack:
+  - sql
+  - svelte
+  last_commit: '2026-12-10'
+  verified: true
+  note: Build report sites from markdown and SQL, code-first BI
+  search: Evidence.dev BI markdown SQL
+  repo: evidence-dev/evidence
+  npm: '@evidence-dev/evidence'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7187
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-02-06'
+    npm_weekly: 22388
+- name: Observable Framework
+  url: https://observablehq.com/framework/
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: ISC
+  cost: free
+  install: npx @observablehq/framework create
+  stack:
+  - javascript
+  last_commit: '2026-05-15'
+  verified: true
+  note: Static site generator for data apps with data loaders in any language
+  search: Observable Framework static data apps
+  repo: observablehq/framework
+  npm: '@observablehq/framework'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 429
+    stars: 3708
+    pushed: '2026-05-15'
+    archived: false
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-04-06'
+    npm_weekly: 22308
+- name: Streamlit
+  url: https://streamlit.io/
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: Apache-2.0
+  cost: free
+  install: pip install streamlit
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Turn Python scripts into data apps with widgets
+  search: Streamlit Python apps
+  repo: streamlit/streamlit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 46720
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Dash
+  url: https://dash.plotly.com/
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: MIT
+  cost: free
+  install: pip install dash
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Callback-based Python web apps with Plotly charts
+  search: Plotly Dash Python
+  repo: plotly/dash
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 24527
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Panel
+  url: https://panel.holoviz.org/
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: BSD-3-Clause
+  cost: free
+  install: pip install panel
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Dashboards and apps that work with any Python plotting library
+  search: HoloViz Panel dashboards
+  repo: holoviz/panel
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5840
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Voila
+  url: https://github.com/voila-dashboards/voila
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: BSD-3-Clause
+  cost: free
+  install: pip install voila
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: false
+  note: Serves Jupyter notebooks as standalone web apps without code cells
+  search: Voila Jupyter dashboards
+  repo: voila-dashboards/voila
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5952
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: NOASSERTION
+- name: Perspective
+  url: https://github.com/perspective-dev/perspective
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: Apache-2.0
+  cost: free
+  install: npm i @finos/perspective
+  stack:
+  - vanilla
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: WebAssembly pivot table and chart component for streaming data
+  search: FINOS Perspective streaming analytics
+  repo: finos/perspective
+  npm: '@finos/perspective'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12082
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-07-28'
+    npm_weekly: 18746
+- name: Datavzrd
+  url: https://github.com/datavzrd/datavzrd
+  branch: dataviz
+  subcategory: Dashboards and BI
+  license: MIT
+  cost: free
+  install: cargo install datavzrd
+  stack:
+  - cli
+  last_commit: '2026-12-08'
+  verified: true
+  note: Generates interactive HTML table reports from CSV and config
+  search: datavzrd tabular reports
+  repo: datavzrd/datavzrd
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 685
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: Turf.js
+  url: https://turfjs.org/
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: npm i @turf/turf
+  stack:
+  - vanilla
+  last_commit: '2026-12-02'
+  verified: true
+  note: Modular geospatial analysis for GeoJSON in the browser or Node
+  search: Turf.js geospatial analysis
+  repo: Turfjs/turf
+  npm: '@turf/turf'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10570
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_weekly: 2273480
+- name: Kepler.gl
+  url: https://kepler.gl/
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: npm i kepler.gl
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Browser tool and React component for exploring large geospatial datasets
+  search: Kepler.gl geospatial analysis
+  repo: keplergl/kepler.gl
+  npm: kepler.gl
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12141
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_weekly: 22717
+- name: CesiumJS
+  url: https://github.com/CesiumGS/cesium
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: Apache-2.0
+  cost: free
+  install: npm i cesium
+  stack:
+  - vanilla
+  last_commit: '2026-12-11'
+  verified: true
+  note: 3D globe and 2D map engine with 3D Tiles support
+  search: CesiumJS 3D globe
+  repo: CesiumGS/cesium
+  npm: cesium
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16041
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-02'
+    npm_weekly: 607055
+- name: maptalks.js
+  url: https://github.com/maptalks/maptalks.js
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: BSD-3-Clause
+  cost: free
+  install: npm i maptalks
+  stack:
+  - vanilla
+  last_commit: '2026-11-02'
+  verified: true
+  note: Light 2D and 3D map library with vector and tile layers
+  search: maptalks.js
+  repo: maptalks/maptalks.js
+  npm: maptalks
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4541
+    pushed: '2026-11-02'
+    archived: false
+    gh_license: null
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-10-20'
+    npm_weekly: 5693
+- name: globe.gl
+  url: https://github.com/vasturiano/globe.gl
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: npm i globe.gl
+  stack:
+  - vanilla
+  last_commit: '2026-08-22'
+  verified: true
+  note: Three.js globe for points, arcs, polygons and heatmaps
+  search: globe.gl 3D globe data visualization
+  repo: vasturiano/globe.gl
+  npm: globe.gl
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3264
+    pushed: '2026-08-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-22'
+    npm_error: 429
+- name: react-simple-maps
+  url: https://github.com/zcreativelabs/react-simple-maps
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: npm i react-simple-maps
+  stack:
+  - react
+  last_commit: '2026-09-12'
+  verified: true
+  note: SVG choropleth and marker maps from TopoJSON in React
+  search: react-simple-maps SVG maps React
+  repo: zcreativelabs/react-simple-maps
+  npm: react-simple-maps
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3392
+    pushed: '2026-09-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: d3-geo
+  url: https://github.com/d3/d3-geo
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: ISC
+  cost: free
+  install: npm i d3-geo
+  stack:
+  - vanilla
+  last_commit: '2026-12-06'
+  verified: true
+  note: Map projections and path generators for SVG or canvas
+  search: d3-geo projections
+  repo: d3/d3-geo
+  npm: d3-geo
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1125
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-11-03'
+    npm_error: 429
+- name: L7
+  url: https://github.com/antvis/L7
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: npm i @antv/l7
+  stack:
+  - vanilla
+  last_commit: '2026-12-11'
+  verified: true
+  note: WebGL geospatial layers over Mapbox, Gaode or MapLibre bases
+  search: AntV L7 geospatial visualization
+  repo: antvis/L7
+  npm: '@antv/l7'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4095
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: geojson-vt
+  url: https://github.com/mapbox/geojson-vt
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: ISC
+  cost: free
+  install: npm i geojson-vt
+  stack:
+  - vanilla
+  last_commit: '2026-09-30'
+  verified: true
+  note: Slices GeoJSON into vector tiles on the fly
+  search: geojson-vt vector tiles
+  repo: mapbox/geojson-vt
+  npm: geojson-vt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2084
+    pushed: '2026-09-30'
+    archived: false
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-09-30'
+    npm_error: 429
+- name: flatbush
+  url: https://github.com/mourner/flatbush
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: ISC
+  cost: free
+  install: npm i flatbush
+  stack:
+  - vanilla
+  last_commit: '2026-12-03'
+  verified: true
+  note: Fast static spatial index for rectangles
+  search: flatbush spatial index
+  repo: mourner/flatbush
+  npm: flatbush
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1633
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: geotiff.js
+  url: https://github.com/geotiffjs/geotiff.js
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: npm i geotiff
+  stack:
+  - vanilla
+  last_commit: '2026-12-08'
+  verified: true
+  note: Read GeoTIFF rasters in the browser or Node
+  search: geotiff.js raster
+  repo: geotiffjs/geotiff.js
+  npm: geotiff
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1061
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-03-30'
+    npm_error: 429
+- name: FlatGeobuf
+  url: https://github.com/flatgeobuf/flatgeobuf
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: BSD-2-Clause
+  cost: free
+  install: npm i flatgeobuf
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Binary vector format with spatial index and HTTP range streaming
+  search: FlatGeobuf binary vector format
+  repo: flatgeobuf/flatgeobuf
+  npm: flatgeobuf
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 829
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-2-Clause
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-12-08'
+    npm_weekly: 169235
+- name: QGIS
+  url: https://qgis.org/
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: GPL-2.0-or-later
+  cost: free
+  install: download from qgis.org
+  stack:
+  - desktop
+  last_commit: '2026-12-10'
+  verified: true
+  note: Desktop GIS for editing, analysing and styling spatial data
+  search: QGIS desktop GIS
+  repo: qgis/QGIS
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14981
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-2.0
+- name: GeoServer
+  url: https://geoserver.org/
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: GPL-2.0
+  cost: free
+  install: docker or WAR from geoserver.org
+  stack:
+  - java
+  last_commit: '2026-12-11'
+  verified: false
+  note: OGC WMS, WFS and WMTS server for sharing geospatial data
+  search: GeoServer OGC server
+  repo: geoserver/geoserver
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4516
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: TiTiler
+  url: https://github.com/developmentseed/titiler
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: pip install titiler.core
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Dynamic raster tile server for cloud-optimised GeoTIFFs
+  search: TiTiler dynamic raster tiles
+  repo: developmentseed/titiler
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1216
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Planetiler
+  url: https://github.com/onthegomap/planetiler
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: Apache-2.0
+  cost: free
+  install: java -jar planetiler.jar
+  stack:
+  - java
+  last_commit: '2026-12-10'
+  verified: true
+  note: Builds vector tile archives from OpenStreetMap quickly
+  search: Planetiler vector tiles OpenStreetMap
+  repo: onthegomap/planetiler
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2282
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: folium
+  url: https://github.com/python-visualization/folium
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: pip install folium
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: false
+  note: Build Leaflet maps from Python data
+  search: folium Leaflet Python
+  repo: python-visualization/folium
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7426
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Cartopy
+  url: https://github.com/SciTools/cartopy
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: BSD-3-Clause
+  cost: free
+  install: pip install cartopy
+  stack:
+  - python
+  last_commit: '2026-12-04'
+  verified: true
+  note: Map projections and geospatial drawing for Matplotlib
+  search: Cartopy projections Matplotlib
+  repo: SciTools/cartopy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1631
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Lonboard
+  url: https://github.com/developmentseed/lonboard
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: MIT
+  cost: free
+  install: pip install lonboard
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: deck.gl-powered GeoPandas maps in Jupyter
+  search: Lonboard deck.gl Jupyter
+  repo: developmentseed/lonboard
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 988
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: PyGMT
+  url: https://github.com/GenericMappingTools/pygmt
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: BSD-3-Clause
+  cost: free
+  install: pip install pygmt
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Python interface to Generic Mapping Tools for publication maps
+  search: PyGMT
+  repo: GenericMappingTools/pygmt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 886
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: leaflet for R
+  url: https://github.com/rstudio/leaflet
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: GPL-3.0
+  cost: free
+  install: install.packages("leaflet")
+  stack:
+  - r
+  last_commit: '2025-10-08'
+  verified: false
+  note: Interactive Leaflet maps from R and Shiny
+  search: leaflet R package
+  repo: rstudio/leaflet
+  problems:
+  - license has no evidence (add license_url)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 844
+    pushed: '2025-10-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: tmap
+  url: https://github.com/r-tmap/tmap
+  branch: dataviz
+  subcategory: Maps and geospatial
+  license: GPL-3.0
+  cost: free
+  install: install.packages("tmap")
+  stack:
+  - r
+  last_commit: '2026-11-30'
+  verified: true
+  note: Thematic static and interactive maps with a ggplot-like syntax
+  search: tmap thematic maps R
+  repo: r-tmap/tmap
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 908
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: GPL-3.0
+- name: Sigma.js
+  url: https://sigmajs.org/
+  branch: dataviz
+  subcategory: Graph and network
+  license: MIT
+  cost: free
+  install: npm i sigma graphology
+  stack:
+  - vanilla
+  - react
+  last_commit: '2026-11-27'
+  verified: true
+  note: WebGL renderer for large network graphs
+  search: Sigma.js graph WebGL
+  repo: jacomyal/sigma.js
+  npm: sigma
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12279
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-10'
+    npm_weekly: 811737
+- name: Graphology
+  url: https://github.com/graphology/graphology
+  branch: dataviz
+  subcategory: Graph and network
+  license: MIT
+  cost: free
+  install: npm i graphology
+  stack:
+  - vanilla
+  last_commit: '2026-12-07'
+  verified: true
+  note: Graph data structure with algorithms, pairs with Sigma.js
+  search: Graphology graph library
+  repo: graphology/graphology
+  npm: graphology
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1779
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-01-26'
+    npm_error: 429
+- name: force-graph
+  url: https://github.com/vasturiano/force-graph
+  branch: dataviz
+  subcategory: Graph and network
+  license: MIT
+  cost: free
+  install: npm i force-graph
+  stack:
+  - vanilla
+  last_commit: '2026-11-27'
+  verified: true
+  note: Force-directed 2D graph on canvas
+  search: force-graph canvas
+  repo: vasturiano/force-graph
+  npm: force-graph
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2180
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_weekly: 1581363
+- name: 3d-force-graph
+  url: https://github.com/vasturiano/3d-force-graph
+  branch: dataviz
+  subcategory: Graph and network
+  license: MIT
+  cost: free
+  install: npm i 3d-force-graph
+  stack:
+  - vanilla
+  last_commit: '2026-11-27'
+  verified: true
+  note: Force-directed 3D graph on Three.js
+  search: 3d-force-graph three.js
+  repo: vasturiano/3d-force-graph
+  npm: 3d-force-graph
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6648
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: vis-network
+  url: https://visjs.org/
+  branch: dataviz
+  subcategory: Graph and network
+  license: Apache-2.0 OR MIT
+  cost: free
+  install: npm i vis-network
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Canvas network graph with physics and interaction
+  search: vis-network
+  repo: visjs/vis-network
+  npm: vis-network
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3659
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: (Apache-2.0 OR MIT)
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: cosmos.gl
+  url: https://github.com/cosmosgl/graph
+  branch: dataviz
+  subcategory: Graph and network
+  license: MIT
+  cost: free
+  install: npm i @cosmograph/cosmos
+  stack:
+  - vanilla
+  last_commit: '2026-12-11'
+  verified: true
+  note: GPU-accelerated force layout for very large graphs
+  search: cosmos.gl GPU graph
+  repo: cosmosgl/graph
+  npm: '@cosmograph/cosmos'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1322
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: CC-BY-NC-4.0
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: Vue Flow
+  url: https://github.com/bcakmakoglu/vue-flow
+  branch: dataviz
+  subcategory: Graph and network
+  license: MIT
+  cost: free
+  install: npm i @vue-flow/core
+  stack:
+  - vue
+  last_commit: '2026-11-17'
+  verified: false
+  note: Node-based editor and flow diagrams for Vue
+  search: Vue Flow node editor
+  repo: bcakmakoglu/vue-flow
+  npm: '@vue-flow/core'
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6932
+    pushed: '2026-11-17'
+    archived: true
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_weekly: 1161203
+- name: JointJS
+  url: https://github.com/clientIO/joint
+  branch: dataviz
+  subcategory: Graph and network
+  license: MPL-2.0
+  cost: free
+  install: npm i @joint/core
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Diagramming library, advanced features are in a paid commercial edition
+  search: JointJS diagramming
+  repo: clientIO/joint
+  npm: '@joint/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5408
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MPL-2.0
+    npm_license: MPL-2.0
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: Gephi
+  url: https://github.com/gephi/gephi
+  branch: dataviz
+  subcategory: Graph and network
+  license: GPL-3.0 OR CDDL-1.0
+  cost: free
+  install: download from gephi.org
+  stack:
+  - desktop
+  last_commit: '2026-12-06'
+  verified: true
+  note: Desktop tool for exploring and laying out large networks
+  search: Gephi network analysis
+  repo: gephi/gephi
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6729
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: GPL-3.0
+- name: PlantUML
+  url: https://github.com/plantuml/plantuml
+  branch: dataviz
+  subcategory: Diagrams
+  license: GPL-3.0
+  cost: free
+  install: download plantuml.jar
+  stack:
+  - java
+  last_commit: '2026-12-11'
+  verified: true
+  note: Text-to-diagram for UML and many other diagram types, needs Java
+  search: PlantUML diagrams as code
+  repo: plantuml/plantuml
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13478
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: LGPL-3.0
+- name: Graphviz
+  url: https://graphviz.org/
+  branch: dataviz
+  subcategory: Diagrams
+  license: EPL-1.0
+  cost: free
+  install: download from graphviz.org
+  stack:
+  - cli
+  verified: false
+  note: DOT language layout engines for graphs and trees
+  search: Graphviz DOT
+  repo: graphviz/graphviz
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5
+    pushed: ''
+    archived: true
+    gh_license: null
+- name: Diagrams (mingrammer)
+  url: https://github.com/mingrammer/diagrams
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: pip install diagrams
+  stack:
+  - python
+  last_commit: '2026-12-09'
+  verified: true
+  note: Cloud architecture diagrams written in Python, needs Graphviz
+  search: mingrammer diagrams cloud architecture Python
+  repo: mingrammer/diagrams
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 42853
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: nomnoml
+  url: https://github.com/skanaar/nomnoml
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i nomnoml
+  stack:
+  - vanilla
+  last_commit: '2026-08-19'
+  verified: true
+  note: Small UML diagram language that renders in the browser
+  search: nomnoml UML sketch
+  repo: skanaar/nomnoml
+  npm: nomnoml
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2843
+    pushed: '2026-08-19'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-12-14'
+    npm_error: 429
+- name: Kroki
+  url: https://github.com/yuzutech/kroki
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: docker run -p 8000:8000 yuzutech/kroki
+  stack:
+  - docker
+  last_commit: '2026-12-09'
+  verified: true
+  note: One HTTP API for Mermaid, PlantUML, D2, Graphviz and many more
+  search: Kroki diagrams API
+  repo: yuzutech/kroki
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4431
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Markmap
+  url: https://github.com/markmap/markmap
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npx markmap-cli file.md
+  stack:
+  - vanilla
+  last_commit: '2026-12-03'
+  verified: true
+  note: Turns Markdown outlines into interactive mind maps
+  search: Markmap mindmap from markdown
+  repo: markmap/markmap
+  npm: markmap-cli
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13358
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-08'
+    npm_weekly: 4243
+- name: WaveDrom
+  url: https://wavedrom.com/
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i wavedrom
+  stack:
+  - vanilla
+  last_commit: '2026-12-04'
+  verified: true
+  note: Digital timing and waveform diagrams from JSON
+  search: WaveDrom digital timing diagrams
+  repo: wavedrom/wavedrom
+  npm: wavedrom
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3538
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-04'
+    npm_weekly: 81087
+- name: Penrose
+  url: https://github.com/penrose/penrose
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i @penrose/core
+  stack:
+  - vanilla
+  last_commit: '2026-11-06'
+  verified: true
+  note: Create diagrams from mathematical notation with separate style files
+  search: Penrose diagrams from math notation
+  repo: penrose/penrose
+  npm: '@penrose/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8034
+    pushed: '2026-11-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-30'
+    npm_error: 429
+- name: Excalidraw
+  url: https://excalidraw.com/
+  branch: dataviz
+  subcategory: Diagrams
+  license: MIT
+  cost: free
+  install: npm i @excalidraw/excalidraw
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Hand-drawn style whiteboard, embeddable as a React component
+  search: Excalidraw whiteboard hand-drawn
+  repo: excalidraw/excalidraw
+  npm: '@excalidraw/excalidraw'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 137226
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: draw.io
+  url: https://github.com/jgraph/drawio
+  branch: dataviz
+  subcategory: Diagrams
+  license: Apache-2.0
+  cost: free
+  install: use app.diagrams.net or docker jgraph/drawio
+  stack:
+  - web
+  - desktop
+  last_commit: '2026-12-08'
+  verified: true
+  note: Full diagram editor that stores plain XML files
+  search: draw.io diagrams.net
+  repo: jgraph/drawio
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9844
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: Apache-2.0
+- name: chroma.js
+  url: https://gka.github.io/chroma.js/
+  branch: dataviz
+  subcategory: Colour for data
+  license: MIT
+  cost: free
+  install: npm i chroma-js
+  stack:
+  - vanilla
+  last_commit: '2026-11-16'
+  verified: false
+  note: Colour scale and interpolation library for building data palettes
+  search: chroma.js color scales
+  repo: gka/chroma.js
+  npm: chroma-js
+  problems:
+  - license says 'MIT' but npm_license is (BSD-3-Clause AND Apache-2.0)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10612
+    pushed: '2026-11-16'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: (BSD-3-Clause AND Apache-2.0)
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: d3-scale-chromatic
+  url: https://github.com/d3/d3-scale-chromatic
+  branch: dataviz
+  subcategory: Colour for data
+  license: ISC
+  cost: free
+  install: npm i d3-scale-chromatic
+  stack:
+  - vanilla
+  last_commit: '2026-12-08'
+  verified: true
+  note: ColorBrewer, Viridis and other sequential and diverging schemes for D3
+  search: d3-scale-chromatic ColorBrewer viridis
+  repo: d3/d3-scale-chromatic
+  npm: d3-scale-chromatic
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 820
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: ISC
+    npm_modified: '2026-11-03'
+    npm_error: 429
+- name: Tremor
+  url: https://github.com/tremorlabs/tremor-npm
+  branch: dataviz
+  subcategory: Charts
+  license: Apache-2.0
+  cost: free
+  install: npm i @tremor/react
+  last_commit: '2025-01-13'
+  verified: false
+  note: you are building a Tailwind dashboard and want KPI cards and charts that match Tremor also offers copy-paste components; check which version the project uses.
+  search: Tremor React dashboard components Tailwind
+  repo: tremorlabs/tremor-npm
+  npm: '@tremor/react'
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 16462
+    pushed: '2025-01-13'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache 2.0
+    npm_modified: '2025-01-13'
+    npm_weekly: 541618
+- name: Highcharts
+  url: https://www.highcharts.com
+  branch: dataviz
+  subcategory: Charts
+  license: paid for commercial use (free for some non-commercial use)
+  cost: paid
+  install: npm i highcharts
+  verified: false
+  note: 'Free option: Apache ECharts or Chart.js.'
+  search: Highcharts JavaScript charts license
+  npm: highcharts
+  license_url: https://www.highcharts.com/license
+  problems:
+  - license says 'paid for commercial use (free for some non-commercial use)' but npm_license is https://www.highcharts.com/license
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    npm_license: https://www.highcharts.com/license
+    npm_modified: '2026-11-30'
+    npm_weekly: 3857651
+- name: awesome-dataviz
+  url: https://awesome.ecosyste.ms/projects/github.com%2Fhal9ai%2Fawesome-dataviz
+  branch: dataviz
+  subcategory: Charts
+  license: list
+  cost: free
+  last_commit: '2026-11-11'
+  verified: false
+  search: hal9ai awesome-dataviz
+  repo: hal9ai/awesome-dataviz
+  problems:
+  - link returned 402
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 402
+    stars: 4476
+    pushed: '2026-11-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Mapbox GL JS
+  url: https://github.com/mapbox/mapbox-gl-js
+  branch: dataviz
+  subcategory: Maps
+  license: proprietary (Mapbox terms); needs a Mapbox account and token, billed by usage
+  cost: paid
+  install: npm i mapbox-gl
+  last_commit: '2026-12-10'
+  verified: false
+  note: 'Free option: MapLibre GL JS with OpenFreeMap or Protomaps.'
+  search: Mapbox GL JS pricing
+  repo: mapbox/mapbox-gl-js
+  npm: mapbox-gl
+  problems:
+  - license says 'proprietary (Mapbox terms); needs a Mapbox account and token, billed by usage' but npm_license is SEE LICENSE IN LICENSE.txt
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 12519
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.txt
+    npm_modified: '2026-12-10'
+    npm_weekly: 6553867
+  never_copy: true
+- name: Handsontable
+  url: https://handsontable.com/
+  branch: dataviz
+  subcategory: Tables and grids
+  license: paid for commercial use (free non-commercial license)
+  cost: paid
+  install: npm i handsontable
+  last_commit: '2026-12-11'
+  verified: false
+  note: 'Free option: AG Grid Community or react-data-grid.'
+  search: Handsontable spreadsheet grid license
+  repo: handsontable/handsontable
+  npm: handsontable
+  problems:
+  - license says 'paid for commercial use (free non-commercial license)' but npm_license is SEE LICENSE IN LICENSE.txt
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 22083
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.txt
+    npm_modified: '2026-12-10'
+    npm_weekly: 385973
+  never_copy: true

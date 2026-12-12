@@ -1,0 +1,4019 @@
+branch: frameworks
+title: Frameworks and app platforms
+intro: Web, mobile, desktop and game frameworks, build tools, styling, state and forms.
+entries:
+- name: Next.js
+  url: https://nextjs.org
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npx create-next-app@latest
+  last_commit: '2026-11-27'
+  verified: true
+  pick_first: true
+  search: Next.js React framework
+  repo: vercel/next.js
+  npm: next
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 143756
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: React Router (framework mode, formerly Remix)
+  url: https://reactrouter.com
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npx create-react-router@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a React full-stack app built on web standards (loaders, actions, forms) without Next.js Remix v2 merged into React Router v7; React Router v8 is out.
+  search: React Router framework mode Remix
+  repo: remix-run/react-router
+  npm: react-router
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 56653
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: SvelteKit
+  url: https://svelte.dev
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npx sv create
+  last_commit: '2026-11-27'
+  verified: true
+  note: You prefer Svelte over React and want routing, SSR and adapters in one package
+  search: SvelteKit Svelte app framework
+  repo: sveltejs/kit
+  npm: '@sveltejs/kit'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 20932
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: Nuxt
+  url: https://nuxt.com
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm create nuxt@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: The project uses Vue and needs SSR, file routing and modules
+  search: Nuxt Vue framework
+  repo: nuxt/nuxt
+  npm: nuxt
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 61121
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: TanStack Start
+  url: https://tanstack.com/start
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm create @tanstack/start@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want type-safe routing from TanStack Router plus server functions, on Vite
+  search: TanStack Start full-stack React framework
+  repo: TanStack/router
+  npm: '@tanstack/react-start'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 15381
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: Qwik
+  url: https://qwik.dev/
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm create qwik@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need very little JavaScript sent on first load (resumability instead of hydration)
+  search: Qwik resumable framework
+  repo: QwikDev/qwik
+  npm: '@builder.io/qwik'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 22075
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-09'
+    npm_error: 429
+- name: Angular
+  url: https://angular.dev
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npx @angular/cli new my-app
+  last_commit: '2026-11-25'
+  verified: true
+  note: The team wants a full, opinionated framework with DI, forms and router built in
+  search: Angular framework angular.dev
+  repo: angular/angular
+  npm: '@angular/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 101605
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-18'
+    npm_error: 429
+- name: awesome-nextjs
+  url: https://github.com/unicodeveloper/awesome-nextjs
+  branch: frameworks
+  subcategory: Web frameworks
+  license: list
+  cost: free
+  last_commit: '2026-11-02'
+  verified: false
+  search: awesome-nextjs list
+  repo: unicodeveloper/awesome-nextjs
+  license_url: https://github.com/unicodeveloper/awesome-nextjs
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 11107
+    pushed: '2026-11-02'
+    archived: false
+    gh_license: null
+- name: Astro
+  url: https://astro.build
+  branch: frameworks
+  subcategory: Static and content sites
+  license: MIT
+  cost: free
+  install: npm create astro@latest
+  last_commit: '2026-11-27'
+  verified: true
+  pick_first: true
+  search: Astro web framework content sites
+  repo: withastro/astro
+  npm: astro
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 64268
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-18'
+    npm_error: 429
+- name: Starlight
+  url: https://starlight.astro.build
+  branch: frameworks
+  subcategory: Static and content sites
+  license: MIT
+  cost: free
+  install: npm create astro@latest -- --template starlight
+  last_commit: '2026-11-27'
+  verified: true
+  note: You are building a documentation site and want Astro underneath
+  search: Starlight Astro documentation theme
+  repo: withastro/starlight
+  npm: '@astrojs/starlight'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 9667
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: VitePress
+  url: https://vitepress.dev/
+  branch: frameworks
+  subcategory: Static and content sites
+  license: MIT
+  cost: free
+  install: npm add -D vitepress
+  last_commit: '2026-11-12'
+  verified: true
+  note: You want a fast Markdown docs site with Vue components
+  search: VitePress static site generator
+  repo: vuejs/vitepress
+  npm: vitepress
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 18534
+    pushed: '2026-11-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-25'
+    npm_error: 429
+- name: Docusaurus
+  url: https://docusaurus.io/
+  branch: frameworks
+  subcategory: Static and content sites
+  license: MIT
+  cost: free
+  install: npx create-docusaurus@latest my-website classic
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a React docs site with versioning, i18n and a blog built in
+  search: Docusaurus documentation site generator
+  repo: facebook/docusaurus
+  npm: '@docusaurus/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 66818
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Eleventy (Build Awesome)
+  url: https://www.11ty.dev/
+  branch: frameworks
+  subcategory: Static and content sites
+  license: MIT
+  cost: free
+  install: npm i -D @11ty/eleventy
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a plain, template-based static site with no client framework Eleventy is being renamed Build Awesome (v4); npm still lists @11ty/eleventy, repo field points to 11ty/buildawesome (11ty/eleventy
+    redirects).
+  search: Eleventy 11ty Build Awesome static site generator
+  repo: 11ty/buildawesome
+  npm: '@11ty/eleventy'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 20064
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: Hugo
+  url: https://gohugo.io/
+  branch: frameworks
+  subcategory: Static and content sites
+  license: Apache-2.0
+  cost: free
+  install: prebuilt binary or package manager (brew install hugo); not on npm
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a single binary that builds large Markdown sites very fast, no Node needed
+  search: Hugo static site generator Go
+  repo: gohugoio/hugo
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 90581
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+- name: Vite
+  url: https://vite.dev
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm create vite@latest
+  last_commit: '2026-11-27'
+  verified: true
+  pick_first: true
+  search: Vite frontend build tool
+  repo: vitejs/vite
+  npm: vite
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 84155
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Rspack
+  url: https://rspack.rs
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm create rsbuild@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: You are moving off webpack and want its config and loaders with a faster Rust core
+  search: Rspack Rust webpack-compatible bundler
+  repo: web-infra-dev/rspack
+  npm: '@rspack/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 13003
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: esbuild
+  url: https://esbuild.github.io/
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D esbuild
+  last_commit: '2026-08-09'
+  verified: true
+  note: You need a small, very fast bundler or transpiler for libraries, scripts or CLIs
+  search: esbuild JavaScript bundler
+  repo: evanw/esbuild
+  npm: esbuild
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 40200
+    pushed: '2026-08-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-08'
+    npm_error: 429
+- name: Bun
+  url: https://bun.com
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: curl -fsSL https://bun.sh/install | bash (or npm i -g bun)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want one tool for runtime, package manager, bundler and test runner the npm package installs the Bun binary; the main install is the shell script.
+  search: Bun JavaScript runtime bundler
+  repo: oven-sh/bun
+  npm: bun
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 96997
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Turbopack
+  url: https://nextjs.org/docs/app/api-reference/turbopack
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: built into next (next dev / next build); no separate package
+  last_commit: '2026-11-27'
+  verified: true
+  note: You are on Next.js; it is the Next.js bundler and is not used on its own repo is shared with Next.js, so its stars and activity are Next.js's.
+  search: Turbopack Next.js bundler
+  repo: vercel/next.js
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 143756
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Tailwind CSS
+  url: https://tailwindcss.com
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i tailwindcss @tailwindcss/vite
+  last_commit: '2026-11-27'
+  verified: true
+  pick_first: true
+  search: Tailwind CSS utility-first framework
+  repo: tailwindlabs/tailwindcss
+  npm: tailwindcss
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 98874
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: vanilla-extract
+  url: https://vanilla-extract.style/
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i @vanilla-extract/css
+  last_commit: '2026-11-25'
+  verified: true
+  note: You want type-safe styles written in TypeScript that compile to static CSS
+  search: vanilla-extract zero-runtime CSS in TypeScript
+  repo: vanilla-extract-css/vanilla-extract
+  npm: '@vanilla-extract/css'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 10457
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-08'
+    npm_error: 429
+- name: Panda CSS
+  url: https://panda-css.com
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i -D @pandacss/dev
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want CSS-in-JS syntax and design tokens with no runtime cost
+  search: Panda CSS build-time CSS-in-JS
+  repo: chakra-ui/panda
+  npm: '@pandacss/dev'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 6261
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: UnoCSS
+  url: https://unocss.dev
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i -D unocss
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want a Tailwind-like utility setup that is fully configurable through presets
+  search: UnoCSS atomic CSS engine
+  repo: unocss/unocss
+  npm: unocss
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 18994
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-13'
+    npm_error: 429
+- name: Open Props
+  url: https://open-props.style/
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i open-props
+  last_commit: '2026-10-11'
+  verified: true
+  note: You want ready design tokens as CSS variables on top of plain CSS
+  search: Open Props CSS custom properties
+  repo: argyleink/open-props
+  npm: open-props
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5588
+    pushed: '2026-10-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-01-31'
+    npm_error: 429
+- name: TanStack Query
+  url: https://tanstack.com/query
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i @tanstack/react-query
+  last_commit: '2026-11-27'
+  verified: true
+  pick_first: true
+  search: TanStack Query React Query server state
+  repo: TanStack/query
+  npm: '@tanstack/react-query'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 50683
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Zustand
+  url: https://zustand.docs.pmnd.rs/
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i zustand
+  last_commit: '2026-11-23'
+  verified: true
+  note: You need a small global client-state store with hooks and little boilerplate
+  search: Zustand React state management
+  repo: pmndrs/zustand
+  npm: zustand
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 59038
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-06'
+    npm_error: 429
+- name: Jotai
+  url: https://jotai.org/
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i jotai
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want state split into small atoms that components subscribe to one by one
+  search: Jotai atomic state React
+  repo: pmndrs/jotai
+  npm: jotai
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 21363
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-09'
+    npm_error: 429
+- name: SWR
+  url: https://swr.vercel.app
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i swr
+  last_commit: '2026-10-16'
+  verified: true
+  note: You want a lighter fetch-and-cache hook than TanStack Query
+  search: SWR React hooks data fetching
+  repo: vercel/swr
+  npm: swr
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 32494
+    pushed: '2026-10-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-22'
+    npm_error: 429
+- name: Redux Toolkit
+  url: https://redux-toolkit.js.org
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i @reduxjs/toolkit react-redux
+  last_commit: '2026-11-26'
+  verified: true
+  note: The app is large, already uses Redux, or needs strict, traceable state changes
+  search: Redux Toolkit RTK Query
+  repo: reduxjs/redux-toolkit
+  npm: '@reduxjs/toolkit'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 11250
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-18'
+    npm_error: 429
+- name: tRPC
+  url: https://trpc.io
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i @trpc/server @trpc/client
+  last_commit: '2026-11-27'
+  verified: true
+  note: Client and server are both TypeScript and you want typed API calls without a schema file
+  search: tRPC end-to-end typesafe APIs
+  repo: trpc/trpc
+  npm: '@trpc/server'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 40895
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: awesome-react
+  url: https://github.com/enaqx/awesome-react
+  branch: frameworks
+  subcategory: State and data fetching
+  license: list
+  cost: free
+  last_commit: '2026-09-04'
+  verified: false
+  search: enaqx awesome-react
+  repo: enaqx/awesome-react
+  license_url: https://github.com/enaqx/awesome-react
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 75423
+    pushed: '2026-09-04'
+    archived: false
+    gh_license: null
+- name: React Hook Form
+  url: https://react-hook-form.com
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i react-hook-form
+  last_commit: '2026-11-26'
+  verified: true
+  pick_first: true
+  search: React Hook Form
+  repo: react-hook-form/react-hook-form
+  npm: react-hook-form
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 44930
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-21'
+    npm_error: 429
+- name: Zod
+  url: https://zod.dev
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i zod
+  last_commit: '2026-11-22'
+  verified: true
+  note: You need a schema for validation and TypeScript types from one source (pairs with any form library)
+  search: Zod TypeScript schema validation
+  repo: colinhacks/zod
+  npm: zod
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 44471
+    pushed: '2026-11-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-12'
+    npm_error: 429
+- name: Valibot
+  url: https://valibot.dev
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i valibot
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want Zod-style schemas with a smaller bundle through tree-shaking
+  search: Valibot modular schema library
+  repo: open-circle/valibot
+  npm: valibot
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 9110
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-09'
+    npm_error: 429
+- name: TanStack Form
+  url: https://tanstack.com/form
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i @tanstack/react-form
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want fully typed form state that also works in Vue, Solid, Svelte and Angular
+  search: TanStack Form type-safe forms
+  repo: TanStack/form
+  npm: '@tanstack/react-form'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 6774
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Conform
+  url: https://conform.guide
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i @conform-to/react @conform-to/zod
+  last_commit: '2026-11-15'
+  verified: true
+  note: You use server actions (React Router, Next.js) and want forms that work before JavaScript loads
+  search: Conform progressive enhancement forms
+  repo: edmundhung/conform
+  npm: '@conform-to/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2588
+    pushed: '2026-11-15'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-31'
+    npm_error: 429
+- name: Expo
+  url: https://github.com/expo/expo
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npx create-expo-app@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want iOS and Android apps from one React codebase with managed builds and updates
+  pick_first: true
+  search: Expo React Native framework
+  repo: expo/expo
+  npm: expo
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 53830
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: React Native
+  url: https://reactnative.dev/
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm i react-native (usually through Expo)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need the bare React Native runtime without the Expo toolchain
+  search: React Native framework
+  repo: react/react-native
+  npm: react-native
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 127015
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Flutter
+  url: https://flutter.dev/
+  branch: frameworks
+  subcategory: Mobile apps
+  license: BSD-3-Clause
+  cost: free
+  install: download the Flutter SDK
+  last_commit: '2026-11-27'
+  verified: true
+  note: You are fine writing Dart and want one UI toolkit for mobile, web and desktop
+  search: Flutter SDK Dart cross-platform
+  repo: flutter/flutter
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 181538
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Capacitor
+  url: https://capacitorjs.com
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm i @capacitor/core @capacitor/cli
+  last_commit: '2026-11-27'
+  verified: true
+  note: You already have a web app and want to ship it as a native app with access to device APIs
+  search: Capacitor native runtime web apps
+  repo: ionic-team/capacitor
+  npm: '@capacitor/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 17154
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Ionic Framework
+  url: https://ionicframework.com/
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm i @ionic/core (or @ionic/react, @ionic/vue, @ionic/angular)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want mobile-styled UI components on top of Capacitor
+  search: Ionic Framework mobile UI components
+  repo: ionic-team/ionic-framework
+  npm: '@ionic/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 52772
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: vite-plugin-pwa
+  url: https://github.com/vite-pwa/vite-plugin-pwa
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm i -D vite-plugin-pwa
+  last_commit: '2026-10-09'
+  verified: true
+  note: You build with Vite and want the manifest and service worker generated for a PWA
+  search: vite-plugin-pwa service worker manifest
+  repo: vite-pwa/vite-plugin-pwa
+  npm: vite-plugin-pwa
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4317
+    pushed: '2026-10-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-03'
+    npm_error: 429
+- name: RevenueCat
+  url: https://www.revenuecat.com/pricing/
+  branch: frameworks
+  subcategory: Mobile apps
+  license: SDK MIT; service free up to $2,500 monthly tracked revenue, then 1%
+  cost: paid
+  install: npm i react-native-purchases
+  last_commit: '2026-11-27'
+  verified: true
+  note: 'Free option: use StoreKit and Google Play Billing directly.'
+  search: RevenueCat in-app purchases subscriptions
+  repo: revenuecat/react-native-purchases
+  npm: react-native-purchases
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1249
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Tauri
+  url: https://github.com/tauri-apps/tauri
+  branch: frameworks
+  subcategory: Desktop apps
+  license: Apache-2.0 OR MIT
+  cost: free
+  install: npm create tauri-app@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want small, fast desktop apps with a web frontend and a Rust backend
+  pick_first: true
+  search: Tauri desktop apps Rust web frontend
+  repo: tauri-apps/tauri
+  npm: '@tauri-apps/cli'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 113262
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0 OR MIT
+    npm_modified: '2026-11-18'
+    npm_error: 429
+- name: Electron
+  url: https://github.com/electron/electron
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  install: npm i -D electron
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a Node.js backend and the same Chromium engine on every OS, and app size matters less
+  search: Electron desktop apps JavaScript
+  repo: electron/electron
+  npm: electron
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 124152
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Wails
+  url: https://wails.io
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  install: go install github.com/wailsapp/wails/v2/cmd/wails@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: Your backend is in Go and you want a web frontend in a native window
+  search: Wails Go desktop apps
+  repo: wailsapp/wails
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 37219
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Neutralinojs
+  url: https://neutralino.js.org/docs/cli/neu-cli
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  install: npm i -g @neutralinojs/neu
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a very light desktop wrapper for a plain web app with no Rust or Go repo listed is the CLI; the framework repo was not checked
+  search: Neutralinojs lightweight desktop apps
+  repo: neutralinojs/neutralinojs-cli
+  npm: '@neutralinojs/neu'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 118
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-06'
+    npm_error: 429
+- name: electron-builder
+  url: https://www.electron.build/
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  install: npm i -D electron-builder
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need installers, code signing and auto-update for an Electron app
+  search: electron-builder package Electron app
+  repo: electron-userland/electron-builder
+  npm: electron-builder
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 14729
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-21'
+    npm_error: 429
+- name: Electron Forge
+  url: https://github.com/electron/forge
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  install: npx create-electron-app@latest
+  last_commit: '2026-11-13'
+  verified: true
+  note: You want the Electron team's own tool to scaffold, package and publish
+  search: Electron Forge build package publish
+  repo: electron/forge
+  npm: '@electron-forge/cli'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7176
+    pushed: '2026-11-13'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-29'
+    npm_error: 429
+- name: awesome-tauri
+  url: https://github.com/tauri-apps/awesome-tauri
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  last_commit: '2026-11-26'
+  verified: true
+  search: awesome-tauri list
+  repo: tauri-apps/awesome-tauri
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8196
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+- name: WXT
+  url: https://wxt.dev
+  branch: frameworks
+  subcategory: Browser extensions
+  license: MIT
+  cost: free
+  install: npx wxt@latest init
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want one Vite-based codebase that builds extensions for Chrome, Firefox, Edge and Safari
+  pick_first: true
+  search: WXT web extension framework
+  repo: wxt-dev/wxt
+  npm: wxt
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 10790
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-26'
+    npm_error: 429
+- name: Plasmo
+  url: https://docs.plasmo.com/
+  branch: frameworks
+  subcategory: Browser extensions
+  license: MIT
+  cost: free
+  install: npm create plasmo
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a React-first extension framework with file-based entry points
+  search: Plasmo browser extension framework
+  repo: PlasmoHQ/plasmo
+  npm: plasmo
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 13271
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-05-17'
+    npm_error: 429
+- name: Godot
+  url: https://godotengine.org
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: download the editor
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want a full 2D/3D engine with an editor, and can export to web, desktop and mobile
+  search: Godot game engine
+  repo: godotengine/godot
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 120950
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+- name: PixiJS
+  url: https://pixijs.com/
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i pixi.js
+  last_commit: '2026-11-27'
+  verified: true
+  note: You only need a fast 2D renderer and will write your own game logic
+  search: PixiJS 2D WebGL renderer
+  repo: pixijs/pixijs
+  npm: pixi.js
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 48931
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: KAPLAY
+  url: https://kaplayjs.com/
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i kaplay
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want a small, beginner-friendly API for quick 2D games and jams community fork that continues Kaboom.js
+  search: KAPLAY game library (Kaboom successor)
+  repo: kaplayjs/kaplay
+  npm: kaplay
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1851
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-05-12'
+    npm_error: 429
+- name: Excalibur.js
+  url: https://github.com/excaliburjs/Excalibur
+  branch: frameworks
+  subcategory: Games
+  license: BSD-2-Clause
+  cost: free
+  install: npm i excalibur
+  last_commit: '2026-11-25'
+  verified: true
+  note: You want a 2D engine written in TypeScript with types throughout
+  search: Excalibur.js TypeScript game engine
+  repo: excaliburjs/Excalibur
+  npm: excalibur
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2389
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: BSD-2-Clause
+    npm_license: BSD-2-Clause
+    npm_modified: '2026-11-13'
+    npm_error: 429
+- name: Colyseus
+  url: https://colyseus.io/
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm create colyseus-app@latest
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need an authoritative multiplayer server with room and state sync
+  search: Colyseus multiplayer game server Node.js
+  repo: colyseus/colyseus
+  npm: colyseus
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7589
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-07'
+    npm_error: 429
+- name: React
+  url: https://react.dev
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm i react
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Component UI library with hooks and a large ecosystem
+  search: React Web frameworks
+  repo: react/react
+  npm: react
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 252516
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Vue
+  url: https://vuejs.org
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm create vue@latest
+  stack:
+  - vue
+  last_commit: '2026-12-11'
+  verified: true
+  note: Progressive framework with single-file components and reactivity
+  search: Vue Web frameworks
+  repo: vuejs/core
+  npm: vue
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 55224
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-04'
+    npm_error: 429
+- name: SolidJS
+  url: https://solidjs.com
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm i solid-js
+  stack:
+  - solid
+  last_commit: '2026-12-10'
+  verified: true
+  note: Fine-grained reactive UI with JSX and no virtual DOM
+  search: SolidJS Web frameworks
+  repo: solidjs/solid
+  npm: solid-js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 37134
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-06'
+    npm_error: 429
+- name: Preact
+  url: https://preactjs.com
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm i preact
+  stack:
+  - preact
+  last_commit: '2026-12-07'
+  verified: true
+  note: Small React-compatible library with a 3 kB core
+  search: Preact Web frameworks
+  repo: preactjs/preact
+  npm: preact
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 39043
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: Alpine.js
+  url: https://alpinejs.dev
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm i alpinejs
+  stack:
+  - vanilla
+  last_commit: '2026-12-01'
+  verified: true
+  note: Light attribute-based behavior for server-rendered HTML
+  search: Alpine.js Web frameworks
+  repo: alpinejs/alpine
+  npm: alpinejs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 32059
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_error: 429
+- name: htmx
+  url: https://htmx.org
+  branch: frameworks
+  subcategory: Web frameworks
+  license: 0BSD
+  cost: free
+  install: npm i htmx.org
+  stack:
+  - vanilla
+  last_commit: '2026-12-05'
+  verified: true
+  note: HTML attributes for AJAX, SSE and partial page swaps without a JS framework
+  search: htmx Web frameworks
+  repo: bigskysoftware/htmx
+  npm: htmx.org
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 49675
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: 0BSD
+    npm_modified: '2026-11-18'
+    npm_error: 429
+- name: Lit
+  url: https://lit.dev
+  branch: frameworks
+  subcategory: Web frameworks
+  license: BSD-3-Clause
+  cost: free
+  install: npm i lit
+  stack:
+  - web-components
+  last_commit: '2026-12-08'
+  verified: true
+  note: Small base class for building web components
+  search: Lit Web frameworks
+  repo: lit/lit
+  npm: lit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 21925
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: BSD-3-Clause
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-05-14'
+    npm_weekly: 11229981
+- name: Ember.js
+  url: https://emberjs.com
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm init ember-app
+  stack:
+  - ember
+  last_commit: '2026-12-11'
+  verified: true
+  note: Convention-driven framework with stable upgrade path
+  search: Ember.js Web frameworks
+  repo: emberjs/ember.js
+  npm: ember-source
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22568
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 444734
+- name: Mitosis
+  url: https://github.com/BuilderIO/mitosis
+  branch: frameworks
+  subcategory: Web frameworks
+  license: MIT
+  cost: free
+  install: npm i @builder.io/mitosis-cli
+  stack:
+  - react
+  - vue
+  - svelte
+  - solid
+  last_commit: '2026-12-04'
+  verified: true
+  note: Write components once and compile to several frameworks
+  search: Mitosis Web frameworks
+  repo: BuilderIO/mitosis
+  npm: '@builder.io/mitosis'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14502
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Analog
+  url: https://analogjs.org
+  branch: frameworks
+  subcategory: Meta-frameworks
+  license: MIT
+  cost: free
+  install: npm create analog@latest
+  stack:
+  - angular
+  last_commit: '2026-12-10'
+  verified: true
+  note: Full-stack meta-framework for Angular on Vite
+  search: Analog Meta-frameworks
+  repo: analogjs/analog
+  npm: '@analogjs/platform'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3222
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: RedwoodJS
+  url: https://github.com/redwoodjs/redwood
+  branch: frameworks
+  subcategory: Meta-frameworks
+  license: MIT
+  cost: free
+  install: npx create-redwood-app
+  stack:
+  - react
+  - graphql
+  last_commit: '2026-11-07'
+  verified: true
+  note: Full-stack React framework with GraphQL and Prisma conventions
+  search: RedwoodJS Meta-frameworks
+  repo: redwoodjs/redwood
+  npm: '@redwoodjs/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17574
+    pushed: '2026-11-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-03-13'
+    npm_error: 429
+- name: Blitz.js
+  url: https://blitzjs.com
+  branch: frameworks
+  subcategory: Meta-frameworks
+  license: MIT
+  cost: free
+  install: npm i blitz
+  stack:
+  - next
+  - react
+  last_commit: '2025-11-21'
+  verified: false
+  note: Toolkit layered on Next.js with RPC and auth helpers
+  search: Blitz.js Meta-frameworks
+  repo: blitz-js/blitz
+  npm: blitz
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14116
+    pushed: '2025-11-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-09-11'
+    npm_error: 429
+- name: Gatsby
+  url: https://github.com/gatsbyjs/gatsby
+  branch: frameworks
+  subcategory: Meta-frameworks
+  license: MIT
+  cost: free
+  install: npm init gatsby
+  stack:
+  - react
+  - graphql
+  last_commit: '2026-12-09'
+  verified: true
+  note: React static site generator with a GraphQL data layer; slow release pace
+  search: Gatsby Meta-frameworks
+  repo: gatsbyjs/gatsby
+  npm: gatsby
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 55910
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-30'
+    npm_error: 429
+- name: Nextra
+  url: https://github.com/shuding/nextra
+  branch: frameworks
+  subcategory: Static and content sites
+  license: MIT
+  cost: free
+  install: npm i nextra
+  stack:
+  - next
+  last_commit: '2026-07-31'
+  verified: true
+  note: Docs and blog sites on Next.js with MDX
+  search: Nextra Static and content sites
+  repo: shuding/nextra
+  npm: nextra
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13957
+    pushed: '2026-07-31'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-12-04'
+    npm_error: 429
+- name: Fumadocs
+  url: https://fumadocs.dev
+  branch: frameworks
+  subcategory: Static and content sites
+  license: MIT
+  cost: free
+  install: npm create fumadocs-app
+  stack:
+  - next
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Documentation framework with search and MDX content sources
+  search: Fumadocs Static and content sites
+  repo: fuma-nama/fumadocs
+  npm: fumadocs-core
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13816
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: VuePress
+  url: https://github.com/vuejs/vuepress
+  branch: frameworks
+  subcategory: Static and content sites
+  license: MIT
+  cost: free
+  install: npm i vuepress
+  stack:
+  - vue
+  last_commit: '2024-08-07'
+  verified: false
+  note: Vue-powered static site generator for docs
+  search: VuePress Static and content sites
+  repo: vuejs/vuepress
+  npm: vuepress
+  problems:
+  - no updates for 856 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22716
+    pushed: '2024-08-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: React Router
+  url: https://github.com/remix-run/react-router
+  branch: frameworks
+  subcategory: Routing
+  license: MIT
+  cost: free
+  install: npm i react-router
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: Declarative and data routing for React apps
+  search: React Router Routing
+  repo: remix-run/react-router
+  npm: react-router
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 56667
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: TanStack Router
+  url: https://tanstack.com/router
+  branch: frameworks
+  subcategory: Routing
+  license: MIT
+  cost: free
+  install: npm i @tanstack/react-router
+  stack:
+  - react
+  - solid
+  last_commit: '2026-12-10'
+  verified: true
+  note: Type-safe routing with search-param validation
+  search: TanStack Router Routing
+  repo: TanStack/router
+  npm: '@tanstack/react-router'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15513
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: Wouter
+  url: https://github.com/molefrog/wouter
+  branch: frameworks
+  subcategory: Routing
+  license: Unlicense
+  cost: free
+  install: npm i wouter
+  stack:
+  - react
+  - preact
+  last_commit: '2026-11-27'
+  verified: true
+  note: Minimal hook-based router for React and Preact
+  search: Wouter Routing
+  repo: molefrog/wouter
+  npm: wouter
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7922
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Unlicense
+    npm_license: Unlicense
+    npm_modified: '2026-09-30'
+    npm_error: 429
+- name: Vue Router
+  url: https://router.vuejs.org
+  branch: frameworks
+  subcategory: Routing
+  license: MIT
+  cost: free
+  install: npm i vue-router
+  stack:
+  - vue
+  last_commit: '2026-12-10'
+  verified: true
+  note: Official router for Vue with nested routes and guards
+  search: Vue Router Routing
+  repo: vuejs/router
+  npm: vue-router
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4720
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Expo Router
+  url: https://docs.expo.dev/routing/introduction/
+  branch: frameworks
+  subcategory: Routing
+  license: MIT
+  cost: free
+  install: npx expo install expo-router
+  stack:
+  - react-native
+  - expo
+  last_commit: '2026-12-11'
+  verified: true
+  note: File-based routing for native and web Expo apps
+  search: Expo Router Routing
+  repo: expo/expo
+  npm: expo-router
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 54105
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: React Navigation
+  url: https://reactnavigation.org
+  branch: frameworks
+  subcategory: Routing
+  license: MIT
+  cost: free
+  install: npm i @react-navigation/native
+  stack:
+  - react-native
+  last_commit: '2026-12-09'
+  verified: true
+  note: Stack, tab and drawer navigation for React Native
+  search: React Navigation Routing
+  repo: react-navigation/react-navigation
+  npm: '@react-navigation/native'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 24538
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-12-06'
+    npm_weekly: 7539502
+- name: webpack
+  url: https://github.com/webpack/webpack
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D webpack
+  stack:
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Module bundler with a large plugin and loader ecosystem
+  search: webpack Build tools
+  repo: webpack/webpack
+  npm: webpack
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 66042
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: Rollup
+  url: https://rollupjs.org
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D rollup
+  stack:
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: ES module bundler, common for libraries
+  search: Rollup Build tools
+  repo: rollup/rollup
+  npm: rollup
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26313
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Parcel
+  url: https://github.com/parcel-bundler/parcel
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D parcel
+  stack:
+  - javascript
+  last_commit: '2026-12-09'
+  verified: true
+  note: Zero-config bundler with built-in transforms
+  search: Parcel Build tools
+  repo: parcel-bundler/parcel
+  npm: parcel
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 44034
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-29'
+    npm_error: 429
+- name: tsup
+  url: https://tsup.egoist.dev
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D tsup
+  stack:
+  - typescript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Bundle TypeScript libraries with esbuild; no longer actively maintained
+  search: tsup Build tools
+  repo: egoist/tsup
+  npm: tsup
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11460
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-14'
+    npm_error: 429
+- name: tsdown
+  url: https://tsdown.dev
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D tsdown
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Library bundler built on Rolldown, successor in spirit to tsup
+  search: tsdown Build tools
+  repo: rolldown/tsdown
+  npm: tsdown
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4369
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: unbuild
+  url: https://github.com/unjs/unbuild
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D unbuild
+  stack:
+  - typescript
+  last_commit: '2026-12-07'
+  verified: true
+  note: Rollup-based library build system with stubbing for dev
+  search: unbuild Build tools
+  repo: unjs/unbuild
+  npm: unbuild
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2882
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-08-15'
+    npm_error: 429
+- name: Rolldown
+  url: https://rolldown.rs
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D rolldown
+  stack:
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Rust bundler with a Rollup-compatible API, used by Vite
+  search: Rolldown Build tools
+  repo: rolldown/rolldown
+  npm: rolldown
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14243
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Turborepo
+  url: https://turborepo.dev
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm i -D turbo
+  stack:
+  - monorepo
+  last_commit: '2026-12-11'
+  verified: true
+  note: Task runner and cache for JavaScript monorepos
+  search: Turborepo Build tools
+  repo: vercel/turborepo
+  npm: turbo
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31464
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 51814575
+- name: Nx
+  url: https://nx.dev
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npx create-nx-workspace
+  stack:
+  - monorepo
+  last_commit: '2026-12-11'
+  verified: true
+  note: Monorepo build system with task graph and affected commands
+  search: Nx Build tools
+  repo: nrwl/nx
+  npm: nx
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 29527
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: SWC
+  url: https://swc.rs
+  branch: frameworks
+  subcategory: Build tools
+  license: Apache-2.0
+  cost: free
+  install: npm i -D @swc/core
+  stack:
+  - javascript
+  - typescript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Rust compiler for TypeScript and JavaScript transforms
+  search: SWC Build tools
+  repo: swc-project/swc
+  npm: '@swc/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 34226
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: Rsbuild
+  url: https://rsbuild.rs
+  branch: frameworks
+  subcategory: Build tools
+  license: MIT
+  cost: free
+  install: npm create rsbuild@latest
+  stack:
+  - react
+  - vue
+  - svelte
+  last_commit: '2026-12-11'
+  verified: true
+  note: Rspack-based build tool with webpack-compatible plugins
+  search: Rsbuild Build tools
+  repo: web-infra-dev/rsbuild
+  npm: '@rsbuild/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3429
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Vitest
+  url: https://vitest.dev
+  branch: frameworks
+  subcategory: Testing
+  license: MIT
+  cost: free
+  install: npm i -D vitest
+  stack:
+  - vite
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Vite-native unit test runner with a Jest-compatible API
+  search: Vitest Testing
+  repo: vitest-dev/vitest
+  npm: vitest
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17735
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Jest
+  url: https://jestjs.io
+  branch: frameworks
+  subcategory: Testing
+  license: MIT
+  cost: free
+  install: npm i -D jest
+  stack:
+  - javascript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Unit test runner with mocking and snapshots
+  search: Jest Testing
+  repo: jestjs/jest
+  npm: jest
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 45487
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-18'
+    npm_error: 429
+- name: Cypress
+  url: https://cypress.io
+  branch: frameworks
+  subcategory: Testing
+  license: MIT
+  cost: free
+  install: npm i -D cypress
+  stack:
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Browser-based end-to-end and component testing
+  search: Cypress Testing
+  repo: cypress-io/cypress
+  npm: cypress
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 51082
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Testing Library
+  url: https://github.com/testing-library/react-testing-library
+  branch: frameworks
+  subcategory: Testing
+  license: MIT
+  cost: free
+  install: npm i -D @testing-library/react
+  stack:
+  - react
+  last_commit: '2026-08-27'
+  verified: true
+  note: Test components by user-facing queries
+  search: Testing Library Testing
+  repo: testing-library/react-testing-library
+  npm: '@testing-library/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 19706
+    pushed: '2026-08-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-27'
+    npm_error: 429
+- name: Mock Service Worker
+  url: https://mswjs.io
+  branch: frameworks
+  subcategory: Testing
+  license: MIT
+  cost: free
+  install: npm i -D msw
+  stack:
+  - javascript
+  last_commit: '2026-12-08'
+  verified: true
+  note: Mock HTTP and GraphQL requests at the network layer
+  search: Mock Service Worker Testing
+  repo: mswjs/msw
+  npm: msw
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18386
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_weekly: 39036656
+- name: WebdriverIO
+  url: https://webdriver.io
+  branch: frameworks
+  subcategory: Testing
+  license: MIT
+  cost: free
+  install: npm init wdio@latest
+  stack:
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: WebDriver and BiDi automation for web and mobile tests
+  search: WebdriverIO Testing
+  repo: webdriverio/webdriverio
+  npm: webdriverio
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9899
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-06'
+    npm_weekly: 3677578
+- name: Mocha
+  url: https://mochajs.org
+  branch: frameworks
+  subcategory: Testing
+  license: MIT
+  cost: free
+  install: npm i -D mocha
+  stack:
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Flexible test runner for Node and browsers
+  search: Mocha Testing
+  repo: mochajs/mocha
+  npm: mocha
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22903
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-01'
+    npm_error: 429
+- name: AVA
+  url: https://avajs.dev
+  branch: frameworks
+  subcategory: Testing
+  license: MIT
+  cost: free
+  install: npm i -D ava
+  stack:
+  - javascript
+  last_commit: '2026-11-29'
+  verified: true
+  note: Concurrent Node test runner with minimal API
+  search: AVA Testing
+  repo: avajs/ava
+  npm: ava
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20824
+    pushed: '2026-11-29'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-29'
+    npm_error: 429
+- name: Storybook
+  url: https://storybook.js.org
+  branch: frameworks
+  subcategory: Component tooling
+  license: MIT
+  cost: free
+  install: npx storybook@latest init
+  stack:
+  - react
+  - vue
+  - svelte
+  - angular
+  last_commit: '2026-12-10'
+  verified: true
+  note: Develop and document UI components in isolation
+  search: Storybook Component tooling
+  repo: storybookjs/storybook
+  npm: storybook
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 91961
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Histoire
+  url: https://github.com/Akryum/histoire
+  branch: frameworks
+  subcategory: Component tooling
+  license: MIT
+  cost: free
+  install: npm i -D histoire
+  stack:
+  - vue
+  - svelte
+  last_commit: '2026-12-09'
+  verified: true
+  note: Component stories on Vite for Vue and Svelte
+  search: Histoire Component tooling
+  repo: Akryum/histoire
+  npm: histoire
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3603
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: Sass
+  url: https://github.com/sass/dart-sass
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i -D sass
+  stack:
+  - css
+  last_commit: '2026-12-11'
+  verified: true
+  note: Reference implementation of the Sass CSS preprocessor
+  search: Sass Styling
+  repo: sass/dart-sass
+  npm: sass
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4243
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: PostCSS
+  url: https://postcss.org
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i -D postcss
+  stack:
+  - css
+  last_commit: '2026-12-08'
+  verified: true
+  note: CSS transform pipeline with a plugin ecosystem
+  search: PostCSS Styling
+  repo: postcss/postcss
+  npm: postcss
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28976
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Emotion
+  url: https://github.com/emotion-js/emotion
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i @emotion/react
+  stack:
+  - react
+  last_commit: '2026-10-23'
+  verified: true
+  note: CSS-in-JS with object styles and a css prop
+  search: Emotion Styling
+  repo: emotion-js/emotion
+  npm: '@emotion/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18043
+    pushed: '2026-10-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-05-12'
+    npm_error: 429
+- name: styled-components
+  url: https://styled-components.com
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i styled-components
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: Tagged-template CSS-in-JS; project is in maintenance mode
+  search: styled-components Styling
+  repo: styled-components/styled-components
+  npm: styled-components
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 41044
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Linaria
+  url: https://github.com/callstack/linaria
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i @linaria/core
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: Zero-runtime CSS-in-JS extracted at build time
+  search: Linaria Styling
+  repo: callstack/linaria
+  npm: linaria
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12368
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Stitches
+  url: https://stitches.dev
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i @stitches/react
+  stack:
+  - react
+  last_commit: '2025-02-10'
+  verified: false
+  note: Variant-based CSS-in-JS; no longer maintained
+  search: Stitches Styling
+  repo: modulz/stitches
+  npm: '@stitches/react'
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 503
+    stars: 7753
+    pushed: '2025-02-10'
+    archived: true
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-05-21'
+    npm_error: 429
+- name: Twind
+  url: https://twind.style
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i twind
+  stack:
+  - javascript
+  last_commit: '2026-12-06'
+  verified: true
+  note: Tailwind syntax compiled at runtime without a build step
+  search: Twind Styling
+  repo: tw-in-js/twind
+  npm: twind
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3941
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-05-21'
+    npm_error: 429
+- name: Bootstrap
+  url: https://getbootstrap.com
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i bootstrap
+  stack:
+  - css
+  last_commit: '2026-12-10'
+  verified: true
+  note: Component and grid CSS framework
+  search: Bootstrap Styling
+  repo: twbs/bootstrap
+  npm: bootstrap
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 175185
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Bulma
+  url: https://bulma.io
+  branch: frameworks
+  subcategory: Styling
+  license: MIT
+  cost: free
+  install: npm i bulma
+  stack:
+  - css
+  last_commit: '2026-11-24'
+  verified: true
+  note: CSS-only framework based on flexbox, no JavaScript
+  search: Bulma Styling
+  repo: jgthms/bulma
+  npm: bulma
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 50019
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-04-19'
+    npm_error: 429
+- name: Redux
+  url: https://redux.js.org
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i redux
+  stack:
+  - javascript
+  last_commit: '2026-11-24'
+  verified: true
+  note: Predictable state container; use Redux Toolkit for new code
+  search: Redux State and data fetching
+  repo: reduxjs/redux
+  npm: redux
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 61433
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-05-06'
+    npm_error: 429
+- name: MobX
+  url: https://mobx.js.org
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i mobx
+  stack:
+  - react
+  - javascript
+  last_commit: '2026-12-06'
+  verified: true
+  note: Observable state with automatic derivations
+  search: MobX State and data fetching
+  repo: mobxjs/mobx
+  npm: mobx
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28205
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Valtio
+  url: https://github.com/pmndrs/valtio
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i valtio
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Proxy-based mutable state with snapshots
+  search: Valtio State and data fetching
+  repo: pmndrs/valtio
+  npm: valtio
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10252
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-05-01'
+    npm_error: 429
+- name: XState
+  url: https://github.com/statelyai/xstate
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i xstate
+  stack:
+  - javascript
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: State machines and actors for app logic
+  search: XState State and data fetching
+  repo: statelyai/xstate
+  npm: xstate
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 30633
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_weekly: 9766118
+- name: Pinia
+  url: https://pinia.vuejs.org
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i pinia
+  stack:
+  - vue
+  last_commit: '2026-12-08'
+  verified: true
+  note: Official store for Vue
+  search: Pinia State and data fetching
+  repo: vuejs/pinia
+  npm: pinia
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14782
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-14'
+    npm_error: 429
+- name: Nano Stores
+  url: https://github.com/nanostores/nanostores
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i nanostores
+  stack:
+  - react
+  - vue
+  - svelte
+  - solid
+  last_commit: '2026-10-15'
+  verified: true
+  note: Tiny framework-agnostic atomic stores
+  search: Nano Stores State and data fetching
+  repo: nanostores/nanostores
+  npm: nanostores
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7808
+    pushed: '2026-10-15'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-06'
+    npm_error: 429
+- name: TanStack Store
+  url: https://tanstack.com/store
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i @tanstack/store
+  stack:
+  - react
+  - vue
+  - solid
+  last_commit: '2026-12-10'
+  verified: true
+  note: Framework-agnostic reactive store used by TanStack libraries
+  search: TanStack Store State and data fetching
+  repo: TanStack/store
+  npm: '@tanstack/store'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 921
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-22'
+    npm_error: 429
+- name: Apollo Client
+  url: https://www.apollographql.com/docs/react/
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i @apollo/client graphql
+  stack:
+  - react
+  - graphql
+  last_commit: '2026-12-10'
+  verified: true
+  note: GraphQL client with normalized cache
+  search: Apollo Client State and data fetching
+  repo: apollographql/apollo-client
+  npm: '@apollo/client'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 19778
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: urql
+  url: https://formidable.com/open-source/urql/docs/
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i urql graphql
+  stack:
+  - react
+  - graphql
+  last_commit: '2026-12-10'
+  verified: true
+  note: Extensible GraphQL client with exchanges
+  search: urql State and data fetching
+  repo: urql-graphql/urql
+  npm: urql
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8987
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: ky
+  url: https://github.com/sindresorhus/ky
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i ky
+  stack:
+  - javascript
+  last_commit: '2026-12-09'
+  verified: true
+  note: Fetch wrapper with retries and hooks
+  search: ky State and data fetching
+  repo: sindresorhus/ky
+  npm: ky
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17329
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_weekly: 10695506
+- name: Axios
+  url: https://axios-http.com
+  branch: frameworks
+  subcategory: State and data fetching
+  license: MIT
+  cost: free
+  install: npm i axios
+  stack:
+  - javascript
+  last_commit: '2026-12-08'
+  verified: true
+  note: Promise-based HTTP client for browser and Node
+  search: Axios State and data fetching
+  repo: axios/axios
+  npm: axios
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 109468
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: Formik
+  url: https://formik.org
+  branch: frameworks
+  subcategory: Forms and validation
+  license: Apache-2.0
+  cost: free
+  install: npm i formik
+  stack:
+  - react
+  last_commit: '2025-11-10'
+  verified: false
+  note: React form state manager; low maintenance activity
+  search: Formik Forms and validation
+  repo: jaredpalmer/formik
+  npm: formik
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 34298
+    pushed: '2025-11-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2025-11-10'
+    npm_error: 429
+- name: Final Form
+  url: https://github.com/final-form/final-form
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i final-form
+  stack:
+  - javascript
+  last_commit: '2026-05-30'
+  verified: true
+  note: Framework-agnostic form state; React Final Form wraps it
+  search: Final Form Forms and validation
+  repo: final-form/final-form
+  npm: final-form
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3046
+    pushed: '2026-05-30'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-05-05'
+    npm_error: 429
+- name: Yup
+  url: https://github.com/jquense/yup
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i yup
+  stack:
+  - javascript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Schema validation with type inference
+  search: Yup Forms and validation
+  repo: jquense/yup
+  npm: yup
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 23647
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-09-21'
+    npm_error: 429
+- name: Joi
+  url: https://github.com/hapijs/joi
+  branch: frameworks
+  subcategory: Forms and validation
+  license: BSD-3-Clause
+  cost: free
+  install: npm i joi
+  stack:
+  - node
+  last_commit: '2026-11-04'
+  verified: true
+  note: Object schema validation from the hapi project
+  search: Joi Forms and validation
+  repo: hapijs/joi
+  npm: joi
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 21163
+    pushed: '2026-11-04'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-11-04'
+    npm_error: 429
+- name: Ajv
+  url: https://ajv.js.org
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i ajv
+  stack:
+  - javascript
+  last_commit: '2026-09-06'
+  verified: true
+  note: JSON Schema validator that compiles schemas to functions
+  search: Ajv Forms and validation
+  repo: ajv-validator/ajv
+  npm: ajv
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14900
+    pushed: '2026-09-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-24'
+    npm_error: 429
+- name: ArkType
+  url: https://arktype.io
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i arktype
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Validation with TypeScript-like type syntax
+  search: ArkType Forms and validation
+  repo: arktypeio/arktype
+  npm: arktype
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7929
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Superstruct
+  url: https://github.com/ianstormtaylor/superstruct
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i superstruct
+  stack:
+  - typescript
+  last_commit: '2024-10-01'
+  verified: false
+  note: Composable data validation structs
+  search: Superstruct Forms and validation
+  repo: ianstormtaylor/superstruct
+  npm: superstruct
+  problems:
+  - no updates for 801 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7121
+    pushed: '2024-10-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-07-27'
+    npm_error: 429
+- name: VeeValidate
+  url: https://vee-validate.logaretm.com
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i vee-validate
+  stack:
+  - vue
+  last_commit: '2026-03-04'
+  verified: true
+  note: Form validation for Vue with composables
+  search: VeeValidate Forms and validation
+  repo: logaretm/vee-validate
+  npm: vee-validate
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11251
+    pushed: '2026-03-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-03-04'
+    npm_error: 429
+- name: Vuelidate
+  url: https://github.com/vuelidate/vuelidate
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i @vuelidate/core
+  stack:
+  - vue
+  last_commit: '2025-06-10'
+  verified: false
+  note: Model-based validation for Vue
+  search: Vuelidate Forms and validation
+  repo: vuelidate/vuelidate
+  npm: '@vuelidate/core'
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6857
+    pushed: '2025-06-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-06-29'
+    npm_error: 429
+- name: Felte
+  url: https://felte.dev
+  branch: frameworks
+  subcategory: Forms and validation
+  license: MIT
+  cost: free
+  install: npm i felte
+  stack:
+  - svelte
+  - solid
+  last_commit: '2024-11-05'
+  verified: false
+  note: Form library for Svelte and Solid
+  search: Felte Forms and validation
+  repo: pablo-abc/felte
+  npm: '@felte/core'
+  problems:
+  - no updates for 766 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1088
+    pushed: '2024-11-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-10-29'
+    npm_error: 429
+- name: NativeScript
+  url: https://nativescript.org
+  branch: frameworks
+  subcategory: Mobile apps
+  license: Apache-2.0
+  cost: free
+  install: npm i -g nativescript
+  stack:
+  - javascript
+  - typescript
+  last_commit: '2026-12-10'
+  verified: false
+  note: Native iOS and Android apps with direct platform API access
+  search: NativeScript Mobile apps
+  repo: NativeScript/NativeScript
+  npm: '@nativescript/core'
+  problems:
+  - license says 'Apache-2.0' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 25716
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_weekly: 37775
+- name: React Native Web
+  url: https://github.com/necolas/react-native-web
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm i react-native-web
+  stack:
+  - react-native
+  last_commit: '2026-12-10'
+  verified: true
+  note: Run React Native components in the browser
+  search: React Native Web Mobile apps
+  repo: necolas/react-native-web
+  npm: react-native-web
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22174
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: NativeWind
+  url: https://nativewind.dev
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm i nativewind
+  stack:
+  - react-native
+  - tailwind
+  last_commit: '2026-12-10'
+  verified: true
+  note: Tailwind classes for React Native
+  search: NativeWind Mobile apps
+  repo: nativewind/nativewind
+  npm: nativewind
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8133
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: React Native Reanimated
+  url: https://docs.swmansion.com/react-native-reanimated
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npx expo install react-native-reanimated
+  stack:
+  - react-native
+  last_commit: '2026-12-10'
+  verified: true
+  note: UI-thread animations for React Native
+  search: React Native Reanimated Mobile apps
+  repo: software-mansion/react-native-reanimated
+  npm: react-native-reanimated
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11135
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: React Native Paper
+  url: https://callstack.github.io/react-native-paper
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm i react-native-paper
+  stack:
+  - react-native
+  last_commit: '2026-12-06'
+  verified: true
+  note: Material Design components for React Native
+  search: React Native Paper Mobile apps
+  repo: callstack/react-native-paper
+  npm: react-native-paper
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14513
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: Tamagui
+  url: https://github.com/tamagui/tamagui
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm create tamagui@latest
+  stack:
+  - react-native
+  - react
+  last_commit: '2026-12-07'
+  verified: true
+  note: Cross-platform UI kit with an optimizing compiler
+  search: Tamagui Mobile apps
+  repo: tamagui/tamagui
+  npm: tamagui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14339
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-17'
+    npm_error: 429
+- name: FlashList
+  url: https://shopify.github.io/flash-list/
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npx expo install @shopify/flash-list
+  stack:
+  - react-native
+  last_commit: '2026-10-01'
+  verified: true
+  note: Recycling list component for React Native
+  search: FlashList Mobile apps
+  repo: Shopify/flash-list
+  npm: '@shopify/flash-list'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7260
+    pushed: '2026-10-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-18'
+    npm_error: 429
+- name: React Native Skia
+  url: https://github.com/Shopify/react-native-skia
+  branch: frameworks
+  subcategory: Mobile apps
+  license: MIT
+  cost: free
+  install: npm i @shopify/react-native-skia
+  stack:
+  - react-native
+  last_commit: '2026-12-09'
+  verified: true
+  note: 2D graphics with Skia in React Native
+  search: React Native Skia Mobile apps
+  repo: Shopify/react-native-skia
+  npm: '@shopify/react-native-skia'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8810
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-18'
+    npm_weekly: 2890915
+- name: electron-vite
+  url: https://electron-vite.org
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  install: npm create @quick-start/electron@latest
+  stack:
+  - electron
+  - vite
+  last_commit: '2026-10-14'
+  verified: true
+  note: Vite-based build tooling for Electron
+  search: electron-vite Desktop apps
+  repo: alex8088/electron-vite
+  npm: electron-vite
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5654
+    pushed: '2026-10-14'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-14'
+    npm_error: 429
+- name: NW.js
+  url: https://github.com/nwjs/npm-installer
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  install: npm i nw
+  stack:
+  - javascript
+  last_commit: '2026-11-29'
+  verified: true
+  note: Desktop apps with Node and Chromium; npm installer package
+  search: NW.js Desktop apps
+  repo: nwjs/npm-installer
+  npm: nw
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 168
+    pushed: '2026-11-29'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-29'
+    npm_error: 429
+- name: electron-updater
+  url: https://github.com/electron-userland/electron-builder
+  branch: frameworks
+  subcategory: Desktop apps
+  license: MIT
+  cost: free
+  install: npm i electron-updater
+  stack:
+  - electron
+  last_commit: '2026-12-11'
+  verified: true
+  note: Auto-update module from the electron-builder repo
+  search: electron-updater Desktop apps
+  repo: electron-userland/electron-builder
+  npm: electron-updater
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14737
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-06'
+    npm_error: 429
+- name: Extension.js
+  url: https://extension.js.org
+  branch: frameworks
+  subcategory: Browser extensions
+  license: MIT
+  cost: free
+  install: npx extension create
+  stack:
+  - javascript
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Zero-config tooling for cross-browser extensions
+  search: Extension.js Browser extensions
+  repo: extension-js/extension.js
+  npm: extension
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5228
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: vite-plugin-web-extension
+  url: https://vite-plugin-web-extension.aklinker1.io
+  branch: frameworks
+  subcategory: Browser extensions
+  license: MIT
+  cost: free
+  install: npm i -D vite-plugin-web-extension
+  stack:
+  - vite
+  last_commit: '2026-04-06'
+  verified: true
+  note: Build web extensions from a manifest with Vite
+  search: vite-plugin-web-extension Browser extensions
+  repo: aklinker1/vite-plugin-web-extension
+  npm: vite-plugin-web-extension
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 848
+    pushed: '2026-04-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-06'
+    npm_error: 429
+- name: webextension-polyfill
+  url: https://github.com/mozilla/webextension-polyfill
+  branch: frameworks
+  subcategory: Browser extensions
+  license: MPL-2.0
+  cost: free
+  install: npm i webextension-polyfill
+  stack:
+  - javascript
+  last_commit: '2026-07-30'
+  verified: false
+  note: Promise-based browser namespace for Chrome and Firefox
+  search: webextension-polyfill Browser extensions
+  repo: mozilla/webextension-polyfill
+  npm: webextension-polyfill
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3072
+    pushed: '2026-07-30'
+    archived: true
+    gh_license: MPL-2.0
+    npm_license: MPL-2.0
+    npm_modified: '2024-05-14'
+    npm_error: 429
+- name: webext-bridge
+  url: https://github.com/zikaari/webext-bridge
+  branch: frameworks
+  subcategory: Browser extensions
+  license: MIT
+  cost: free
+  install: npm i webext-bridge
+  stack:
+  - javascript
+  last_commit: '2026-11-29'
+  verified: true
+  note: Messaging between extension contexts
+  search: webext-bridge Browser extensions
+  repo: zikaari/webext-bridge
+  npm: webext-bridge
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 718
+    pushed: '2026-11-29'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-02-20'
+    npm_error: 429
+- name: Phaser
+  url: https://phaser.io
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i phaser
+  stack:
+  - javascript
+  - typescript
+  last_commit: '2026-12-10'
+  verified: false
+  note: 2D HTML5 game framework with Canvas and WebGL
+  search: Phaser Games
+  repo: phaserjs/phaser
+  npm: phaser
+  problems:
+  - link returned 403
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    stars: 41014
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: melonJS
+  url: https://www.melonjs.org
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i melonjs
+  stack:
+  - javascript
+  last_commit: '2026-12-09'
+  verified: true
+  note: Lightweight 2D HTML5 game engine
+  search: melonJS Games
+  repo: melonjs/melonJS
+  npm: melonjs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6554
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: Matter.js
+  url: https://brm.io/matter-js/
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i matter-js
+  stack:
+  - javascript
+  last_commit: '2026-09-30'
+  verified: true
+  note: 2D rigid body physics engine
+  search: Matter.js Games
+  repo: liabru/matter-js
+  npm: matter-js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18757
+    pushed: '2026-09-30'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-06-23'
+    npm_error: 429
+- name: Planck.js
+  url: https://github.com/piqnt/planck.js
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i planck
+  stack:
+  - javascript
+  last_commit: '2026-11-14'
+  verified: true
+  note: Box2D rewrite for JavaScript
+  search: Planck.js Games
+  repo: piqnt/planck.js
+  npm: planck
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5329
+    pushed: '2026-11-14'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-12'
+    npm_error: 429
+- name: cannon-es
+  url: https://github.com/pmndrs/cannon-es
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i cannon-es
+  stack:
+  - three
+  last_commit: '2024-01-06'
+  verified: false
+  note: 3D physics engine for the web
+  search: cannon-es Games
+  repo: pmndrs/cannon-es
+  npm: cannon-es
+  problems:
+  - no updates for 1070 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2099
+    pushed: '2024-01-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-08-12'
+    npm_error: 429
+- name: boardgame.io
+  url: https://github.com/boardgameio/boardgame.io
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i boardgame.io
+  stack:
+  - react
+  - javascript
+  last_commit: '2026-10-30'
+  verified: true
+  note: Turn-based game state and multiplayer framework
+  search: boardgame.io Games
+  repo: boardgameio/boardgame.io
+  npm: boardgame.io
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12508
+    pushed: '2026-10-30'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-02'
+    npm_error: 429
+- name: miniplex
+  url: https://github.com/hmans/miniplex
+  branch: frameworks
+  subcategory: Games
+  license: MIT
+  cost: free
+  install: npm i miniplex
+  stack:
+  - react
+  - typescript
+  last_commit: '2026-04-05'
+  verified: true
+  note: Entity component system for game logic
+  search: miniplex Games
+  repo: hmans/miniplex
+  npm: miniplex
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1072
+    pushed: '2026-04-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-07-16'
+    npm_error: 429
+- name: awesome-sveltekit
+  url: https://github.com/janosh/awesome-sveltekit
+  branch: frameworks
+  subcategory: Web frameworks
+  license: list
+  cost: free
+  last_commit: '2026-12-07'
+  verified: false
+  search: janosh awesome-sveltekit
+  repo: janosh/awesome-sveltekit
+  license_url: https://github.com/janosh/awesome-sveltekit
+  problems:
+  - license says 'list' but gh_license is MIT
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    stars: 1333
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: awesome-vite
+  url: https://github.com/vitejs/awesome-vite
+  branch: frameworks
+  subcategory: Build tools
+  license: list
+  cost: free
+  last_commit: '2026-02-04'
+  verified: false
+  search: vitejs awesome-vite
+  repo: vitejs/awesome-vite
+  license_url: https://github.com/vitejs/awesome-vite
+  problems:
+  - license says 'list' but gh_license is MIT
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    stars: 17307
+    pushed: '2026-02-04'
+    archived: false
+    gh_license: MIT
+- name: awesome-tailwindcss
+  url: https://github.com/aniftyco/awesome-tailwindcss
+  branch: frameworks
+  subcategory: Styling
+  license: list
+  cost: free
+  last_commit: '2026-12-10'
+  verified: false
+  search: aniftyco awesome-tailwindcss
+  repo: aniftyco/awesome-tailwindcss
+  license_url: https://github.com/aniftyco/awesome-tailwindcss
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    stars: 15242
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: CC0-1.0
+- name: awesome-react-components
+  url: https://github.com/brillout/awesome-react-components
+  branch: frameworks
+  subcategory: Forms and validation
+  license: list
+  cost: free
+  last_commit: '2026-01-26'
+  verified: false
+  search: brillout awesome-react-components forms
+  repo: brillout/awesome-react-components
+  license_url: https://github.com/brillout/awesome-react-components
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    stars: 49070
+    pushed: '2026-01-26'
+    archived: false
+    gh_license: CC0-1.0
+- name: Progressive Web Apps (web.dev)
+  url: https://web.dev/explore/progressive-web-apps
+  branch: frameworks
+  subcategory: Mobile apps
+  license: free docs (Google terms; license not stated on page)
+  cost: free
+  verified: false
+  note: an installable web app is enough and you want to skip app stores
+  search: web.dev progressive web apps guide
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Apple Developer Program
+  url: https://developer.apple.com/programs/
+  branch: frameworks
+  subcategory: Mobile apps
+  license: paid ($99 per year)
+  cost: paid
+  verified: false
+  note: 'Needed to publish on the App Store. Free option: ship as a PWA.'
+  search: Apple Developer Program membership
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Chrome Extensions docs
+  url: https://developer.chrome.com/docs/extensions
+  branch: frameworks
+  subcategory: Browser extensions
+  license: free docs (Google terms; license not stated on page)
+  cost: free
+  verified: false
+  note: you need the Manifest V3 API reference and Chrome Web Store publishing rules
+  search: Chrome for Developers extensions documentation
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: MDN WebExtensions
+  url: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions
+  branch: frameworks
+  subcategory: Browser extensions
+  license: Creative Commons (MDN content; version not checked)
+  cost: free
+  verified: false
+  note: you need cross-browser API docs and Firefox-specific differences
+  search: MDN browser extensions WebExtensions API
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: itch.io
+  url: https://itch.io/developers
+  branch: frameworks
+  subcategory: Games
+  license: free to upload; seller sets the revenue share (not checked)
+  cost: free
+  verified: false
+  note: you want to publish a browser or downloadable game with a page and pay-what-you-want
+  search: itch.io publish indie games
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200

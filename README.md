@@ -59,13 +59,16 @@ It works with any tool that reads `SKILL.md`: Claude Code, Codex, Cursor, Gemini
 
 ## What's inside
 
-| Page | What it covers | Status |
+| Page | What it covers | Entries |
 |---|---|---|
-| `SKILL.md` | Which stack to use for 12 kinds of project, 12 rules (tap targets, contrast, focus rings…), a quality checklist and license rules | Written |
-| [Fonts](reference/frontend/type.md) | Where to get free fonts, 25 starting picks by style, type-scale tools, and the fonts AI overuses | Written: 40 entries, every link checked on 26 Nov 2026 |
-| UI kits and icons, frameworks, UX, motion, 3D, charts | Component libraries, icon sets, animation and 3D tools | Planned |
-| Photos, illustrations, 3D models, sound | Free asset sources with their licenses | Planned |
-| Back end, platforms, PDF and print, shipping, quality | Databases, auth, hosting, testing and more | Planned |
+| `SKILL.md` | Which stack to use for 12 kinds of project, 12 rules (tap targets, contrast, focus rings…), a quality checklist and license rules | Index |
+| [Fonts](reference/fonts.md), [Google Fonts](reference/fonts-google.md), [Fontshare](reference/fonts-fontshare.md) | Free fonts by style, type-scale tools, the full Google Fonts and Fontshare lists | 2,073 |
+| [Frameworks](reference/frameworks.md), [UI kits](reference/ui-kits.md), [Icons](reference/icons.md), [Motion](reference/motion.md), [3D](reference/3d.md), [Dataviz](reference/dataviz.md) | Frameworks, component libraries and registries, icon sets, animation, 3D tools, charts | 895 |
+| [Photos and video](reference/photos-video.md), [Illustrations](reference/illustrations.md), [Public-domain art](reference/public-domain-art.md) | Free asset sources with their licenses | 248 |
+| [Back ends](reference/back-ends.md), [Auth and payments](reference/auth-payments.md), [Deploy](reference/deploy.md), [PDF and print](reference/pdf-print.md) | Databases, auth, hosting, documents | 520 |
+| [Agent tooling](reference/agent-tooling.md), [Learning](reference/learning.md) | MCP servers, agent tools, repos to learn from | 510 |
+
+Counts are from `catalog/index.json` (4,246 entries in all; 3,142 verified). Some entries are still unverified.
 
 <details>
 <summary><b>A look inside <code>SKILL.md</code>: the stack it suggests for each kind of project</b></summary>
@@ -117,9 +120,9 @@ The AI says which stack it picked and why, lists the parts it needs and where ea
 
 ## How entries are kept honest
 
-Every entry needs a link, a search term (in case the link breaks), a license and a status. New entries start as **candidate** and become **verified** only after five checks: the license is read, it had commits in the last 12 months, an AI can install it, it works with its stack, and there's a free demo you can see.
+Every entry needs a link, a search term (in case the link breaks), a license, a cost (free, freemium or paid) and a `verified` flag. New entries start unverified. A script (`scripts/gate.py`) marks one verified only when its link works, its license is backed by evidence (the GitHub or npm license, or a licence or terms page), and code is not archived, has commits in the last 12 months and has at least 100 stars or 500 weekly npm downloads. An unclear license is never verified.
 
-<p align="center"><img src=".github/assets/link-check.png" width="640" alt="Terminal output of python scripts/check_links.py: the first seven links (the CI badge, agentskills.io, three shields.io badges, the toolkit map page and the design-studio repo) marked ok 200, ending with 388 ok, 0 broken."></p>
+<p align="center"><img src=".github/assets/link-check.png" width="640" alt="Terminal output of the old python scripts/check_links.py: the first seven links (the CI badge, agentskills.io, three shields.io badges, the toolkit map page and the design-studio repo) marked ok 200, ending with 388 ok, 0 broken."></p>
 <p align="center"><sub>The link check, run on 27 Nov 2026. A GitHub workflow runs it again every Monday and opens an issue if anything breaks.</sub></p>
 
 <details>
@@ -130,21 +133,24 @@ The pages in `reference/` are generated. Each entry lives in a YAML file in `cat
 ```yaml
 - name: Fontsource
   url: https://fontsource.org
-  search: Fontsource npm fonts
+  branch: fonts
+  subcategory: Font sources
   license: per font, mostly OFL
-  use_when: you want to self-host Google and other open fonts as npm packages
+  cost: free
   install: npm i @fontsource/<font>
-  status: candidate
-  checked: 2026-11-26
+  search: Fontsource npm fonts
+  verified: false
+  note: You want to self-host Google and other open fonts as npm packages
 ```
 
 ```
 toolkit/
 ├── SKILL.md                  the index: stacks, rules, which page to open, quality checklist
 ├── reference/                generated pages, one per topic (don't edit by hand)
-├── catalog/                  the source: one YAML file per page (see SCHEMA.md)
+├── catalog/                  the source: catalog/<branch>.yaml, one file per page (see SCHEMA.md)
 ├── scripts/build.py          catalog → reference pages; --check for CI
-├── scripts/check_links.py    checks every link, standard library only
+├── scripts/validate.py       schema, duplicates, licences; --links checks every link
+├── scripts/pipeline.py       enrich, gate and merge new entries from catalog/_inbox/
 └── .github/                  CI, weekly link check, issue forms
 ```
 
@@ -155,14 +161,15 @@ toolkit/
 | Icon | Name | What it does here |
 |:-:|---|---|
 | <img src=".github/assets/logos/yaml.svg" alt="" width="28"> | YAML | Every entry lives in a small YAML file in `catalog/` |
-| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/b0d636a0-7753-427e-8bbc-546f1cc4a923" /> | [Python](https://www.python.org) | Builds the pages from the catalog and checks every link |
+| <img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/b0d636a0-7753-427e-8bbc-546f1cc4a923" /> | [Python](https://www.python.org) | Builds the pages from the catalog, validates it and checks every link |
 | <img src=".github/assets/logos/githubactions.svg" alt="" width="28"> | [GitHub Actions](https://github.com/features/actions) | Checks the skill and the catalog on every push, and the links every Monday |
 | <img src=".github/assets/icons/open-file-folder.png" alt="" width="28"> | [Agent Skills](https://agentskills.io) | The open `SKILL.md` format, so any AI tool that supports skills can load it |
 
 ## Current limits
 
-- Only the fonts page is written so far. The other pages that `SKILL.md` points to are planned, and until they exist the AI falls back on the stack table and rules in `SKILL.md`.
-- All 40 entries are still **candidate**: their links work, but none has passed the five checks for **verified** yet.
+- 1,104 of 4,246 entries are still unverified (a few hundred have an unclear license). Treat those as leads and check the source first.
+- Entries were harvested from awesome lists and checked by script. `install` commands are not tested, and some `SKILL.md` rows are still marked coming soon.
+- The two diagrams near the top were drawn before the catalog grew, so their counts are out of date.
 - Licenses change. Check anything you'll sell or ship against the source before relying on it.
 
 ## Add a tool

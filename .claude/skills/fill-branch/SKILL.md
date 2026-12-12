@@ -9,7 +9,7 @@ Goal: as many good entries as possible without a person reviewing each one. Mach
 
 ## Inputs
 - Branch(es): from the user, or the next unfinished one in **Order** below.
-- Target per section: from the user, default 15.
+- Target per branch: from the user (see the plan in the README).
 
 ## Loop
 
@@ -17,14 +17,14 @@ Goal: as many good entries as possible without a person reviewing each one. Mach
 1. For each round, up to **3 rounds**:
    1. Count what each section already has: `python scripts/find.py "<section name>" --branch <branch> -n 100`. Skip sections already at target.
    2. Spawn one **harvester** per section that still needs entries, **in parallel** (at most 8 at once). Tell each: branch, section, how many more it needs, and the section hints below.
-   3. Run `python scripts/pipeline.py --inbox`.
+   3. Run `python scripts/pipeline.py --inbox`; add `python scripts/merge.py --keep-unverified` only when the user wants unverified entries kept.
    4. If any waiting proposals have license problems, spawn one **license-checker** per inbox file, in parallel, then run `python scripts/pipeline.py --inbox` again.
    5. Commit: `Fill <branch>: +<added> entries (round <n>)`. No co-author or AI attribution lines.
    6. **Stop** when every section is at target, or this round added fewer than 3 entries, or this was round 3.
 2. **Audit.** From this run's additions (`git diff main --stat -- catalog` and the run reports), pick 10% at random (at least 5, at most 20). Spawn the **auditor** with that list. It must be a fresh auditor, not a harvester.
 3. If the audit fail rate is **over 10%**, stop and say so first in the summary. Leave everything committed so the person can look.
 4. Run `python scripts/build.py --check` and `agentskills validate "$PWD"`. Commit `Audit fill run` if anything changed.
-5. Summarise in 5 lines: entries added per section, verified vs candidate, rejected count, audit fail rate, report paths in `runs/`. **Never push.**
+5. Summarise in 5 lines: entries added per section, verified vs unverified, rejected count, audit fail rate, report paths in `runs/`. **Never push.**
 
 ## Rules
 - Only harvesters write to `catalog/_inbox/`. Only scripts and the auditor change entries in branch files. You (the orchestrator) may set a branch's `intro` and `notice` in one plain sentence each.
@@ -34,21 +34,23 @@ Goal: as many good entries as possible without a person reviewing each one. Mach
 
 ## Order and sections
 
-| Branch | Sections (hints in brackets) |
+Branch = file name in `catalog/`. Sections = `subcategory` values (hints in brackets). Default target: counts in the README table.
+
+| Branch | Subcategories |
 | --- | --- |
-| frontend/ui | Base kits (shadcn/ui, Radix, React Aria) · Animated kits (Magic UI, Aceternity, React Bits, Animate UI, Motion Primitives, Cult UI, Watermelon UI, Skiper UI; check never_copy) · Blocks and sections · Icons · Color and tokens (tweakcn, Radix Colors) · Component registries |
-| frontend/motion | Animation libraries · Text and background effects · Shaders and WebGL backgrounds · Smooth scroll · Lottie and Rive |
-| assets/ready-made | Photos · Public domain · Illustration · 3D models · Textures and HDRIs · Video · Music · Sound effects · Animation files |
-| frontend/ux | Real-app references (paid ones to paid) · Patterns and flows · Forms and inputs · Accessibility tools · Copy and microcopy |
-| frontend/frameworks | Web frameworks · Static site generators · Build tools · Styling · State and data fetching · Forms and validation |
-| frontend/3d | Engines · React helpers · Physics · Model tools and compression · Performance |
-| assets/ai-generators | Image · 3D · Video · Voice · Music (mostly paid; say what the free tier allows) |
-| print-pdf | Make PDFs · Edit and merge · Read and extract · OCR · Templates · Print and layout tools |
-| platforms | Mobile · Desktop · Browser extensions · Games · MCP servers |
-| ship | Hosting · CI · Domains and DNS · Analytics · Error tracking · SEO and sharing |
-| quality | Testing · Accessibility checks · Performance · Security · Linting and formatting |
-| backend | Databases · ORMs · Auth · Payments · Email · File storage · Search · Realtime · Background jobs · AI features · Public APIs. Set the branch `notice` to: Listed, not endorsed. No security guarantee: use managed providers for auth and payments and review before going live. |
-| assets/make-your-own | 3D · Vector · Painting · Photo editing · Video editing · Audio · Design tools |
-| frontend/dataviz | Charts · Maps · Diagrams · Tables |
-| agent-tooling | MCP servers and connectors · Skills · Plugins · Docs for agents |
-| learn | Repos to read · Awesome lists · Courses · References |
+| frameworks | Web frameworks, Meta-frameworks, Static sites, Build tools, Styling, State and data, Forms, Testing, Mobile, Desktop, Extensions, Games |
+| ui-kits | Base kits, Headless primitives, Animated kits, Blocks, Registries (shadcn directory), Admin templates, Color and tokens |
+| fonts | Free foundries, Font tools, Type scale and pairing (the full Google and Fontshare lists are generated by `scripts/gen_fonts.py`) |
+| icons | Icon sets, Brand logos, Emoji, Framework wrappers, Tooling |
+| illustrations | Illustration libraries, Patterns and backgrounds, Avatars, Make your own |
+| photos-video | Stock photos, Stock video, Music and sound, Photo and video APIs, Editors, Players |
+| public-domain-art | Museums, Space and science, Libraries and archives, Maps, Viewers |
+| 3d | Engines, React helpers, Physics, Model sources, Textures and HDRIs, Compression, Mocap, AI 3D |
+| motion | Animation libraries, Scroll, Text effects, Lottie and Rive, Particles and shaders, Video from code |
+| dataviz | Charts, Maps, Diagrams, Tables, Dashboards, Geospatial |
+| back-ends | Databases, BaaS, ORMs, API frameworks, CMS, Storage, Email, Search, Realtime, Jobs, Analytics. Set the branch `notice`: Listed, not endorsed. |
+| auth-payments | Hosted auth, Self-hosted auth, Authorization, Payments, Billing, Mobile IAP |
+| deploy | Static hosting, Self-hosted PaaS, Containers, Serverless, CI, DNS and CDN, SEO |
+| pdf-print | Make PDFs, Edit and merge, Read and extract, OCR, Sign, Print layout |
+| agent-tooling | MCP servers (by area), MCP SDKs, Gateways, Agent frameworks, Coding agents, Skills, Memory, Evals, Sandboxes, Docs for agents |
+| learning | Curricula, Build your own X, Real-world app repos, Starters, Design systems, Awesome lists |

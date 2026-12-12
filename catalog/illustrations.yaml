@@ -1,0 +1,1628 @@
+branch: illustrations
+title: Illustrations
+intro: Illustration libraries and the tools to make your own.
+entries:
+- name: SVGO
+  url: https://svgo.dev
+  branch: illustrations
+  subcategory: Vector
+  license: MIT
+  cost: free
+  install: npm i -D svgo
+  last_commit: '2026-11-08'
+  verified: true
+  note: You want to shrink and clean SVG files from the command line or a build step
+  search: SVGO SVG optimizer
+  repo: svg/svgo
+  npm: svgo
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 22845
+    pushed: '2026-11-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-24'
+    npm_weekly: 50658977
+- name: Krita
+  url: https://www.krita.org
+  branch: illustrations
+  subcategory: Painting and raster
+  license: GPL-3.0
+  cost: free
+  install: download from krita.org
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need to paint illustrations, textures or concept art with a tablet GitHub repo is a mirror of invent.kde.org/graphics/krita
+  pick_first: true
+  search: Krita digital painting
+  repo: KDE/krita
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 10824
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: GPL-3.0
+- name: Pixelorama
+  url: https://www.pixelorama.org/
+  branch: illustrations
+  subcategory: Painting and raster
+  license: MIT
+  cost: free
+  install: download, or web build at https://orama-interactive.github.io/Pixelorama/
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a free open-source pixel art and sprite animation editor
+  search: Pixelorama pixel art editor Godot
+  repo: Orama-Interactive/Pixelorama
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 11225
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Aseprite
+  url: https://www.aseprite.org
+  branch: illustrations
+  subcategory: Painting and raster
+  license: paid; source available under the Aseprite EULA (some modules MIT)
+  cost: paid
+  install: buy from aseprite.org or Steam
+  last_commit: '2026-11-20'
+  verified: false
+  note: 'Free option: Pixelorama.'
+  search: Aseprite animated sprite editor
+  repo: aseprite/aseprite
+  license_url: https://github.com/aseprite/aseprite
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 41208
+    pushed: '2026-11-20'
+    archived: false
+    gh_license: null
+  never_copy: true
+- name: rembg
+  url: https://github.com/danielgatis/rembg
+  branch: illustrations
+  subcategory: Photo editing
+  license: MIT
+  cost: free
+  install: pip install rembg
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need to remove image backgrounds locally from a script or CLI
+  search: rembg background removal Python
+  repo: danielgatis/rembg
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 25715
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+- name: Squoosh
+  url: https://github.com/GoogleChromeLabs/squoosh
+  branch: illustrations
+  subcategory: Photo editing
+  license: Apache-2.0
+  cost: free
+  install: web app; the npm CLI @squoosh/cli exists but its status was not checked
+  last_commit: '2026-10-22'
+  verified: true
+  note: You want to compress and convert images (WebP, AVIF) and compare quality side by side
+  search: Squoosh image compression web app
+  repo: GoogleChromeLabs/squoosh
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 26235
+    pushed: '2026-10-22'
+    archived: false
+    gh_license: Apache-2.0
+- name: Penpot
+  url: https://penpot.app
+  branch: illustrations
+  subcategory: Design and mockups
+  license: MPL-2.0
+  cost: free
+  install: web app, or self-host with Docker (https://penpot.app/self-host)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want an open-source Figma-style design and prototyping tool you can self-host
+  pick_first: true
+  search: Penpot open source design tool
+  repo: penpot/penpot
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 62831
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MPL-2.0
+- name: Excalidraw
+  url: https://github.com/excalidraw/excalidraw
+  branch: illustrations
+  subcategory: Design and mockups
+  license: MIT
+  cost: free
+  install: web app, or npm i @excalidraw/excalidraw to embed
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want quick hand-drawn style diagrams and wireframes
+  search: Excalidraw hand-drawn whiteboard
+  repo: excalidraw/excalidraw
+  npm: '@excalidraw/excalidraw'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 136409
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_weekly: 1681238
+- name: tldraw
+  url: https://tldraw.dev
+  branch: illustrations
+  subcategory: Design and mockups
+  license: custom tldraw license (npm says SEE LICENSE IN LICENSE.md)
+  cost: free
+  install: npm i tldraw
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want to embed a whiteboard canvas in your own app reported to need a license key in production; license file not read
+  search: tldraw infinite canvas SDK
+  repo: tldraw/tldraw
+  npm: tldraw
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 51633
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-11-27'
+    npm_weekly: 698458
+- name: Figma
+  url: https://www.figma.com/pricing/
+  branch: illustrations
+  subcategory: Design and mockups
+  license: free plan for individuals (3 projects, 2 members, 30-day version history); paid plans beyond that
+  cost: paid
+  install: web app or desktop app
+  verified: false
+  note: 'Free option: Penpot.'
+  search: Figma design tool
+  license_url: https://www.figma.com/pricing/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Open Peeps
+  url: https://www.openpeeps.com
+  branch: illustrations
+  subcategory: Illustration
+  license: CC0
+  cost: free
+  install: download SVG/PNG
+  verified: false
+  note: You want hand-drawn people you can mix and match and keep in a repo
+  pick_first: true
+  search: Open Peeps Pablo Stanley CC0
+  license_url: https://www.openpeeps.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Humaaans
+  url: https://www.humaaans.com
+  branch: illustrations
+  subcategory: Illustration
+  license: CC0
+  cost: free
+  install: download (also a Figma/Sketch library)
+  verified: false
+  note: You want flat, colourful people illustrations you can recombine
+  search: Humaaans mix and match illustrations
+  license_url: https://www.humaaans.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Open Doodles
+  url: https://www.opendoodles.com
+  branch: illustrations
+  subcategory: Illustration
+  license: CC0
+  cost: free
+  install: download SVG/PNG/GIF
+  verified: false
+  note: You want loose, sketchy people illustrations with no credit needed
+  search: Open Doodles sketchy illustrations CC0
+  license_url: https://www.opendoodles.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: unDraw
+  url: https://undraw.co
+  branch: illustrations
+  subcategory: Illustration
+  license: unDraw License (free, not open source)
+  cost: free
+  install: download by hand from undraw.co (link only; no scripted fetching)
+  verified: true
+  note: You want flat scene illustrations recolourable to your brand colour No credit needed. Bans automated scraping/downloading, redistribution in packs, competing services and AI training.
+  search: unDraw open source illustrations
+  license_url: https://undraw.co/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Blush
+  url: https://blush.design
+  branch: illustrations
+  subcategory: Illustration
+  license: Blush License (free, not open source)
+  cost: free
+  install: download from blush.design
+  verified: true
+  note: You want customizable illustrations from many artists in one editor Commercial use allowed, credit not required; no compiling to build a competing service.
+  search: Blush design customizable illustrations
+  license_url: https://blush.design/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Storyset
+  url: https://storyset.com
+  branch: illustrations
+  subcategory: Illustration
+  license: Storyset terms (free with credit)
+  cost: free
+  install: download from storyset.com
+  verified: true
+  note: You want editable, animatable scene illustrations and can show a credit Credit required on free use (or a Flaticon Premium plan); no redistribution, resale or stock/archive use.
+  search: Storyset Freepik animated illustrations
+  license_url: https://storyset.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: DrawKit
+  url: https://www.drawkit.com
+  branch: illustrations
+  subcategory: Illustration
+  license: DrawKit License (free and paid packs)
+  cost: paid
+  install: download
+  verified: true
+  note: You want polished illustration packs for landing pages and apps Credit not required; no standalone redistribution, no templates or merch, no AI training.
+  search: DrawKit free illustrations
+  license_url: https://www.drawkit.com/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: IRA Design
+  url: https://iradesign.io
+  branch: illustrations
+  subcategory: Illustration
+  license: MIT (as stated on the site)
+  cost: free
+  install: download SVG/PNG
+  verified: false
+  note: You want to build simple gradient or outline illustrations from components Older project; no recent update date shown.
+  search: IRA Design Creative Tim illustrations
+  license_url: https://iradesign.io
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Inkscape
+  url: https://inkscape.org
+  branch: illustrations
+  subcategory: Vector
+  license: GPL (version not checked; source at gitlab.com/inkscape/inkscape)
+  cost: free
+  install: download from inkscape.org
+  verified: false
+  note: you need to draw or edit SVG illustrations, icons and logos license page could not be read; main repo is on GitLab, the GitHub copy has no license file
+  search: Inkscape vector graphics editor
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: SVGOMG
+  url: https://jakearchibald.github.io/svgomg/
+  branch: illustrations
+  subcategory: Vector
+  license: MIT
+  cost: free
+  install: web app, no install
+  last_commit: '2025-09-29'
+  verified: false
+  note: you want to optimise one SVG in the browser and preview each SVGO option
+  search: SVGOMG web GUI for SVGO
+  repo: jakearchibald/svgomg
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 6216
+    pushed: '2025-09-29'
+    archived: false
+    gh_license: MIT
+- name: GIMP
+  url: https://www.gimp.org/
+  branch: illustrations
+  subcategory: Painting and raster
+  license: GPL-3.0
+  cost: free
+  install: download from gimp.org
+  last_commit: '2026-12-10'
+  verified: false
+  note: you need general raster editing, retouching and layer work; also fits photo editing GitHub repo is a read-only mirror of gitlab.gnome.org/GNOME/gimp
+  search: GIMP GNU image manipulation program
+  repo: GNOME/gimp
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 6656
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Photopea
+  url: https://www.photopea.com/
+  branch: illustrations
+  subcategory: Painting and raster
+  license: free, not open source (web app)
+  cost: freemium
+  install: web app, no install
+  verified: false
+  note: you need to open or edit PSD files in the browser without installing anything free tier is reported to show ads; not confirmed from the page
+  search: Photopea online photo editor PSD
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: jsfxr
+  url: https://github.com/chr15m/jsfxr
+  branch: illustrations
+  subcategory: Audio
+  license: not stated in npm metadata; check the repo
+  cost: free
+  install: npm i jsfxr, or use the web generator
+  last_commit: '2026-05-05'
+  verified: false
+  note: you need retro game sound effects (jumps, coins, hits) generated in seconds
+  search: jsfxr sfxr game sound effects JavaScript
+  repo: chr15m/jsfxr
+  npm: jsfxr
+  problems:
+  - license says 'not stated in npm metadata; check the repo' but gh_license is Unlicense
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 488
+    pushed: '2026-05-05'
+    archived: false
+    gh_license: Unlicense
+    npm_license: null
+    npm_modified: '2026-05-05'
+    npm_weekly: 3282
+- name: Lukasz Adam free illustrations
+  url: https://lukaszadam.com/illustrations
+  branch: illustrations
+  subcategory: Illustration libraries
+  license: CC0-1.0
+  cost: free
+  install: Download zip (email address required)
+  stack:
+  - svg
+  verified: false
+  note: Free SVG illustrations and icons, CC0 with no attribution; page also says MIT; some files are PNG/WebP/JPG.
+  search: Lukasz Adam free SVG illustrations CC0
+  license_url: https://lukaszadam.com/illustrations
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: ManyPixels free illustrations
+  url: https://www.manypixels.co/gallery
+  branch: illustrations
+  subcategory: Illustration libraries
+  license: ManyPixels License (free commercial use, no attribution, no redistribution in packs)
+  cost: free
+  install: Download from site
+  stack:
+  - svg
+  - png
+  verified: false
+  note: Free for personal and commercial use, no credit needed; may not be repackaged or used to build a competing service.
+  search: ManyPixels free illustrations gallery license
+  license_url: https://www.manypixels.co/gallery
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Absurd Design
+  url: https://absurd.design/
+  branch: illustrations
+  subcategory: Illustration libraries
+  license: Custom (terms not stated on homepage; check License page)
+  cost: freemium
+  install: Download from site
+  stack:
+  - svg
+  - png
+  verified: false
+  note: Hand-drawn illustration library by Diana Valeanu; membership offered, licence terms not verified.
+  search: Absurd Design illustrations Diana Valeanu
+  license_url: https://absurd.design/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Pixeltrue illustrations
+  url: https://www.pixeltrue.com/free-illustrations
+  branch: illustrations
+  subcategory: Illustration libraries
+  license: Custom (terms not stated on listing page)
+  cost: freemium
+  install: Download from site
+  stack:
+  - svg
+  - figma
+  verified: false
+  note: Illustration and icon packs; some free, paid packs $17 to $99; check the licence before use.
+  search: Pixeltrue free illustrations
+  license_url: https://www.pixeltrue.com/free-illustrations
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Delesign free designs
+  url: https://free-designs.delesign.com/
+  branch: illustrations
+  subcategory: Illustration libraries
+  license: Royalty-free (custom, further terms not stated)
+  cost: freemium
+  install: Download from site
+  stack:
+  - svg
+  - png
+  verified: false
+  note: Free royalty-free illustrations and templates; site mainly sells design subscriptions.
+  search: Delesign free designs illustrations
+  license_url: https://free-designs.delesign.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Openclipart
+  url: https://openclipart.org/
+  branch: illustrations
+  subcategory: Illustration libraries
+  license: Public Domain (site states 100% public domain)
+  cost: free
+  install: Download from site
+  stack:
+  - svg
+  verified: false
+  note: About 187,000 clipart images by 8,000 artists; API and feeds available; membership option exists.
+  search: Openclipart public domain clipart
+  license_url: https://openclipart.org/share
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Vecteezy
+  url: https://www.vecteezy.com/
+  branch: illustrations
+  subcategory: Illustration libraries
+  license: Vecteezy Free License (attribution required; print runs capped at 50; budget limits)
+  cost: freemium
+  install: Download from site
+  stack:
+  - svg
+  - eps
+  - png
+  verified: true
+  note: Free tier needs creator attribution and caps print runs and production budgets; paid tier removes limits.
+  search: Vecteezy free vectors license
+  license_url: https://www.vecteezy.com/licensing-agreement
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Doodle Ipsum
+  url: https://www.doodleipsum.com/
+  branch: illustrations
+  subcategory: Illustration libraries
+  license: Blush License Agreement (terms on blush.design/license, not read)
+  cost: free
+  install: Copy code from site
+  stack:
+  - svg
+  - html
+  verified: false
+  note: Placeholder doodle illustrations, customisable and copied as code; made by Blush.
+  search: Doodle Ipsum Blush placeholder illustrations
+  license_url: https://www.doodleipsum.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: SVG Backgrounds
+  url: https://www.svgbackgrounds.com/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: SVG Backgrounds License Agreement (free set of 48; premium needs Pro)
+  cost: freemium
+  install: Copy SVG or CSS from site
+  stack:
+  - svg
+  - css
+  verified: false
+  note: Small SVG backgrounds and patterns; 48 free, thousands more for Pro members; terms not read in full.
+  search: SVG Backgrounds svgbackgrounds.com
+  license_url: https://www.svgbackgrounds.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Hero Patterns
+  url: https://heropatterns.com/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: CC-BY-4.0
+  cost: free
+  install: Copy CSS or SVG from site
+  stack:
+  - svg
+  - css
+  verified: true
+  note: Repeatable SVG background patterns by Steve Schoger; attribution required under CC BY 4.0.
+  search: Hero Patterns Steve Schoger SVG
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Haikei
+  url: https://haikei.app/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: Proprietary (z creative labs; output terms not stated on homepage)
+  cost: free
+  install: Web app
+  stack:
+  - svg
+  - figma
+  verified: false
+  note: Generates wave, blob, gradient and grid SVG backgrounds; homepage says free with no signup; Terms page not read.
+  search: Haikei SVG background generator waves blobs
+  license_url: https://haikei.app/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Get Waves
+  url: https://www.getwaves.io/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: Proprietary (z creative labs; terms not stated)
+  cost: free
+  install: Web app
+  stack:
+  - svg
+  - figma
+  verified: false
+  note: SVG wave generator now part of Haikei; has a Figma plugin.
+  search: Get Waves SVG wave generator
+  license_url: https://www.getwaves.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Blobmaker
+  url: https://www.blobmaker.app/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: Proprietary (z creative labs; terms not stated)
+  cost: free
+  install: Web app
+  stack:
+  - svg
+  verified: false
+  note: Random organic SVG blobs with adjustable complexity and contrast; now part of Haikei.
+  search: Blobmaker SVG blob generator
+  license_url: https://www.blobmaker.app/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Pattern Monster
+  url: https://pattern.monster/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: MIT (code); terms for generated patterns not stated
+  cost: freemium
+  install: Web app
+  stack:
+  - svg
+  - css
+  last_commit: '2024-09-11'
+  verified: false
+  note: 320+ seamless SVG patterns with colour, stroke and angle controls; pro tier at pro.pattern.monster.
+  search: Pattern Monster SVG pattern generator
+  repo: catchspider2002/svelte-svg-patterns
+  license_url: https://github.com/catchspider2002/svelte-svg-patterns
+  problems:
+  - no updates for 821 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 757
+    pushed: '2024-09-11'
+    archived: false
+    gh_license: MIT
+- name: BGJar
+  url: https://bgjar.com/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: Custom (see site License / Pricing page, not read)
+  cost: free
+  install: Web app
+  stack:
+  - svg
+  verified: false
+  note: SVG background generator with wave, circuit board and hexagon templates; licence page not read.
+  search: BGJar SVG background generator
+  license_url: https://bgjar.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Transparent Textures
+  url: https://www.transparenttextures.com/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: Unclear (per-pattern credits, no licence stated)
+  cost: free
+  install: Download PNG or copy CSS
+  stack:
+  - css
+  - png
+  verified: false
+  note: About 397 tileable background patterns with colour picker; the site states no licence, so confirm before shipping.
+  search: Transparent Textures background patterns
+  license_url: https://www.transparenttextures.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Trianglify (library)
+  url: https://github.com/qrohlf/trianglify
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: GPL-3.0
+  cost: free
+  install: npm install trianglify
+  stack:
+  - javascript
+  - svg
+  - canvas
+  last_commit: '2025-05-12'
+  verified: false
+  note: Low-poly triangle pattern generator; GPLv3 with a commercial licence offered by the author; generated images belong to you.
+  search: Trianglify low poly pattern generator npm
+  repo: qrohlf/trianglify
+  npm: trianglify
+  license_url: https://github.com/qrohlf/trianglify
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 10088
+    pushed: '2025-05-12'
+    archived: false
+    gh_license: GPL-3.0
+    npm_license: GPL-3.0
+    npm_modified: '2022-06-27'
+    npm_error: 429
+- name: Trianglify.io
+  url: https://trianglify.io/
+  branch: illustrations
+  subcategory: Backgrounds and patterns
+  license: Not stated on page
+  cost: free
+  install: Web app
+  stack:
+  - svg
+  - png
+  verified: false
+  note: Browser low-poly pattern generator; site states no licence terms.
+  search: Trianglify.io low poly pattern generator
+  license_url: https://trianglify.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: DiceBear
+  url: https://www.dicebear.com/
+  branch: illustrations
+  subcategory: Avatar generators
+  license: MIT (code); avatar styles CC0-1.0, CC-BY-4.0, MIT or artist terms per style
+  cost: free
+  install: npm install @dicebear/core @dicebear/collection
+  stack:
+  - javascript
+  - svg
+  last_commit: '2026-12-06'
+  verified: true
+  note: Avatar library with 69 styles; 50 CC0, 14 CC BY 4.0 (attribution), Avataaars and Bottts under artist terms.
+  pick_first: true
+  search: DiceBear avatar library styles
+  repo: dicebear/dicebear
+  npm: '@dicebear/core'
+  license_url: https://www.dicebear.com/licenses/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 10254
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Boring Avatars
+  url: https://boringavatars.com
+  branch: illustrations
+  subcategory: Avatar generators
+  license: MIT
+  cost: free
+  install: npm install boring-avatars
+  stack:
+  - react
+  - svg
+  last_commit: '2026-06-19'
+  verified: true
+  note: React component that builds abstract SVG avatars from a name and colour palette.
+  search: Boring Avatars React SVG avatar
+  repo: boringdesigners/boring-avatars
+  npm: boring-avatars
+  license_url: https://github.com/boringdesigners/boring-avatars
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 6525
+    pushed: '2026-06-19'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-09-28'
+    npm_error: 429
+- name: Multiavatar
+  url: https://multiavatar.com/
+  branch: illustrations
+  subcategory: Avatar generators
+  license: Custom (free use under conditions in repo LICENSE file)
+  cost: free
+  install: npm i @multiavatar/multiavatar
+  stack:
+  - javascript
+  - svg
+  last_commit: '2022-03-26'
+  verified: false
+  note: Single-file JS generator for SVG avatars from a string; read the LICENSE conditions before use.
+  search: Multiavatar random avatar generator
+  repo: multiavatar/Multiavatar
+  npm: '@multiavatar/multiavatar'
+  license_url: https://github.com/multiavatar/Multiavatar
+  problems:
+  - no updates for 1721 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1986
+    pushed: '2022-03-26'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE
+    npm_modified: '2022-04-06'
+    npm_error: 429
+  never_copy: true
+- name: Graphite
+  url: https://graphite.art/
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: MIT OR Apache-2.0
+  cost: free
+  install: Web editor at editor.graphite.art
+  stack:
+  - web
+  - rust
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open-source vector and raster editor with a node graph core; still alpha.
+  search: Graphite vector raster graphics editor
+  repo: GraphiteEditor/Graphite
+  license_url: https://github.com/GraphiteEditor/Graphite
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 28198
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: SVG-Edit
+  url: https://github.com/SVG-Edit/svgedit
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: MIT
+  cost: free
+  install: npm i @svgedit/svgcanvas
+  stack:
+  - javascript
+  - svg
+  last_commit: '2026-12-07'
+  verified: true
+  note: Browser SVG editor; the svgcanvas package can be embedded in your own app.
+  search: SVG-Edit browser SVG editor
+  repo: SVG-Edit/svgedit
+  npm: svgedit
+  license_url: https://github.com/SVG-Edit/svgedit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 7923
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: (MIT AND Apache-2.0 AND ISC AND LGPL-3.0-or-later AND X11)
+    npm_modified: '2026-12-07'
+    npm_weekly: 12980
+- name: Vectr
+  url: https://vectr.com/
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: Proprietary
+  cost: freemium
+  install: Web app
+  stack:
+  - web
+  verified: false
+  note: Cloud vector editor from Pixlr with real-time collaboration; opening EPS, AI, PDF and SVGZ costs credits.
+  search: Vectr vector graphics editor Pixlr
+  license_url: https://vectr.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: draw.io Desktop
+  url: https://github.com/jgraph/drawio-desktop
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: GPL-3.0
+  cost: free
+  install: Download from GitHub releases
+  stack:
+  - desktop
+  - electron
+  last_commit: '2026-12-03'
+  verified: true
+  note: Offline Electron build of draw.io for diagrams and simple vector drawings; sends no diagram data out.
+  search: drawio-desktop diagrams.net desktop app
+  repo: jgraph/drawio-desktop
+  license_url: https://github.com/jgraph/drawio-desktop
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 64374
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: GPL-3.0
+- name: Synfig Studio
+  url: https://github.com/synfig/synfig
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: GPL-3.0
+  cost: free
+  install: Download installer from project site
+  stack:
+  - desktop
+  last_commit: '2026-12-07'
+  verified: true
+  note: 2D animation program with vector and bitmap artwork on Windows, Linux and macOS.
+  search: Synfig Studio 2D animation vector
+  repo: synfig/synfig
+  license_url: https://github.com/synfig/synfig
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2525
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: GPL-3.0
+- name: Pencil2D
+  url: https://github.com/pencil2d/pencil
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: GPL-2.0
+  cost: free
+  install: Download from project site
+  stack:
+  - desktop
+  last_commit: '2026-11-23'
+  verified: true
+  note: Hand-drawn 2D animation with bitmap and vector layers; Windows, macOS, Linux, FreeBSD.
+  search: Pencil2D hand-drawn animation
+  repo: pencil2d/pencil
+  license_url: https://github.com/pencil2d/pencil
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1955
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: GPL-2.0
+- name: MyPaint
+  url: https://github.com/mypaint/mypaint
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: GPL-2.0
+  cost: free
+  install: Download from project site
+  stack:
+  - desktop
+  last_commit: '2026-10-20'
+  verified: true
+  note: Raster painting app for graphics tablets with endless canvas and custom brushes.
+  search: MyPaint painting app tablet
+  repo: mypaint/mypaint
+  license_url: https://github.com/mypaint/mypaint
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3016
+    pushed: '2026-10-20'
+    archived: false
+    gh_license: GPL-2.0
+- name: Piskel
+  url: https://github.com/piskelapp/piskel
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: Apache-2.0
+  cost: free
+  install: Use at piskelapp.com or self-host
+  stack:
+  - web
+  last_commit: '2026-12-10'
+  verified: true
+  note: Browser sprite and pixel-art editor.
+  search: Piskel pixel art sprite editor
+  repo: piskelapp/piskel
+  license_url: https://github.com/piskelapp/piskel
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 13061
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: LibreSprite
+  url: https://github.com/LibreSprite/LibreSprite
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: GPL-2.0
+  cost: free
+  install: Download or build from GitHub
+  stack:
+  - desktop
+  last_commit: '2026-11-21'
+  verified: true
+  note: Fork of the last GPL Aseprite; pixel art and sprite animation with onion skinning.
+  search: LibreSprite pixel art animated sprite editor
+  repo: LibreSprite/LibreSprite
+  license_url: https://github.com/LibreSprite/LibreSprite
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 8955
+    pushed: '2026-11-21'
+    archived: false
+    gh_license: GPL-2.0
+- name: VTracer
+  url: https://github.com/visioncortex/vtracer
+  branch: illustrations
+  subcategory: 'Make your own: vector and drawing tools'
+  license: MIT
+  cost: free
+  install: npm install @visioncortex/vtracer
+  stack:
+  - rust
+  - python
+  - javascript
+  - wasm
+  last_commit: '2026-12-11'
+  verified: true
+  note: Converts JPG and PNG to SVG; CLI, Rust, Python and Node (WebAssembly) options plus desktop builds.
+  search: VTracer raster to SVG converter
+  repo: visioncortex/vtracer
+  npm: '@visioncortex/vtracer'
+  license_url: https://github.com/visioncortex/vtracer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 7745
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT OR Apache-2.0
+    npm_modified: '2026-11-30'
+    npm_error: 429
+- name: p5.js
+  url: https://p5js.org/
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: LGPL-2.1
+  cost: free
+  install: npm install p5
+  stack:
+  - javascript
+  - canvas
+  last_commit: '2026-12-10'
+  verified: true
+  note: Friendly JavaScript library for learning to code and making art; online editor at editor.p5js.org.
+  pick_first: true
+  search: p5.js creative coding library
+  repo: processing/p5.js
+  npm: p5
+  license_url: https://github.com/processing/p5.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 24520
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: LGPL-2.1
+    npm_license: LGPL-2.1
+    npm_modified: '2026-11-11'
+    npm_error: 429
+- name: Processing
+  url: https://github.com/processing/processing4
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: LGPL-2.1 (core), GPL-2.0 (PDE), CC-BY-NC-SA-4.0 (reference)
+  cost: free
+  install: Download from processing.org
+  stack:
+  - java
+  - desktop
+  last_commit: '2026-12-09'
+  verified: false
+  note: Java sketchbook for visual coding; core library LGPL, editor GPL, reference docs NonCommercial.
+  search: Processing 4 creative coding Java
+  repo: processing/processing4
+  license_url: https://github.com/processing/processing4
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 556
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+- name: Two.js
+  url: https://github.com/jonobr1/two.js
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: MIT
+  cost: free
+  install: npm install --save two.js
+  stack:
+  - javascript
+  - svg
+  - canvas
+  - webgl
+  last_commit: '2026-12-09'
+  verified: true
+  note: Renderer-agnostic 2D drawing API that targets WebGL, Canvas2D and SVG.
+  search: Two.js 2D drawing API
+  repo: jonobr1/two.js
+  npm: two.js
+  license_url: https://github.com/jonobr1/two.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 8850
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_weekly: 17954
+- name: Rough.js
+  url: https://github.com/rough-stuff/rough
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: MIT
+  cost: free
+  install: npm install --save roughjs
+  stack:
+  - javascript
+  - canvas
+  - svg
+  last_commit: '2024-07-28'
+  verified: false
+  note: Small library (under 9 kB) that draws shapes in a sketchy hand-drawn style on Canvas or SVG.
+  search: Rough.js hand-drawn sketchy graphics
+  repo: rough-stuff/rough
+  npm: roughjs
+  license_url: https://github.com/rough-stuff/rough
+  problems:
+  - no updates for 866 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 21599
+    pushed: '2024-07-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-11-20'
+    npm_weekly: 30821760
+- name: Paper.js
+  url: https://github.com/paperjs/paper.js
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: MIT
+  cost: free
+  install: npm install paper
+  stack:
+  - javascript
+  - canvas
+  last_commit: '2026-12-10'
+  verified: true
+  note: Vector graphics scripting on HTML5 Canvas; Node use needs happy-dom and @napi-rs/canvas.
+  search: Paper.js vector graphics scripting
+  repo: paperjs/paper.js
+  npm: paper
+  license_url: https://github.com/paperjs/paper.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 15248
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 314984
+- name: SVG.js
+  url: https://github.com/svgdotjs/svg.js
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: MIT
+  cost: free
+  install: npm install @svgdotjs/svg.js
+  stack:
+  - javascript
+  - svg
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lightweight library with no dependencies for manipulating and animating SVG.
+  search: SVG.js manipulate animate SVG
+  repo: svgdotjs/svg.js
+  npm: '@svgdotjs/svg.js'
+  license_url: https://github.com/svgdotjs/svg.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 11997
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Snap.svg
+  url: https://github.com/adobe-webplatform/Snap.svg
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: Apache-2.0
+  cost: free
+  install: npm install snapsvg
+  stack:
+  - javascript
+  - svg
+  last_commit: '2026-10-22'
+  verified: true
+  note: JavaScript SVG library from Adobe Web Platform; older project, check activity before adopting.
+  search: Snap.svg SVG library
+  repo: adobe-webplatform/Snap.svg
+  npm: snapsvg
+  license_url: https://github.com/adobe-webplatform/Snap.svg
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 14002
+    pushed: '2026-10-22'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2023-07-15'
+    npm_weekly: 80463
+- name: canvas-sketch
+  url: https://github.com/mattdesl/canvas-sketch
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: MIT
+  cost: free
+  install: npx canvas-sketch-cli
+  stack:
+  - javascript
+  - canvas
+  last_commit: '2026-06-02'
+  verified: true
+  note: Beta framework and CLI for making generative artwork and exporting stills or print-size output.
+  search: canvas-sketch generative art framework
+  repo: mattdesl/canvas-sketch
+  npm: canvas-sketch
+  license_url: https://github.com/mattdesl/canvas-sketch
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 5341
+    pushed: '2026-06-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-05-26'
+    npm_error: 429
+- name: Bezier.js
+  url: https://github.com/Pomax/bezierjs
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: MIT
+  cost: free
+  install: npm install bezier-js
+  stack:
+  - javascript
+  last_commit: '2024-08-04'
+  verified: false
+  note: Quadratic and cubic Bezier curve maths for Node and browsers.
+  search: bezier.js Bezier curve library
+  repo: Pomax/bezierjs
+  npm: bezier-js
+  license_url: https://github.com/Pomax/bezierjs
+  problems:
+  - no updates for 859 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1879
+    pushed: '2024-08-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-07-16'
+    npm_error: 429
+- name: OPENRNDR
+  url: https://github.com/openrndr/openrndr
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: See LICENSE file in repo (not read)
+  cost: free
+  install: Use the openrndr-template repository
+  stack:
+  - kotlin
+  - jvm
+  last_commit: '2026-11-30'
+  verified: false
+  note: Kotlin library for creative coding and real-time graphics; JS target is experimental.
+  search: OPENRNDR Kotlin creative coding
+  repo: openrndr/openrndr
+  license_url: https://github.com/openrndr/openrndr
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 989
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: NOASSERTION
+- name: nannou
+  url: https://github.com/nannou-org/nannou
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: See repo license files (page suggests Apache-2.0/MIT, not confirmed)
+  cost: free
+  install: cargo run --release --example <name>
+  stack:
+  - rust
+  - bevy
+  last_commit: '2026-12-02'
+  verified: false
+  note: Creative-coding toolkit for Rust built on Bevy.
+  search: nannou Rust creative coding
+  repo: nannou-org/nannou
+  license_url: https://github.com/nannou-org/nannou
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 6796
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: null
+- name: openFrameworks
+  url: https://github.com/openframeworks/openFrameworks
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: See LICENSE.md in repo (not read)
+  cost: free
+  install: Download from project site
+  stack:
+  - cpp
+  last_commit: '2026-12-10'
+  verified: false
+  note: Community C++ toolkit for creative coding with addons and examples.
+  search: openFrameworks C++ creative coding
+  repo: openframeworks/openFrameworks
+  license_url: https://github.com/openframeworks/openFrameworks
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 10478
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: NodeBox
+  url: https://github.com/nodebox/nodebox
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: GPL-2.0
+  cost: free
+  install: Download from project site
+  stack:
+  - desktop
+  - python
+  - clojure
+  last_commit: '2026-12-02'
+  verified: true
+  note: Node-based app for generative design and visualisation; nodes written in Python or Clojure.
+  search: NodeBox generative design node-based
+  repo: nodebox/nodebox
+  license_url: https://github.com/nodebox/nodebox
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 795
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: GPL-2.0
+- name: Flourish
+  url: https://flourish.studio/
+  branch: illustrations
+  subcategory: Generative art and drawing libraries
+  license: Proprietary
+  cost: freemium
+  install: Web app
+  stack:
+  - web
+  verified: false
+  note: Free plan publishes public visuals with Flourish attribution; custom branding, HTML export and private publishing are not on it.
+  search: Flourish data storytelling charts
+  license_url: https://flourish.studio/pricing/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Shots
+  url: https://shots.so/
+  branch: illustrations
+  subcategory: Mockup tools
+  license: Proprietary (output terms at shots.so/terms, not read)
+  cost: free
+  install: Web app
+  stack:
+  - web
+  verified: false
+  note: Browser mockup generator placing screenshots in iPhone, Android, MacBook and browser frames; also animated mockups.
+  search: Shots.so mockup generator
+  license_url: https://shots.so/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: MockUPhone
+  url: https://mockuphone.com/
+  branch: illustrations
+  subcategory: Mockup tools
+  license: Proprietary (output terms not stated; has an Attribution page)
+  cost: free
+  install: Web app
+  stack:
+  - web
+  verified: false
+  note: Wraps app screenshots in phone frames; output licence not confirmed.
+  search: MockUPhone device mockups
+  license_url: https://mockuphone.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: awesome-svg
+  url: https://github.com/willianjusten/awesome-svg
+  branch: illustrations
+  subcategory: Resources and lists
+  license: Not checked
+  cost: free
+  install: Read on GitHub
+  stack:
+  - svg
+  last_commit: '2026-07-16'
+  verified: false
+  note: Curated SVG list with topic pages for software, libraries, optimisation, icons and downloads.
+  search: awesome-svg list
+  repo: willianjusten/awesome-svg
+  license_url: https://github.com/willianjusten/awesome-svg
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 4668
+    pushed: '2026-07-16'
+    archived: false
+    gh_license: null

@@ -1,0 +1,2387 @@
+branch: motion
+title: Motion and animation
+intro: Animation libraries, scroll, text effects, Lottie, Rive, Theatre.js.
+entries:
+- name: Motion
+  url: https://motion.dev
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i motion
+  last_commit: '2026-11-26'
+  verified: true
+  note: 'You want spring, gesture, layout and exit animations in React or plain JS Formerly Framer Motion; Motion One was merged into it, so don''t list Motion One separately. Vue port: motion-v.'
+  pick_first: true
+  search: Motion animation library motion.dev (formerly Framer Motion)
+  repo: motiondivision/motion
+  npm: motion
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 35656
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-13'
+    npm_error: 429
+- name: anime.js
+  url: https://animejs.com
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i animejs
+  last_commit: '2026-11-02'
+  verified: true
+  note: You want a small framework-free animation engine with timelines and staggering
+  search: anime.js JavaScript animation engine
+  repo: juliangarnier/anime
+  npm: animejs
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 75147
+    pushed: '2026-11-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-02'
+    npm_error: 429
+- name: React Spring
+  url: https://github.com/pmndrs/react-spring
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i @react-spring/web
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want physics-based spring animations in React, or to share code with react-three-fiber scenes
+  search: react-spring pmndrs spring physics animation
+  repo: pmndrs/react-spring
+  npm: '@react-spring/web'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 29353
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: AutoAnimate
+  url: https://github.com/formkit/auto-animate
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i @formkit/auto-animate
+  last_commit: '2026-11-24'
+  verified: true
+  note: You want lists and elements to animate when added, removed or moved, with one line and no config
+  search: FormKit AutoAnimate
+  repo: formkit/auto-animate
+  npm: '@formkit/auto-animate'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 13973
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Magic UI
+  url: https://magicui.design
+  branch: motion
+  subcategory: Text and background effects
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add from the Magic UI docs page of each component
+  last_commit: '2026-11-27'
+  verified: true
+  note: You use shadcn/ui and want animated text (text animate, word rotate, shiny text) and backgrounds (grids, dot patterns, particles)
+  pick_first: true
+  search: Magic UI animated components shadcn
+  repo: magicuidesign/magicui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 23627
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: tsParticles
+  url: https://particles.js.org
+  branch: motion
+  subcategory: Text and background effects
+  license: MIT
+  cost: free
+  install: npm i tsparticles (React - npm i @tsparticles/react)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want particle, confetti or firework backgrounds with React, Vue or plain JS wrappers
+  search: tsParticles particles confetti fireworks
+  repo: tsparticles/tsparticles
+  npm: tsparticles
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 9136
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-13'
+    npm_error: 429
+- name: Codrops demos
+  url: https://tympanus.net/codrops/demos
+  branch: motion
+  subcategory: Text and background effects
+  license: per repo; many recent demo repos are MIT, some older ones have no license (read only)
+  cost: free
+  verified: false
+  note: You want to study a specific creative effect; check each demo repo for a LICENSE before copying code
+  search: Codrops demos tympanus
+  license_url: https://github.com/orgs/codrops/repositories
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Aceternity UI
+  url: https://ui.aceternity.com
+  branch: motion
+  subcategory: Text and background effects
+  license: free and paid items under a custom license; use in end products, no redistribution of source or resale as templates
+  cost: paid
+  install: npx shadcn@latest add from each component page
+  verified: true
+  note: You want copy-in React effects like background beams or spotlight; note these are very common in AI-built sites
+  search: Aceternity UI animated components
+  license_url: https://ui.aceternity.com/licence
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: Paper Shaders
+  url: https://shaders.paper.design/
+  branch: motion
+  subcategory: Shaders and WebGL backgrounds
+  license: Apache-2.0
+  cost: free
+  install: npm i @paper-design/shaders-react (vanilla - @paper-design/shaders)
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want lightweight shader backgrounds (mesh gradients, grain, dithering) as React components with no three.js
+  pick_first: true
+  search: Paper Shaders paper.design mesh gradient
+  repo: paper-design/shaders
+  npm: '@paper-design/shaders-react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 4044
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: ShaderGradient
+  url: https://www.shadergradient.co/customize
+  branch: motion
+  subcategory: Shaders and WebGL backgrounds
+  license: MIT
+  cost: free
+  install: npm i @shadergradient/react @react-three/fiber three three-stdlib camera-controls
+  last_commit: '2026-09-23'
+  verified: true
+  note: You want a configurable 3D animated gradient and already use react-three-fiber
+  search: ShaderGradient animated gradient React three.js
+  repo: ruucm/shadergradient
+  npm: '@shadergradient/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3280
+    pushed: '2026-09-23'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2025-12-08'
+    npm_error: 429
+- name: Unicorn Studio
+  url: https://www.unicorn.studio
+  branch: motion
+  subcategory: Shaders and WebGL backgrounds
+  license: paid for commercial use; free plan is personal and non-commercial, with a logo watermark
+  cost: paid
+  verified: false
+  note: 'Free option: Paper Shaders or ShaderGradient.'
+  search: Unicorn Studio WebGL effects no-code
+  license_url: https://www.unicorn.studio/docs/pricing/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Lenis
+  url: https://github.com/darkroomengineering/lenis
+  branch: motion
+  subcategory: Smooth scroll and scroll effects
+  license: MIT
+  cost: free
+  install: npm i lenis
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want smooth scrolling that keeps native scroll and works with GSAP ScrollTrigger Old package name @studio-freight/lenis is deprecated; use lenis.
+  pick_first: true
+  search: Lenis smooth scroll darkroom engineering
+  repo: darkroomengineering/lenis
+  npm: lenis
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 17515
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Locomotive Scroll
+  url: https://github.com/locomotivemtl/locomotive-scroll
+  branch: motion
+  subcategory: Smooth scroll and scroll effects
+  license: MIT
+  cost: free
+  install: npm i locomotive-scroll
+  last_commit: '2026-11-16'
+  verified: true
+  note: You want smooth scroll plus data-attribute parallax and in-view classes without writing timelines (v5 is built on Lenis)
+  search: Locomotive Scroll v5
+  repo: locomotivemtl/locomotive-scroll
+  npm: locomotive-scroll
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8901
+    pushed: '2026-11-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-13'
+    npm_error: 429
+- name: dotLottie web
+  url: https://docs.lottiefiles.com/en/runtimes/distributions/js?utm_source=npm&utm_medium=package
+  branch: motion
+  subcategory: Lottie and Rive
+  license: MIT
+  cost: free
+  install: npm i @lottiefiles/dotlottie-web (React - @lottiefiles/dotlottie-react, web component - @lottiefiles/dotlottie-wc)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want to play Lottie or .lottie files on the web with a small, actively maintained player
+  pick_first: true
+  search: dotLottie web player LottieFiles
+  repo: LottieFiles/dotlottie-web
+  npm: '@lottiefiles/dotlottie-web'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 964
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-12'
+    npm_error: 429
+- name: lottie-react
+  url: https://lottiereact.com
+  branch: motion
+  subcategory: Lottie and Rive
+  license: MIT
+  cost: free
+  install: npm i lottie-react
+  last_commit: '2026-09-07'
+  verified: true
+  note: You want a simple React component and hooks around lottie-web
+  search: lottie-react hooks component
+  repo: Gamote/lottie-react
+  npm: lottie-react
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 969
+    pushed: '2026-09-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-07'
+    npm_error: 429
+- name: Rive web runtime
+  url: https://rive.app
+  branch: motion
+  subcategory: Lottie and Rive
+  license: MIT
+  cost: free
+  install: npm i @rive-app/canvas (or @rive-app/webgl2)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want interactive animations with state machines that react to hover, clicks or app state
+  search: Rive web runtime canvas wasm
+  repo: rive-app/rive-wasm
+  npm: '@rive-app/canvas'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1040
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Rive React
+  url: https://github.com/rive-app/rive-react
+  branch: motion
+  subcategory: Lottie and Rive
+  license: MIT
+  cost: free
+  install: npm i @rive-app/react-canvas
+  last_commit: '2026-11-21'
+  verified: true
+  note: You use React and want Rive files with hooks for state machine inputs
+  search: rive-react runtime
+  repo: rive-app/rive-react
+  npm: '@rive-app/react-canvas'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1194
+    pushed: '2026-11-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-21'
+    npm_error: 429
+- name: LottieFiles free animations
+  url: https://lottiefiles.com
+  branch: motion
+  subcategory: Lottie and Rive
+  license: Lottie Simple License (free, commercial use allowed, attribution not required, no scraping to build a rival service)
+  cost: free
+  verified: true
+  note: You need ready-made Lottie animations (loaders, icons, illustrations)
+  search: LottieFiles free animations
+  license_url: https://lottiefiles.com/page/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Rive community marketplace
+  url: https://www.rive.app/docs/community/marketplace-overview
+  branch: motion
+  subcategory: Lottie and Rive
+  license: CC BY 4.0 (credit the author)
+  cost: free
+  verified: false
+  note: You want ready-made Rive files to remix; credit the author
+  search: Rive community marketplace files
+  license_url: https://www.rive.app/docs/community/marketplace-overview
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: GSAP
+  url: https://gsap.com
+  branch: motion
+  subcategory: Animation libraries
+  license: free, not open source (GSAP Standard "No Charge" license, owned by Webflow)
+  cost: free
+  install: npm i gsap (React helper - npm i @gsap/react)
+  last_commit: '2026-11-04'
+  verified: false
+  note: you need timelines, SVG morphing, SplitText or scroll scenes; free for commercial use, but not allowed in no-code tools that compete with Webflow
+  search: GSAP GreenSock animation platform
+  repo: greensock/GSAP
+  npm: gsap
+  license_url: https://gsap.com/community/standard-license/
+  problems:
+  - 'license says ''free, not open source (GSAP Standard "No Charge" license, owned by Webflow)'' but npm_license is Standard ''no charge'' license: https://gsap.com/standard-license.'
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    stars: 32123
+    pushed: '2026-11-04'
+    archived: false
+    gh_license: null
+    npm_license: 'Standard ''no charge'' license: https://gsap.com/standard-license.'
+    npm_modified: '2026-11-30'
+    npm_weekly: 9132014
+- name: awesome-web-animation
+  url: https://github.com/sergey-pimenov/awesome-web-animation
+  branch: motion
+  subcategory: Animation libraries
+  license: list
+  cost: free
+  last_commit: '2026-09-20'
+  verified: false
+  search: sergey-pimenov awesome-web-animation
+  repo: sergey-pimenov/awesome-web-animation
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 1614
+    pushed: '2026-09-20'
+    archived: false
+    gh_license: CC0-1.0
+- name: awesome-creative-coding
+  url: https://github.com/terkelg/awesome-creative-coding
+  branch: motion
+  subcategory: Text and background effects
+  license: list
+  cost: free
+  last_commit: '2026-07-21'
+  verified: false
+  search: terkelg awesome-creative-coding
+  repo: terkelg/awesome-creative-coding
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 15720
+    pushed: '2026-07-21'
+    archived: false
+    gh_license: null
+- name: OGL
+  url: https://oframe.github.io/ogl/examples
+  branch: motion
+  subcategory: Shaders and WebGL backgrounds
+  license: Unlicense
+  cost: free
+  install: npm i ogl
+  last_commit: '2025-04-13'
+  verified: false
+  note: you want to write your own full-screen shader effect with a much smaller library than three.js
+  search: OGL minimal WebGL library
+  repo: oframe/ogl
+  npm: ogl
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 4783
+    pushed: '2025-04-13'
+    archived: false
+    gh_license: null
+    npm_license: Unlicense
+    npm_modified: '2025-01-27'
+    npm_weekly: 1081748
+- name: Shadertoy
+  url: https://www.shadertoy.com
+  branch: motion
+  subcategory: Shaders and WebGL backgrounds
+  license: per shader, set by each author; many are non-commercial, so check before porting
+  cost: free
+  verified: false
+  note: you want to learn or find a reference for a shader technique; treat it as reference, not a code source
+  search: Shadertoy GLSL shaders
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 403
+- name: GSAP ScrollTrigger
+  url: https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+  branch: motion
+  subcategory: Smooth scroll and scroll effects
+  license: free, not open source (GSAP Standard "No Charge" license)
+  cost: free
+  install: npm i gsap, then gsap.registerPlugin(ScrollTrigger)
+  last_commit: '2026-11-04'
+  verified: false
+  note: you need pinned sections, scrubbed timelines or complex scroll scenes
+  search: GSAP ScrollTrigger plugin
+  repo: greensock/GSAP
+  npm: gsap
+  license_url: https://gsap.com/community/standard-license/
+  problems:
+  - 'license says ''free, not open source (GSAP Standard "No Charge" license)'' but npm_license is Standard ''no charge'' license: https://gsap.com/standard-license.'
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: 200
+    stars: 32123
+    pushed: '2026-11-04'
+    archived: false
+    gh_license: null
+    npm_license: 'Standard ''no charge'' license: https://gsap.com/standard-license.'
+    npm_modified: '2026-11-30'
+    npm_weekly: 9132014
+- name: CSS scroll-driven animations (MDN)
+  url: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Scroll-driven_Animations
+  branch: motion
+  subcategory: Smooth scroll and scroll effects
+  license: docs (CC BY-SA); a web platform feature, nothing to install
+  cost: free
+  verified: false
+  note: you want scroll progress or reveal effects in plain CSS with no JS; check browser support and add a fallback
+  search: MDN CSS scroll-driven animations animation-timeline
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: scroll-driven-animations.style
+  url: https://scroll-driven-animations.style
+  branch: motion
+  subcategory: Smooth scroll and scroll effects
+  license: Apache-2.0 (site source)
+  cost: free
+  verified: false
+  note: you want working demos, visualizer tools and a debugger extension for CSS scroll-driven animations
+  search: scroll-driven-animations.style Bramus demos
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: lottie-web
+  url: https://github.com/airbnb/lottie-web
+  branch: motion
+  subcategory: Lottie and Rive
+  license: MIT
+  cost: free
+  install: npm i lottie-web
+  last_commit: '2025-09-01'
+  verified: false
+  note: you need the original Lottie JSON player with SVG renderer and full After Effects feature coverage
+  search: lottie-web Airbnb After Effects animations
+  repo: airbnb/lottie-web
+  npm: lottie-web
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 32867
+    pushed: '2025-09-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-05-21'
+    npm_weekly: 11616325
+- name: awesome-lottie
+  url: https://github.com/LottieFiles/awesome-lottie
+  branch: motion
+  subcategory: Lottie and Rive
+  license: list
+  cost: free
+  last_commit: '2026-04-06'
+  verified: false
+  search: LottieFiles awesome-lottie
+  repo: LottieFiles/awesome-lottie
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 336
+    pushed: '2026-04-06'
+    archived: false
+    gh_license: null
+- name: '@gsap/react (useGSAP)'
+  url: https://github.com/greensock/react
+  branch: motion
+  subcategory: Animation libraries
+  license: GSAP Standard 'No Charge' License
+  cost: free
+  install: npm i gsap @gsap/react
+  stack:
+  - react
+  last_commit: '2025-01-15'
+  verified: false
+  note: useGSAP hook that cleans up GSAP animations on unmount; same GSAP license
+  search: '@gsap/react (useGSAP) animation'
+  repo: greensock/react
+  npm: '@gsap/react'
+  license_url: https://gsap.com/standard-license
+  problems:
+  - license says 'GSAP Standard 'No Charge' License' but npm_license is SEE LICENSE AT https://gsap.com/standard-license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 348
+    pushed: '2025-01-15'
+    archived: false
+    gh_license: null
+    npm_license: SEE LICENSE AT https://gsap.com/standard-license
+    npm_modified: '2026-11-30'
+    npm_weekly: 1837900
+- name: Popmotion
+  url: https://popmotion.io/
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i popmotion
+  stack:
+  - vanilla
+  last_commit: '2024-03-12'
+  verified: false
+  note: Functional animation utilities (springs, decay, keyframes) without a DOM layer
+  search: Popmotion animation
+  repo: Popmotion/popmotion
+  npm: popmotion
+  problems:
+  - no updates for 1004 days
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    stars: 20171
+    pushed: '2024-03-12'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2022-08-15'
+    npm_weekly: 2801584
+- name: Framer Motion (framer-motion package)
+  url: https://github.com/motiondivision/motion
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i framer-motion
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Older package name of Motion for React; same repo, still published
+  search: Framer Motion (framer-motion package) animation
+  repo: motiondivision/motion
+  npm: framer-motion
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 36265
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_weekly: 77658401
+- name: mo.js
+  url: https://mojs.github.io
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i @mojs/core
+  stack:
+  - vanilla
+  last_commit: '2026-07-30'
+  verified: true
+  note: Motion graphics toolbelt for bursts, shapes and swirls on the web
+  search: mo.js animation
+  repo: mojs/mojs
+  npm: '@mojs/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18982
+    pushed: '2026-07-30'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-10-06'
+    npm_weekly: 14204
+- name: KUTE.js
+  url: https://github.com/thednp/kute.js
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i kute.js
+  stack:
+  - vanilla
+  last_commit: '2026-03-26'
+  verified: true
+  note: Tween engine focused on SVG and CSS property animation
+  search: KUTE.js animation
+  repo: thednp/kute.js
+  npm: kute.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2662
+    pushed: '2026-03-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-03-26'
+    npm_weekly: 1238
+- name: '@vueuse/motion'
+  url: https://github.com/vueuse/motion
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i @vueuse/motion
+  stack:
+  - vue
+  last_commit: '2025-03-11'
+  verified: false
+  note: Declarative spring and keyframe animations for Vue 3 via directives and composables
+  search: '@vueuse/motion animation'
+  repo: vueuse/motion
+  npm: '@vueuse/motion'
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2766
+    pushed: '2025-03-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-10'
+    npm_weekly: 461602
+- name: React Transition Group
+  url: https://github.com/reactjs/react-transition-group
+  branch: motion
+  subcategory: Animation libraries
+  license: BSD-3-Clause
+  cost: free
+  install: npm i react-transition-group
+  stack:
+  - react
+  last_commit: '2026-03-05'
+  verified: true
+  note: Low-level mount and unmount transition state components, no styling of its own
+  search: React Transition Group animation
+  repo: reactjs/react-transition-group
+  npm: react-transition-group
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10208
+    pushed: '2026-03-05'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2023-06-09'
+    npm_weekly: 57145217
+- name: react-flip-toolkit
+  url: https://github.com/aholachek/react-flip-toolkit
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i react-flip-toolkit
+  stack:
+  - react
+  last_commit: '2024-09-28'
+  verified: false
+  note: FLIP-technique layout animations with spring physics
+  search: react-flip-toolkit animation
+  repo: aholachek/react-flip-toolkit
+  npm: react-flip-toolkit
+  problems:
+  - no updates for 804 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4185
+    pushed: '2024-09-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-07-06'
+    npm_error: 429
+- name: '@use-gesture/react'
+  url: https://use-gesture.netlify.app
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i @use-gesture/react
+  stack:
+  - react
+  last_commit: '2024-07-15'
+  verified: false
+  note: Drag, pinch and scroll gesture hooks that pair with react-spring or Motion
+  search: '@use-gesture/react animation'
+  repo: pmndrs/use-gesture
+  npm: '@use-gesture/react'
+  problems:
+  - no updates for 879 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9637
+    pushed: '2024-07-15'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-03-21'
+    npm_weekly: 9994562
+- name: react-awesome-reveal
+  url: https://awesome-reveal.dev
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i react-awesome-reveal
+  stack:
+  - react
+  last_commit: '2026-12-05'
+  verified: true
+  note: Scroll-triggered fade, slide and zoom reveal components
+  search: react-awesome-reveal animation
+  repo: awesome-reveal/awesome-reveal
+  npm: react-awesome-reveal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1213
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-03'
+    npm_error: 429
+- name: Zdog
+  url: https://zzz.dog
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i zdog
+  stack:
+  - vanilla
+  last_commit: '2023-07-18'
+  verified: false
+  note: Pseudo-3D engine drawing flat designs on canvas or SVG
+  search: Zdog animation
+  repo: metafizzy/zdog
+  npm: zdog
+  problems:
+  - no updates for 1242 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10760
+    pushed: '2023-07-18'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2022-05-25'
+    npm_error: 429
+- name: Two.js
+  url: https://two.js.org/
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i two.js
+  stack:
+  - vanilla
+  last_commit: '2026-12-09'
+  verified: true
+  note: 2D drawing API that renders to SVG, canvas or WebGL
+  search: Two.js animation
+  repo: jonobr1/two.js
+  npm: two.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8850
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Paper.js
+  url: https://paperjs.org
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i paper
+  stack:
+  - vanilla
+  last_commit: '2026-12-10'
+  verified: true
+  note: Vector graphics scripting framework on top of canvas
+  search: Paper.js animation
+  repo: paperjs/paper.js
+  npm: paper
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15248
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 314984
+- name: '@pixi/react'
+  url: https://github.com/pixijs/pixi-react
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i @pixi/react pixi.js
+  stack:
+  - react
+  last_commit: '2026-11-25'
+  verified: true
+  note: React renderer for PixiJS scenes
+  search: '@pixi/react animation'
+  repo: pixijs/pixi-react
+  npm: '@pixi/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2896
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: number-flow
+  url: https://number-flow.barvian.me
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i @number-flow/react
+  stack:
+  - react
+  - vue
+  - svelte
+  last_commit: '2026-09-20'
+  verified: true
+  note: Animated number transitions for counters and prices
+  search: number-flow animation
+  repo: barvian/number-flow
+  npm: '@number-flow/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7882
+    pushed: '2026-09-20'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-18'
+    npm_error: 429
+- name: react-countup
+  url: https://react-countup.now.sh/
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i react-countup
+  stack:
+  - react
+  last_commit: '2024-06-01'
+  verified: false
+  note: Count-up number animation component
+  search: react-countup animation
+  repo: glennreyes/react-countup
+  npm: react-countup
+  problems:
+  - no updates for 923 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2068
+    pushed: '2024-06-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-11-17'
+    npm_error: 429
+- name: react-parallax-tilt
+  url: https://mkosir.github.io/react-parallax-tilt
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i react-parallax-tilt
+  stack:
+  - react
+  last_commit: '2026-12-02'
+  verified: true
+  note: Tilt and glare hover effect for cards
+  search: react-parallax-tilt animation
+  repo: mkosir/react-parallax-tilt
+  npm: react-parallax-tilt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1087
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: vanilla-tilt.js
+  url: https://github.com/micku7zu/vanilla-tilt.js
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i vanilla-tilt
+  stack:
+  - vanilla
+  last_commit: '2024-03-01'
+  verified: false
+  note: Small 3D tilt hover effect with no dependencies
+  search: vanilla-tilt.js animation
+  repo: micku7zu/vanilla-tilt.js
+  npm: vanilla-tilt
+  problems:
+  - no updates for 1015 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4012
+    pushed: '2024-03-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-08-15'
+    npm_error: 429
+- name: Velocity.js
+  url: https://github.com/julianshapiro/velocity
+  branch: motion
+  subcategory: Animation libraries
+  license: MIT
+  cost: free
+  install: npm i velocity-animate
+  stack:
+  - vanilla
+  last_commit: '2020-10-24'
+  verified: false
+  note: Older jQuery-style DOM animation engine, little maintained
+  search: Velocity.js animation
+  repo: julianshapiro/velocity
+  npm: velocity-animate
+  problems:
+  - no updates for 2239 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17188
+    pushed: '2020-10-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-28'
+    npm_weekly: 195929
+- name: AOS (Animate On Scroll)
+  url: https://michalsnik.github.io/aos/
+  branch: motion
+  subcategory: Scroll and smooth scroll
+  license: MIT
+  cost: free
+  install: npm i aos
+  stack:
+  - vanilla
+  last_commit: '2024-03-26'
+  verified: false
+  note: Reveal animations on scroll via data attributes
+  search: AOS (Animate On Scroll) animation
+  repo: michalsnik/aos
+  npm: aos
+  problems:
+  - no updates for 990 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28049
+    pushed: '2024-03-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-13'
+    npm_error: 429
+- name: ScrollMagic
+  url: https://scrollmagic.io
+  branch: motion
+  subcategory: Scroll and smooth scroll
+  license: MIT OR GPL-3.0-or-later
+  cost: free
+  install: npm i scrollmagic
+  stack:
+  - vanilla
+  last_commit: '2026-12-05'
+  verified: true
+  note: Older scroll interaction library, dual licensed and unmaintained
+  search: ScrollMagic animation
+  repo: janpaepke/ScrollMagic
+  npm: scrollmagic
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14961
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+    npm_license: (MIT OR GPL-3.0+)
+    npm_modified: '2026-06-25'
+    npm_weekly: 36078
+- name: ScrollReveal
+  url: https://scrollrevealjs.org
+  branch: motion
+  subcategory: Scroll and smooth scroll
+  license: GPL-3.0
+  cost: freemium
+  install: npm i scrollreveal
+  stack:
+  - vanilla
+  last_commit: '2026-11-11'
+  verified: true
+  note: Scroll reveal library; GPL-3.0 with a paid commercial license
+  search: ScrollReveal animation
+  repo: jlmakes/scrollreveal
+  npm: scrollreveal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22471
+    pushed: '2026-11-11'
+    archived: false
+    gh_license: null
+    npm_license: GPL-3.0
+    npm_modified: '2022-06-26'
+    npm_weekly: 26034
+- name: WOW.js
+  url: https://wowjs.uk
+  branch: motion
+  subcategory: Scroll and smooth scroll
+  license: MIT
+  cost: free
+  install: npm i wow.js
+  stack:
+  - vanilla
+  last_commit: '2023-05-12'
+  verified: false
+  note: Reveal-on-scroll helper that triggers Animate.css classes
+  search: WOW.js animation
+  repo: graingert/WOW
+  npm: wow.js
+  problems:
+  - no updates for 1309 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1673
+    pushed: '2023-05-12'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2022-06-29'
+    npm_error: 429
+- name: sal.js
+  url: https://github.com/mciastek/sal
+  branch: motion
+  subcategory: Scroll and smooth scroll
+  license: MIT
+  cost: free
+  install: npm i sal.js
+  stack:
+  - vanilla
+  last_commit: '2023-01-07'
+  verified: false
+  note: Small scroll animation library using IntersectionObserver
+  search: sal.js animation
+  repo: mciastek/sal
+  npm: sal.js
+  problems:
+  - no updates for 1434 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3691
+    pushed: '2023-01-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-05-16'
+    npm_error: 429
+- name: Rellax
+  url: https://dixonandmoe.com/rellax/
+  branch: motion
+  subcategory: Scroll and smooth scroll
+  license: MIT
+  cost: free
+  install: npm i rellax
+  stack:
+  - vanilla
+  last_commit: '2024-08-24'
+  verified: false
+  note: Lightweight vanilla parallax library
+  search: Rellax animation
+  repo: dixonandmoe/rellax
+  npm: rellax
+  problems:
+  - no updates for 839 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7114
+    pushed: '2024-08-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-26'
+    npm_error: 429
+- name: simpleParallax.js
+  url: https://simpleparallax.com/
+  branch: motion
+  subcategory: Scroll and smooth scroll
+  license: MIT
+  cost: free
+  install: npm i simple-parallax-js
+  stack:
+  - vanilla
+  last_commit: '2026-12-02'
+  verified: true
+  note: Parallax effect for images with a tiny API
+  search: simpleParallax.js animation
+  repo: geosigno/simpleParallax.js
+  npm: simple-parallax-js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2165
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: react-intersection-observer
+  url: https://github.com/thebuilder/react-intersection-observer
+  branch: motion
+  subcategory: Scroll and smooth scroll
+  license: MIT
+  cost: free
+  install: npm i react-intersection-observer
+  stack:
+  - react
+  last_commit: '2026-10-24'
+  verified: true
+  note: Hooks and components over IntersectionObserver for in-view triggers
+  search: react-intersection-observer animation
+  repo: thebuilder/react-intersection-observer
+  npm: react-intersection-observer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5541
+    pushed: '2026-10-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-26'
+    npm_error: 429
+- name: Splitting.js
+  url: https://splitting.js.org
+  branch: motion
+  subcategory: Text effects
+  license: MIT
+  cost: free
+  install: npm i splitting
+  stack:
+  - vanilla
+  last_commit: '2024-06-19'
+  verified: false
+  note: Splits text, grids and images into CSS-variable-indexed pieces for staggered effects
+  search: Splitting.js animation
+  repo: shshaw/splitting
+  npm: splitting
+  problems:
+  - no updates for 905 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1760
+    pushed: '2024-06-19'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-05-31'
+    npm_error: 429
+- name: SplitType
+  url: https://github.com/lukePeavey/SplitType
+  branch: motion
+  subcategory: Text effects
+  license: ISC
+  cost: free
+  install: npm i split-type
+  stack:
+  - vanilla
+  last_commit: '2023-12-03'
+  verified: false
+  note: Splits text into lines, words and characters for animation, a free alternative to SplitText
+  search: SplitType animation
+  repo: lukePeavey/SplitType
+  npm: split-type
+  problems:
+  - no updates for 1104 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 739
+    pushed: '2023-12-03'
+    archived: false
+    gh_license: null
+    npm_license: ISC
+    npm_modified: '2023-10-22'
+    npm_error: 429
+- name: Typed.js
+  url: https://github.com/mattboldt/typed.js
+  branch: motion
+  subcategory: Text effects
+  license: GPL-3.0
+  cost: free
+  install: npm i typed.js
+  stack:
+  - vanilla
+  last_commit: '2026-01-25'
+  verified: true
+  note: Typing animation library; GPL-3.0 licensed per npm
+  search: Typed.js animation
+  repo: mattboldt/typed.js
+  npm: typed.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16280
+    pushed: '2026-01-25'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: GPL-3.0
+    npm_modified: '2026-01-24'
+    npm_error: 429
+- name: react-type-animation
+  url: https://github.com/maxeth/react-type-animation
+  branch: motion
+  subcategory: Text effects
+  license: MIT
+  cost: free
+  install: npm i react-type-animation
+  stack:
+  - react
+  last_commit: '2024-07-12'
+  verified: false
+  note: Typewriter animation component with sequences
+  search: react-type-animation animation
+  repo: maxeth/react-type-animation
+  npm: react-type-animation
+  problems:
+  - no updates for 882 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 480
+    pushed: '2024-07-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-10-10'
+    npm_error: 429
+- name: Textillate.js
+  url: https://github.com/jschr/textillate
+  branch: motion
+  subcategory: Text effects
+  license: MIT
+  cost: free
+  install: npm i textillate
+  stack:
+  - vanilla
+  last_commit: '2021-08-04'
+  verified: false
+  note: Text in and out animations built on Animate.css and Lettering.js
+  search: Textillate.js animation
+  repo: jschr/textillate
+  npm: textillate
+  problems:
+  - no updates for 1955 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3646
+    pushed: '2021-08-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-27'
+    npm_error: 429
+- name: react-wrap-balancer
+  url: https://react-wrap-balancer.vercel.app
+  branch: motion
+  subcategory: Text effects
+  license: MIT
+  cost: free
+  install: npm i react-wrap-balancer
+  stack:
+  - react
+  last_commit: '2026-03-25'
+  verified: true
+  note: Balances text wrapping in headings, useful for text reveal layouts
+  search: react-wrap-balancer animation
+  repo: shuding/react-wrap-balancer
+  npm: react-wrap-balancer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4209
+    pushed: '2026-03-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-05-25'
+    npm_error: 429
+- name: Swup
+  url: https://swup.js.org
+  branch: motion
+  subcategory: Page transitions
+  license: MIT
+  cost: free
+  install: npm i swup
+  stack:
+  - vanilla
+  last_commit: '2026-12-01'
+  verified: true
+  note: Page transition library with a plugin system for server-rendered sites
+  search: Swup animation
+  repo: swup/swup
+  npm: swup
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5266
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-03'
+    npm_error: 429
+- name: Barba.js
+  url: https://github.com/barbajs/barba
+  branch: motion
+  subcategory: Page transitions
+  license: MIT
+  cost: free
+  install: npm i @barba/core
+  stack:
+  - vanilla
+  last_commit: '2024-12-02'
+  verified: false
+  note: Page transitions for multi-page sites using AJAX navigation
+  search: Barba.js animation
+  repo: barbajs/barba
+  npm: '@barba/core'
+  problems:
+  - no updates for 739 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13022
+    pushed: '2024-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-08-12'
+    npm_error: 429
+- name: View Transition API (Chrome docs)
+  url: https://developer.chrome.com/docs/web-platform/view-transitions
+  branch: motion
+  subcategory: Page transitions
+  license: CC-BY-4.0
+  cost: free
+  install: built into browsers
+  stack:
+  - vanilla
+  verified: false
+  note: Browser API animating DOM state changes in single and multi page apps; docs page, not a library
+  search: View Transition API (Chrome docs) animation
+  license_url: https://developer.chrome.com/docs/web-platform/view-transitions
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: GL Transitions
+  url: https://gl-transitions.com
+  branch: motion
+  subcategory: Page transitions
+  license: MIT
+  cost: free
+  install: npm i gl-transitions
+  stack:
+  - vanilla
+  last_commit: '2026-12-08'
+  verified: true
+  note: Open collection of GLSL transition shaders between two images
+  search: GL Transitions animation
+  repo: gl-transitions/gl-transitions
+  npm: gl-transitions
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2285
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: Curtains.js
+  url: https://github.com/martinlaxenaire/curtainsjs
+  branch: motion
+  subcategory: Page transitions
+  license: MIT
+  cost: free
+  install: npm i curtainsjs
+  stack:
+  - vanilla
+  last_commit: '2025-04-03'
+  verified: false
+  note: Turns DOM images and videos into WebGL planes for shader effects
+  search: Curtains.js animation
+  repo: martinlaxenaire/curtainsjs
+  npm: curtainsjs
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1835
+    pushed: '2025-04-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-05-02'
+    npm_error: 429
+- name: Animate.css
+  url: https://animate.style/
+  branch: motion
+  subcategory: CSS animation libraries
+  license: MIT
+  cost: free
+  install: npm i animate.css
+  stack:
+  - css
+  last_commit: '2024-07-29'
+  verified: false
+  note: Ready-made CSS keyframe classes for entrances, exits and attention effects
+  search: Animate.css animation
+  repo: animate-css/animate.css
+  npm: animate.css
+  problems:
+  - no updates for 865 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 83129
+    pushed: '2024-07-29'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2022-11-18'
+    npm_error: 429
+- name: Hover.css
+  url: https://github.com/IanLunn/Hover
+  branch: motion
+  subcategory: CSS animation libraries
+  license: MIT
+  cost: free
+  install: npm i hover.css
+  stack:
+  - css
+  last_commit: '2023-10-28'
+  verified: false
+  note: Collection of CSS hover effects; npm package declares no license, check the repo
+  search: Hover.css animation
+  repo: IanLunn/Hover
+  npm: hover.css
+  problems:
+  - no updates for 1140 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 29412
+    pushed: '2023-10-28'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: null
+    npm_modified: '2022-06-18'
+    npm_error: 429
+- name: Lottie for Android
+  url: https://airbnb.io/lottie/
+  branch: motion
+  subcategory: Lottie and Rive
+  license: Apache-2.0
+  cost: free
+  install: implementation 'com.airbnb.android:lottie:<version>'
+  stack:
+  - android
+  last_commit: '2026-02-15'
+  verified: true
+  note: Native renderer for After Effects animations exported with Bodymovin
+  search: Lottie for Android animation
+  repo: airbnb/lottie-android
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 35796
+    pushed: '2026-02-15'
+    archived: false
+    gh_license: Apache-2.0
+- name: Lottie for iOS
+  url: https://lottie.airbnb.tech
+  branch: motion
+  subcategory: Lottie and Rive
+  license: Apache-2.0
+  cost: free
+  install: 'Swift Package Manager: https://github.com/airbnb/lottie-ios'
+  stack:
+  - ios
+  - swift
+  last_commit: '2026-11-30'
+  verified: true
+  note: Native Lottie renderer for iOS and macOS
+  search: Lottie for iOS animation
+  repo: airbnb/lottie-ios
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26967
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: Apache-2.0
+- name: lottie-react-native
+  url: https://airbnb.io/lottie/#/react-native
+  branch: motion
+  subcategory: Lottie and Rive
+  license: Apache-2.0
+  cost: free
+  install: npm i lottie-react-native
+  stack:
+  - react-native
+  last_commit: '2026-12-08'
+  verified: true
+  note: Lottie renderer for React Native
+  search: lottie-react-native animation
+  repo: lottie-react-native/lottie-react-native
+  npm: lottie-react-native
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17231
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: lottie-flutter
+  url: https://github.com/xvrh/lottie-flutter
+  branch: motion
+  subcategory: Lottie and Rive
+  license: MIT
+  cost: free
+  install: flutter pub add lottie
+  stack:
+  - flutter
+  last_commit: '2026-11-17'
+  verified: true
+  note: Flutter package rendering After Effects animations
+  search: lottie-flutter animation
+  repo: xvrh/lottie-flutter
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1302
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+- name: '@lottiefiles/dotlottie-react'
+  url: https://docs.lottiefiles.com/en/runtimes/distributions/react
+  branch: motion
+  subcategory: Lottie and Rive
+  license: MIT
+  cost: free
+  install: npm i @lottiefiles/dotlottie-react
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: React component for dotLottie and Lottie JSON playback
+  search: '@lottiefiles/dotlottie-react animation'
+  repo: LottieFiles/dotlottie-web
+  npm: '@lottiefiles/dotlottie-react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 978
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: '@lottiefiles/lottie-player'
+  url: https://lottiefiles.com/web-player
+  branch: motion
+  subcategory: Lottie and Rive
+  license: MIT
+  cost: free
+  install: npm i @lottiefiles/lottie-player
+  stack:
+  - vanilla
+  last_commit: '2026-04-08'
+  verified: false
+  note: Web component for playing Lottie animations, older than dotlottie-web
+  search: '@lottiefiles/lottie-player animation'
+  repo: LottieFiles/lottie-player
+  npm: '@lottiefiles/lottie-player'
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1656
+    pushed: '2026-04-08'
+    archived: true
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-04'
+    npm_error: 429
+- name: React Native Gesture Handler
+  url: https://docs.swmansion.com/react-native-gesture-handler/
+  branch: motion
+  subcategory: Native mobile motion
+  license: MIT
+  cost: free
+  install: npm i react-native-gesture-handler
+  stack:
+  - react-native
+  last_commit: '2026-12-09'
+  verified: true
+  note: Native gesture system usually paired with Reanimated
+  search: React Native Gesture Handler animation
+  repo: software-mansion/react-native-gesture-handler
+  npm: react-native-gesture-handler
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6812
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-03'
+    npm_error: 429
+- name: Moti
+  url: https://github.com/nandorojo/moti
+  branch: motion
+  subcategory: Native mobile motion
+  license: MIT
+  cost: free
+  install: npm i moti
+  stack:
+  - react-native
+  - web
+  last_commit: '2025-03-11'
+  verified: false
+  note: Declarative animation API on Reanimated for React Native and web
+  search: Moti animation
+  repo: nandorojo/moti
+  npm: moti
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4547
+    pushed: '2025-03-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-01-29'
+    npm_error: 429
+- name: flutter_animate
+  url: https://github.com/gskinner/flutter_animate
+  branch: motion
+  subcategory: Native mobile motion
+  license: BSD-3-Clause
+  cost: free
+  install: flutter pub add flutter_animate
+  stack:
+  - flutter
+  last_commit: '2024-11-25'
+  verified: false
+  note: Chainable effects and builders for Flutter widget animation
+  search: flutter_animate animation
+  repo: gskinner/flutter_animate
+  problems:
+  - no updates for 746 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1122
+    pushed: '2024-11-25'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: animations (Flutter)
+  url: https://github.com/flutter/packages/tree/main/packages/animations
+  branch: motion
+  subcategory: Native mobile motion
+  license: BSD-3-Clause
+  cost: free
+  install: flutter pub add animations
+  stack:
+  - flutter
+  last_commit: '2026-12-10'
+  verified: true
+  note: Official pre-built transitions such as container transform and shared axis
+  search: animations (Flutter) animation
+  repo: flutter/packages
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5354
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: simple_animations
+  url: https://github.com/felixblaschke/simple_animations
+  branch: motion
+  subcategory: Native mobile motion
+  license: MIT
+  cost: free
+  install: flutter pub add simple_animations
+  stack:
+  - flutter
+  last_commit: '2026-05-23'
+  verified: true
+  note: Helpers for tween, timeline and movie-tween animations in Flutter
+  search: simple_animations animation
+  repo: felixblaschke/simple_animations
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1055
+    pushed: '2026-05-23'
+    archived: false
+    gh_license: MIT
+- name: animated_text_kit
+  url: https://github.com/aagarwal1012/Animated-Text-Kit
+  branch: motion
+  subcategory: Native mobile motion
+  license: MIT
+  cost: free
+  install: flutter pub add animated_text_kit
+  stack:
+  - flutter
+  last_commit: '2025-10-04'
+  verified: false
+  note: Text animations for Flutter such as typewriter and fade
+  search: animated_text_kit animation
+  repo: aagarwal1012/Animated-Text-Kit
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1771
+    pushed: '2025-10-04'
+    archived: false
+    gh_license: MIT
+- name: flutter_staggered_animations
+  url: https://github.com/mobiten/flutter_staggered_animations
+  branch: motion
+  subcategory: Native mobile motion
+  license: MIT
+  cost: free
+  install: flutter pub add flutter_staggered_animations
+  stack:
+  - flutter
+  last_commit: '2023-03-22'
+  verified: false
+  note: Staggered animations for lists, grids and columns
+  search: flutter_staggered_animations animation
+  repo: mobiten/flutter_staggered_animations
+  problems:
+  - no updates for 1360 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1675
+    pushed: '2023-03-22'
+    archived: false
+    gh_license: MIT
+- name: shimmer (Flutter)
+  url: https://github.com/hnvn/flutter_shimmer
+  branch: motion
+  subcategory: Native mobile motion
+  license: BSD-3-Clause
+  cost: free
+  install: flutter pub add shimmer
+  stack:
+  - flutter
+  last_commit: '2026-08-25'
+  verified: true
+  note: Shimmer highlight for skeleton loading states
+  search: shimmer (Flutter) animation
+  repo: hnvn/flutter_shimmer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1861
+    pushed: '2026-08-25'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: animate_do
+  url: https://fernando-herrera.com
+  branch: motion
+  subcategory: Native mobile motion
+  license: MIT
+  cost: free
+  install: flutter pub add animate_do
+  stack:
+  - flutter
+  verified: false
+  note: Flutter widgets inspired by Animate.css
+  search: animate_do animation
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: flutter_shaders
+  url: https://github.com/flutter/packages/tree/main/packages/flutter_shaders
+  branch: motion
+  subcategory: Native mobile motion
+  license: BSD-3-Clause
+  cost: free
+  install: flutter pub add flutter_shaders
+  stack:
+  - flutter
+  last_commit: '2026-12-10'
+  verified: true
+  note: Utilities for running fragment shaders in Flutter
+  search: flutter_shaders animation
+  repo: flutter/packages
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5354
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Pow
+  url: https://github.com/EmergeTools/Pow
+  branch: motion
+  subcategory: Native mobile motion
+  license: MIT
+  cost: free
+  install: 'Swift Package: https://github.com/EmergeTools/Pow'
+  stack:
+  - swiftui
+  last_commit: '2026-04-13'
+  verified: true
+  note: SwiftUI effects and transitions package
+  search: Pow animation
+  repo: EmergeTools/Pow
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4440
+    pushed: '2026-04-13'
+    archived: false
+    gh_license: MIT
+- name: Jetpack Compose animation
+  url: https://developer.android.com/develop/ui/compose/animation/introduction
+  branch: motion
+  subcategory: Native mobile motion
+  license: Apache-2.0
+  cost: free
+  install: androidx.compose.animation dependency
+  stack:
+  - compose
+  verified: false
+  note: 'Official Compose APIs: AnimatedVisibility, shared elements, spring and transition specs'
+  search: Jetpack Compose animation animation
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: Remotion
+  url: https://www.remotion.dev
+  branch: motion
+  subcategory: Video from code
+  license: Remotion License (custom, company use may need a paid license)
+  cost: freemium
+  install: npx create-video@latest
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: false
+  note: Make videos with React components; free for individuals and small teams, paid for larger companies
+  search: Remotion animation
+  repo: remotion-dev/remotion
+  npm: remotion
+  license_url: https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+  problems:
+  - license says 'Remotion License (custom, company use may need a paid license)' but npm_license is SEE LICENSE IN LICENSE.md
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 78876
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-12-07'
+    npm_weekly: 4136819
+- name: Motion Canvas
+  url: https://motioncanvas.io/
+  branch: motion
+  subcategory: Video from code
+  license: MIT
+  cost: free
+  install: npm init @motion-canvas@latest
+  stack:
+  - typescript
+  last_commit: '2026-07-02'
+  verified: true
+  note: Code-driven vector animation with a live editor, built for explainer videos
+  search: Motion Canvas animation
+  repo: motion-canvas/motion-canvas
+  npm: '@motion-canvas/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20885
+    pushed: '2026-07-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-02-16'
+    npm_error: 429
+- name: Manim Community
+  url: https://www.manim.community
+  branch: motion
+  subcategory: Video from code
+  license: MIT
+  cost: free
+  install: pip install manim
+  stack:
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Python library for mathematical animation videos
+  search: Manim Community animation
+  repo: ManimCommunity/manim
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 43862
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Vanta.js
+  url: https://github.com/tengbao/vanta
+  branch: motion
+  subcategory: Particles and shaders
+  license: MIT
+  cost: free
+  install: npm i vanta
+  stack:
+  - vanilla
+  - three
+  last_commit: '2024-03-03'
+  verified: false
+  note: Animated WebGL backgrounds built on three.js or p5
+  search: Vanta.js animation
+  repo: tengbao/vanta
+  npm: vanta
+  problems:
+  - no updates for 1013 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7508
+    pushed: '2024-03-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-09-16'
+    npm_error: 429
+- name: glslCanvas
+  url: https://github.com/patriciogonzalezvivo/glslCanvas
+  branch: motion
+  subcategory: Particles and shaders
+  license: MIT
+  cost: free
+  install: npm i glslCanvas
+  stack:
+  - vanilla
+  last_commit: '2023-07-19'
+  verified: false
+  note: Runs a GLSL fragment shader on a canvas from an HTML attribute
+  search: glslCanvas animation
+  repo: patriciogonzalezvivo/glslCanvas
+  npm: glslCanvas
+  problems:
+  - no updates for 1241 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2296
+    pushed: '2023-07-19'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-11-23'
+    npm_error: 429
+- name: regl
+  url: https://regl-project.github.io/regl
+  branch: motion
+  subcategory: Particles and shaders
+  license: MIT
+  cost: free
+  install: npm i regl
+  stack:
+  - vanilla
+  last_commit: '2026-12-01'
+  verified: true
+  note: Functional WebGL wrapper for custom render passes
+  search: regl animation
+  repo: regl-project/regl
+  npm: regl
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5613
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-11-12'
+    npm_error: 429
+- name: particles.js
+  url: https://github.com/VincentGarreau/particles.js
+  branch: motion
+  subcategory: Particles and shaders
+  license: MIT
+  cost: free
+  install: npm i particles.js
+  stack:
+  - vanilla
+  last_commit: '2024-03-28'
+  verified: false
+  note: Original particle background library, superseded by tsParticles
+  search: particles.js animation
+  repo: VincentGarreau/particles.js
+  npm: particles.js
+  problems:
+  - no updates for 988 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 30170
+    pushed: '2024-03-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-23'
+    npm_error: 429
+- name: Easings.net
+  url: https://easings.net
+  branch: motion
+  subcategory: Easing and tools
+  license: unspecified
+  cost: free
+  install: web reference
+  stack:
+  - css
+  verified: false
+  note: Cheat sheet of easing functions with CSS and code snippets
+  search: Easings.net animation
+  license_url: https://easings.net
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: cubic-bezier.com
+  url: https://cubic-bezier.com
+  branch: motion
+  subcategory: Easing and tools
+  license: unspecified
+  cost: free
+  install: web tool
+  stack:
+  - css
+  verified: false
+  note: Edit and compare cubic-bezier curves, by Lea Verou
+  search: cubic-bezier.com animation
+  license_url: https://cubic-bezier.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Linear easing generator
+  url: https://linear-easing-generator.netlify.app
+  branch: motion
+  subcategory: Easing and tools
+  license: Apache-2.0
+  cost: free
+  install: web tool
+  stack:
+  - css
+  last_commit: '2024-08-23'
+  verified: false
+  note: Generates CSS linear() easing from JS functions or SVG paths
+  search: Linear easing generator animation
+  repo: jakearchibald/linear-easing-generator
+  problems:
+  - no updates for 840 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 164
+    pushed: '2024-08-23'
+    archived: false
+    gh_license: Apache-2.0
+- name: Natron
+  url: https://natron.fr
+  branch: motion
+  subcategory: Video from code
+  license: GPL-2.0
+  cost: free
+  install: download
+  stack:
+  - desktop
+  last_commit: '2026-12-10'
+  verified: true
+  note: Node-based open-source compositing tool, an After Effects alternative for VFX
+  search: Natron animation
+  repo: NatronGitHub/Natron
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5826
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-2.0
+- name: Cavalry
+  url: https://cavalry.studio/
+  branch: motion
+  subcategory: Video from code
+  license: Proprietary (free for individuals)
+  cost: freemium
+  install: download
+  stack:
+  - desktop
+  verified: false
+  note: Procedural 2D motion graphics app, free tier for individuals, now owned by Canva
+  search: Cavalry animation
+  license_url: https://cavalry.studio/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200

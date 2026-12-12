@@ -1,0 +1,2991 @@
+branch: auth-payments
+title: Auth and payments
+intro: Sign-in providers and libraries, payments and billing.
+entries:
+- name: Clerk
+  url: https://clerk.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @clerk/nextjs
+  stack:
+  - react
+  - nextjs
+  verified: false
+  note: Hosted sign-in with prebuilt UI components; free tier of 50,000 monthly retained users per app.
+  pick_first: true
+  search: Clerk authentication
+  npm: '@clerk/nextjs'
+  license_url: https://clerk.com/legal/terms
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Auth0
+  url: https://auth0.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i auth0
+  stack:
+  - any
+  verified: false
+  note: Okta's customer identity service; free tier of 25,000 monthly active users with social connections.
+  search: Auth0 Okta Customer Identity
+  npm: auth0
+  license_url: https://auth0.com/legal
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: WorkOS
+  url: https://workos.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @workos-inc/node
+  stack:
+  - node
+  verified: false
+  note: AuthKit sign-in plus enterprise SSO and SCIM; free up to 1M monthly active users.
+  search: WorkOS AuthKit SSO SCIM
+  npm: '@workos-inc/node'
+  license_url: https://workos.com/legal/terms-of-service
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Stytch
+  url: https://www.stytch.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i stytch
+  stack:
+  - node
+  - react
+  verified: false
+  note: Auth API for passwordless, MFA, B2B SSO and machine-to-machine tokens; free tier of 10,000 monthly users.
+  search: Stytch passwordless authentication
+  npm: stytch
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+    npm_license: MIT
+    npm_modified: '2026-12-03'
+    npm_weekly: 395619
+- name: Kinde
+  url: https://kinde.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @kinde-oss/kinde-auth-nextjs
+  stack:
+  - react
+  - nextjs
+  verified: false
+  note: Auth with feature flags and billing in one service; free up to 7,500 monthly active users.
+  search: Kinde auth billing
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Descope
+  url: https://www.descope.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @descope/react-sdk
+  stack:
+  - react
+  verified: false
+  note: Drag-and-drop auth flows with passkeys and SSO; free up to 7,500 monthly active users.
+  search: Descope passwordless flows
+  npm: '@descope/react-sdk'
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Firebase Authentication
+  url: https://firebase.google.com/products/auth
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i firebase
+  stack:
+  - web
+  - ios
+  - android
+  - flutter
+  verified: false
+  note: Google's sign-in service with email, social, phone and anonymous providers; paid tier adds SAML and OIDC.
+  search: Firebase Authentication
+  npm: firebase
+  license_url: https://firebase.google.com/terms
+  problems:
+  - license says 'proprietary' but npm_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_weekly: 17177766
+- name: Supabase Auth
+  url: https://supabase.com/auth
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: MIT
+  cost: freemium
+  install: npm i @supabase/supabase-js
+  stack:
+  - any
+  last_commit: '2026-12-10'
+  verified: true
+  note: Postgres-backed auth with row-level security; the auth server is open source and self-hostable.
+  search: Supabase Auth GoTrue
+  repo: supabase/auth
+  npm: '@supabase/supabase-js'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2621
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-30'
+    npm_error: 429
+- name: Amazon Cognito
+  url: https://aws.amazon.com/cognito/
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i amazon-cognito-identity-js
+  stack:
+  - aws
+  verified: true
+  note: AWS user pools and identity pools; free tier covers the first 10,000 monthly active users on the Lite plan.
+  search: Amazon Cognito user pools
+  license_url: https://aws.amazon.com/service-terms/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Frontegg
+  url: https://frontegg.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @frontegg/react
+  stack:
+  - react
+  verified: false
+  note: B2B auth and self-service admin portal; free up to 7,500 monthly active users.
+  search: Frontegg user management
+  npm: '@frontegg/react'
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Authgear
+  url: https://www.authgear.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: Apache-2.0
+  cost: freemium
+  install: npm i @authgear/web
+  stack:
+  - web
+  - mobile
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open-source auth server with a hosted plan; free up to 5,000 monthly active users.
+  search: Authgear
+  repo: authgear/authgear-server
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2174
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: PropelAuth
+  url: https://propelauth.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @propelauth/react
+  stack:
+  - react
+  - node
+  - python
+  verified: true
+  note: B2B auth with organisations, roles and enterprise SSO; free up to 200 users.
+  search: PropelAuth B2B
+  license_url: https://www.propelauth.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Scalekit
+  url: https://scalekit.com
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @scalekit-sdk/node
+  stack:
+  - node
+  verified: false
+  note: Enterprise SSO and SCIM layer for SaaS apps; free tier of 1M monthly active users.
+  search: Scalekit SSO SCIM
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Ory Network
+  url: https://ory.sh
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @ory/client
+  stack:
+  - any
+  verified: false
+  note: Managed service running the open-source Ory stack (Kratos, Hydra, Keto).
+  search: Ory Network hosted
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Microsoft Entra External ID
+  url: https://azure.microsoft.com/services/active-directory/external-identities/b2c/
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @azure/msal-browser
+  stack:
+  - azure
+  - any
+  verified: true
+  note: Microsoft's customer identity service (successor to Azure AD B2C); free for the first 50,000 monthly active users.
+  search: Azure AD B2C Entra External ID
+  license_url: https://azure.microsoft.com/support/legal/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Authress
+  url: https://authress.io
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i authress-login
+  stack:
+  - any
+  verified: false
+  note: Auth, SSO and fine-grained permissions API; first 1,000 API calls free.
+  search: Authress auth
+  license_url: https://authress.io/app/#/terms
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Asgardeo
+  url: https://wso2.com/asgardeo
+  branch: auth-payments
+  subcategory: Hosted auth
+  license: proprietary
+  cost: freemium
+  install: npm i @asgardeo/auth-react
+  stack:
+  - react
+  verified: false
+  note: WSO2 cloud identity service built on the open-source WSO2 Identity Server; free up to 1,000 monthly active users.
+  search: WSO2 Asgardeo
+  license_url: https://wso2.com/asgardeo
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Better Auth
+  url: https://better-auth.com
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MIT
+  cost: free
+  install: npm i better-auth
+  stack:
+  - typescript
+  - nextjs
+  - react
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Framework-agnostic TypeScript auth library with a plugin system for 2FA, passkeys, organisations and more.
+  pick_first: true
+  search: Better Auth typescript
+  repo: better-auth/better-auth
+  npm: better-auth
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31061
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: Auth.js
+  url: https://authjs.dev
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: ISC
+  cost: free
+  install: npm i next-auth
+  stack:
+  - nextjs
+  - react
+  - sveltekit
+  last_commit: '2026-07-22'
+  verified: true
+  note: OAuth and credentials sign-in for Next.js and other frameworks; project is now maintained under Better Auth.
+  search: Auth.js NextAuth
+  repo: nextauthjs/next-auth
+  npm: next-auth
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28391
+    pushed: '2026-07-22'
+    archived: false
+    gh_license: ISC
+    npm_license: ISC
+    npm_modified: '2026-07-20'
+    npm_error: 429
+- name: Lucia
+  url: https://lucia-auth.com
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MIT
+  cost: free
+  install: npm i lucia
+  stack:
+  - typescript
+  last_commit: '2026-08-08'
+  verified: true
+  note: Deprecated in March 2025; kept as a learning resource for building session auth. Prefer a maintained library.
+  search: Lucia auth
+  repo: lucia-auth/lucia
+  npm: lucia
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10443
+    pushed: '2026-08-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-06-06'
+    npm_error: 429
+- name: Keycloak
+  url: https://www.keycloak.org
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: docker run quay.io/keycloak/keycloak
+  stack:
+  - java
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Full identity and access management server with SSO, OIDC, SAML and user federation; CNCF project.
+  search: Keycloak IAM
+  repo: keycloak/keycloak
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 38327
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Ory Kratos
+  url: https://www.ory.sh/kratos
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: docker run oryd/kratos
+  stack:
+  - go
+  - docker
+  last_commit: '2026-07-29'
+  verified: true
+  note: Headless identity server for registration, login, MFA and account recovery with no built-in UI.
+  search: Ory Kratos identity
+  repo: ory/kratos
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14041
+    pushed: '2026-07-29'
+    archived: false
+    gh_license: Apache-2.0
+- name: Ory Hydra
+  url: https://www.ory.sh/hydra
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: docker run oryd/hydra
+  stack:
+  - go
+  - docker
+  last_commit: '2026-07-29'
+  verified: true
+  note: OAuth 2.0 and OpenID Connect provider that delegates login and consent to your own app.
+  search: Ory Hydra OAuth2
+  repo: ory/hydra
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17715
+    pushed: '2026-07-29'
+    archived: false
+    gh_license: Apache-2.0
+- name: Authentik
+  url: https://goauthentik.io
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MIT
+  cost: freemium
+  install: docker compose up (see docs)
+  stack:
+  - python
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted identity provider with SSO, proxy outpost and flows; an enterprise directory is under a separate licence.
+  search: authentik identity provider
+  repo: goauthentik/authentik
+  license_url: https://github.com/goauthentik/authentik/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 26636
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Authelia
+  url: https://www.authelia.com
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: docker run authelia/authelia
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Forward-auth portal adding SSO and 2FA in front of reverse-proxied apps; also an OIDC provider.
+  search: Authelia SSO 2FA
+  repo: authelia/authelia
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 29906
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: ZITADEL
+  url: https://zitadel.com
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: AGPL-3.0
+  cost: freemium
+  install: docker run ghcr.io/zitadel/zitadel
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Multi-tenant identity platform with OIDC, SAML and audit trail; hosted cloud available.
+  search: ZITADEL identity
+  repo: zitadel/zitadel
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15776
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: SuperTokens
+  url: https://supertokens.com
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: freemium
+  install: npm i supertokens-node
+  stack:
+  - node
+  - python
+  - go
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open-source auth with a self-hosted core and prebuilt UI; managed hosting is paid.
+  search: SuperTokens open source auth
+  repo: supertokens/supertokens-core
+  npm: supertokens-node
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15354
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-10-29'
+    npm_weekly: 98110
+- name: Logto
+  url: https://logto.io
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MPL-2.0
+  cost: freemium
+  install: docker compose up (see docs)
+  stack:
+  - typescript
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open-source identity service with OIDC, SSO and multi-tenancy; hosted plan has a 5,000-user free tier.
+  search: Logto auth
+  repo: logto-io/logto
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15056
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MPL-2.0
+- name: Casdoor
+  url: https://casdoor.ai
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: docker run casbin/casdoor
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: UI-first identity and SSO platform supporting OAuth 2.0, OIDC, SAML and CAS.
+  search: Casdoor SSO
+  repo: casdoor/casdoor
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15070
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Hanko
+  url: https://www.hanko.io
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: AGPL-3.0
+  cost: freemium
+  install: npm i @teamhanko/hanko-elements
+  stack:
+  - web
+  - go
+  last_commit: '2026-12-10'
+  verified: true
+  note: Passkey-first open-source auth backend with drop-in web components.
+  search: Hanko passkeys
+  repo: teamhanko/hanko
+  npm: '@teamhanko/hanko-elements'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9094
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: Authorizer
+  url: https://authorizer.dev
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: docker run lakhansamani/authorizer
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-07'
+  verified: true
+  note: Single-binary auth server with social login, magic links and GraphQL API.
+  search: Authorizer auth server
+  repo: authorizerdev/authorizer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2128
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: Apache-2.0
+- name: Dex
+  url: https://dexidp.io
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: docker run ghcr.io/dexidp/dex
+  stack:
+  - go
+  - kubernetes
+  last_commit: '2026-12-10'
+  verified: true
+  note: OIDC provider that federates to LDAP, GitHub, SAML and others; common in Kubernetes setups.
+  search: Dex OIDC identity provider
+  repo: dexidp/dex
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11302
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Pocket ID
+  url: https://pocket-id.org
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: BSD-2-Clause
+  cost: free
+  install: docker run ghcr.io/pocket-id/pocket-id
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Small OIDC provider that signs in with passkeys only; aimed at homelabs.
+  search: Pocket ID passkey OIDC
+  repo: pocket-id/pocket-id
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10729
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-2-Clause
+- name: Kanidm
+  url: https://kanidm.com
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MPL-2.0
+  cost: free
+  install: docker run kanidm/server
+  stack:
+  - rust
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Identity server in Rust with OAuth2/OIDC, LDAP, RADIUS and passkey support.
+  search: Kanidm identity management
+  repo: kanidm/kanidm
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5654
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MPL-2.0
+- name: Rauthy
+  url: https://sebadob.github.io/rauthy/
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: docker run ghcr.io/sebadob/rauthy
+  stack:
+  - rust
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Lightweight OIDC provider in Rust with passkey-first login and an embedded SQLite option.
+  search: Rauthy OIDC
+  repo: sebadob/rauthy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1523
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: oauth2-proxy
+  url: https://oauth2-proxy.github.io/oauth2-proxy/
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MIT
+  cost: free
+  install: docker run quay.io/oauth2-proxy/oauth2-proxy
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Reverse proxy that puts any OAuth2 or OIDC login in front of an upstream app.
+  search: oauth2-proxy
+  repo: oauth2-proxy/oauth2-proxy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15454
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Apereo CAS
+  url: https://apereo.github.io/cas/
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: Apache-2.0
+  cost: free
+  install: see docs (Gradle overlay)
+  stack:
+  - java
+  last_commit: '2026-12-10'
+  verified: true
+  note: Enterprise single sign-on server supporting CAS, SAML, OIDC and OAuth.
+  search: Apereo CAS SSO
+  repo: apereo/cas
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11412
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: django-allauth
+  url: https://allauth.org
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MIT
+  cost: free
+  install: pip install django-allauth
+  stack:
+  - django
+  - python
+  last_commit: '2026-12-04'
+  verified: true
+  note: Local accounts, social login, MFA and passkeys for Django.
+  search: django-allauth
+  repo: pennersr/django-allauth
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10388
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+- name: Devise
+  url: https://github.com/heartcombo/devise
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MIT
+  cost: free
+  install: bundle add devise
+  stack:
+  - rails
+  - ruby
+  last_commit: '2026-10-06'
+  verified: true
+  note: Modular authentication for Rails built on Warden.
+  search: Devise Rails authentication
+  repo: heartcombo/devise
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 24346
+    pushed: '2026-10-06'
+    archived: false
+    gh_license: MIT
+- name: sidebase nuxt-auth
+  url: https://auth.sidebase.io
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: MIT
+  cost: free
+  install: npm i @sidebase/nuxt-auth
+  stack:
+  - nuxt
+  - vue
+  last_commit: '2026-12-10'
+  verified: true
+  note: Auth module for Nuxt 3 with Auth.js and local providers.
+  search: sidebase nuxt-auth
+  repo: sidebase/nuxt-auth
+  npm: '@sidebase/nuxt-auth'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1550
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-25'
+    npm_weekly: 48066
+- name: Pangolin
+  url: https://pangolin.net
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: AGPL-3.0
+  cost: freemium
+  install: see docs
+  stack:
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted tunneled reverse proxy with identity-aware access control; some features under an enterprise licence.
+  search: Pangolin tunneled reverse proxy identity
+  repo: fosrl/pangolin
+  license_url: https://github.com/fosrl/pangolin/blob/main/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 24202
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: FreeIPA
+  url: https://www.freeipa.org
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: GPL-3.0
+  cost: free
+  install: dnf install freeipa-server
+  stack:
+  - linux
+  last_commit: '2026-12-10'
+  verified: true
+  note: LDAP, Kerberos and certificate-based identity management for Linux networks.
+  search: FreeIPA identity management
+  repo: freeipa/freeipa
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1306
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-3.0
+- name: lldap
+  url: https://github.com/lldap/lldap
+  branch: auth-payments
+  subcategory: Self-hosted auth
+  license: GPL-3.0
+  cost: free
+  install: docker run lldap/lldap
+  stack:
+  - rust
+  - docker
+  last_commit: '2026-12-05'
+  verified: true
+  note: Light LDAP server with a web UI for users and groups, aimed at small setups.
+  search: lldap light LDAP
+  repo: lldap/lldap
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6717
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: GPL-3.0
+- name: SimpleWebAuthn
+  url: https://simplewebauthn.dev
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: MIT
+  cost: free
+  install: npm i @simplewebauthn/server @simplewebauthn/browser
+  stack:
+  - typescript
+  - node
+  last_commit: '2026-12-09'
+  verified: true
+  note: Server and browser packages for passkey registration and sign-in.
+  pick_first: true
+  search: SimpleWebAuthn passkeys
+  repo: MasterKale/SimpleWebAuthn
+  npm: '@simplewebauthn/server'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2416
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: go-webauthn
+  url: https://github.com/go-webauthn/webauthn
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: BSD-3-Clause
+  cost: free
+  install: go get github.com/go-webauthn/webauthn
+  stack:
+  - go
+  last_commit: '2026-12-10'
+  verified: true
+  note: WebAuthn and passkey relying-party library for Go.
+  search: go-webauthn
+  repo: go-webauthn/webauthn
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1374
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Fido2NetLib
+  url: https://fido2.andersaberg.com
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: MIT
+  cost: free
+  install: dotnet add package Fido2
+  stack:
+  - dotnet
+  last_commit: '2026-11-11'
+  verified: true
+  note: FIDO2 and WebAuthn library for ASP.NET Core.
+  search: fido2-net-lib
+  repo: passwordless-lib/fido2-net-lib
+  npm: Fido2
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1465
+    pushed: '2026-11-11'
+    archived: false
+    gh_license: MIT
+    npm_error: 404
+- name: py_webauthn
+  url: https://github.com/duo-labs/py_webauthn
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: BSD-3-Clause
+  cost: free
+  install: pip install webauthn
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Python WebAuthn relying-party library from Duo Labs.
+  search: py_webauthn
+  repo: duo-labs/py_webauthn
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1084
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: webauthn-rs
+  url: https://github.com/kanidm/webauthn-rs
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: MPL-2.0
+  cost: free
+  install: cargo add webauthn-rs
+  stack:
+  - rust
+  last_commit: '2026-12-10'
+  verified: true
+  note: WebAuthn relying-party implementation for Rust, developed alongside Kanidm.
+  search: webauthn-rs
+  repo: kanidm/webauthn-rs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 730
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MPL-2.0
+- name: otpauth
+  url: https://github.com/hectorm/otpauth
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: MIT
+  cost: free
+  install: npm i otpauth
+  stack:
+  - javascript
+  - node
+  - browser
+  last_commit: '2026-12-08'
+  verified: true
+  note: HOTP and TOTP generation and validation in JavaScript.
+  search: otpauth HOTP TOTP javascript
+  repo: hectorm/otpauth
+  npm: otpauth
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1497
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-02'
+    npm_error: 429
+- name: otplib
+  url: https://github.com/yeojz/otplib
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: MIT
+  cost: free
+  install: npm i otplib
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: TOTP and HOTP library for Node.
+  search: otplib TOTP
+  repo: yeojz/otplib
+  npm: otplib
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2318
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-31'
+    npm_error: 429
+- name: PyOTP
+  url: https://github.com/pyauth/pyotp
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: MIT
+  cost: free
+  install: pip install pyotp
+  stack:
+  - python
+  last_commit: '2026-12-10'
+  verified: false
+  note: One-time password library for Python implementing TOTP and HOTP.
+  search: pyotp
+  repo: pyauth/pyotp
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3360
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: privacyIDEA
+  url: https://www.privacyidea.org
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: AGPL-3.0
+  cost: free
+  install: pip install privacyidea
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted multi-factor authentication server for tokens, TOTP, WebAuthn and SMS.
+  search: privacyIDEA MFA server
+  repo: privacyidea/privacyidea
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1810
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Duo Security
+  url: https://duo.com
+  branch: auth-payments
+  subcategory: Passkeys and MFA
+  license: proprietary
+  cost: freemium
+  install: see docs
+  stack:
+  - any
+  verified: true
+  note: Hosted multi-factor authentication; free plan for up to ten users.
+  search: Duo MFA
+  license_url: https://duo.com/legal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Casbin
+  url: https://casbin.apache.org
+  branch: auth-payments
+  subcategory: Authorization
+  license: Apache-2.0
+  cost: free
+  install: go get github.com/casbin/casbin/v2
+  stack:
+  - go
+  - node
+  - java
+  - python
+  last_commit: '2026-12-06'
+  verified: true
+  note: Access-control library supporting ACL, RBAC and ABAC models, with ports in many languages.
+  search: Casbin access control
+  repo: apache/casbin
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20546
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: Apache-2.0
+- name: node-casbin
+  url: https://casbin.org
+  branch: auth-payments
+  subcategory: Authorization
+  license: Apache-2.0
+  cost: free
+  install: npm i casbin
+  stack:
+  - node
+  - typescript
+  last_commit: '2026-12-06'
+  verified: true
+  note: Casbin for Node.js and TypeScript.
+  search: node-casbin
+  repo: apache/casbin-node-casbin
+  npm: casbin
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2933
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-06-25'
+    npm_weekly: 279774
+- name: Cerbos
+  url: https://www.cerbos.dev
+  branch: auth-payments
+  subcategory: Authorization
+  license: Apache-2.0
+  cost: freemium
+  install: docker run ghcr.io/cerbos/cerbos
+  stack:
+  - any
+  last_commit: '2026-12-11'
+  verified: true
+  note: Stateless policy decision point with YAML policies; Cerbos Hub is the managed layer.
+  search: Cerbos authorization
+  repo: cerbos/cerbos
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4686
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: OpenFGA
+  url: https://openfga.dev
+  branch: auth-payments
+  subcategory: Authorization
+  license: Apache-2.0
+  cost: free
+  install: docker run openfga/openfga
+  stack:
+  - go
+  - any
+  last_commit: '2026-12-10'
+  verified: true
+  note: Relationship-based authorization server inspired by Google Zanzibar; CNCF project.
+  search: OpenFGA fine-grained authorization
+  repo: openfga/openfga
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6269
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: SpiceDB
+  url: https://authzed.com/docs
+  branch: auth-payments
+  subcategory: Authorization
+  license: Apache-2.0
+  cost: freemium
+  install: docker run authzed/spicedb
+  stack:
+  - go
+  - any
+  last_commit: '2026-12-10'
+  verified: true
+  note: Zanzibar-style permissions database from AuthZed; hosted version is paid.
+  search: SpiceDB Zanzibar
+  repo: authzed/spicedb
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7270
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Permify
+  url: https://permify.co
+  branch: auth-payments
+  subcategory: Authorization
+  license: AGPL-3.0
+  cost: freemium
+  install: docker run ghcr.io/permify/permify
+  stack:
+  - go
+  - any
+  last_commit: '2026-12-10'
+  verified: true
+  note: Zanzibar-inspired authorization service with its own schema language.
+  search: Permify authorization
+  repo: Permify/permify
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5979
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Ory Keto
+  url: https://www.ory.sh/keto
+  branch: auth-payments
+  subcategory: Authorization
+  license: Apache-2.0
+  cost: free
+  install: docker run oryd/keto
+  stack:
+  - go
+  - docker
+  last_commit: '2026-09-04'
+  verified: true
+  note: Zanzibar-style permission server in the Ory stack.
+  search: Ory Keto permissions
+  repo: ory/keto
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5428
+    pushed: '2026-09-04'
+    archived: false
+    gh_license: Apache-2.0
+- name: Topaz
+  url: https://www.topaz.sh
+  branch: auth-payments
+  subcategory: Authorization
+  license: Apache-2.0
+  cost: free
+  install: docker run ghcr.io/aserto-dev/topaz
+  stack:
+  - go
+  - any
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open-source authorizer combining OPA policies with a directory of relationships.
+  search: Topaz Aserto authorizer
+  repo: aserto-dev/topaz
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1371
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Permit.io
+  url: https://permit.io
+  branch: auth-payments
+  subcategory: Authorization
+  license: proprietary
+  cost: freemium
+  install: npm i permitio
+  stack:
+  - any
+  verified: true
+  note: Managed authorization with a policy editor and RBAC, ABAC and ReBAC; free up to 1,000 monthly active users.
+  search: Permit.io authorization
+  license_url: https://www.permit.io/terms-of-service
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Oso Cloud
+  url: https://www.osohq.com
+  branch: auth-payments
+  subcategory: Authorization
+  license: proprietary
+  cost: freemium
+  install: npm i oso-cloud
+  stack:
+  - any
+  verified: false
+  note: Hosted authorization service using the Polar policy language; the older open-source Oso library is deprecated.
+  search: Oso Cloud authorization
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: CASL
+  url: https://casl.js.org
+  branch: auth-payments
+  subcategory: Authorization
+  license: MIT
+  cost: free
+  install: npm i @casl/ability
+  stack:
+  - javascript
+  - react
+  - vue
+  - angular
+  last_commit: '2026-12-11'
+  verified: true
+  note: Isomorphic permissions library defining what a user can do, shared between frontend and backend.
+  search: CASL ability
+  repo: stalniy/casl
+  npm: '@casl/ability'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7133
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_error: 429
+- name: Cedar
+  url: https://www.cedarpolicy.com
+  branch: auth-payments
+  subcategory: Authorization
+  license: Apache-2.0
+  cost: free
+  install: cargo add cedar-policy
+  stack:
+  - rust
+  last_commit: '2026-12-09'
+  verified: true
+  note: Policy language and evaluation engine from AWS used by Amazon Verified Permissions.
+  search: Cedar policy language
+  repo: cedar-policy/cedar
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1940
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: AccessControl
+  url: https://onury.io/accesscontrol
+  branch: auth-payments
+  subcategory: Authorization
+  license: MIT
+  cost: free
+  install: npm i accesscontrol
+  stack:
+  - node
+  - typescript
+  last_commit: '2026-12-09'
+  verified: true
+  note: Role and attribute-based access control for Node; lightly maintained.
+  search: accesscontrol node RBAC
+  repo: onury/accesscontrol
+  npm: accesscontrol
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2329
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: ZenStack
+  url: https://zenstack.dev
+  branch: auth-payments
+  subcategory: Authorization
+  license: MIT
+  cost: free
+  install: npm i -D zenstack
+  stack:
+  - typescript
+  - prisma
+  last_commit: '2026-12-10'
+  verified: true
+  note: Adds access-policy rules to a Prisma-style schema and enforces them in queries.
+  search: ZenStack access policies Prisma
+  repo: zenstackhq/zenstack
+  npm: '@zenstackhq/runtime'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2971
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-06'
+    npm_error: 429
+- name: Arctic
+  url: https://arctic.pilcrowonpaper.com
+  branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  license: MIT
+  cost: free
+  install: npm i arctic
+  stack:
+  - typescript
+  last_commit: '2026-11-10'
+  verified: true
+  note: OAuth 2.0 clients for many providers with no framework coupling.
+  search: Arctic OAuth 2.0 clients
+  repo: pilcrowonpaper/arctic
+  npm: arctic
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1716
+    pushed: '2026-11-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-29'
+    npm_weekly: 1564601
+- name: oidc-client-ts
+  url: https://github.com/authts/oidc-client-ts
+  branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  license: Apache-2.0
+  cost: free
+  install: npm i oidc-client-ts
+  stack:
+  - browser
+  - typescript
+  last_commit: '2026-09-01'
+  verified: true
+  note: OIDC and OAuth2 client for browser apps with PKCE and silent renew.
+  search: oidc-client-ts
+  repo: authts/oidc-client-ts
+  npm: oidc-client-ts
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1970
+    pushed: '2026-09-01'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-03-13'
+    npm_error: 429
+- name: openid-client
+  url: https://github.com/panva/openid-client
+  branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  license: MIT
+  cost: free
+  install: npm i openid-client
+  stack:
+  - node
+  last_commit: '2026-12-07'
+  verified: true
+  note: Certified OpenID Connect relying-party library for Node and other JS runtimes.
+  search: openid-client node
+  repo: panva/openid-client
+  npm: openid-client
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2458
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-20'
+    npm_error: 429
+- name: node-oidc-provider
+  url: https://github.com/panva/node-oidc-provider
+  branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  license: MIT
+  cost: free
+  install: npm i oidc-provider
+  stack:
+  - node
+  last_commit: '2026-12-07'
+  verified: true
+  note: Certified OpenID Connect provider implementation for Node.
+  search: node-oidc-provider
+  repo: panva/node-oidc-provider
+  npm: oidc-provider
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3873
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: Passport
+  url: https://www.passportjs.org
+  branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  license: MIT
+  cost: free
+  install: npm i passport
+  stack:
+  - node
+  - express
+  last_commit: '2024-08-16'
+  verified: false
+  note: Express-style authentication middleware with hundreds of strategies.
+  search: Passport.js strategies
+  repo: jaredhanson/passport
+  npm: passport
+  problems:
+  - no updates for 847 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 23514
+    pushed: '2024-08-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-01-10'
+    npm_error: 429
+- name: Authlib
+  url: https://authlib.org
+  branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  license: BSD-3-Clause
+  cost: free
+  install: pip install authlib
+  stack:
+  - python
+  - flask
+  - django
+  - fastapi
+  last_commit: '2026-12-09'
+  verified: true
+  note: OAuth 1/2, OIDC and JOSE client and server library for Python.
+  search: Authlib Python OAuth
+  repo: authlib/authlib
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5476
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Grant
+  url: https://github.com/simov/grant
+  branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  license: MIT
+  cost: free
+  install: npm i grant
+  stack:
+  - node
+  last_commit: '2025-02-04'
+  verified: false
+  note: OAuth middleware for many Node frameworks and providers.
+  search: Grant OAuth proxy
+  repo: simov/grant
+  npm: grant
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4162
+    pushed: '2025-02-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-02-04'
+    npm_error: 429
+- name: JustAuth
+  url: https://www.justauth.cn
+  branch: auth-payments
+  subcategory: OAuth and OIDC libraries
+  license: MIT
+  cost: free
+  install: Maven me.zhyd.oauth:JustAuth
+  stack:
+  - java
+  last_commit: '2026-04-16'
+  verified: true
+  note: Third-party login library for Java covering many providers, mostly Chinese platforms.
+  search: JustAuth
+  repo: justauth/JustAuth
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17551
+    pushed: '2026-04-16'
+    archived: false
+    gh_license: MIT
+- name: jose
+  url: https://github.com/panva/jose
+  branch: auth-payments
+  subcategory: Session and JWT libraries
+  license: MIT
+  cost: free
+  install: npm i jose
+  stack:
+  - node
+  - browser
+  - deno
+  - bun
+  last_commit: '2026-12-08'
+  verified: true
+  note: JWT, JWS, JWE and JWK for every JS runtime using Web Crypto, no dependencies.
+  pick_first: true
+  search: jose JWT JWS JWE
+  repo: panva/jose
+  npm: jose
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7917
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: iron-session
+  url: https://github.com/vvo/iron-session
+  branch: auth-payments
+  subcategory: Session and JWT libraries
+  license: MIT
+  cost: free
+  install: npm i iron-session
+  stack:
+  - nextjs
+  - node
+  last_commit: '2026-11-26'
+  verified: true
+  note: Stateless cookie sessions sealed with encryption for Next.js and Node.
+  search: iron-session
+  repo: vvo/iron-session
+  npm: iron-session
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4160
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Oslo
+  url: https://oslojs.dev
+  branch: auth-payments
+  subcategory: Session and JWT libraries
+  license: MIT
+  cost: free
+  install: npm i @oslojs/crypto @oslojs/encoding
+  stack:
+  - typescript
+  verified: false
+  note: Small auth building blocks (encoding, OTP, JWT parsing) from the Lucia author; read-only reference style.
+  search: Oslo auth utilities
+  repo: oslo-project/oslo
+  problems:
+  - license has no evidence (add license_url)
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    github_error: 404
+- name: jsonwebtoken
+  url: https://github.com/auth0/node-jsonwebtoken
+  branch: auth-payments
+  subcategory: Session and JWT libraries
+  license: MIT
+  cost: free
+  install: npm i jsonwebtoken
+  stack:
+  - node
+  last_commit: '2026-06-25'
+  verified: true
+  note: Long-standing JWT sign and verify library for Node.
+  search: jsonwebtoken node
+  repo: auth0/node-jsonwebtoken
+  npm: jsonwebtoken
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18182
+    pushed: '2026-06-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-08'
+    npm_weekly: 90434686
+- name: PyJWT
+  url: https://github.com/jpadilla/pyjwt
+  branch: auth-payments
+  subcategory: Session and JWT libraries
+  license: MIT
+  cost: free
+  install: pip install pyjwt
+  stack:
+  - python
+  last_commit: '2026-11-30'
+  verified: true
+  note: JSON Web Token encode and decode for Python.
+  search: PyJWT
+  repo: jpadilla/pyjwt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5735
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: MIT
+- name: golang-jwt
+  url: https://github.com/golang-jwt/jwt
+  branch: auth-payments
+  subcategory: Session and JWT libraries
+  license: MIT
+  cost: free
+  install: go get github.com/golang-jwt/jwt/v5
+  stack:
+  - go
+  last_commit: '2026-12-04'
+  verified: true
+  note: Maintained community fork of the Go JWT library.
+  search: golang-jwt
+  repo: golang-jwt/jwt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9288
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+- name: Stripe
+  url: https://stripe.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i stripe
+  stack:
+  - any
+  last_commit: '2026-12-11'
+  verified: false
+  note: Card and wallet payments API with SDKs in most languages; per-transaction fees, no monthly fee.
+  pick_first: true
+  search: Stripe payments API
+  repo: stripe/stripe-node
+  npm: stripe
+  license_url: https://stripe.com/legal
+  problems:
+  - license says 'proprietary' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 4599
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Paddle
+  url: https://www.paddle.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i @paddle/paddle-node-sdk
+  stack:
+  - node
+  verified: false
+  note: Merchant of record that handles sales tax and VAT for software sales.
+  search: Paddle merchant of record
+  npm: '@paddle/paddle-node-sdk'
+  license_url: https://www.paddle.com/legal
+  problems:
+  - license says 'proprietary' but npm_license is Apache-2.0
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-01'
+    npm_error: 429
+- name: Lemon Squeezy
+  url: https://www.lemonsqueezy.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i @lemonsqueezy/lemonsqueezy.js
+  stack:
+  - node
+  verified: false
+  note: Merchant of record for digital products and SaaS, owned by Stripe.
+  search: Lemon Squeezy merchant of record
+  npm: '@lemonsqueezy/lemonsqueezy.js'
+  license_url: https://www.lemonsqueezy.com/terms
+  problems:
+  - no updates for 766 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2024-11-05'
+    npm_error: 429
+- name: Polar
+  url: https://polar.sh
+  branch: auth-payments
+  subcategory: Payments
+  license: Apache-2.0
+  cost: paid
+  install: npm i @polar-sh/sdk
+  stack:
+  - node
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open-source merchant of record for developers with subscriptions, licence keys and usage billing.
+  search: Polar merchant of record
+  repo: polarsource/polar
+  npm: '@polar-sh/sdk'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10555
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_weekly: 441488
+- name: Adyen
+  url: https://www.adyen.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i @adyen/api-library
+  stack:
+  - any
+  verified: false
+  note: Enterprise payments platform covering online and in-store acquiring.
+  search: Adyen payments
+  npm: '@adyen/api-library'
+  license_url: https://www.adyen.com/legal
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-11-04'
+    npm_weekly: 500295
+- name: Mollie
+  url: https://www.mollie.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i @mollie/api-client
+  stack:
+  - any
+  verified: false
+  note: European payment service provider with iDEAL, Bancontact and card support.
+  search: Mollie payments Europe
+  npm: '@mollie/api-client'
+  license_url: https://www.mollie.com/legal
+  problems:
+  - license says 'proprietary' but npm_license is BSD-3-Clause
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-11-27'
+    npm_weekly: 157893
+- name: Square
+  url: https://squareup.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i square
+  stack:
+  - any
+  last_commit: '2026-12-10'
+  verified: false
+  note: Payments API covering online checkout and point-of-sale hardware.
+  search: Square payments API
+  repo: square/square-nodejs-sdk
+  npm: square
+  license_url: https://squareup.com/legal
+  problems:
+  - license says 'proprietary' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 117
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-18'
+    npm_error: 429
+- name: PayPal
+  url: https://developer.paypal.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i @paypal/paypal-js
+  stack:
+  - any
+  verified: false
+  note: PayPal, Venmo and card checkout through JS SDK and REST API.
+  search: PayPal developer checkout
+  npm: '@paypal/paypal-js'
+  license_url: https://www.paypal.com/legalhub
+  problems:
+  - license says 'proprietary' but npm_license is Apache-2.0
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 403
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-05'
+    npm_error: 429
+- name: Razorpay
+  url: https://razorpay.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i razorpay
+  stack:
+  - any
+  verified: false
+  note: Payment gateway for India supporting UPI, cards and netbanking.
+  search: Razorpay India payments
+  npm: razorpay
+  license_url: https://razorpay.com/terms/
+  problems:
+  - link returned 406
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 406
+    license_link: 406
+    npm_license: MIT
+    npm_modified: '2026-07-21'
+    npm_error: 429
+- name: Braintree
+  url: https://www.braintreepayments.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i braintree
+  stack:
+  - any
+  verified: false
+  note: PayPal-owned card and wallet gateway with a vault for stored payment methods.
+  search: Braintree PayPal gateway
+  npm: braintree
+  license_url: https://www.braintreepayments.com/legal
+  problems:
+  - link returned 403
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_error: 429
+- name: GoCardless
+  url: https://gocardless.com
+  branch: auth-payments
+  subcategory: Payments
+  license: proprietary
+  cost: paid
+  install: npm i gocardless-nodejs
+  stack:
+  - any
+  verified: false
+  note: Bank-debit payments (SEPA, Bacs, ACH) suited to recurring billing.
+  search: GoCardless direct debit
+  npm: gocardless-nodejs
+  license_url: https://gocardless.com/legal/
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Hyperswitch
+  url: https://hyperswitch.io
+  branch: auth-payments
+  subcategory: Payments
+  license: Apache-2.0
+  cost: free
+  install: docker compose up (see docs)
+  stack:
+  - rust
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open-source payments switch that routes across many processors through one API.
+  search: Hyperswitch payments orchestrator
+  repo: juspay/hyperswitch
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 46476
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Saleor
+  url: https://saleor.io
+  branch: auth-payments
+  subcategory: Payments
+  license: BSD-3-Clause
+  cost: freemium
+  install: see docs
+  stack:
+  - python
+  - graphql
+  last_commit: '2026-12-10'
+  verified: true
+  note: Headless commerce platform with GraphQL API and payment app framework.
+  search: Saleor commerce
+  repo: saleor/saleor
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 23651
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: Stripe Elements React
+  url: https://docs.stripe.com/sdks/stripejs-react
+  branch: auth-payments
+  subcategory: Payments
+  license: MIT
+  cost: free
+  install: npm i @stripe/react-stripe-js @stripe/stripe-js
+  stack:
+  - react
+  last_commit: '2026-12-03'
+  verified: true
+  note: React components for Stripe payment fields; needs a Stripe account.
+  search: react-stripe-js
+  repo: stripe/react-stripe-js
+  npm: '@stripe/react-stripe-js'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2051
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-03'
+    npm_error: 429
+- name: Laravel Cashier
+  url: https://laravel.com/docs/billing
+  branch: auth-payments
+  subcategory: Payments
+  license: MIT
+  cost: free
+  install: composer require laravel/cashier
+  stack:
+  - laravel
+  - php
+  last_commit: '2026-12-08'
+  verified: true
+  note: Subscription billing layer over Stripe for Laravel.
+  search: Laravel Cashier Stripe
+  repo: laravel/cashier-stripe
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2550
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: dj-stripe
+  url: https://dj-stripe.dev
+  branch: auth-payments
+  subcategory: Payments
+  license: MIT
+  cost: free
+  install: pip install dj-stripe
+  stack:
+  - django
+  - python
+  last_commit: '2026-12-07'
+  verified: true
+  note: Syncs Stripe objects into Django models and handles webhooks.
+  search: dj-stripe Django
+  repo: dj-stripe/dj-stripe
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1801
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Pay for Rails
+  url: https://github.com/pay-rails/pay
+  branch: auth-payments
+  subcategory: Payments
+  license: MIT
+  cost: free
+  install: bundle add pay
+  stack:
+  - rails
+  - ruby
+  last_commit: '2026-12-06'
+  verified: true
+  note: Payments and subscriptions for Rails across Stripe, Paddle, Braintree and Lemon Squeezy.
+  search: pay-rails pay gem
+  repo: pay-rails/pay
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2262
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+- name: Lago
+  url: https://www.getlago.com
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: AGPL-3.0
+  cost: freemium
+  install: docker compose up (see docs)
+  stack:
+  - docker
+  - any
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open-source metering and usage-based billing engine; cloud plan available.
+  pick_first: true
+  search: Lago usage-based billing
+  repo: getlago/lago
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10987
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Kill Bill
+  url: https://killbill.io
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: Apache-2.0
+  cost: free
+  install: docker run killbill/killbill
+  stack:
+  - java
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Subscription billing and payments platform with a plugin system.
+  search: Kill Bill subscription billing
+  repo: killbill/killbill
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5887
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Stripe Billing
+  url: https://stripe.com/billing
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: proprietary
+  cost: paid
+  install: npm i stripe
+  stack:
+  - any
+  verified: true
+  note: Subscriptions, metered usage and invoices on top of Stripe payments.
+  search: Stripe Billing subscriptions
+  license_url: https://stripe.com/legal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Chargebee
+  url: https://www.chargebee.com
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: proprietary
+  cost: freemium
+  install: npm i chargebee
+  stack:
+  - any
+  verified: false
+  note: Subscription management and revenue operations that sits across several gateways.
+  search: Chargebee subscription billing
+  npm: chargebee
+  problems:
+  - license has no evidence (add license_url)
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+    npm_license: null
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: Recurly
+  url: https://recurly.com
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: proprietary
+  cost: paid
+  install: npm i recurly
+  stack:
+  - any
+  verified: false
+  note: Subscription billing platform with dunning and revenue recovery.
+  search: Recurly subscription billing
+  npm: recurly
+  license_url: https://recurly.com/legal/
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Autumn
+  url: https://useautumn.com
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: Apache-2.0
+  cost: freemium
+  install: npm i autumn-js
+  stack:
+  - typescript
+  - react
+  verified: false
+  note: Pricing and entitlements layer over Stripe; free up to 25k monthly billing volume.
+  search: Autumn billing Stripe pricing
+  repo: useautumn/autumn
+  npm: autumn-js
+  problems:
+  - license says 'Apache-2.0' but npm_license is MIT
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    github_error: 404
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: OpenMeter
+  url: https://openmeter.io
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: Apache-2.0
+  cost: freemium
+  install: docker compose up (see docs)
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Usage metering and billing for AI and API products.
+  search: OpenMeter usage metering
+  repo: openmeterio/openmeter
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2490
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Flexprice
+  url: https://flexprice.io
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: AGPL-3.0
+  cost: freemium
+  install: docker compose up (see docs)
+  stack:
+  - go
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Open-source usage-based billing and pricing engine.
+  search: Flexprice usage billing
+  repo: flexprice/flexprice
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6873
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Meteroid
+  url: https://meteroid.com
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: AGPL-3.0
+  cost: freemium
+  install: docker compose up (see docs)
+  stack:
+  - rust
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open-source billing platform for subscriptions and usage with invoicing.
+  search: Meteroid billing
+  repo: meteroid-oss/meteroid
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1387
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Lotus
+  url: https://github.com/uselotus/lotus
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: MIT
+  cost: free
+  install: docker compose up (see README)
+  stack:
+  - python
+  - docker
+  last_commit: '2026-12-09'
+  verified: true
+  note: Open-source usage-based billing and metering; check activity before relying on it.
+  search: Lotus usage-based billing
+  repo: uselotus/lotus
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1843
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Moesif
+  url: https://www.moesif.com
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: proprietary
+  cost: freemium
+  install: npm i moesif-nodejs
+  stack:
+  - node
+  - any
+  verified: true
+  note: API analytics and usage-based billing; free up to 30,000 events a month.
+  search: Moesif API monetization
+  license_url: https://www.moesif.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Zoho Subscriptions
+  url: https://zoho.com/subscriptions
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: proprietary
+  cost: freemium
+  install: see docs
+  stack:
+  - any
+  verified: true
+  note: Recurring billing with hosted checkout; free plan limited to 20 customers.
+  search: Zoho Subscriptions
+  license_url: https://www.zoho.com/terms.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Churnkey
+  url: https://churnkey.co
+  branch: auth-payments
+  subcategory: Billing and subscriptions
+  license: proprietary
+  cost: freemium
+  install: see docs
+  stack:
+  - any
+  verified: false
+  note: Cancellation flows and failed-payment recovery for subscription products.
+  search: Churnkey cancellation flow
+  license_url: https://churnkey.co
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Adapty
+  url: https://adapty.io
+  branch: auth-payments
+  subcategory: Mobile in-app purchase
+  license: proprietary
+  cost: freemium
+  install: see docs (iOS, Android, Flutter, React Native)
+  stack:
+  - ios
+  - android
+  - flutter
+  - react-native
+  verified: true
+  note: In-app subscription SDK with paywall builder and analytics; free up to $10k monthly revenue.
+  search: Adapty in-app subscriptions
+  license_url: https://adapty.io/terms/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Superwall
+  url: https://superwall.com
+  branch: auth-payments
+  subcategory: Mobile in-app purchase
+  license: proprietary
+  cost: freemium
+  install: see docs (SPM, Gradle, npm)
+  stack:
+  - ios
+  - android
+  - flutter
+  - react-native
+  verified: true
+  note: Remotely configured paywalls with A/B testing on top of your own purchase backend.
+  search: Superwall paywalls
+  license_url: https://superwall.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Qonversion
+  url: https://qonversion.io
+  branch: auth-payments
+  subcategory: Mobile in-app purchase
+  license: proprietary
+  cost: freemium
+  install: see docs
+  stack:
+  - ios
+  - android
+  - flutter
+  - react-native
+  verified: false
+  note: Subscription management and analytics SDK; free up to $10k tracked monthly revenue.
+  search: Qonversion in-app purchases
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Apphud
+  url: https://apphud.com
+  branch: auth-payments
+  subcategory: Mobile in-app purchase
+  license: proprietary
+  cost: freemium
+  install: see docs
+  stack:
+  - ios
+  - android
+  - flutter
+  verified: false
+  note: Subscription infrastructure and paywall testing for mobile apps.
+  search: Apphud subscription
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Purchasely
+  url: https://www.purchasely.com
+  branch: auth-payments
+  subcategory: Mobile in-app purchase
+  license: proprietary
+  cost: freemium
+  install: see docs
+  stack:
+  - ios
+  - android
+  - flutter
+  - react-native
+  verified: false
+  note: Paywall and subscription management platform for mobile.
+  search: Purchasely paywall
+  license_url: https://www.purchasely.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: react-native-iap
+  url: https://github.com/hyodotdev/openiap/tree/main/libraries/react-native-iap
+  branch: auth-payments
+  subcategory: Mobile in-app purchase
+  license: MIT
+  cost: free
+  install: npm i react-native-iap
+  stack:
+  - react-native
+  last_commit: '2026-08-04'
+  verified: false
+  note: Direct StoreKit and Google Play Billing bindings for React Native; no backend included.
+  search: react-native-iap
+  repo: hyochan/react-native-iap
+  npm: react-native-iap
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3217
+    pushed: '2026-08-04'
+    archived: true
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-01'
+    npm_error: 429
+- name: Invoice Ninja
+  url: https://invoiceninja.com
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: Elastic-2.0
+  cost: freemium
+  install: docker compose up (see docs)
+  stack:
+  - php
+  - laravel
+  - docker
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hostable invoicing and payments app under the Elastic License; hosted plan available.
+  search: Invoice Ninja
+  repo: invoiceninja/invoiceninja
+  license_url: https://github.com/invoiceninja/invoiceninja/blob/v5-stable/LICENSE
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 10666
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: InvoiceShelf
+  url: https://invoiceshelf.com
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: AGPL-3.0
+  cost: free
+  install: docker run invoiceshelf/invoiceshelf
+  stack:
+  - php
+  - laravel
+  - docker
+  last_commit: '2026-12-07'
+  verified: true
+  note: Self-hosted invoice and expense tracker, a fork of Crater.
+  search: InvoiceShelf
+  repo: InvoiceShelf/InvoiceShelf
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2124
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: AGPL-3.0
+- name: InvoicePlane
+  url: https://www.invoiceplane.com
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: MIT
+  cost: free
+  install: download from site
+  stack:
+  - php
+  last_commit: '2026-12-09'
+  verified: false
+  note: Self-hosted invoice management in PHP.
+  search: InvoicePlane
+  repo: InvoicePlane/InvoicePlane
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3311
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+- name: SolidInvoice
+  url: https://solidinvoice.co
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: MIT
+  cost: free
+  install: see docs
+  stack:
+  - php
+  - symfony
+  last_commit: '2026-12-10'
+  verified: true
+  note: Self-hosted invoicing and client management on Symfony.
+  search: SolidInvoice
+  repo: SolidInvoice/SolidInvoice
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1004
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: FOSSBilling
+  url: https://fossbilling.org
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: Apache-2.0
+  cost: free
+  install: download from site
+  stack:
+  - php
+  last_commit: '2026-12-10'
+  verified: true
+  note: Billing and client management for hosting providers, successor to BoxBilling.
+  search: FOSSBilling
+  repo: FOSSBilling/FOSSBilling
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1771
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: Bigcapital
+  url: https://bigcapital.app
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: AGPL-3.0
+  cost: freemium
+  install: docker compose up (see docs)
+  stack:
+  - typescript
+  - docker
+  last_commit: '2026-12-10'
+  verified: true
+  note: Self-hosted accounting and invoicing software.
+  search: Bigcapital accounting
+  repo: bigcapitalhq/bigcapital
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4313
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Quaderno
+  url: https://quaderno.io
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: proprietary
+  cost: paid
+  install: see docs
+  stack:
+  - any
+  verified: true
+  note: Tax calculation, invoicing and filing reports for digital sellers.
+  search: Quaderno sales tax VAT
+  license_url: https://quaderno.io/terms/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: TaxJar
+  url: https://www.taxjar.com
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: proprietary
+  cost: paid
+  install: npm i taxjar
+  stack:
+  - any
+  verified: false
+  note: US sales tax calculation and reporting API, owned by Stripe.
+  search: TaxJar sales tax API
+  npm: taxjar
+  problems:
+  - license says 'proprietary' but npm_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+    npm_license: MIT
+    npm_modified: '2026-09-02'
+    npm_weekly: 184113
+- name: Anrok
+  url: https://www.anrok.com
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: proprietary
+  cost: paid
+  install: see docs
+  stack:
+  - any
+  verified: false
+  note: Global sales tax and VAT automation for software companies.
+  search: Anrok sales tax SaaS
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Stripe Tax
+  url: https://stripe.com/tax
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: proprietary
+  cost: paid
+  install: npm i stripe
+  stack:
+  - any
+  verified: true
+  note: Tax calculation and registration tracking inside Stripe payments and invoices.
+  search: Stripe Tax
+  license_url: https://stripe.com/legal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: vatlayer
+  url: https://vatlayer.com
+  branch: auth-payments
+  subcategory: Invoicing and tax
+  license: proprietary
+  cost: freemium
+  install: REST API
+  stack:
+  - any
+  verified: false
+  note: VAT number validation and rate lookup API; 100 free requests a month.
+  search: vatlayer VAT validation
+  license_url: https://vatlayer.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200

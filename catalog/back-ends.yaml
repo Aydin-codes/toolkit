@@ -1,0 +1,3578 @@
+branch: back-ends
+title: Back ends
+intro: Databases, hosting back ends, storage, email, search, analytics and monitoring.
+entries:
+- name: Plausible
+  url: https://plausible.io
+  branch: back-ends
+  subcategory: Analytics
+  license: AGPL-3.0 (Community Edition); tracker MIT; cloud is paid
+  cost: paid
+  install: script tag, or npm i @plausible-analytics/tracker; self-host with https://github.com/plausible/community-edition/
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want simple, cookie-free page analytics Cloud from $9/month with a 30-day free trial; self-hosted Community Edition is free (https://plausible.io/self-hosted-web-analytics).
+  pick_first: true
+  search: Plausible privacy-friendly analytics
+  repo: plausible/analytics
+  npm: '@plausible-analytics/tracker'
+  license_url: https://plausible.io/#pricing
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 29957
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_license: MIT
+    npm_modified: '2026-10-28'
+    npm_error: 429
+- name: Vercel Web Analytics
+  url: https://vercel.com/docs/analytics
+  branch: back-ends
+  subcategory: Analytics
+  license: free tier, then paid
+  cost: paid
+  install: npm i @vercel/analytics
+  verified: false
+  note: Your site is already on Vercel and you want page views with no extra service Hobby plan includes 50K events a month.
+  search: Vercel Web Analytics
+  license_url: https://vercel.com/pricing
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Sentry
+  url: https://github.com/getsentry/sentry-javascript
+  branch: back-ends
+  subcategory: Error tracking and monitoring
+  license: free tier, then paid; JS SDK is MIT
+  cost: paid
+  install: npm i @sentry/browser (or @sentry/nextjs, npx @sentry/wizard)
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want error reports with stack traces from the browser and server Free tier limits and pricing page not checked yet.
+  pick_first: true
+  search: Sentry error tracking free tier
+  repo: getsentry/sentry-javascript
+  npm: '@sentry/browser'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 8785
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Uptime Kuma
+  url: https://github.com/louislam/uptime-kuma
+  branch: back-ends
+  subcategory: Error tracking and monitoring
+  license: MIT
+  cost: free
+  install: docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:2
+  last_commit: '2026-11-27'
+  verified: true
+  note: 'You want a self-hosted uptime monitor and status page Demo (data wiped after 10 minutes): https://demo.kuma.pet/start-demo'
+  search: Uptime Kuma self-hosted uptime monitor
+  repo: louislam/uptime-kuma
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 94969
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Vercel Observability
+  url: https://vercel.com/products/observability
+  branch: back-ends
+  subcategory: Error tracking and monitoring
+  license: free tier, then paid
+  cost: paid
+  verified: false
+  note: Your app is on Vercel and you want function logs and traces without another service Hobby keeps runtime logs for 1 day and traces for 3 days.
+  search: Vercel Observability logs traces
+  license_url: https://vercel.com/pricing
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Cloud Firestore
+  url: https://cloud.google.com/firestore
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed document database from Google Cloud
+  search: Cloud Firestore databases
+  license_url: https://cloud.google.com/firestore
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: DynamoDB
+  url: https://aws.amazon.com/dynamodb/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed key-value and document database on AWS
+  search: DynamoDB databases
+  license_url: https://aws.amazon.com/dynamodb/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Azure Cosmos DB
+  url: https://azure.microsoft.com/services/cosmos-db/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Multi-model managed database on Azure
+  search: Azure Cosmos DB databases
+  license_url: https://azure.microsoft.com/services/cosmos-db/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cloudflare D1
+  url: https://developers.cloudflare.com/d1/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Serverless SQLite database for Cloudflare Workers
+  search: Cloudflare D1 databases
+  license_url: https://developers.cloudflare.com/d1/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cloudflare Workers KV
+  url: https://developers.cloudflare.com/kv
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Global key-value store for Workers
+  search: Cloudflare Workers KV databases
+  license_url: https://developers.cloudflare.com/kv
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: CockroachDB Cloud
+  url: https://www.cockroachlabs.com/pricing/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed distributed SQL database, Postgres wire compatible
+  search: CockroachDB Cloud databases
+  license_url: https://www.cockroachlabs.com/pricing/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: MongoDB Atlas
+  url: https://www.mongodb.com/cloud/atlas
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed MongoDB on AWS, GCP and Azure
+  search: MongoDB Atlas databases
+  license_url: https://www.mongodb.com/cloud/atlas
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Neon
+  url: https://neon.com
+  branch: back-ends
+  subcategory: Databases
+  license: Apache-2.0
+  cost: freemium
+  last_commit: '2026-08-31'
+  verified: true
+  note: Serverless Postgres with branching
+  search: Neon databases
+  repo: neondatabase/neon
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 23488
+    pushed: '2026-08-31'
+    archived: false
+    gh_license: Apache-2.0
+- name: Turso
+  url: https://turso.tech/
+  branch: back-ends
+  subcategory: Databases
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-07'
+  verified: true
+  note: Managed SQLite-compatible database built on libSQL
+  search: Turso databases
+  repo: tursodatabase/libsql
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17541
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: Upstash
+  url: https://upstash.com/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Serverless Redis and Kafka over HTTP
+  search: Upstash databases
+  license_url: https://upstash.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Prisma Postgres
+  url: https://prisma.io/postgres
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed Postgres from the Prisma team
+  search: Prisma Postgres databases
+  license_url: https://prisma.io/postgres
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Neo4j Aura
+  url: https://neo4j.com/cloud/aura/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed graph database
+  search: Neo4j Aura databases
+  license_url: https://neo4j.com/cloud/aura/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Couchbase Capella
+  url: https://www.couchbase.com/products/capella/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed Couchbase document database
+  search: Couchbase Capella databases
+  license_url: https://www.couchbase.com/products/capella/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: CrateDB
+  url: https://cratedb.com/
+  branch: back-ends
+  subcategory: Databases
+  license: Apache-2.0
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: true
+  note: Distributed SQL database for time series and search
+  search: CrateDB databases
+  repo: crate/crate
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4460
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: InfluxDB
+  url: https://www.influxdata.com/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Time series database and cloud service
+  search: InfluxDB databases
+  license_url: https://www.influxdata.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Tinybird
+  url: https://tinybird.co
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed ClickHouse with API endpoints from SQL
+  search: Tinybird databases
+  license_url: https://tinybird.co
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Nile
+  url: https://www.thenile.dev/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Postgres built for multi-tenant apps
+  search: Nile databases
+  license_url: https://www.thenile.dev/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Aiven
+  url: https://aiven.io/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed Postgres, MySQL, Kafka and other open source data services
+  search: Aiven databases
+  license_url: https://aiven.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Airtable
+  url: https://airtable.com/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Spreadsheet-style database with a REST API
+  search: Airtable databases
+  license_url: https://airtable.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: SeaTable
+  url: https://seatable.com/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Spreadsheet-database with API and self-host option
+  search: SeaTable databases
+  license_url: https://seatable.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: restdb.io
+  url: https://restdb.io/
+  branch: back-ends
+  subcategory: Databases
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: NoSQL database with automatic REST API
+  search: restdb.io databases
+  license_url: https://restdb.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Datasette
+  url: https://datasette.io/
+  branch: back-ends
+  subcategory: Databases
+  license: Apache-2.0
+  cost: free
+  install: pip install datasette
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Explore and publish SQLite data with a JSON API
+  search: Datasette databases
+  repo: simonw/datasette
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11882
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Baserow
+  url: https://baserow.io/
+  branch: back-ends
+  subcategory: Databases
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: false
+  note: Open source no-code database with REST API
+  search: Baserow databases
+  repo: baserow/baserow
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6532
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Mathesar
+  url: https://mathesar.org/
+  branch: back-ends
+  subcategory: Databases
+  license: GPL-3.0
+  cost: free
+  last_commit: '2026-12-10'
+  verified: true
+  note: Spreadsheet-like web UI on top of Postgres
+  search: Mathesar databases
+  repo: mathesar-foundation/mathesar
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5200
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: GPL-3.0
+- name: Adminer
+  url: https://www.adminer.org/
+  branch: back-ends
+  subcategory: Databases
+  license: Apache-2.0
+  cost: free
+  stack:
+  - php
+  last_commit: '2026-12-10'
+  verified: false
+  note: Single-file database management tool in PHP
+  search: Adminer databases
+  repo: vrana/adminer
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7985
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Bytebase
+  url: https://www.bytebase.com/
+  branch: back-ends
+  subcategory: Databases
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: false
+  note: Database schema change and review workflow
+  search: Bytebase databases
+  repo: bytebase/bytebase
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14782
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: CloudBeaver
+  url: https://dbeaver.com/
+  branch: back-ends
+  subcategory: Databases
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Web database client from the DBeaver team
+  search: CloudBeaver databases
+  repo: dbeaver/cloudbeaver
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5262
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Supabase
+  url: https://supabase.com
+  branch: back-ends
+  subcategory: Backend as a service
+  license: Apache-2.0
+  cost: freemium
+  install: npm i @supabase/supabase-js
+  last_commit: '2026-12-11'
+  verified: true
+  note: Postgres with auth, storage, realtime and edge functions
+  search: Supabase backend as a service
+  repo: supabase/supabase
+  npm: '@supabase/supabase-js'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 115966
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: MIT
+    npm_modified: '2026-11-30'
+    npm_weekly: 68302874
+- name: Convex
+  url: https://convex.dev/
+  branch: back-ends
+  subcategory: Backend as a service
+  license: FSL-1.1-Apache-2.0
+  cost: freemium
+  install: npm i convex
+  stack:
+  - typescript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Reactive TypeScript backend with database and functions
+  search: Convex backend as a service
+  repo: get-convex/convex-backend
+  npm: convex
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12848
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-09'
+    npm_weekly: 2918463
+- name: Nhost
+  url: https://nhost.io
+  branch: back-ends
+  subcategory: Backend as a service
+  license: MIT
+  cost: freemium
+  install: npm i @nhost/nhost-js
+  last_commit: '2026-12-11'
+  verified: true
+  note: Postgres, Hasura GraphQL, auth and storage backend
+  search: Nhost backend as a service
+  repo: nhost/nhost
+  npm: '@nhost/nhost-js'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9406
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 23570
+- name: Backendless
+  url: https://backendless.com/
+  branch: back-ends
+  subcategory: Backend as a service
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Visual BaaS with database, APIs and logic
+  search: Backendless backend as a service
+  license_url: https://backendless.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Back4app
+  url: https://www.back4app.com
+  branch: back-ends
+  subcategory: Backend as a service
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Parse-based managed backend
+  search: Back4app backend as a service
+  license_url: https://www.back4app.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: ConnectyCube
+  url: https://connectycube.com
+  branch: back-ends
+  subcategory: Backend as a service
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Chat and video calling backend with SDKs
+  search: ConnectyCube backend as a service
+  license_url: https://connectycube.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: LeanCloud
+  url: https://leancloud.app/
+  branch: back-ends
+  subcategory: Backend as a service
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Mobile backend with data storage and push
+  search: LeanCloud backend as a service
+  license_url: https://leancloud.app/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Simperium
+  url: https://simperium.com/
+  branch: back-ends
+  subcategory: Backend as a service
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Real-time data sync backend
+  search: Simperium backend as a service
+  license_url: https://simperium.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: 8base
+  url: https://www.8base.com/
+  branch: back-ends
+  subcategory: Backend as a service
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Low-code GraphQL backend platform
+  search: 8base backend as a service
+  license_url: https://www.8base.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: codehooks.io
+  url: https://codehooks.io/
+  branch: back-ends
+  subcategory: Backend as a service
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Serverless JavaScript backend with NoSQL database
+  search: codehooks.io backend as a service
+  license_url: https://codehooks.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Parse Platform
+  url: https://parseplatform.org/
+  branch: back-ends
+  subcategory: Backend as a service
+  license: BSD-3-Clause
+  cost: free
+  install: npm i parse-server
+  last_commit: '2026-12-11'
+  verified: false
+  note: Open source backend framework with REST and GraphQL APIs
+  search: Parse Platform backend as a service
+  repo: parse-community/parse-server
+  npm: parse-server
+  problems:
+  - license says 'BSD-3-Clause' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 21402
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Feathers
+  url: https://github.com/feathersjs/feathers
+  branch: back-ends
+  subcategory: Backend as a service
+  license: MIT
+  cost: free
+  install: npm i @feathersjs/feathers
+  last_commit: '2026-12-08'
+  verified: true
+  note: Real-time API framework for Node.js and the browser
+  search: Feathers backend as a service
+  repo: feathersjs/feathers
+  npm: '@feathersjs/feathers'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15264
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Meteor
+  url: https://github.com/meteor/meteor
+  branch: back-ends
+  subcategory: Backend as a service
+  license: MIT
+  cost: free
+  stack:
+  - javascript
+  last_commit: '2026-12-10'
+  verified: false
+  note: Full-stack JavaScript platform with built-in realtime data
+  search: Meteor backend as a service
+  repo: meteor/meteor
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 44784
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Prisma
+  url: https://github.com/prisma/prisma
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: Apache-2.0
+  cost: free
+  install: npm i prisma @prisma/client
+  stack:
+  - typescript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Type-safe ORM with schema file and migrations
+  search: Prisma orms and query builders
+  repo: prisma/prisma
+  npm: prisma
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 47843
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Drizzle ORM
+  url: https://github.com/drizzle-team/drizzle-orm
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: Apache-2.0
+  cost: free
+  install: npm i drizzle-orm
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: SQL-like TypeScript ORM with a thin runtime
+  search: Drizzle ORM orms and query builders
+  repo: drizzle-team/drizzle-orm
+  npm: drizzle-orm
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 36658
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-20'
+    npm_error: 429
+- name: Sequelize
+  url: https://github.com/sequelize/sequelize
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: MIT
+  cost: free
+  install: npm i sequelize
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Promise-based ORM for Postgres, MySQL, SQLite and more
+  search: Sequelize orms and query builders
+  repo: sequelize/sequelize
+  npm: sequelize
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 30354
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-29'
+    npm_error: 429
+- name: TypeORM
+  url: https://github.com/typeorm/typeorm
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: MIT
+  cost: free
+  install: npm i typeorm
+  stack:
+  - typescript
+  last_commit: '2026-12-04'
+  verified: true
+  note: Decorator-based ORM for TypeScript and JavaScript
+  search: TypeORM orms and query builders
+  repo: typeorm/typeorm
+  npm: typeorm
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 36694
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-04'
+    npm_weekly: 7868031
+- name: MikroORM
+  url: https://github.com/mikro-orm/mikro-orm
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: MIT
+  cost: free
+  install: npm i @mikro-orm/core
+  stack:
+  - typescript
+  last_commit: '2026-12-11'
+  verified: true
+  note: Data mapper ORM with unit of work for TypeScript
+  search: MikroORM orms and query builders
+  repo: mikro-orm/mikro-orm
+  npm: '@mikro-orm/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9287
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Knex
+  url: https://github.com/knex/knex
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: MIT
+  cost: free
+  install: npm i knex
+  stack:
+  - node
+  last_commit: '2026-06-26'
+  verified: true
+  note: SQL query builder for Node.js with migrations
+  search: Knex orms and query builders
+  repo: knex/knex
+  npm: knex
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20331
+    pushed: '2026-06-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-26'
+    npm_weekly: 7503391
+- name: Mongoose
+  url: https://github.com/Automattic/mongoose
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: MIT
+  cost: free
+  install: npm i mongoose
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: MongoDB object modeling for Node.js
+  search: Mongoose orms and query builders
+  repo: Automattic/mongoose
+  npm: mongoose
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 27449
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: Objection.js
+  url: https://github.com/Vincit/objection.js
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: MIT
+  cost: free
+  install: npm i objection
+  stack:
+  - node
+  last_commit: '2026-06-23'
+  verified: true
+  note: ORM built on Knex with relation queries
+  search: Objection.js orms and query builders
+  repo: Vincit/objection.js
+  npm: objection
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7332
+    pushed: '2026-06-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-29'
+    npm_error: 429
+- name: Bookshelf
+  url: https://github.com/bookshelf/bookshelf
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: MIT
+  cost: free
+  install: npm i bookshelf
+  stack:
+  - node
+  last_commit: '2024-08-10'
+  verified: false
+  note: Knex-based JavaScript ORM
+  search: Bookshelf orms and query builders
+  repo: bookshelf/bookshelf
+  npm: bookshelf
+  problems:
+  - no updates for 853 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6341
+    pushed: '2024-08-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2022-06-13'
+    npm_error: 429
+- name: pg-promise
+  url: https://github.com/vitaly-t/pg-promise
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: MIT
+  cost: free
+  install: npm i pg-promise
+  stack:
+  - node
+  last_commit: '2026-12-01'
+  verified: true
+  note: PostgreSQL interface for Node.js with promises
+  search: pg-promise orms and query builders
+  repo: vitaly-t/pg-promise
+  npm: pg-promise
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3547
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Slonik
+  url: https://github.com/gajus/slonik
+  branch: back-ends
+  subcategory: ORMs and query builders
+  license: BSD-3-Clause
+  cost: free
+  install: npm i slonik
+  stack:
+  - node
+  last_commit: '2026-11-20'
+  verified: true
+  note: Typed PostgreSQL client for Node.js
+  search: Slonik orms and query builders
+  repo: gajus/slonik
+  npm: slonik
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4940
+    pushed: '2026-11-20'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-11-21'
+    npm_weekly: 157896
+- name: Fastify
+  url: https://github.com/fastify/fastify
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i fastify
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Fast low-overhead Node.js web framework with schema validation
+  search: Fastify api frameworks
+  repo: fastify/fastify
+  npm: fastify
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 37521
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-02'
+    npm_error: 429
+- name: Express
+  url: https://github.com/expressjs/express
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i express
+  stack:
+  - node
+  last_commit: '2026-12-01'
+  verified: true
+  note: Minimal web framework for Node.js
+  search: Express api frameworks
+  repo: expressjs/express
+  npm: express
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 69778
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-07'
+    npm_error: 429
+- name: Koa
+  url: https://github.com/koajs/koa
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i koa
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Small async middleware framework from the Express team
+  search: Koa api frameworks
+  repo: koajs/koa
+  npm: koa
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 35677
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-03'
+    npm_weekly: 10559440
+- name: Hapi
+  url: https://github.com/hapijs/hapi
+  branch: back-ends
+  subcategory: API frameworks
+  license: BSD-3-Clause
+  cost: free
+  install: npm i @hapi/hapi
+  stack:
+  - node
+  last_commit: '2026-11-25'
+  verified: true
+  note: Configuration-centric Node.js framework
+  search: Hapi api frameworks
+  repo: hapijs/hapi
+  npm: '@hapi/hapi'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14804
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: Hono
+  url: https://github.com/honojs/hono
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i hono
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Small web framework for edge runtimes, Node, Bun and Deno
+  search: Hono api frameworks
+  repo: honojs/hono
+  npm: hono
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 33502
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: NestJS
+  url: https://github.com/nestjs/nest
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i @nestjs/core
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Structured TypeScript server framework with dependency injection
+  search: NestJS api frameworks
+  repo: nestjs/nest
+  npm: '@nestjs/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 77255
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: AdonisJS
+  url: https://github.com/adonisjs/core
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i @adonisjs/core
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: Full-featured TypeScript MVC framework for Node.js
+  search: AdonisJS api frameworks
+  repo: adonisjs/core
+  npm: '@adonisjs/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 19202
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-30'
+    npm_error: 429
+- name: LoopBack
+  url: https://github.com/loopbackio/loopback-next
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i @loopback/core
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: TypeScript API framework with OpenAPI support
+  search: LoopBack api frameworks
+  repo: loopbackio/loopback-next
+  npm: '@loopback/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5097
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-15'
+    npm_error: 429
+- name: Restify
+  url: https://github.com/restify/node-restify
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i restify
+  stack:
+  - node
+  last_commit: '2026-10-23'
+  verified: true
+  note: Node.js framework for REST services
+  search: Restify api frameworks
+  repo: restify/node-restify
+  npm: restify
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10698
+    pushed: '2026-10-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-23'
+    npm_error: 429
+- name: Moleculer
+  url: https://github.com/moleculerjs/moleculer
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i moleculer
+  stack:
+  - node
+  last_commit: '2026-12-08'
+  verified: true
+  note: Microservices framework for Node.js
+  search: Moleculer api frameworks
+  repo: moleculerjs/moleculer
+  npm: moleculer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6382
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-29'
+    npm_error: 429
+- name: ActionHero
+  url: https://github.com/actionhero/actionhero
+  branch: back-ends
+  subcategory: API frameworks
+  license: Apache-2.0
+  cost: free
+  install: npm i actionhero
+  stack:
+  - node
+  last_commit: '2026-07-23'
+  verified: true
+  note: Node.js API server with tasks and websockets
+  search: ActionHero api frameworks
+  repo: actionhero/actionhero
+  npm: actionhero
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2411
+    pushed: '2026-07-23'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-07-23'
+    npm_error: 429
+- name: Tinyhttp
+  url: https://github.com/tinyhttp/tinyhttp
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i @tinyhttp/app
+  stack:
+  - node
+  last_commit: '2026-12-07'
+  verified: true
+  note: Modern Express-like web framework in TypeScript
+  search: Tinyhttp api frameworks
+  repo: tinyhttp/tinyhttp
+  npm: '@tinyhttp/app'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2913
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Ts.ED
+  url: https://github.com/tsedio/tsed
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i @tsed/common
+  stack:
+  - typescript
+  last_commit: '2026-12-10'
+  verified: true
+  note: TypeScript framework on Express or Koa with decorators
+  search: Ts.ED api frameworks
+  repo: tsedio/tsed
+  npm: '@tsed/common'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3094
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: TypeGraphQL
+  url: https://github.com/MichalLytek/type-graphql
+  branch: back-ends
+  subcategory: API frameworks
+  license: MIT
+  cost: free
+  install: npm i type-graphql
+  stack:
+  - typescript
+  last_commit: '2026-11-17'
+  verified: true
+  note: Build GraphQL schemas from TypeScript classes
+  search: TypeGraphQL api frameworks
+  repo: MichalLytek/type-graphql
+  npm: type-graphql
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8091
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-02-26'
+    npm_error: 429
+- name: Strapi
+  url: https://strapi.io/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: MIT
+  cost: freemium
+  install: npx create-strapi@latest
+  last_commit: '2026-12-10'
+  verified: false
+  note: Open source headless CMS in Node.js
+  search: Strapi headless cms
+  repo: strapi/strapi
+  npm: '@strapi/strapi'
+  problems:
+  - license says 'MIT' but npm_license is SEE LICENSE IN LICENSE
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 73696
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE
+    npm_modified: '2026-12-11'
+    npm_weekly: 300479
+- name: Payload CMS
+  url: https://payloadcms.com/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: MIT
+  cost: free
+  install: npx create-payload-app@latest
+  last_commit: '2026-12-11'
+  verified: true
+  note: TypeScript headless CMS and app framework that installs into Next.js
+  search: Payload CMS headless cms
+  repo: payloadcms/payload
+  npm: payload
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 46216
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: KeystoneJS
+  url: https://keystonejs.com/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: MIT
+  cost: free
+  install: npm create keystone-app@latest
+  last_commit: '2026-12-10'
+  verified: true
+  note: Headless CMS and GraphQL API from a schema
+  search: KeystoneJS headless cms
+  repo: keystonejs/keystone
+  npm: '@keystone-6/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10009
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: Squidex
+  url: https://squidex.io
+  branch: back-ends
+  subcategory: Headless CMS
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-09'
+  verified: true
+  note: Open source headless CMS with GraphQL and REST
+  search: Squidex headless cms
+  repo: Squidex/squidex
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2517
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+- name: Cockpit
+  url: https://getcockpit.com
+  branch: back-ends
+  subcategory: Headless CMS
+  license: MIT
+  cost: freemium
+  stack:
+  - php
+  last_commit: '2026-12-08'
+  verified: false
+  note: Self-hosted headless CMS in PHP
+  search: Cockpit headless cms
+  repo: Cockpit-HQ/Cockpit
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 765
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: ApostropheCMS
+  url: https://github.com/apostrophecms/apostrophe
+  branch: back-ends
+  subcategory: Headless CMS
+  license: MIT
+  cost: free
+  install: npm i apostrophe
+  last_commit: '2026-12-10'
+  verified: true
+  note: Node.js CMS with in-context editing
+  search: ApostropheCMS headless cms
+  repo: apostrophecms/apostrophe
+  npm: apostrophe
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4682
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-11-11'
+    npm_weekly: 24586
+- name: AdminJS
+  url: https://github.com/SoftwareBrothers/adminjs
+  branch: back-ends
+  subcategory: Headless CMS
+  license: MIT
+  cost: free
+  install: npm i adminjs
+  last_commit: '2025-07-15'
+  verified: false
+  note: Admin panel generator for Node.js apps
+  search: AdminJS headless cms
+  repo: SoftwareBrothers/adminjs
+  npm: adminjs
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9007
+    pushed: '2025-07-15'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-07-15'
+    npm_weekly: 65350
+- name: Contentful
+  url: https://www.contentful.com/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted headless CMS with content APIs
+  search: Contentful headless cms
+  license_url: https://www.contentful.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 429
+    license_link: 429
+- name: Cosmic
+  url: https://www.cosmicjs.com/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted headless CMS with API
+  search: Cosmic headless cms
+  license_url: https://www.cosmicjs.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Crystallize
+  url: https://crystallize.com
+  branch: back-ends
+  subcategory: Headless CMS
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Headless commerce and content platform
+  search: Crystallize headless cms
+  license_url: https://crystallize.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: DatoCMS
+  url: https://www.datocms.com/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted headless CMS with GraphQL API
+  search: DatoCMS headless cms
+  license_url: https://www.datocms.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Hygraph
+  url: https://hygraph.com/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: GraphQL-native hosted headless CMS
+  search: Hygraph headless cms
+  license_url: https://hygraph.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Prismic
+  url: https://www.prismic.io/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted headless CMS with slices
+  search: Prismic headless cms
+  license_url: https://www.prismic.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Sanity
+  url: https://www.sanity.io/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted content platform with an open source Studio
+  search: Sanity headless cms
+  license_url: https://www.sanity.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Storyblok
+  url: https://www.storyblok.com
+  branch: back-ends
+  subcategory: Headless CMS
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted headless CMS with visual editor
+  search: Storyblok headless cms
+  license_url: https://www.storyblok.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: TinaCMS
+  url: https://tina.io/
+  branch: back-ends
+  subcategory: Headless CMS
+  license: Apache-2.0
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: true
+  note: Git-backed headless CMS with visual editing
+  search: TinaCMS headless cms
+  repo: tinacms/tinacms
+  npm: tinacms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13908
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: Cloudflare R2
+  url: https://developers.cloudflare.com/r2/
+  branch: back-ends
+  subcategory: Storage and files
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: S3-compatible object storage
+  search: Cloudflare R2 storage and files
+  license_url: https://developers.cloudflare.com/r2/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Google Cloud Storage
+  url: https://cloud.google.com/storage
+  branch: back-ends
+  subcategory: Storage and files
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Object storage on Google Cloud
+  search: Google Cloud Storage storage and files
+  license_url: https://cloud.google.com/storage
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Azure Storage
+  url: https://azure.microsoft.com/services/storage/
+  branch: back-ends
+  subcategory: Storage and files
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Blob, file and queue storage on Azure
+  search: Azure Storage storage and files
+  license_url: https://azure.microsoft.com/services/storage/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Backblaze B2
+  url: https://www.backblaze.com/b2/
+  branch: back-ends
+  subcategory: Storage and files
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: S3-compatible object storage
+  search: Backblaze B2 storage and files
+  license_url: https://www.backblaze.com/b2/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Filebase
+  url: https://filebase.com/
+  branch: back-ends
+  subcategory: Storage and files
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: S3-compatible storage on decentralized networks
+  search: Filebase storage and files
+  license_url: https://filebase.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Tigris
+  url: https://www.tigrisdata.com/
+  branch: back-ends
+  subcategory: Storage and files
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Globally distributed S3-compatible object storage
+  search: Tigris storage and files
+  license_url: https://www.tigrisdata.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Pinata
+  url: https://pinata.cloud
+  branch: back-ends
+  subcategory: Storage and files
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: IPFS pinning and file API
+  search: Pinata storage and files
+  license_url: https://pinata.cloud
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Seafile
+  url: https://www.seafile.com/
+  branch: back-ends
+  subcategory: Storage and files
+  license: GPL-2.0
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: false
+  note: Self-hosted file sync and storage
+  search: Seafile storage and files
+  repo: haiwen/seafile
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15536
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Brevo
+  url: https://www.brevo.com/
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email API and SMTP relay
+  search: Brevo email
+  license_url: https://www.brevo.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Mailjet
+  url: https://www.mailjet.com/
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email API and SMTP relay
+  search: Mailjet email
+  license_url: https://www.mailjet.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: MailerSend
+  url: https://www.mailersend.com
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email API and SMTP relay
+  search: MailerSend email
+  license_url: https://www.mailersend.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Mailtrap
+  url: https://mailtrap.io/
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Email sandbox and sending API
+  search: Mailtrap email
+  license_url: https://mailtrap.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: MailChannels
+  url: https://www.mailchannels.com
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email API and SMTP relay
+  search: MailChannels email
+  license_url: https://www.mailchannels.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Postmark
+  url: https://postmarkapp.com/
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email service
+  search: Postmark email
+  license_url: https://postmarkapp.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Resend
+  url: https://resend.com
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Email API for developers
+  search: Resend email
+  license_url: https://resend.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Sendpulse
+  url: https://sendpulse.com
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email API and SMTP relay
+  search: Sendpulse email
+  license_url: https://sendpulse.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Maileroo
+  url: https://maileroo.com
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email API and SMTP relay
+  search: Maileroo email
+  license_url: https://maileroo.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: turboSMTP
+  url: https://serversmtp.com
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email API and SMTP relay
+  search: turboSMTP email
+  license_url: https://serversmtp.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Plunk
+  url: https://useplunk.com
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Transactional email API and SMTP relay
+  search: Plunk email
+  license_url: https://useplunk.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Amazon SES
+  url: https://aws.amazon.com/ses/
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Bulk and transactional email on AWS
+  search: Amazon SES email
+  license_url: https://aws.amazon.com/ses/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Zoho Mail
+  url: https://zoho.com/mail
+  branch: back-ends
+  subcategory: Email
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted business email with SMTP
+  search: Zoho Mail email
+  license_url: https://zoho.com/mail
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Algolia
+  url: https://www.algolia.com/
+  branch: back-ends
+  subcategory: Search
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted search API
+  search: Algolia search
+  license_url: https://www.algolia.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Bonsai
+  url: https://bonsai.io/
+  branch: back-ends
+  subcategory: Search
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed Elasticsearch and OpenSearch
+  search: Bonsai search
+  license_url: https://bonsai.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Searchly
+  url: https://www.searchly.com/
+  branch: back-ends
+  subcategory: Search
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted Elasticsearch
+  search: Searchly search
+  license_url: https://www.searchly.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Azure AI Search
+  url: https://azure.microsoft.com/services/search/#features
+  branch: back-ends
+  subcategory: Search
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed search service on Azure
+  search: Azure AI Search search
+  license_url: https://azure.microsoft.com/services/search/#features
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Socket.IO
+  url: https://github.com/socketio/socket.io
+  branch: back-ends
+  subcategory: Realtime
+  license: MIT
+  cost: free
+  install: npm i socket.io
+  last_commit: '2026-12-10'
+  verified: true
+  note: Bidirectional event-based realtime library
+  search: Socket.IO realtime
+  repo: socketio/socket.io
+  npm: socket.io
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 63291
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-25'
+    npm_weekly: 27703514
+- name: uWebSockets
+  url: https://github.com/uNetworking/uWebSockets
+  branch: back-ends
+  subcategory: Realtime
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-11-21'
+  verified: true
+  note: Very fast C++ WebSocket and HTTP server with Node bindings
+  search: uWebSockets realtime
+  repo: uNetworking/uWebSockets
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 19035
+    pushed: '2026-11-21'
+    archived: false
+    gh_license: Apache-2.0
+- name: SocketCluster
+  url: https://github.com/SocketCluster/socketcluster
+  branch: back-ends
+  subcategory: Realtime
+  license: MIT
+  cost: free
+  install: npm i socketcluster
+  last_commit: '2026-12-03'
+  verified: true
+  note: Scalable realtime WebSocket framework
+  search: SocketCluster realtime
+  repo: SocketCluster/socketcluster
+  npm: socketcluster
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6198
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-03'
+    npm_weekly: 6907
+- name: Primus
+  url: https://github.com/primus/primus
+  branch: back-ends
+  subcategory: Realtime
+  license: MIT
+  cost: free
+  install: npm i primus
+  last_commit: '2023-11-06'
+  verified: false
+  note: Abstraction over realtime Node.js transports
+  search: Primus realtime
+  repo: primus/primus
+  npm: primus
+  problems:
+  - no updates for 1131 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4458
+    pushed: '2023-11-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-11-06'
+    npm_weekly: 265901
+- name: Faye
+  url: https://github.com/faye/faye
+  branch: back-ends
+  subcategory: Realtime
+  license: MIT
+  cost: free
+  install: npm i faye
+  last_commit: '2026-11-18'
+  verified: false
+  note: Publish-subscribe messaging over Bayeux
+  search: Faye realtime
+  repo: faye/faye
+  npm: faye
+  problems:
+  - license says 'MIT' but npm_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4380
+    pushed: '2026-11-18'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-17'
+    npm_weekly: 2498678
+- name: deepstream.io
+  url: https://github.com/deepstreamIO/deepstream.io-client-js
+  branch: back-ends
+  subcategory: Realtime
+  license: MIT
+  cost: free
+  last_commit: '2026-10-21'
+  verified: true
+  note: Open realtime server for data sync and pub-sub
+  search: deepstream.io realtime
+  repo: deepstreamIO/deepstream.io-client-js
+  npm: '@deepstream/client'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 307
+    pushed: '2026-10-21'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-08-25'
+    npm_error: 429
+- name: Ably
+  url: https://www.ably.com/
+  branch: back-ends
+  subcategory: Realtime
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted realtime messaging and pub-sub
+  search: Ably realtime
+  license_url: https://www.ably.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Pusher
+  url: https://pusher.com/
+  branch: back-ends
+  subcategory: Realtime
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted WebSocket channels
+  search: Pusher realtime
+  license_url: https://pusher.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: PubNub
+  url: https://www.pubnub.com/
+  branch: back-ends
+  subcategory: Realtime
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Realtime messaging network
+  search: PubNub realtime
+  license_url: https://www.pubnub.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Scaledrone
+  url: https://www.scaledrone.com/
+  branch: back-ends
+  subcategory: Realtime
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted realtime messaging
+  search: Scaledrone realtime
+  license_url: https://www.scaledrone.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Stream
+  url: https://getstream.io/
+  branch: back-ends
+  subcategory: Realtime
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Chat and activity feed APIs
+  search: Stream realtime
+  license_url: https://getstream.io/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Knock
+  url: https://knock.app
+  branch: back-ends
+  subcategory: Realtime
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Notification infrastructure API
+  search: Knock realtime
+  license_url: https://knock.app
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Courier
+  url: https://www.courier.com/
+  branch: back-ends
+  subcategory: Realtime
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Multichannel notification API
+  search: Courier realtime
+  license_url: https://www.courier.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: OneSignal
+  url: https://onesignal.com/
+  branch: back-ends
+  subcategory: Realtime
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Push notification service
+  search: OneSignal realtime
+  license_url: https://onesignal.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Novu
+  url: https://novu.co
+  branch: back-ends
+  subcategory: Realtime
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: false
+  note: Open source notification infrastructure
+  search: Novu realtime
+  repo: novuhq/novu
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 40494
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: BullMQ
+  url: https://github.com/taskforcesh/bullmq
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: MIT
+  cost: free
+  install: npm i bullmq
+  stack:
+  - node
+  last_commit: '2026-12-11'
+  verified: true
+  note: Job or message queue library for Node.js
+  search: BullMQ queues and jobs
+  repo: taskforcesh/bullmq
+  npm: bullmq
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9670
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-06'
+    npm_error: 429
+- name: Bull
+  url: https://github.com/OptimalBits/bull
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: MIT
+  cost: free
+  install: npm i bull
+  stack:
+  - node
+  last_commit: '2026-12-05'
+  verified: true
+  note: Job or message queue library for Node.js
+  search: Bull queues and jobs
+  repo: OptimalBits/bull
+  npm: bull
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16267
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2024-12-18'
+    npm_error: 429
+- name: Agenda
+  url: https://github.com/agenda/agenda
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: MIT
+  cost: free
+  install: npm i agenda
+  stack:
+  - node
+  last_commit: '2026-12-10'
+  verified: true
+  note: Job or message queue library for Node.js
+  search: Agenda queues and jobs
+  repo: agenda/agenda
+  npm: agenda
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9719
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: bee-queue
+  url: https://github.com/bee-queue/bee-queue
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: MIT
+  cost: free
+  install: npm i bee-queue
+  stack:
+  - node
+  last_commit: '2026-12-05'
+  verified: true
+  note: Job or message queue library for Node.js
+  search: bee-queue queues and jobs
+  repo: bee-queue/bee-queue
+  npm: bee-queue
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4039
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2025-12-08'
+    npm_error: 429
+- name: Graphile Worker
+  url: https://github.com/graphile/worker
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: MIT
+  cost: free
+  install: npm i graphile-worker
+  stack:
+  - node
+  last_commit: '2026-12-02'
+  verified: true
+  note: Job or message queue library for Node.js
+  search: Graphile Worker queues and jobs
+  repo: graphile/worker
+  npm: graphile-worker
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2463
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: Bree
+  url: https://github.com/breejs/bree
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: MIT
+  cost: free
+  install: npm i bree
+  stack:
+  - node
+  last_commit: '2026-02-17'
+  verified: true
+  note: Job or message queue library for Node.js
+  search: Bree queues and jobs
+  repo: breejs/bree
+  npm: bree
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3300
+    pushed: '2026-02-17'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-02-17'
+    npm_error: 429
+- name: sqs-consumer
+  url: https://github.com/bbc/sqs-consumer
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: Apache-2.0
+  cost: free
+  install: npm i sqs-consumer
+  stack:
+  - node
+  last_commit: '2026-11-24'
+  verified: true
+  note: Job or message queue library for Node.js
+  search: sqs-consumer queues and jobs
+  repo: bbc/sqs-consumer
+  npm: sqs-consumer
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1909
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-15'
+    npm_weekly: 2896520
+- name: node-resque
+  url: https://github.com/actionhero/node-resque
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: Apache-2.0
+  cost: free
+  install: npm i node-resque
+  stack:
+  - node
+  last_commit: '2026-12-02'
+  verified: true
+  note: Job or message queue library for Node.js
+  search: node-resque queues and jobs
+  repo: actionhero/node-resque
+  npm: node-resque
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1415
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-02'
+    npm_weekly: 37331
+- name: Trigger.dev
+  url: https://trigger.dev
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: Apache-2.0
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: true
+  note: Background jobs and workflows in TypeScript
+  search: Trigger.dev queues and jobs
+  repo: triggerdotdev/trigger.dev
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 16942
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: Amazon SQS
+  url: https://aws.amazon.com/sqs/
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed message queue on AWS
+  search: Amazon SQS queues and jobs
+  license_url: https://aws.amazon.com/sqs/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Amazon SNS
+  url: https://aws.amazon.com/sns/
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed pub-sub and notifications on AWS
+  search: Amazon SNS queues and jobs
+  license_url: https://aws.amazon.com/sns/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Google Cloud Pub/Sub
+  url: https://cloud.google.com/pubsub
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed messaging on Google Cloud
+  search: Google Cloud Pub/Sub queues and jobs
+  license_url: https://cloud.google.com/pubsub
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cloudflare Queues
+  url: https://developers.cloudflare.com/queues/
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Message queue for Workers
+  search: Cloudflare Queues queues and jobs
+  license_url: https://developers.cloudflare.com/queues/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: CloudAMQP
+  url: https://www.cloudamqp.com/
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed RabbitMQ
+  search: CloudAMQP queues and jobs
+  license_url: https://www.cloudamqp.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: HiveMQ
+  url: https://www.hivemq.com/mqtt-cloud-broker/
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Managed MQTT broker
+  search: HiveMQ queues and jobs
+  license_url: https://www.hivemq.com/mqtt-cloud-broker/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Hookdeck
+  url: https://hookdeck.com/pricing
+  branch: back-ends
+  subcategory: Queues and jobs
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Webhook and event gateway
+  search: Hookdeck queues and jobs
+  license_url: https://hookdeck.com/pricing
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: PostHog
+  url: https://posthog.com
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: false
+  note: Product analytics, session replay and feature flags
+  search: PostHog analytics and monitoring
+  repo: PostHog/posthog
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 41484
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Umami
+  url: https://umami.is/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: true
+  note: Privacy-focused web analytics
+  search: Umami analytics and monitoring
+  repo: umami-software/umami
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 40720
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: GoatCounter
+  url: https://www.goatcounter.com
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: EUPL-1.2
+  cost: freemium
+  last_commit: '2026-09-27'
+  verified: false
+  note: Lightweight web analytics without tracking
+  search: GoatCounter analytics and monitoring
+  repo: arp242/goatcounter
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6242
+    pushed: '2026-09-27'
+    archived: false
+    gh_license: NOASSERTION
+- name: Matomo
+  url: https://matomo.org/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: GPL-3.0
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted web analytics
+  search: Matomo analytics and monitoring
+  repo: matomo-org/matomo
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22097
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: GPL-3.0
+- name: Rybbit
+  url: https://rybbit.io
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: AGPL-3.0
+  cost: freemium
+  last_commit: '2026-12-04'
+  verified: true
+  note: Open source web analytics
+  search: Rybbit analytics and monitoring
+  repo: rybbit-io/rybbit
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13464
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Aptabase
+  url: https://aptabase.com
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: AGPL-3.0
+  cost: freemium
+  last_commit: '2026-12-08'
+  verified: true
+  note: Privacy-first analytics for apps
+  search: Aptabase analytics and monitoring
+  repo: aptabase/aptabase
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1895
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Swetrix
+  url: https://swetrix.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: AGPL-3.0
+  cost: freemium
+  last_commit: '2026-12-08'
+  verified: true
+  note: Privacy-focused web analytics
+  search: Swetrix analytics and monitoring
+  repo: Swetrix/swetrix
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1236
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Countly
+  url: https://count.ly
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: AGPL-3.0
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: false
+  note: Product analytics platform
+  search: Countly analytics and monitoring
+  repo: Countly/countly-server
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5930
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Offen
+  url: https://www.offen.dev/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-03-04'
+  verified: true
+  note: Self-hosted analytics with user data access
+  search: Offen analytics and monitoring
+  repo: offen/offen
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 984
+    pushed: '2026-03-04'
+    archived: false
+    gh_license: Apache-2.0
+- name: Metabase
+  url: https://metabase.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: AGPL-3.0
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: false
+  note: Business intelligence and dashboards
+  search: Metabase analytics and monitoring
+  repo: metabase/metabase
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 50877
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Redash
+  url: https://redash.io
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: BSD-2-Clause
+  cost: free
+  last_commit: '2026-12-06'
+  verified: true
+  note: Query and visualize data from many sources
+  search: Redash analytics and monitoring
+  repo: getredash/redash
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28921
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: BSD-2-Clause
+- name: Apache Superset
+  url: https://superset.apache.org/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-12-11'
+  verified: true
+  note: Data exploration and dashboards
+  search: Apache Superset analytics and monitoring
+  repo: apache/superset
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 75879
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: GlitchTip
+  url: https://glitchtip.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: MIT
+  cost: freemium
+  verified: false
+  note: Open source error tracking compatible with Sentry SDKs
+  search: GlitchTip analytics and monitoring
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+- name: Bugsnag
+  url: https://www.bugsnag.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Error monitoring
+  search: Bugsnag analytics and monitoring
+  license_url: https://www.bugsnag.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Rollbar
+  url: https://rollbar.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Error tracking
+  search: Rollbar analytics and monitoring
+  license_url: https://rollbar.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Honeybadger
+  url: https://www.honeybadger.io
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Error tracking and uptime monitoring
+  search: Honeybadger analytics and monitoring
+  license_url: https://www.honeybadger.io
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Datadog
+  url: https://www.datadoghq.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Infrastructure and application monitoring
+  search: Datadog analytics and monitoring
+  license_url: https://www.datadoghq.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: New Relic
+  url: https://www.newrelic.com
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Observability platform
+  search: New Relic analytics and monitoring
+  license_url: https://www.newrelic.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Grafana Cloud
+  url: https://grafana.com/products/cloud/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted Grafana, Loki and Prometheus
+  search: Grafana Cloud analytics and monitoring
+  license_url: https://grafana.com/products/cloud/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Axiom
+  url: https://axiom.co/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Log and event data platform
+  search: Axiom analytics and monitoring
+  license_url: https://axiom.co/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Exceptionless
+  url: https://exceptionless.com
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: Apache-2.0
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: true
+  note: Error and log tracking
+  search: Exceptionless analytics and monitoring
+  repo: exceptionless/Exceptionless
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2454
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+- name: LogRocket
+  url: https://www.logrocket.com
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Session replay and frontend monitoring
+  search: LogRocket analytics and monitoring
+  license_url: https://www.logrocket.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: OpenReplay
+  url: https://www.openreplay.com
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: ELv2
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: false
+  note: Session replay and product analytics
+  search: OpenReplay analytics and monitoring
+  repo: openreplay/openreplay
+  license_url: https://www.openreplay.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 13270
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Mixpanel
+  url: https://mixpanel.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Product analytics
+  search: Mixpanel analytics and monitoring
+  license_url: https://mixpanel.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Amplitude
+  url: https://amplitude.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Product analytics
+  search: Amplitude analytics and monitoring
+  license_url: https://amplitude.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: RudderStack
+  url: https://rudderstack.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Customer data pipeline
+  search: RudderStack analytics and monitoring
+  license_url: https://rudderstack.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Microsoft Clarity
+  url: https://clarity.microsoft.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: free
+  verified: false
+  note: Free heatmaps and session recordings
+  search: Microsoft Clarity analytics and monitoring
+  license_url: https://clarity.microsoft.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Google Analytics
+  url: https://analytics.google.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Web and app analytics
+  search: Google Analytics analytics and monitoring
+  license_url: https://analytics.google.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Hotjar
+  url: https://contentsquare.com/
+  branch: back-ends
+  subcategory: Analytics and monitoring
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Heatmaps and session recordings
+  search: Hotjar analytics and monitoring
+  license_url: https://contentsquare.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Flagsmith
+  url: https://flagsmith.com
+  branch: back-ends
+  subcategory: Feature flags
+  license: BSD-3-Clause
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: true
+  note: Open source feature flag and remote config service
+  search: Flagsmith feature flags
+  repo: Flagsmith/flagsmith
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10619
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: BSD-3-Clause
+- name: GrowthBook
+  url: https://growthbook.io
+  branch: back-ends
+  subcategory: Feature flags
+  license: MIT
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: false
+  note: Open source feature flags and A/B testing
+  search: GrowthBook feature flags
+  repo: growthbook/growthbook
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8708
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: ConfigCat
+  url: https://configcat.com
+  branch: back-ends
+  subcategory: Feature flags
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Hosted feature flag service
+  search: ConfigCat feature flags
+  license_url: https://configcat.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Statsig
+  url: https://www.statsig.com
+  branch: back-ends
+  subcategory: Feature flags
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Feature flags, experiments and analytics
+  search: Statsig feature flags
+  license_url: https://www.statsig.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Qdrant
+  url: https://qdrant.tech/
+  branch: back-ends
+  subcategory: Vector and AI back ends
+  license: Apache-2.0
+  cost: freemium
+  last_commit: '2026-12-11'
+  verified: true
+  note: Vector database and similarity search engine
+  search: Qdrant vector and ai back ends
+  repo: qdrant/qdrant
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 35980
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: Apache-2.0
+- name: AWS Lambda
+  url: https://aws.amazon.com/lambda/
+  branch: back-ends
+  subcategory: Serverless functions
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Event-driven functions on AWS
+  search: AWS Lambda serverless functions
+  license_url: https://aws.amazon.com/lambda/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Azure Functions
+  url: https://azure.microsoft.com/services/functions/
+  branch: back-ends
+  subcategory: Serverless functions
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Serverless functions on Azure
+  search: Azure Functions serverless functions
+  license_url: https://azure.microsoft.com/services/functions/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Google Cloud Functions
+  url: https://cloud.google.com/functions
+  branch: back-ends
+  subcategory: Serverless functions
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Serverless functions on Google Cloud
+  search: Google Cloud Functions serverless functions
+  license_url: https://cloud.google.com/functions
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: JSONPlaceholder
+  url: https://jsonplaceholder.typicode.com/
+  branch: back-ends
+  subcategory: Public APIs
+  license: MIT
+  cost: free
+  last_commit: '2024-07-10'
+  verified: false
+  note: Fake REST API for testing and prototyping
+  search: JSONPlaceholder public apis
+  repo: typicode/jsonplaceholder
+  problems:
+  - no updates for 884 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5268
+    pushed: '2024-07-10'
+    archived: false
+    gh_license: MIT
+- name: Mockaroo
+  url: https://mockaroo.com/
+  branch: back-ends
+  subcategory: Public APIs
+  license: proprietary
+  cost: freemium
+  verified: false
+  note: Generate realistic mock data and APIs
+  search: Mockaroo public apis
+  license_url: https://mockaroo.com/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Tyk
+  url: https://tyk.io/
+  branch: back-ends
+  subcategory: API management
+  license: MPL-2.0
+  cost: freemium
+  last_commit: '2026-12-10'
+  verified: false
+  note: API gateway and management
+  search: Tyk api management
+  repo: TykTechnologies/tyk
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10912
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Unkey
+  url: https://www.unkey.com/
+  branch: back-ends
+  subcategory: API management
+  license: AGPL-3.0
+  cost: freemium
+  verified: false
+  note: API key management and rate limiting
+  search: Unkey api management
+  repo: unkeyed/unkey
+  problems:
+  - license has no evidence (add license_url)
+  - no activity data
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    github_error: 404
+- name: LaunchDarkly Observability SDK (Highlight)
+  url: https://github.com/launchdarkly/observability-sdk
+  branch: back-ends
+  subcategory: Error tracking and monitoring
+  license: Apache-2.0 (SDK); hosted service has a free tier, then paid
+  cost: paid
+  install: npm i @highlight-run/next
+  last_commit: '2026-12-10'
+  verified: true
+  note: you want session replay, errors and logs together for a Next.js app Highlight is now part of LaunchDarkly; check current pricing before relying on it.
+  search: Highlight.io LaunchDarkly observability session replay
+  repo: launchdarkly/observability-sdk
+  npm: '@highlight-run/next'
+  verified_by: auto
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 6
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-07-17'
+    npm_weekly: 9011

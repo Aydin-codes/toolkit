@@ -1,0 +1,5636 @@
+branch: ui-kits
+title: UI kits and component registries
+intro: Component kits, animated blocks, registries, colour and tokens.
+entries:
+- name: shadcn/ui
+  url: https://ui.shadcn.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest init, then npx shadcn@latest add <component>
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want accessible React components copied into your repo as editable Tailwind source
+  pick_first: true
+  search: shadcn/ui components
+  repo: shadcn-ui/ui
+  npm: shadcn
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 129266
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: Radix Primitives
+  url: https://radix-ui.com/primitives
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i radix-ui
+  last_commit: '2026-10-14'
+  verified: true
+  note: You want unstyled accessible React primitives and will write all styling yourself
+  search: Radix UI Primitives
+  repo: radix-ui/primitives
+  npm: radix-ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 19615
+    pushed: '2026-10-14'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-14'
+    npm_error: 429
+- name: Base UI
+  url: https://base-ui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @base-ui/react
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want unstyled accessible React primitives from the Radix/MUI team, and shadcn's Base UI option
+  search: Base UI MUI unstyled components
+  repo: mui/base-ui
+  npm: '@base-ui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 11510
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-09'
+    npm_error: 429
+- name: React Aria Components
+  url: https://github.com/adobe/react-spectrum
+  branch: ui-kits
+  subcategory: Base kits
+  license: Apache-2.0
+  cost: free
+  install: npm i react-aria-components
+  last_commit: '2026-11-27'
+  verified: true
+  note: You need the strongest accessibility and internationalization (date pickers, drag and drop, many locales)
+  search: React Aria Components Adobe
+  repo: adobe/react-spectrum
+  npm: react-aria-components
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 16074
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-10-09'
+    npm_error: 429
+- name: Mantine
+  url: https://mantine.dev/
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @mantine/core @mantine/hooks
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want a full styled React kit with forms, dates, notifications and hooks, without Tailwind
+  search: Mantine React components
+  repo: mantinedev/mantine
+  npm: '@mantine/core'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 32031
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-20'
+    npm_error: 429
+- name: daisyUI
+  url: https://daisyui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i -D daisyui
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want Tailwind component classes and themes that work in any framework, with no JS
+  search: daisyUI Tailwind components
+  repo: saadeghi/daisyui
+  npm: daisyui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 43029
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Headless UI
+  url: https://github.com/tailwindlabs/headlessui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @headlessui/react
+  last_commit: '2026-04-13'
+  verified: true
+  note: You want a small set of unstyled React or Vue components from the Tailwind team
+  search: Headless UI Tailwind Labs
+  repo: tailwindlabs/headlessui
+  npm: '@headlessui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 28852
+    pushed: '2026-04-13'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-13'
+    npm_error: 429
+- name: Ark UI
+  url: https://ark-ui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @ark-ui/react
+  last_commit: '2026-11-26'
+  verified: true
+  note: You want the same headless components across React, Vue, Solid and Svelte
+  search: Ark UI headless components Zag
+  repo: chakra-ui/ark
+  npm: '@ark-ui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 5489
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: Chakra UI
+  url: https://chakra-ui.com/
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @chakra-ui/react @emotion/react
+  last_commit: '2026-11-25'
+  verified: true
+  note: You want a styled React kit with style props and theming, built on Ark UI
+  search: Chakra UI React
+  repo: chakra-ui/chakra-ui
+  npm: '@chakra-ui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 40754
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-03'
+    npm_error: 429
+- name: Park UI
+  url: https://park-ui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i -D @park-ui/panda-preset
+  last_commit: '2026-04-10'
+  verified: true
+  note: You use Ark UI with Panda CSS or Tailwind and want ready styled recipes
+  search: Park UI Ark Panda components
+  repo: cschroeter/park-ui
+  npm: '@park-ui/panda-preset'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2385
+    pushed: '2026-04-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-11-22'
+    npm_error: 429
+- name: Reka UI
+  url: https://github.com/unovue/reka-ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i reka-ui
+  last_commit: '2026-11-27'
+  verified: true
+  note: You build in Vue or Nuxt and want Radix-style headless primitives
+  search: Reka UI Vue headless (formerly Radix Vue)
+  repo: unovue/reka-ui
+  npm: reka-ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 6978
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Bits UI
+  url: https://github.com/huntabyte/bits-ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i bits-ui
+  last_commit: '2026-11-25'
+  verified: true
+  note: You build in Svelte and want headless primitives (used by shadcn-svelte)
+  search: Bits UI Svelte headless components
+  repo: huntabyte/bits-ui
+  npm: bits-ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3684
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-21'
+    npm_error: 429
+- name: Motion Primitives
+  url: https://www.motion-primitives.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @motion-primitives/<component>
+  last_commit: '2026-09-28'
+  verified: true
+  note: You want small, plain animated building blocks (text effects, transitions, dialogs) built on Motion
+  search: Motion Primitives ibelick
+  repo: ibelick/motion-primitives
+  npm: motion-primitives
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7049
+    pushed: '2026-09-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-04'
+    npm_error: 429
+- name: Cult UI
+  url: https://www.cult-ui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @cult-ui/<component>
+  last_commit: '2026-10-29'
+  verified: true
+  note: You want shadcn-compatible animated components with a more tactile style
+  search: Cult UI shadcn components
+  repo: nolly-studio/cult-ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 7723
+    pushed: '2026-10-29'
+    archived: false
+    gh_license: MIT
+- name: Kokonut UI
+  url: https://kokonutui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @kokonutui/<component>
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want free animated Tailwind and Motion components for Next.js
+  search: Kokonut UI open source components
+  repo: kokonut-labs/kokonutui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2435
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Fancy Components
+  url: https://fancycomponents.dev
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @fancy/<component>
+  last_commit: '2026-11-23'
+  verified: true
+  note: You want playful, experimental interaction and text components
+  search: Fancy Components danielpetho
+  repo: danielpetho/fancy
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 3322
+    pushed: '2026-11-23'
+    archived: false
+    gh_license: MIT
+- name: Eldora UI
+  url: https://eldoraui.site
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn@latest add @eldoraui/<component>
+  last_commit: '2026-09-26'
+  verified: true
+  note: You want another set of free animated Tailwind and Motion components and templates
+  search: Eldora UI animated components
+  repo: karthikmudunuri/eldoraui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1976
+    pushed: '2026-09-26'
+    archived: false
+    gh_license: MIT
+- name: React Bits
+  url: https://reactbits.dev
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT + Commons Clause
+  cost: free
+  install: npx shadcn@latest add @react-bits/<Component>-TS-TW
+  last_commit: '2026-11-26'
+  verified: true
+  note: 'You want animated text, backgrounds and effects to use inside your own app or site Commons Clause: use in a product is fine; do not resell or republish the components.'
+  search: React Bits animated components DavidHDev
+  repo: DavidHDev/react-bits
+  license_url: https://raw.githubusercontent.com/DavidHDev/react-bits/main/LICENSE.md
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 52839
+    pushed: '2026-11-26'
+    archived: false
+    gh_license: NOASSERTION
+  never_copy: true
+- name: Animate UI
+  url: https://animate-ui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT + Commons Clause
+  cost: free
+  install: npx shadcn@latest add @animate-ui/<component>
+  last_commit: '2026-11-15'
+  verified: true
+  note: 'You want animated versions of shadcn/ui components (tabs, dialogs, switches) to use in your product Commons Clause: use in a product is fine; do not resell or republish the components.'
+  search: Animate UI animated shadcn components
+  repo: imskyleen/animate-ui
+  license_url: https://raw.githubusercontent.com/imskyleen/animate-ui/main/LICENSE.md
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 5148
+    pushed: '2026-11-15'
+    archived: false
+    gh_license: NOASSERTION
+  never_copy: true
+- name: shadcn/studio
+  url: https://shadcnstudio.com
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: MIT (open source part); Pro blocks paid
+  cost: paid
+  install: npx shadcn@latest add @shadcn-studio/<block>
+  last_commit: '2026-08-20'
+  verified: true
+  note: You want free shadcn/ui blocks and component variants as editable source
+  pick_first: true
+  search: shadcn studio blocks components themes
+  repo: themeselection/shadcn-studio
+  license_url: https://shadcnstudio.com/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+    stars: 2008
+    pushed: '2026-08-20'
+    archived: false
+    gh_license: NOASSERTION
+- name: shadcnblocks
+  url: https://shadcnblocks.com
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: free blocks plus paid Pro (shadcnblocks license)
+  cost: paid
+  install: npx shadcn@latest add @shadcnblocks/<block>
+  verified: true
+  note: You want a large set of marketing sections (heroes, pricing, features) for shadcn/ui Check which blocks are free; Pro blocks may not be redistributed.
+  search: shadcnblocks marketing blocks
+  license_url: https://www.shadcnblocks.com/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Tailwind Plus
+  url: https://tailwindcss.com/plus/license
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: paid (Tailwind Plus license)
+  cost: paid
+  verified: false
+  note: 'Free option: shadcn/studio or shadcnblocks free blocks.'
+  search: Tailwind Plus UI blocks templates
+  license_url: https://tailwindcss.com/plus/license
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+  never_copy: true
+- name: tweakcn
+  url: https://github.com/jnsahaj/tweakcn
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: Apache-2.0
+  cost: free
+  last_commit: '2026-09-03'
+  verified: true
+  note: You want to build and preview a shadcn/ui theme visually and export the CSS variables Hosted editor is at tweakcn.com (not opened here). npm package 'tweakcn' is unrelated.
+  pick_first: true
+  search: tweakcn shadcn theme editor
+  repo: jnsahaj/tweakcn
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 10581
+    pushed: '2026-09-03'
+    archived: false
+    gh_license: Apache-2.0
+- name: Radix Colors
+  url: https://github.com/radix-ui/colors
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: MIT
+  cost: free
+  install: npm i @radix-ui/colors
+  last_commit: '2025-12-17'
+  verified: true
+  note: You want 12-step color scales with light and dark versions designed for UI roles
+  search: Radix Colors scales
+  repo: radix-ui/colors
+  npm: '@radix-ui/colors'
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1753
+    pushed: '2025-12-17'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-12-24'
+    npm_error: 429
+- name: Color.js
+  url: https://colorjs.io
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: MIT
+  cost: free
+  install: npm i colorjs.io
+  last_commit: '2026-11-24'
+  verified: true
+  note: You need to convert, mix or check contrast of colors in OKLCH and other spaces in code
+  search: Color.js color science library
+  repo: color-js/color.js
+  npm: colorjs.io
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 2331
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-24'
+    npm_error: 429
+- name: Culori
+  url: https://github.com/Evercoder/culori
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: MIT
+  cost: free
+  install: npm i culori
+  last_commit: '2026-11-04'
+  verified: true
+  note: You want a small functional color library for OKLCH scales and interpolation
+  search: Culori color library
+  repo: Evercoder/culori
+  npm: culori
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 1259
+    pushed: '2026-11-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-03'
+    npm_error: 429
+- name: APCA (apca-w3)
+  url: https://git.myndex.com
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: Limited W3 License (not open source)
+  cost: free
+  install: npm i apca-w3
+  last_commit: '2026-05-06'
+  verified: true
+  note: You want the APCA contrast method proposed for WCAG 3 to check text readability WCAG 2 contrast ratio is still the legal standard; use APCA as an extra check.
+  search: APCA contrast algorithm apca-w3
+  repo: Myndex/apca-w3
+  npm: apca-w3
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 220
+    pushed: '2026-05-06'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Limited W3 License
+    npm_modified: '2022-07-04'
+    npm_error: 429
+- name: shadcn registry directory
+  url: https://ui.shadcn.com/docs/directory
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: MIT (site); each registry has its own license
+  cost: free
+  last_commit: '2026-11-27'
+  verified: true
+  note: 'You want to find a shadcn-compatible registry and install from it by namespace (@name/component) Machine-readable index: https://ui.shadcn.com/r/registries.json. Community registries are third-party;
+    review code before installing.'
+  pick_first: true
+  search: shadcn registry directory community registries
+  repo: shadcn-ui/ui
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 129266
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: coss ui
+  url: https://coss.com/ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: free and open source (check repo license)
+  cost: free
+  install: npx shadcn@latest add @coss/<component>
+  last_commit: '2026-12-04'
+  verified: false
+  note: you want shadcn-style Tailwind components built on Base UI instead of Radix License file not read yet.
+  search: coss ui Cal.com Base UI Tailwind
+  repo: cosscom/ui
+  problems:
+  - license says 'free and open source (check repo license)' but gh_license is MIT
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 11335
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+- name: Watermelon UI
+  url: https://ui.watermelon.sh
+  branch: ui-kits
+  subcategory: Animated kits
+  license: free, open source (license not confirmed)
+  cost: free
+  install: npx shadcn@latest add @watermelon/<component>
+  last_commit: '2026-12-10'
+  verified: false
+  note: you want animated app components, blocks and dashboards for shadcn/ui Site links a copyright and attribution policy; read the repo license before copying.
+  search: Watermelon UI animated components
+  repo: WatermelonCorp/watermelon-platform
+  problems:
+  - license says 'free, open source (license not confirmed)' but gh_license is MIT
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 329
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Skiper UI
+  url: https://skiper-ui.com/
+  branch: ui-kits
+  subcategory: Animated kits
+  license: free tier with attribution required; Pro paid
+  cost: paid
+  install: npx shadcn@latest add @skiper-ui/<component>
+  verified: false
+  note: you want product-style animated components and can credit Skiper UI Free components need attribution to Skiper UI; no open source license found.
+  search: Skiper UI components
+  license_url: https://pre.skiper-ui.com/docs/quick-start
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    license_link: URLError
+  never_copy: true
+- name: Launch UI
+  url: https://www.launchuicomponents.com/
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: free version under a permissive license; Pro paid
+  cost: paid
+  install: npx shadcn@latest add @launchui/<block>
+  verified: false
+  note: 'you want a free landing-page template and a few sections built with shadcn/ui and Tailwind Free tier: 1 template and 9 blocks; Pro is a one-time purchase.'
+  search: Launch UI landing page components shadcn
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Tailark
+  url: https://tailark.com
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: license not stated on homepage; has a paid full-access tier
+  cost: paid
+  install: npx shadcn@latest add @tailark/<block>
+  verified: false
+  note: you want marketing page blocks for shadcn/ui on Radix or Base UI Read the license before copying blocks.
+  search: Tailark marketing blocks shadcn
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: blocks.so
+  url: https://blocks.so
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: check site
+  cost: free
+  install: npx shadcn@latest add @blocks-so/<block>
+  verified: false
+  note: you want free app-style blocks (dashboards, forms, settings) for shadcn/ui License not read yet.
+  search: blocks.so shadcn blocks
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: 21st.dev
+  url: https://21st.dev
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: free tier with limits; paid plans; each component keeps its author's license
+  cost: paid
+  verified: false
+  note: you want to browse many community shadcn-style components with previews and install commands Free tier is limited; check each component's source license.
+  search: 21st.dev community React components
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Kibo UI
+  url: https://www.kibo-ui.com/
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: check site
+  cost: free
+  install: npx shadcn@latest add @kibo-ui/<component>
+  verified: false
+  note: you need larger shadcn-compatible components (kanban, gantt, editors) not in shadcn/ui License not read yet.
+  search: Kibo UI shadcn registry components
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: shadcn.io
+  url: https://www.shadcn.io
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: unofficial directory; mixed licenses
+  cost: free
+  verified: false
+  note: you want an index of shadcn templates grouped by author Not affiliated with shadcn/ui.
+  search: shadcn.io templates and components directory
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Best of JS
+  url: https://bestofjs.org
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: list
+  cost: free
+  verified: false
+  note: Ranks JS projects (including UI kits and icons) by GitHub star trends.
+  search: Best of JS projects ranking
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 200
+- name: Material UI
+  url: https://mui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @mui/material @emotion/react @emotion/styled
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Large React component set following Material Design with a theming system
+  search: Material UI base kits
+  repo: mui/material-ui
+  npm: '@mui/material'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 99475
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_weekly: 16139517
+- name: HeroUI
+  url: https://heroui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @heroui/react
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: Tailwind-based React components on React Aria, formerly NextUI
+  search: HeroUI base kits
+  npm: '@heroui/react'
+  problems:
+  - license says 'MIT' but npm_license is Apache-2.0
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Fluent UI
+  url: https://developer.microsoft.com/en-us/fluentui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @fluentui/react-components
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Microsoft's React component library and design language
+  search: Fluent UI base kits
+  repo: microsoft/fluentui
+  npm: '@fluentui/react-components'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20468
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Blueprint
+  url: https://blueprintjs.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: Apache-2.0
+  cost: free
+  install: npm i @blueprintjs/core
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Dense desktop-style React toolkit for data-heavy apps
+  search: Blueprint base kits
+  repo: palantir/blueprint
+  npm: '@blueprintjs/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22277
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-04'
+    npm_error: 429
+- name: React Bootstrap
+  url: https://github.com/react-bootstrap/react-bootstrap
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i react-bootstrap bootstrap
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: Bootstrap components rebuilt as React components
+  search: React Bootstrap base kits
+  repo: react-bootstrap/react-bootstrap
+  npm: react-bootstrap
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 22616
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: Semantic UI React
+  url: https://github.com/Semantic-Org/Semantic-UI-React
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i semantic-ui-react semantic-ui-css
+  stack:
+  - react
+  last_commit: '2024-11-22'
+  verified: false
+  note: React bindings for Semantic UI; check upkeep before adopting
+  search: Semantic UI React base kits
+  repo: Semantic-Org/Semantic-UI-React
+  npm: semantic-ui-react
+  problems:
+  - no updates for 749 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13188
+    pushed: '2024-11-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-12-30'
+    npm_error: 429
+- name: Grommet
+  url: https://github.com/grommet/grommet
+  branch: ui-kits
+  subcategory: Base kits
+  license: Apache-2.0
+  cost: free
+  install: npm i grommet styled-components
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Accessible React components from HPE with themes
+  search: Grommet base kits
+  repo: grommet/grommet
+  npm: grommet
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8351
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: Gestalt
+  url: https://github.com/pinterest/gestalt
+  branch: ui-kits
+  subcategory: Base kits
+  license: Apache-2.0
+  cost: free
+  install: npm i gestalt
+  stack:
+  - react
+  last_commit: '2026-10-05'
+  verified: true
+  note: Pinterest's React design system
+  search: Gestalt base kits
+  repo: pinterest/gestalt
+  npm: gestalt
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4389
+    pushed: '2026-10-05'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2025-12-09'
+    npm_error: 429
+- name: Evergreen
+  url: https://github.com/segmentio/evergreen
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i evergreen-ui
+  stack:
+  - react
+  last_commit: '2026-06-25'
+  verified: true
+  note: Segment's React UI for web tools; low release activity
+  search: Evergreen base kits
+  repo: segmentio/evergreen
+  npm: evergreen-ui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12430
+    pushed: '2026-06-25'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-11'
+    npm_error: 429
+- name: Orbit
+  url: https://github.com/kiwicom/orbit
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @kiwicom/orbit-components
+  stack:
+  - react
+  last_commit: '2026-07-06'
+  verified: true
+  note: Kiwi.com travel-focused React design system
+  search: Orbit base kits
+  repo: kiwicom/orbit
+  npm: '@kiwicom/orbit-components'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1438
+    pushed: '2026-07-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-03-26'
+    npm_error: 429
+- name: CoreUI for React
+  url: https://github.com/coreui/coreui-react
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @coreui/react @coreui/coreui
+  stack:
+  - react
+  - bootstrap
+  last_commit: '2026-12-08'
+  verified: true
+  note: Bootstrap-based React components; admin template has a paid Pro version
+  search: CoreUI for React base kits
+  repo: coreui/coreui-react
+  npm: '@coreui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 715
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-23'
+    npm_error: 429
+- name: PrimeReact
+  url: https://github.com/primefaces/primereact
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i primereact
+  stack:
+  - react
+  last_commit: '2026-12-03'
+  verified: true
+  note: Broad React component suite with themes; paid templates exist, library is free
+  search: PrimeReact base kits
+  repo: primefaces/primereact
+  npm: primereact
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8311
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: PrimeVue
+  url: https://primefaces.org/primevue
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i primevue
+  stack:
+  - vue
+  last_commit: '2026-12-03'
+  verified: false
+  note: Large Vue component suite with styled and unstyled modes
+  search: PrimeVue base kits
+  repo: primefaces/primevue
+  npm: primevue
+  problems:
+  - link returned 403
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    stars: 14451
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Semi Design
+  url: https://github.com/DouyinFE/semi-design
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @douyinfe/semi-ui
+  stack:
+  - react
+  last_commit: '2026-11-24'
+  verified: true
+  note: ByteDance design system for React
+  search: Semi Design base kits
+  repo: DouyinFE/semi-design
+  npm: '@douyinfe/semi-ui'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10521
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_weekly: 37686
+- name: Arco Design
+  url: https://arco.design
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @arco-design/web-react
+  stack:
+  - react
+  - vue
+  verified: false
+  note: ByteDance enterprise design system for React and Vue
+  search: Arco Design base kits
+  npm: '@arco-design/web-react'
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Flowbite
+  url: https://flowbite.com/docs/getting-started/introduction/
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i flowbite
+  stack:
+  - tailwind
+  - vanilla
+  last_commit: '2026-12-05'
+  verified: true
+  note: Tailwind components with JS behaviours; Pro blocks are paid, core is free
+  search: Flowbite base kits
+  repo: themesberg/flowbite
+  npm: flowbite
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9414
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-05'
+    npm_error: 429
+- name: Flowbite React
+  url: https://github.com/themesberg/flowbite-react
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i flowbite-react
+  stack:
+  - react
+  - tailwind
+  last_commit: '2026-10-30'
+  verified: true
+  note: Flowbite components as React components
+  search: Flowbite React base kits
+  repo: themesberg/flowbite-react
+  npm: flowbite-react
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2149
+    pushed: '2026-10-30'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-02-09'
+    npm_error: 429
+- name: Flowbite Svelte
+  url: https://flowbite-svelte.com/
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i flowbite-svelte
+  stack:
+  - svelte
+  - tailwind
+  verified: false
+  note: Flowbite components for Svelte
+  search: Flowbite Svelte base kits
+  npm: flowbite-svelte
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 429
+    npm_license: MIT
+    npm_modified: '2026-04-07'
+    npm_error: 429
+- name: Flowbite Vue
+  url: https://github.com/themesberg/flowbite-vue
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i flowbite-vue
+  stack:
+  - vue
+  - tailwind
+  last_commit: '2026-12-07'
+  verified: true
+  note: Flowbite components for Vue
+  search: Flowbite Vue base kits
+  repo: themesberg/flowbite-vue
+  npm: flowbite-vue
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 955
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-19'
+    npm_error: 429
+- name: Element Plus
+  url: https://github.com/element-plus/element-plus
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i element-plus
+  stack:
+  - vue
+  last_commit: '2026-12-10'
+  verified: true
+  note: Vue 3 desktop component library
+  search: Element Plus base kits
+  repo: element-plus/element-plus
+  npm: element-plus
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 27905
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Naive UI
+  url: https://github.com/TuSimple/naive-ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i naive-ui
+  stack:
+  - vue
+  last_commit: '2026-11-14'
+  verified: true
+  note: Vue 3 component library in TypeScript with theme customisation
+  search: Naive UI base kits
+  repo: TuSimple/naive-ui
+  npm: naive-ui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18639
+    pushed: '2026-11-14'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-27'
+    npm_error: 429
+- name: Vuetify
+  url: https://github.com/vuetifyjs/vuetify
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i vuetify
+  stack:
+  - vue
+  last_commit: '2026-12-10'
+  verified: true
+  note: Material Design component framework for Vue
+  search: Vuetify base kits
+  repo: vuetifyjs/vuetify
+  npm: vuetify
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 41064
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Quasar
+  url: https://github.com/quasarframework/quasar
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm init quasar
+  stack:
+  - vue
+  last_commit: '2026-12-03'
+  verified: true
+  note: Vue framework for web, mobile and desktop with its own component set
+  search: Quasar base kits
+  repo: quasarframework/quasar
+  npm: quasar
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 27200
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-26'
+    npm_error: 429
+- name: Nuxt UI
+  url: https://github.com/nuxt/ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @nuxt/ui
+  stack:
+  - vue
+  - nuxt
+  - tailwind
+  last_commit: '2026-12-10'
+  verified: true
+  note: Nuxt and Vue components built on Reka UI and Tailwind
+  search: Nuxt UI base kits
+  repo: nuxt/ui
+  npm: '@nuxt/ui'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7137
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Vuestic UI
+  url: https://github.com/epicmaxco/vuestic-ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i vuestic-ui
+  stack:
+  - vue
+  last_commit: '2026-12-08'
+  verified: true
+  note: Vue 3 component library with a theme system
+  search: Vuestic UI base kits
+  repo: epicmaxco/vuestic-ui
+  npm: vuestic-ui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3747
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-08-25'
+    npm_error: 429
+- name: Ant Design Vue
+  url: https://github.com/vueComponent/ant-design-vue
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i ant-design-vue
+  stack:
+  - vue
+  last_commit: '2026-12-05'
+  verified: true
+  note: Vue port of Ant Design
+  search: Ant Design Vue base kits
+  repo: vueComponent/ant-design-vue
+  npm: ant-design-vue
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 21748
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2024-11-11'
+    npm_weekly: 319851
+- name: Maz-UI
+  url: https://github.com/LouisMazel/maz-ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i maz-ui
+  stack:
+  - vue
+  - nuxt
+  last_commit: '2026-12-08'
+  verified: true
+  note: Vue and Nuxt component library with composables
+  search: Maz-UI base kits
+  repo: LouisMazel/maz-ui
+  npm: maz-ui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 565
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: Oruga
+  url: https://github.com/oruga-ui/oruga
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i @oruga-ui/oruga-next
+  stack:
+  - vue
+  last_commit: '2026-12-05'
+  verified: true
+  note: Unstyled-by-default Vue components with optional themes
+  search: Oruga base kits
+  repo: oruga-ui/oruga
+  npm: '@oruga-ui/oruga-next'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1161
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-04'
+    npm_error: 429
+- name: shadcn-svelte
+  url: https://www.shadcn-svelte.com/
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npx shadcn-svelte@latest init
+  stack:
+  - svelte
+  - tailwind
+  last_commit: '2026-11-30'
+  verified: true
+  note: Svelte port of shadcn/ui built on Bits UI
+  search: shadcn-svelte base kits
+  repo: huntabyte/shadcn-svelte
+  npm: shadcn-svelte
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9277
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-25'
+    npm_error: 429
+- name: shadcn-vue
+  url: https://github.com/radix-vue/shadcn-vue
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npx shadcn-vue@latest init
+  stack:
+  - vue
+  - tailwind
+  last_commit: '2026-12-11'
+  verified: true
+  note: Vue port of shadcn/ui built on Reka UI
+  search: shadcn-vue base kits
+  repo: radix-vue/shadcn-vue
+  npm: shadcn-vue
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10895
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-28'
+    npm_error: 429
+- name: shadcn-solid
+  url: https://github.com/hngngn/shadcn-solid
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: see repo
+  stack:
+  - solid
+  - tailwind
+  last_commit: '2026-10-21'
+  verified: true
+  note: Solid port of shadcn/ui
+  search: shadcn-solid base kits
+  repo: hngngn/shadcn-solid
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 775
+    pushed: '2026-10-21'
+    archived: false
+    gh_license: MIT
+- name: Spartan UI
+  url: https://github.com/goetzrobin/spartan
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npx nx g @spartan-ng/cli:ui
+  stack:
+  - angular
+  - tailwind
+  last_commit: '2026-12-11'
+  verified: false
+  note: Angular port of shadcn/ui with headless brain primitives
+  search: Spartan UI base kits
+  repo: goetzrobin/spartan
+  npm: '@spartan-ng/brain'
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 0
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: Svelte Material UI
+  url: https://github.com/hperrin/svelte-material-ui
+  branch: ui-kits
+  subcategory: Base kits
+  license: Apache-2.0
+  cost: free
+  install: npm i svelte-material-ui
+  stack:
+  - svelte
+  last_commit: '2026-10-16'
+  verified: true
+  note: Material Design components for Svelte
+  search: Svelte Material UI base kits
+  repo: hperrin/svelte-material-ui
+  npm: svelte-material-ui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3445
+    pushed: '2026-10-16'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-10-14'
+    npm_error: 429
+- name: Carbon Components Svelte
+  url: https://github.com/IBM/carbon-components-svelte
+  branch: ui-kits
+  subcategory: Base kits
+  license: Apache-2.0
+  cost: free
+  install: npm i carbon-components-svelte
+  stack:
+  - svelte
+  last_commit: '2026-12-09'
+  verified: true
+  note: IBM Carbon components for Svelte
+  search: Carbon Components Svelte base kits
+  repo: IBM/carbon-components-svelte
+  npm: carbon-components-svelte
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2924
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-04'
+    npm_error: 429
+- name: Svelte UX
+  url: https://github.com/techniq/svelte-ux
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i svelte-ux
+  stack:
+  - svelte
+  - tailwind
+  last_commit: '2026-12-11'
+  verified: true
+  note: Svelte components and utilities for dashboards
+  search: Svelte UX base kits
+  repo: techniq/svelte-ux
+  npm: svelte-ux
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1128
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-20'
+    npm_error: 429
+- name: Meraki UI
+  url: https://merakiui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: unknown
+  cost: free
+  install: copy from site
+  stack:
+  - tailwind
+  - html
+  verified: false
+  note: Free Tailwind components as copy-paste HTML; licence not checked
+  search: Meraki UI base kits
+  license_url: https://merakiui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: HyperUI
+  url: https://hyperui.dev
+  branch: ui-kits
+  subcategory: Base kits
+  license: unknown
+  cost: free
+  install: copy from site
+  stack:
+  - tailwind
+  - html
+  verified: false
+  note: Free Tailwind marketing and application components as plain HTML; licence not checked
+  search: HyperUI base kits
+  license_url: https://hyperui.dev
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Ripple UI
+  url: https://www.ripple-ui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - tailwind
+  verified: false
+  note: Tailwind component plugin; licence not checked
+  search: Ripple UI base kits
+  license_url: https://www.ripple-ui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Pines UI
+  url: https://devdojo.com/pines
+  branch: ui-kits
+  subcategory: Base kits
+  license: unknown
+  cost: free
+  install: copy from site
+  stack:
+  - alpine
+  - tailwind
+  verified: false
+  note: Alpine.js and Tailwind components, copy-paste; licence not checked
+  search: Pines UI base kits
+  license_url: https://devdojo.com/pines
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Basecoat
+  url: https://basecoatui.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - html
+  - tailwind
+  verified: false
+  note: shadcn-style components as plain HTML and CSS; licence not checked
+  search: Basecoat base kits
+  license_url: https://basecoatui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Franken UI
+  url: https://www.franken-ui.dev/
+  branch: ui-kits
+  subcategory: Base kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - html
+  - tailwind
+  verified: false
+  note: Framework-agnostic shadcn-style components; licence not checked
+  search: Franken UI base kits
+  license_url: https://www.franken-ui.dev/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cloudscape
+  url: https://cloudscape.design/
+  branch: ui-kits
+  subcategory: Base kits
+  license: Apache-2.0
+  cost: free
+  install: npm i @cloudscape-design/components
+  stack:
+  - react
+  verified: false
+  note: AWS design system for data-heavy consoles
+  search: Cloudscape base kits
+  npm: '@cloudscape-design/components'
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: Elastic UI
+  url: https://elastic.github.io/eui/
+  branch: ui-kits
+  subcategory: Base kits
+  license: SSPL-1.0 OR Elastic-2.0
+  cost: free
+  install: npm i @elastic/eui
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: false
+  note: Elastic's React components; dual SSPL or Elastic licence, check before commercial use
+  search: Elastic UI base kits
+  repo: elastic/eui
+  npm: '@elastic/eui'
+  license_url: https://elastic.github.io/eui/
+  problems:
+  - license says 'SSPL-1.0 OR Elastic-2.0' but npm_license is SEE LICENSE IN LICENSE.txt
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 6388
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.txt
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Astryx
+  url: https://astryx.atmeta.com
+  branch: ui-kits
+  subcategory: Base kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Meta's accessible design system in the shadcn directory; licence not checked
+  search: Astryx base kits
+  license_url: https://astryx.atmeta.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Braid Design System
+  url: https://seek-oss.github.io/braid-design-system/
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i braid-design-system
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: SEEK's React design system
+  search: Braid Design System base kits
+  repo: seek-oss/braid-design-system
+  npm: braid-design-system
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1580
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_weekly: 16104
+- name: GOV.UK Design System
+  url: https://www.gov.uk/design-system
+  branch: ui-kits
+  subcategory: Base kits
+  license: MIT
+  cost: free
+  install: npm i govuk-frontend
+  stack:
+  - html
+  - nunjucks
+  last_commit: '2026-12-10'
+  verified: true
+  note: UK government components and patterns as HTML/CSS/JS; branding restricted to government services
+  search: GOV.UK Design System base kits
+  repo: alphagov/govuk-frontend
+  npm: govuk-frontend
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1488
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-15'
+    npm_error: 429
+- name: Coinbase Design System
+  url: https://cds.coinbase.com/
+  branch: ui-kits
+  subcategory: Base kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  - react-native
+  verified: false
+  note: Coinbase's cross-platform design system; licence not checked
+  search: Coinbase Design System base kits
+  license_url: https://cds.coinbase.com/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Ariakit
+  url: https://github.com/ariakit/ariakit
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i @ariakit/react
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Accessible unstyled React components, formerly Reakit
+  search: Ariakit headless primitives
+  repo: ariakit/ariakit
+  npm: '@ariakit/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8682
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-11-22'
+    npm_error: 429
+- name: Melt UI
+  url: https://github.com/melt-ui/melt-ui
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i @melt-ui/svelte
+  stack:
+  - svelte
+  last_commit: '2025-09-30'
+  verified: false
+  note: Headless builders for Svelte
+  search: Melt UI headless primitives
+  repo: melt-ui/melt-ui
+  npm: '@melt-ui/svelte'
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4194
+    pushed: '2025-09-30'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-28'
+    npm_weekly: 191272
+- name: AgnosticUI
+  url: https://www.agnosticui.com/
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: see site
+  stack:
+  - react
+  - vue
+  - svelte
+  - angular
+  last_commit: '2026-11-30'
+  verified: false
+  note: Framework-agnostic accessible components
+  search: AgnosticUI headless primitives
+  repo: agnosticui/agnosticui
+  problems:
+  - license says 'MIT' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 835
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: Apache-2.0
+- name: AgnosUI
+  url: https://amadeusitgroup.github.io/AgnosUI/latest/
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i @agnos-ui/react
+  stack:
+  - react
+  - angular
+  - svelte
+  verified: false
+  note: Headless widgets with Bootstrap-styled bindings
+  search: AgnosUI headless primitives
+  npm: '@agnos-ui/react'
+  problems:
+  - no updates for 1011 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: MIT
+    npm_modified: '2024-03-05'
+    npm_error: 429
+- name: human-kit
+  url: https://ui.human-kit.com
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - svelte
+  verified: false
+  note: Headless Svelte components listed in awesome-svelte; licence not checked
+  search: human-kit headless primitives
+  license_url: https://ui.human-kit.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: cmdk
+  url: https://cmdk.paco.me/
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i cmdk
+  stack:
+  - react
+  verified: false
+  note: Unstyled command palette component
+  search: cmdk headless primitives
+  npm: cmdk
+  problems:
+  - no updates in the last year
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: MIT
+    npm_modified: '2025-08-27'
+    npm_error: 429
+- name: kbar
+  url: https://github.com/timc1/kbar
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i kbar
+  stack:
+  - react
+  last_commit: '2026-12-08'
+  verified: true
+  note: Command palette (cmd+k) for React
+  search: kbar headless primitives
+  repo: timc1/kbar
+  npm: kbar
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5270
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: React Day Picker
+  url: https://github.com/gpbl/react-day-picker
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-day-picker
+  stack:
+  - react
+  last_commit: '2026-12-02'
+  verified: true
+  note: Flexible date picker; base of shadcn's Calendar
+  search: React Day Picker headless primitives
+  repo: gpbl/react-day-picker
+  npm: react-day-picker
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6867
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-30'
+    npm_error: 429
+- name: TanStack Table
+  url: https://github.com/tannerlinsley/react-table
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i @tanstack/react-table
+  stack:
+  - react
+  - vue
+  - solid
+  - svelte
+  last_commit: '2026-12-09'
+  verified: true
+  note: Headless table and data-grid logic
+  search: TanStack Table headless primitives
+  repo: tannerlinsley/react-table
+  npm: '@tanstack/react-table'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28783
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-12'
+    npm_error: 429
+- name: Sonner
+  url: https://sonner.emilkowal.ski/
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i sonner
+  stack:
+  - react
+  verified: false
+  note: Opinionated toast component
+  search: Sonner headless primitives
+  npm: sonner
+  problems:
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: MIT
+    npm_modified: '2026-08-09'
+    npm_error: 429
+- name: react-hot-toast
+  url: https://github.com/timolins/react-hot-toast
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-hot-toast
+  stack:
+  - react
+  last_commit: '2026-09-16'
+  verified: true
+  note: Small toast library with a headless hook
+  search: react-hot-toast headless primitives
+  repo: timolins/react-hot-toast
+  npm: react-hot-toast
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10997
+    pushed: '2026-09-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-16'
+    npm_error: 429
+- name: react-arborist
+  url: https://github.com/brimdata/react-arborist
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-arborist
+  stack:
+  - react
+  last_commit: '2026-12-07'
+  verified: true
+  note: Tree view component with drag and drop and virtualisation
+  search: react-arborist headless primitives
+  repo: brimdata/react-arborist
+  npm: react-arborist
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3726
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: react-complex-tree
+  url: https://github.com/lukasbach/react-complex-tree
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-complex-tree
+  stack:
+  - react
+  last_commit: '2026-08-24'
+  verified: true
+  note: Unopinionated accessible tree component
+  search: react-complex-tree headless primitives
+  repo: lukasbach/react-complex-tree
+  npm: react-complex-tree
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1384
+    pushed: '2026-08-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-24'
+    npm_error: 429
+- name: react-select
+  url: https://github.com/JedWatson/react-select
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-select
+  stack:
+  - react
+  last_commit: '2026-07-16'
+  verified: true
+  note: Select, multi-select and async select component
+  search: react-select headless primitives
+  repo: JedWatson/react-select
+  npm: react-select
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28003
+    pushed: '2026-07-16'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-07-11'
+    npm_error: 429
+- name: react-colorful
+  url: https://github.com/omgovich/react-colorful
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-colorful
+  stack:
+  - react
+  last_commit: '2026-12-04'
+  verified: true
+  note: Tiny colour picker component
+  search: react-colorful headless primitives
+  repo: omgovich/react-colorful
+  npm: react-colorful
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3572
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: react-datepicker
+  url: https://github.com/Hacker0x01/react-datepicker
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-datepicker
+  stack:
+  - react
+  last_commit: '2026-04-02'
+  verified: true
+  note: Date picker component for React
+  search: react-datepicker headless primitives
+  repo: Hacker0x01/react-datepicker
+  npm: react-datepicker
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8386
+    pushed: '2026-04-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-08-31'
+    npm_error: 429
+- name: Swiper
+  url: https://github.com/nolimits4web/Swiper
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i swiper
+  stack:
+  - vanilla
+  - react
+  - vue
+  last_commit: '2026-12-02'
+  verified: true
+  note: Touch slider and carousel
+  search: Swiper headless primitives
+  repo: nolimits4web/Swiper
+  npm: swiper
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 41919
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: keen-slider
+  url: https://github.com/rcbyr/keen-slider
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i keen-slider
+  stack:
+  - vanilla
+  - react
+  - vue
+  last_commit: '2026-01-22'
+  verified: true
+  note: Dependency-free carousel and slider
+  search: keen-slider headless primitives
+  repo: rcbyr/keen-slider
+  npm: keen-slider
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5016
+    pushed: '2026-01-22'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-07-05'
+    npm_error: 429
+- name: react-tabs
+  url: https://github.com/reactjs/react-tabs
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-tabs
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Accessible tabs component
+  search: react-tabs headless primitives
+  repo: reactjs/react-tabs
+  npm: react-tabs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3141
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: notistack
+  url: https://iamhosseindhv.com/notistack
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i notistack
+  stack:
+  - react
+  verified: false
+  note: Stackable snackbars for React, works with MUI
+  search: notistack headless primitives
+  npm: notistack
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: MIT
+    npm_modified: '2025-01-18'
+    npm_weekly: 2931988
+- name: react-toastify
+  url: https://github.com/fkhadra/react-toastify
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-toastify
+  stack:
+  - react
+  last_commit: '2026-10-28'
+  verified: true
+  note: Toast notifications for React
+  search: react-toastify headless primitives
+  repo: fkhadra/react-toastify
+  npm: react-toastify
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13437
+    pushed: '2026-10-28'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-28'
+    npm_error: 429
+- name: SweetAlert2
+  url: https://github.com/sweetalert2/sweetalert2
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i sweetalert2
+  stack:
+  - vanilla
+  last_commit: '2026-12-09'
+  verified: true
+  note: Customisable modal dialogs and alerts
+  search: SweetAlert2 headless primitives
+  repo: sweetalert2/sweetalert2
+  npm: sweetalert2
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18099
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: react-modal
+  url: https://github.com/reactjs/react-modal
+  branch: ui-kits
+  subcategory: Headless primitives
+  license: MIT
+  cost: free
+  install: npm i react-modal
+  stack:
+  - react
+  last_commit: '2026-03-02'
+  verified: true
+  note: Accessible modal dialog component
+  search: react-modal headless primitives
+  repo: reactjs/react-modal
+  npm: react-modal
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7404
+    pushed: '2026-03-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-12-17'
+    npm_weekly: 3816417
+- name: Inspira UI
+  url: https://inspira-ui.com/
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - vue
+  - nuxt
+  verified: false
+  note: Animated components for Vue and Nuxt; licence not checked
+  search: Inspira UI animated kits
+  license_url: https://inspira-ui.com/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Svelte Animations
+  url: https://animation-svelte.vercel.app
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - svelte
+  verified: false
+  note: Animated Svelte components listed in awesome-svelte; licence not checked
+  search: Svelte Animations animated kits
+  license_url: https://animation-svelte.vercel.app
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Neobrutalism Components
+  url: https://github.com/ekmas/neobrutalism-components
+  branch: ui-kits
+  subcategory: Animated kits
+  license: MIT
+  cost: free
+  install: npx shadcn add ...
+  stack:
+  - react
+  - tailwind
+  last_commit: '2026-11-25'
+  verified: true
+  note: Neobrutalism-styled shadcn-compatible components
+  search: Neobrutalism Components animated kits
+  repo: ekmas/neobrutalism-components
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5691
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: MIT
+- name: 8bitcn
+  url: https://www.8bitcn.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: npx shadcn add @8bitcn/...
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: Retro 8-bit shadcn components; licence not checked
+  search: 8bitcn animated kits
+  license_url: https://www.8bitcn.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Glasscn UI
+  url: https://github.com/itsjavi/glasscn-ui
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  - tailwind
+  last_commit: '2024-11-25'
+  verified: false
+  note: Glassmorphism variants of shadcn components
+  search: Glasscn UI animated kits
+  repo: itsjavi/glasscn-ui
+  license_url: https://github.com/itsjavi/glasscn-ui
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 98
+    pushed: '2024-11-25'
+    archived: true
+    gh_license: MIT
+- name: Componentry
+  url: https://componentry.fun
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: npx shadcn add @componentry/...
+  stack:
+  - react
+  - tailwind
+  last_commit: '2026-12-08'
+  verified: false
+  note: Animated React components in a shadcn registry
+  search: Componentry animated kits
+  repo: harshjdhv/componentry
+  license_url: https://componentry.fun
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 688
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: Awwwarded UI
+  url: https://awwwardedui.vercel.app
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Showcase-style animated components in the shadcn registry index; licence not checked
+  search: Awwwarded UI animated kits
+  license_url: https://awwwardedui.vercel.app
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Clover UI
+  url: https://cloverui.xyz
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: Components built with Motion and Tailwind; licence not checked
+  search: Clover UI animated kits
+  license_url: https://cloverui.xyz
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Chewy Pixel
+  url: https://chewypixel.io/components
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Animated components built with Motion; licence not checked
+  search: Chewy Pixel animated kits
+  license_url: https://chewypixel.io/components
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Crucible UI
+  url: https://crucibleui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Animated WebGL and canvas backgrounds as components; licence not checked
+  search: Crucible UI animated kits
+  license_url: https://crucibleui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Bevel
+  url: https://bevel-ui.vercel.app
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Tactile skeuomorphic components; licence not checked
+  search: Bevel animated kits
+  license_url: https://bevel-ui.vercel.app
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Dotmatrix
+  url: https://dotmatrix.zzzzshawn.cloud/
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: 55+ loader components from awesome-shadcn-ui; licence not checked
+  search: Dotmatrix animated kits
+  license_url: https://dotmatrix.zzzzshawn.cloud/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Glitchcn UI
+  url: https://glitchcn-ui.vercel.app/
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  - nextjs
+  verified: false
+  note: Terminal-styled cyberpunk components for Next.js; licence not checked
+  search: Glitchcn UI animated kits
+  license_url: https://glitchcn-ui.vercel.app/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Goey Toast
+  url: https://goey-toast.vercel.app/
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Morphing toast notifications with promise tracking; licence not checked
+  search: Goey Toast animated kits
+  license_url: https://goey-toast.vercel.app/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Buou UI
+  url: https://buouui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Components and landing templates with animations; licence not checked
+  search: Buou UI animated kits
+  license_url: https://buouui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Avara UI
+  url: https://avaraui.com
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Animated components and website sections; licence not checked
+  search: Avara UI animated kits
+  license_url: https://avaraui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cloudlet Toaster
+  url: https://cloudlet.dev/toaster
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Toaster that collapses into a pill; licence not checked
+  search: Cloudlet Toaster animated kits
+  license_url: https://cloudlet.dev/toaster
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: 1st-pouf
+  url: https://1st-pouf.worksonmy.dev
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: Pastel claymorphism components on Tailwind v4 and Radix; licence not checked
+  search: 1st-pouf animated kits
+  license_url: https://1st-pouf.worksonmy.dev
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Bricked UI
+  url: https://bricked-ui.vercel.app
+  branch: ui-kits
+  subcategory: Animated kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Pixel-art component kit; licence not checked
+  search: Bricked UI animated kits
+  license_url: https://bricked-ui.vercel.app
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: MVPBlocks
+  url: https://blocks.mvp-subha.me
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: Responsive copy-paste section components
+  search: MVPBlocks blocks and sections
+  license_url: https://blocks.mvp-subha.me
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cnippet Blocks
+  url: https://blocks.cnippet.dev/
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: 110+ website sections on Base UI and Tailwind; licence not checked
+  search: Cnippet Blocks blocks and sections
+  license_url: https://blocks.cnippet.dev/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Calm UI
+  url: https://calmui.dev
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Free shadcn blocks built on Base UI; licence not checked
+  search: Calm UI blocks and sections
+  license_url: https://calmui.dev
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: 7ovr
+  url: https://7ovr.com
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: shadcn blocks and page templates on Base UI; licence not checked
+  search: 7ovr blocks and sections
+  license_url: https://7ovr.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Beste UI
+  url: https://ui.beste.co
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: Section blocks in the shadcn registry index; licence not checked
+  search: Beste UI blocks and sections
+  license_url: https://ui.beste.co
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Commerce UI
+  url: https://github.com/stackzero-labs/ui
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  - tailwind
+  last_commit: '2025-09-01'
+  verified: false
+  note: Components and blocks for e-commerce storefronts
+  search: Commerce UI blocks and sections
+  repo: stackzero-labs/ui
+  license_url: https://github.com/stackzero-labs/ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 266
+    pushed: '2025-09-01'
+    archived: false
+    gh_license: MIT
+- name: Bundui
+  url: https://bundui.io
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: freemium
+  install: see site
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: shadcn components and blocks; paid Premium tier exists, try free first
+  search: Bundui blocks and sections
+  license_url: https://bundui.io
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Untitled UI React
+  url: https://github.com/untitleduico/react
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: freemium
+  install: see repo
+  stack:
+  - react
+  - tailwind
+  last_commit: '2026-12-04'
+  verified: false
+  note: Free React components; larger set is paid, check licence
+  search: Untitled UI React blocks and sections
+  repo: untitleduico/react
+  license_url: https://github.com/untitleduico/react
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2042
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: MIT
+- name: Maily
+  url: https://github.com/arikchakma/maily.to
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: MIT
+  cost: free
+  install: npm i @maily-to/core
+  stack:
+  - react
+  last_commit: '2026-11-29'
+  verified: true
+  note: Notion-like email editor with shadcn styling
+  search: Maily blocks and sections
+  repo: arikchakma/maily.to
+  npm: '@maily-to/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4046
+    pushed: '2026-11-29'
+    archived: false
+    gh_license: MIT
+    npm_license: null
+    npm_modified: '2026-11-29'
+    npm_weekly: 36793
+- name: Credenza
+  url: https://github.com/redpangilinan/credenza
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2025-11-15'
+  verified: false
+  note: 'Responsive modal: dialog on desktop, drawer on mobile'
+  search: Credenza blocks and sections
+  repo: redpangilinan/credenza
+  license_url: https://github.com/redpangilinan/credenza
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 893
+    pushed: '2025-11-15'
+    archived: false
+    gh_license: MIT
+- name: Drop Drawer
+  url: https://github.com/jiaweing/DropDrawer
+  branch: ui-kits
+  subcategory: Blocks and sections
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-11-17'
+  verified: false
+  note: Dropdown on desktop that becomes a drawer on mobile
+  search: Drop Drawer blocks and sections
+  repo: jiaweing/DropDrawer
+  license_url: https://github.com/jiaweing/DropDrawer
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 207
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+- name: awesome-shadcn-ui
+  url: https://github.com/birobirobiro/awesome-shadcn-ui
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: unknown
+  cost: free
+  install: browse list
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: false
+  note: Curated list of shadcn/ui extensions, ports, templates and tools
+  search: awesome-shadcn-ui component registries and directories
+  repo: birobirobiro/awesome-shadcn-ui
+  license_url: https://github.com/birobirobiro/awesome-shadcn-ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 20938
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: awesome-react-native
+  url: https://github.com/jondot/awesome-react-native
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: unknown
+  cost: free
+  install: browse list
+  stack:
+  - react-native
+  last_commit: '2026-08-26'
+  verified: false
+  note: List of React Native components and tools
+  search: awesome-react-native component registries and directories
+  repo: jondot/awesome-react-native
+  license_url: https://github.com/jondot/awesome-react-native
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 35724
+    pushed: '2026-08-26'
+    archived: false
+    gh_license: null
+- name: shadcn registries.json
+  url: https://ui.shadcn.com/r/registries.json
+  branch: ui-kits
+  subcategory: Component registries and directories
+  license: unknown
+  cost: free
+  install: fetch JSON
+  stack: []
+  verified: false
+  note: Machine-readable index of every registry in the shadcn directory
+  search: shadcn registries.json component registries and directories
+  license_url: https://ui.shadcn.com/r/registries.json
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: AI Elements
+  url: https://ai-sdk.dev/elements
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @ai-elements/...
+  stack:
+  - react
+  verified: false
+  note: Conversation and message components for AI apps from the AI SDK team
+  search: AI Elements shadcn registries
+  license_url: https://ai-sdk.dev/elements
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: assistant-ui
+  url: https://github.com/Yonom/assistant-ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: MIT
+  cost: free
+  install: npm i @assistant-ui/react
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: React components for AI chat
+  search: assistant-ui shadcn registries
+  repo: Yonom/assistant-ui
+  npm: '@assistant-ui/react'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13617
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-10'
+    npm_weekly: 3855779
+- name: LiveKit Agents UI
+  url: https://livekit.io/ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @agents-ui/...
+  stack:
+  - react
+  verified: false
+  note: Components for voice agent interfaces; licence not checked
+  search: LiveKit Agents UI shadcn registries
+  license_url: https://livekit.io/ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Audio UI
+  url: https://github.com/ouestlabs/audio-ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @audio-ui/...
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: false
+  note: 'Accessible audio controls: knobs, faders, meters'
+  search: Audio UI shadcn registries
+  repo: ouestlabs/audio-ui
+  license_url: https://github.com/ouestlabs/audio-ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 230
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: audiocn
+  url: https://audiocn.dev
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @audiocn/...
+  stack:
+  - react
+  verified: false
+  note: 'Audio components: meters, faders, knobs and mixers'
+  search: audiocn shadcn registries
+  license_url: https://audiocn.dev
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Auto Form
+  url: https://github.com/vantezzen/auto-form
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  - zod
+  last_commit: '2026-11-24'
+  verified: false
+  note: Generates a shadcn form from a Zod schema
+  search: Auto Form shadcn registries
+  repo: vantezzen/auto-form
+  license_url: https://github.com/vantezzen/auto-form
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 3500
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+- name: Dice UI
+  url: https://github.com/sadmann7/diceui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: false
+  note: Accessible copy-paste components
+  search: Dice UI shadcn registries
+  repo: sadmann7/diceui
+  license_url: https://github.com/sadmann7/diceui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2135
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: Minimal Tiptap
+  url: https://github.com/Aslam97/shadcn-minimal-tiptap
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-03-30'
+  verified: false
+  note: Minimal Tiptap WYSIWYG editor styled for shadcn
+  search: Minimal Tiptap shadcn registries
+  repo: Aslam97/shadcn-minimal-tiptap
+  license_url: https://github.com/Aslam97/shadcn-minimal-tiptap
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1799
+    pushed: '2026-03-30'
+    archived: false
+    gh_license: MIT
+- name: Emblor
+  url: https://github.com/JaleelB/emblor
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-11-12'
+  verified: false
+  note: Accessible tag input for shadcn/ui
+  search: Emblor shadcn registries
+  repo: JaleelB/emblor
+  license_url: https://github.com/JaleelB/emblor
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1216
+    pushed: '2026-11-12'
+    archived: false
+    gh_license: MIT
+- name: File Uploader (sadmann7)
+  url: https://github.com/sadmann7/file-uploader
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2025-12-14'
+  verified: false
+  note: File uploader built on react-dropzone
+  search: File Uploader (sadmann7) shadcn registries
+  repo: sadmann7/file-uploader
+  license_url: https://github.com/sadmann7/file-uploader
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1423
+    pushed: '2025-12-14'
+    archived: false
+    gh_license: MIT
+- name: Kanban Board for shadcn
+  url: https://shadcn-kanban-board.com/
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Kanban board with drag and drop and keyboard support
+  search: Kanban Board for shadcn shadcn registries
+  license_url: https://shadcn-kanban-board.com/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: calendarcn
+  url: https://github.com/vmnog/calendarcn
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-11-30'
+  verified: false
+  note: Notion Calendar style calendar with week view
+  search: calendarcn shadcn registries
+  repo: vmnog/calendarcn
+  license_url: https://github.com/vmnog/calendarcn
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 171
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: MIT
+- name: mindmapcn
+  url: https://github.com/SSShooter/mindmapcn
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-08-14'
+  verified: false
+  note: Mind map component compatible with shadcn
+  search: mindmapcn shadcn registries
+  repo: SSShooter/mindmapcn
+  license_url: https://github.com/SSShooter/mindmapcn
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 89
+    pushed: '2026-08-14'
+    archived: false
+    gh_license: MIT
+- name: Clerk Elements for shadcn
+  url: https://clerk.com/docs/elements/examples/shadcn-ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: freemium
+  install: see docs
+  stack:
+  - react
+  verified: false
+  note: Composable auth UI over Clerk APIs; needs a Clerk account
+  search: Clerk Elements for shadcn shadcn registries
+  license_url: https://clerk.com/docs/elements/examples/shadcn-ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Chartory
+  url: https://usechartory.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @chartory/...
+  stack:
+  - react
+  verified: false
+  note: 100 chart types without a chart library
+  search: Chartory shadcn registries
+  license_url: https://usechartory.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Charts Library UI
+  url: https://chartslibraryui.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @chartslibraryui/...
+  stack:
+  - react
+  verified: false
+  note: 71 dependency-free chart components
+  search: Charts Library UI shadcn registries
+  license_url: https://chartslibraryui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cupertino UI
+  url: https://www.cupertino-ui.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @cupertinoui/...
+  stack:
+  - react
+  verified: false
+  note: macOS-style components for shadcn/ui
+  search: Cupertino UI shadcn registries
+  license_url: https://www.cupertino-ui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: basecn
+  url: https://basecn.dev
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @basecn/...
+  stack:
+  - react
+  verified: false
+  note: shadcn-style components on Base UI
+  search: basecn shadcn registries
+  license_url: https://basecn.dev
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Affect UI
+  url: https://www.affectui.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @affectui/...
+  stack:
+  - react
+  verified: false
+  note: 'Components for AI products: tool calls and approvals'
+  search: Affect UI shadcn registries
+  license_url: https://www.affectui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: agentcn
+  url: https://agentcn.vercel.app
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @agentcn/...
+  stack:
+  - react
+  verified: false
+  note: AI agent recipes as shadcn components
+  search: agentcn shadcn registries
+  license_url: https://agentcn.vercel.app
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Agent Faces
+  url: https://ajibadedapo.github.io/agentfaces/
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @agentfaces/...
+  stack:
+  - react
+  verified: false
+  note: Animated agent faces with voice lip sync
+  search: Agent Faces shadcn registries
+  license_url: https://ajibadedapo.github.io/agentfaces/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Copybook
+  url: https://copybook.dev/docs/components
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @copybook/...
+  stack:
+  - react
+  verified: false
+  note: Components for code snippets, commands and agent prompts
+  search: Copybook shadcn registries
+  license_url: https://copybook.dev/docs/components
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Critui
+  url: https://critui.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: npx shadcn add @critui/...
+  stack:
+  - react
+  verified: false
+  note: 'Game interface components: HUD bars, inventory slots'
+  search: Critui shadcn registries
+  license_url: https://critui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cloudflare Kumo
+  url: https://kumo-ui.com/
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Cloudflare's component library; licence not checked
+  search: Cloudflare Kumo shadcn registries
+  license_url: https://kumo-ui.com/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Better Auth UI
+  url: https://better-auth-ui.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Auth UI components for Better Auth in the shadcn directory
+  search: Better Auth UI shadcn registries
+  license_url: https://better-auth-ui.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Better Upload
+  url: https://better-upload.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: File upload library with shadcn components
+  search: Better Upload shadcn registries
+  license_url: https://better-upload.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: c15t
+  url: https://c15t.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Cookie banners and consent preferences components; licence not checked
+  search: c15t shadcn registries
+  license_url: https://c15t.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: BuzzForm
+  url: https://form.buildnbuzz.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Form components in the shadcn directory
+  search: BuzzForm shadcn registries
+  license_url: https://form.buildnbuzz.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: CSV Jetty
+  url: https://www.csvjetty.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: CSV import with column mapping and validation; may be paid
+  search: CSV Jetty shadcn registries
+  license_url: https://www.csvjetty.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Algolia Site Search
+  url: https://sitesearch.algolia.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: freemium
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Site search components needing an Algolia account
+  search: Algolia Site Search shadcn registries
+  license_url: https://sitesearch.algolia.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cuelark UI
+  url: https://ui.cuelark.com
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Accessible components with an AI agent UI kit
+  search: Cuelark UI shadcn registries
+  license_url: https://ui.cuelark.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: BillingSDK
+  url: https://billingsdk.com/
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Billing and subscription management components
+  search: BillingSDK shadcn registries
+  license_url: https://billingsdk.com/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Fusion UI
+  url: https://github.com/nyxb-ui/ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2025-05-26'
+  verified: false
+  note: Library combining shadcn/ui and Magic UI
+  search: Fusion UI shadcn registries
+  repo: nyxb-ui/ui
+  license_url: https://github.com/nyxb-ui/ui
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 837
+    pushed: '2025-05-26'
+    archived: true
+    gh_license: MIT
+- name: Jolyui
+  url: https://github.com/Johuniq/jolyui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-10-07'
+  verified: false
+  note: Accessible components with Tailwind and Motion
+  search: Jolyui shadcn registries
+  repo: Johuniq/jolyui
+  license_url: https://github.com/Johuniq/jolyui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 269
+    pushed: '2026-10-07'
+    archived: false
+    gh_license: MIT
+- name: Indie UI
+  url: https://github.com/Ali-Hussein-dev/indie-ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-01-07'
+  verified: false
+  note: UI components with variants
+  search: Indie UI shadcn registries
+  repo: Ali-Hussein-dev/indie-ui
+  license_url: https://github.com/Ali-Hussein-dev/indie-ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 712
+    pushed: '2026-01-07'
+    archived: false
+    gh_license: MIT
+- name: Creatorem UI
+  url: https://github.com/creatorem/ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-07-23'
+  verified: false
+  note: Extra components such as tour, stepper and QR code
+  search: Creatorem UI shadcn registries
+  repo: creatorem/ui
+  license_url: https://github.com/creatorem/ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 43
+    pushed: '2026-07-23'
+    archived: false
+    gh_license: MIT
+- name: ErgonUI
+  url: https://github.com/ganonym741/ergon-shadcn-ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-11-29'
+  verified: false
+  note: Editable components with typed APIs
+  search: ErgonUI shadcn registries
+  repo: ganonym741/ergon-shadcn-ui
+  license_url: https://github.com/ganonym741/ergon-shadcn-ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1
+    pushed: '2026-11-29'
+    archived: false
+    gh_license: MIT
+- name: agentdeck-ui
+  url: https://github.com/ravijoon/agentdeck-ui
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-11-27'
+  verified: false
+  note: Base components for data-dense apps via shadcn registry
+  search: agentdeck-ui shadcn registries
+  repo: ravijoon/agentdeck-ui
+  license_url: https://github.com/ravijoon/agentdeck-ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 0
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Blobz
+  url: https://github.com/lirena00/blobz
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-11-08'
+  verified: false
+  note: Deterministic SVG blob avatar generator with registry
+  search: Blobz shadcn registries
+  repo: lirena00/blobz
+  license_url: https://github.com/lirena00/blobz
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 75
+    pushed: '2026-11-08'
+    archived: false
+    gh_license: MIT
+- name: Framecn
+  url: https://github.com/shadcn-labs/framecn
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2026-11-28'
+  verified: false
+  note: Customisable video components for React
+  search: Framecn shadcn registries
+  repo: shadcn-labs/framecn
+  license_url: https://github.com/shadcn-labs/framecn
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 167
+    pushed: '2026-11-28'
+    archived: false
+    gh_license: MIT
+- name: Manifest UI
+  url: https://ui.manifest.build
+  branch: ui-kits
+  subcategory: shadcn registries
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Components for ChatGPT Apps and MCP Apps
+  search: Manifest UI shadcn registries
+  license_url: https://ui.manifest.build
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: react-admin
+  url: https://github.com/marmelab/react-admin
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: MIT
+  cost: free
+  install: npm i react-admin
+  stack:
+  - react
+  last_commit: '2026-12-10'
+  verified: true
+  note: Framework for data-driven admin apps over REST or GraphQL
+  search: react-admin admin and dashboard templates
+  repo: marmelab/react-admin
+  npm: react-admin
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 27019
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_weekly: 244406
+- name: Refine
+  url: https://github.com/pankod/refine
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: MIT
+  cost: free
+  install: npm create refine-app@latest
+  stack:
+  - react
+  last_commit: '2026-09-10'
+  verified: true
+  note: Headless admin and internal-tool framework with UI integrations
+  search: Refine admin and dashboard templates
+  repo: refinedev/refine
+  npm: '@refinedev/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 36131
+    pushed: '2026-09-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-04-20'
+    npm_weekly: 501482
+- name: Tremor
+  url: https://tremor.so
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: Apache-2.0
+  cost: free
+  install: npm i @tremor/react
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: 'Dashboard components: charts, KPI cards, tables'
+  search: Tremor admin and dashboard templates
+  npm: '@tremor/react'
+  problems:
+  - license says 'Apache-2.0' but npm_license is Apache 2.0
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    npm_license: Apache 2.0
+    npm_modified: '2025-01-13'
+    npm_weekly: 541618
+- name: Tremor Raw
+  url: https://github.com/tremorlabs/tremor-raw
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: Apache-2.0
+  cost: free
+  install: copy from repo
+  stack:
+  - react
+  - tailwind
+  last_commit: '2025-01-01'
+  verified: false
+  note: Copy-paste Tailwind and Radix dashboard components
+  search: Tremor Raw admin and dashboard templates
+  repo: tremorlabs/tremor-raw
+  problems:
+  - license has no evidence (add license_url)
+  - no updates in the last year
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4
+    pushed: '2025-01-01'
+    archived: false
+    gh_license: null
+- name: Vuestic Admin
+  url: https://github.com/epicmaxco/vuestic-admin
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - vue
+  last_commit: '2026-02-26'
+  verified: false
+  note: Free Vue 3 admin dashboard template
+  search: Vuestic Admin admin and dashboard templates
+  repo: epicmaxco/vuestic-admin
+  license_url: https://github.com/epicmaxco/vuestic-admin
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 10957
+    pushed: '2026-02-26'
+    archived: false
+    gh_license: MIT
+- name: Admin One React
+  url: https://github.com/justboil/admin-one-react-tailwind
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  - tailwind
+  last_commit: '2025-10-24'
+  verified: false
+  note: Free React and Tailwind admin template
+  search: Admin One React admin and dashboard templates
+  repo: justboil/admin-one-react-tailwind
+  license_url: https://github.com/justboil/admin-one-react-tailwind
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 584
+    pushed: '2025-10-24'
+    archived: false
+    gh_license: MIT
+- name: Admin One Vue
+  url: https://github.com/justboil/admin-one-vue-tailwind
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - vue
+  - tailwind
+  last_commit: '2025-11-27'
+  verified: false
+  note: Free Vue 3 and Tailwind admin template
+  search: Admin One Vue admin and dashboard templates
+  repo: justboil/admin-one-vue-tailwind
+  license_url: https://github.com/justboil/admin-one-vue-tailwind
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2469
+    pushed: '2025-11-27'
+    archived: false
+    gh_license: MIT
+- name: Flowbite Admin Dashboard
+  url: https://github.com/themesberg/flowbite-admin-dashboard
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - tailwind
+  last_commit: '2025-03-20'
+  verified: false
+  note: Free Tailwind admin dashboard built with Flowbite
+  search: Flowbite Admin Dashboard admin and dashboard templates
+  repo: themesberg/flowbite-admin-dashboard
+  license_url: https://github.com/themesberg/flowbite-admin-dashboard
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2897
+    pushed: '2025-03-20'
+    archived: false
+    gh_license: MIT
+- name: Materio Vuetify Admin (free)
+  url: https://github.com/themeselection/materio-vuetify-vuejs-admin-template-free
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - vue
+  last_commit: '2025-01-01'
+  verified: false
+  note: Free Vuetify admin template; paid Pro exists
+  search: Materio Vuetify Admin (free) admin and dashboard templates
+  repo: themeselection/materio-vuetify-vuejs-admin-template-free
+  license_url: https://github.com/themeselection/materio-vuetify-vuejs-admin-template-free
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 970
+    pushed: '2025-01-01'
+    archived: false
+    gh_license: MIT
+- name: Mosaic Vue Admin Template
+  url: https://github.com/cruip/vuejs-admin-dashboard-template
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - vue
+  - tailwind
+  last_commit: '2025-03-02'
+  verified: false
+  note: Free Vue dashboard template by Cruip
+  search: Mosaic Vue Admin Template admin and dashboard templates
+  repo: cruip/vuejs-admin-dashboard-template
+  license_url: https://github.com/cruip/vuejs-admin-dashboard-template
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 316
+    pushed: '2025-03-02'
+    archived: false
+    gh_license: null
+- name: Tailmin
+  url: https://github.com/otezz/tailmin
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - tailwind
+  last_commit: '2025-11-10'
+  verified: false
+  note: Tailwind admin template listed in awesome-vue
+  search: Tailmin admin and dashboard templates
+  repo: otezz/tailmin
+  license_url: https://github.com/otezz/tailmin
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 60
+    pushed: '2025-11-10'
+    archived: false
+    gh_license: MIT
+- name: Argon Dashboard Vue 3
+  url: https://github.com/ltv/argon-dashboard-vue3
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - vue
+  last_commit: '2025-08-20'
+  verified: false
+  note: Vue 3 port of the Argon dashboard
+  search: Argon Dashboard Vue 3 admin and dashboard templates
+  repo: ltv/argon-dashboard-vue3
+  license_url: https://github.com/ltv/argon-dashboard-vue3
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 169
+    pushed: '2025-08-20'
+    archived: false
+    gh_license: MIT
+- name: Dolphin Admin
+  url: https://github.com/bit-ocean-studio/dolphin-admin-vue
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - vue
+  last_commit: '2024-04-11'
+  verified: false
+  note: Vue admin template listed in awesome-vue
+  search: Dolphin Admin admin and dashboard templates
+  repo: bit-ocean-studio/dolphin-admin-vue
+  license_url: https://github.com/bit-ocean-studio/dolphin-admin-vue
+  problems:
+  - no updates for 974 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 64
+    pushed: '2024-04-11'
+    archived: false
+    gh_license: MIT
+- name: Tailwind Admin
+  url: https://tailwind-admin.com/components
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: freemium
+  install: see site
+  stack:
+  - react
+  - tailwind
+  verified: false
+  note: Tailwind admin templates and components; some free, some paid
+  search: Tailwind Admin admin and dashboard templates
+  license_url: https://tailwind-admin.com/components
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: DnD Dashboard
+  url: https://github.com/olliethedev/dnd-dashboard
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2024-09-03'
+  verified: false
+  note: Dashboard with drag-to-swap layouts
+  search: DnD Dashboard admin and dashboard templates
+  repo: olliethedev/dnd-dashboard
+  license_url: https://github.com/olliethedev/dnd-dashboard
+  problems:
+  - no updates for 829 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 440
+    pushed: '2024-09-03'
+    archived: false
+    gh_license: null
+- name: Material React Table
+  url: https://github.com/KevinVandy/material-react-table
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: MIT
+  cost: free
+  install: npm i material-react-table
+  stack:
+  - react
+  last_commit: '2026-06-05'
+  verified: true
+  note: Full-featured table on MUI and TanStack Table
+  search: Material React Table admin and dashboard templates
+  repo: KevinVandy/material-react-table
+  npm: material-react-table
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1807
+    pushed: '2026-06-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-03-01'
+    npm_weekly: 490947
+- name: Mantine DataTable
+  url: https://github.com/icflorescu/mantine-datatable
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: MIT
+  cost: free
+  install: npm i mantine-datatable
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: Data table for Mantine
+  search: Mantine DataTable admin and dashboard templates
+  repo: icflorescu/mantine-datatable
+  npm: mantine-datatable
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1263
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_weekly: 252914
+- name: AG Grid
+  url: https://github.com/ag-grid/ag-grid
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: MIT
+  cost: freemium
+  install: npm i ag-grid-community
+  stack:
+  - react
+  - vue
+  - angular
+  last_commit: '2026-12-11'
+  verified: true
+  note: Data grid; Community is MIT, Enterprise features are paid
+  search: AG Grid admin and dashboard templates
+  repo: ag-grid/ag-grid
+  npm: ag-grid-community
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15713
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_weekly: 5500196
+- name: MUI X
+  url: https://github.com/mui/mui-x
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: MIT
+  cost: freemium
+  install: npm i @mui/x-data-grid
+  stack:
+  - react
+  last_commit: '2026-12-11'
+  verified: true
+  note: Data grid and pickers; Pro and Premium tiers are paid
+  search: MUI X admin and dashboard templates
+  repo: mui/mui-x
+  npm: '@mui/x-data-grid'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5887
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2026-12-03'
+    npm_weekly: 4923368
+- name: react-data-grid
+  url: https://github.com/adazzle/react-data-grid
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: MIT
+  cost: free
+  install: npm i react-data-grid
+  stack:
+  - react
+  last_commit: '2026-12-09'
+  verified: true
+  note: Excel-like data grid component
+  search: react-data-grid admin and dashboard templates
+  repo: adazzle/react-data-grid
+  npm: react-data-grid
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7692
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: MIT
+    npm_modified: '2026-11-05'
+    npm_error: 429
+- name: Handsontable
+  url: https://github.com/handsontable/handsontable
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: Handsontable non-commercial licence (custom)
+  cost: freemium
+  install: npm i handsontable
+  stack:
+  - vanilla
+  - react
+  - vue
+  - angular
+  last_commit: '2026-12-11'
+  verified: false
+  note: Spreadsheet-style grid; free for non-commercial use only, commercial use needs a paid licence
+  search: Handsontable admin and dashboard templates
+  repo: handsontable/handsontable
+  npm: handsontable
+  license_url: https://github.com/handsontable/handsontable
+  problems:
+  - license says 'Handsontable non-commercial licence (custom)' but npm_license is SEE LICENSE IN LICENSE.txt
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 22083
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: SEE LICENSE IN LICENSE.txt
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: react-data-table-component
+  url: https://github.com/jbetancur/react-data-table-component
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: Apache-2.0
+  cost: free
+  install: npm i react-data-table-component
+  stack:
+  - react
+  last_commit: '2026-11-12'
+  verified: true
+  note: Simple declarative table component
+  search: react-data-table-component admin and dashboard templates
+  repo: jbetancur/react-data-table-component
+  npm: react-data-table-component
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2234
+    pushed: '2026-11-12'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-12'
+    npm_error: 429
+- name: revo-grid
+  url: https://github.com/revolist/revogrid
+  branch: ui-kits
+  subcategory: Admin and dashboard templates
+  license: MIT
+  cost: free
+  install: npm i @revolist/revogrid
+  stack:
+  - web-components
+  - react
+  - vue
+  - angular
+  last_commit: '2026-12-11'
+  verified: true
+  note: Virtualised spreadsheet grid as a web component
+  search: revo-grid admin and dashboard templates
+  repo: revolist/revogrid
+  npm: '@revolist/revogrid'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3477
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-09'
+    npm_error: 429
+- name: React Native Paper
+  url: https://github.com/callstack/react-native-paper
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i react-native-paper
+  stack:
+  - react-native
+  last_commit: '2026-12-06'
+  verified: true
+  note: Material Design components for React Native
+  search: React Native Paper mobile ui kits
+  repo: callstack/react-native-paper
+  npm: react-native-paper
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14513
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-02'
+    npm_error: 429
+- name: React Native Elements
+  url: https://github.com/react-native-elements/react-native-elements
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i @rneui/themed
+  stack:
+  - react-native
+  last_commit: '2026-05-21'
+  verified: true
+  note: Cross-platform UI toolkit for React Native
+  search: React Native Elements mobile ui kits
+  repo: react-native-elements/react-native-elements
+  npm: '@rneui/themed'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 25876
+    pushed: '2026-05-21'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-01-19'
+    npm_weekly: 71464
+- name: gluestack-ui
+  url: https://gluestack.io
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npx gluestack-ui init
+  stack:
+  - react-native
+  - react
+  - tailwind
+  last_commit: '2026-12-01'
+  verified: false
+  note: Universal React and React Native components
+  search: gluestack-ui mobile ui kits
+  repo: gluestack/gluestack-ui
+  npm: '@gluestack-ui/themed'
+  problems:
+  - license says 'MIT' but npm_license is ISC
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5382
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: null
+    npm_license: ISC
+    npm_modified: '2025-09-10'
+    npm_error: 429
+- name: UI Kitten
+  url: https://github.com/akveo/react-native-ui-kitten
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i @ui-kitten/components
+  stack:
+  - react-native
+  last_commit: '2026-10-06'
+  verified: true
+  note: Eva Design based React Native components; low activity
+  search: UI Kitten mobile ui kits
+  repo: akveo/react-native-ui-kitten
+  npm: '@ui-kitten/components'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10670
+    pushed: '2026-10-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-06'
+    npm_error: 429
+- name: NativeBase
+  url: https://github.com/GeekyAnts/NativeBase
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i native-base
+  stack:
+  - react-native
+  last_commit: '2026-01-31'
+  verified: true
+  note: Older React Native kit, succeeded by gluestack-ui
+  search: NativeBase mobile ui kits
+  repo: GeekyAnts/NativeBase
+  npm: native-base
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 20364
+    pushed: '2026-01-31'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-06-05'
+    npm_error: 429
+- name: Shoutem UI
+  url: https://github.com/shoutem/ui
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: BSD-3-Clause
+  cost: free
+  install: npm i @shoutem/ui
+  stack:
+  - react-native
+  last_commit: '2026-12-08'
+  verified: true
+  note: React Native UI toolkit; low activity
+  search: Shoutem UI mobile ui kits
+  repo: shoutem/ui
+  npm: '@shoutem/ui'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4983
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-12-08'
+    npm_error: 429
+- name: React Native Reusables
+  url: https://github.com/mrzachnugent/react-native-reusables
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react-native
+  last_commit: '2026-11-17'
+  verified: false
+  note: shadcn-style components for React Native
+  search: React Native Reusables mobile ui kits
+  repo: mrzachnugent/react-native-reusables
+  license_url: https://github.com/mrzachnugent/react-native-reusables
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 8754
+    pushed: '2026-11-17'
+    archived: false
+    gh_license: MIT
+- name: nativecn-ui
+  url: https://github.com/Mobilecn-UI/nativecn-ui
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react-native
+  last_commit: '2024-09-08'
+  verified: false
+  note: shadcn-style React Native port
+  search: nativecn-ui mobile ui kits
+  repo: Mobilecn-UI/nativecn-ui
+  license_url: https://github.com/Mobilecn-UI/nativecn-ui
+  problems:
+  - no updates for 824 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 1157
+    pushed: '2024-09-08'
+    archived: false
+    gh_license: MIT
+- name: Tetra UI
+  url: https://github.com/Liamandrew/tetra-ui
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react-native
+  last_commit: '2026-12-10'
+  verified: false
+  note: React Native component library
+  search: Tetra UI mobile ui kits
+  repo: Liamandrew/tetra-ui
+  license_url: https://github.com/Liamandrew/tetra-ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - under 100 stars and 500 weekly downloads
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 8
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Ant Design Mobile
+  url: https://github.com/ant-design/ant-design-mobile
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i antd-mobile
+  stack:
+  - react
+  last_commit: '2026-11-30'
+  verified: true
+  note: Mobile web components from Ant Design
+  search: Ant Design Mobile mobile ui kits
+  repo: ant-design/ant-design-mobile
+  npm: antd-mobile
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 12125
+    pushed: '2026-11-30'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-09-14'
+    npm_error: 429
+- name: Vant
+  url: https://github.com/youzan/vant
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i vant
+  stack:
+  - vue
+  last_commit: '2026-12-10'
+  verified: true
+  note: Mobile Vue component library
+  search: Vant mobile ui kits
+  repo: youzan/vant
+  npm: vant
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 24437
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-07'
+    npm_error: 429
+- name: NutUI
+  url: https://github.com/jdf2e/nutui/
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i @nutui/nutui
+  stack:
+  - vue
+  last_commit: '2026-12-03'
+  verified: true
+  note: JD's mobile Vue components
+  search: NutUI mobile ui kits
+  repo: jdf2e/nutui
+  npm: '@nutui/nutui'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6518
+    pushed: '2026-12-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-03'
+    npm_error: 429
+- name: Ionic Framework
+  url: https://github.com/ionic-team/ionic-framework
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i @ionic/react
+  stack:
+  - react
+  - vue
+  - angular
+  last_commit: '2026-12-11'
+  verified: true
+  note: Mobile-style web components for hybrid apps
+  search: Ionic Framework mobile ui kits
+  repo: ionic-team/ionic-framework
+  npm: '@ionic/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 52793
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-11'
+    npm_error: 429
+- name: Framework7
+  url: https://github.com/framework7io/framework7
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i framework7
+  stack:
+  - vanilla
+  - vue
+  - react
+  last_commit: '2026-12-02'
+  verified: true
+  note: iOS and Material style mobile UI framework
+  search: Framework7 mobile ui kits
+  repo: framework7io/framework7
+  npm: framework7
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18801
+    pushed: '2026-12-02'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-27'
+    npm_error: 429
+- name: Onsen UI
+  url: https://github.com/OnsenUI/OnsenUI/
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: Apache-2.0
+  cost: free
+  install: npm i onsenui
+  stack:
+  - vanilla
+  - react
+  - vue
+  last_commit: '2026-06-17'
+  verified: true
+  note: Hybrid mobile UI components; low activity
+  search: Onsen UI mobile ui kits
+  repo: OnsenUI/OnsenUI
+  npm: onsenui
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8849
+    pushed: '2026-06-17'
+    archived: false
+    gh_license: null
+    npm_license: Apache-2.0
+    npm_modified: '2026-06-16'
+    npm_error: 429
+- name: Forui
+  url: https://forui.dev/
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: unknown
+  cost: free
+  install: flutter pub add forui
+  stack:
+  - flutter
+  verified: false
+  note: shadcn-inspired Flutter UI library
+  search: Forui mobile ui kits
+  license_url: https://forui.dev/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: shadcn_ui for Flutter
+  url: https://github.com/nank1ro/shadcn-ui
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: unknown
+  cost: free
+  install: flutter pub add shadcn_ui
+  stack:
+  - flutter
+  last_commit: '2026-12-08'
+  verified: false
+  note: Flutter port of shadcn/ui
+  search: shadcn_ui for Flutter mobile ui kits
+  repo: nank1ro/shadcn-ui
+  license_url: https://github.com/nank1ro/shadcn-ui
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2865
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: swiftcn-ui
+  url: https://github.com/Mobilecn-UI/swiftcn-ui
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - swift
+  last_commit: '2024-04-24'
+  verified: false
+  note: shadcn-style SwiftUI port
+  search: swiftcn-ui mobile ui kits
+  repo: Mobilecn-UI/swiftcn-ui
+  license_url: https://github.com/Mobilecn-UI/swiftcn-ui
+  problems:
+  - no updates for 961 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 150
+    pushed: '2024-04-24'
+    archived: false
+    gh_license: MIT
+- name: SwiftUI FlexNative
+  url: https://swiftui.flexnative.com
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - swift
+  verified: false
+  note: SwiftUI port of shadcn-style components
+  search: SwiftUI FlexNative mobile ui kits
+  license_url: https://swiftui.flexnative.com
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: react-native-calendars
+  url: https://github.com/wix/react-native-calendars
+  branch: ui-kits
+  subcategory: Mobile UI kits
+  license: MIT
+  cost: free
+  install: npm i react-native-calendars
+  stack:
+  - react-native
+  last_commit: '2026-12-06'
+  verified: true
+  note: Calendar and agenda components
+  search: react-native-calendars mobile ui kits
+  repo: wix/react-native-calendars
+  npm: react-native-calendars
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10329
+    pushed: '2026-12-06'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-03-04'
+    npm_error: 429
+- name: UI Colors
+  url: https://uicolors.app/create
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: unknown
+  cost: free
+  install: web tool
+  stack:
+  - tailwind
+  verified: false
+  note: Generates a Tailwind colour scale from one hex value
+  search: UI Colors color and tokens
+  license_url: https://uicolors.app/create
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Tints
+  url: https://www.tints.dev/
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: unknown
+  cost: free
+  install: web tool
+  stack:
+  - tailwind
+  verified: false
+  note: Tailwind palette generator with adjustable scale curves
+  search: Tints color and tokens
+  license_url: https://www.tints.dev/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: TailwindInk
+  url: https://tailwind.ink/
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: unknown
+  cost: free
+  install: web tool
+  stack:
+  - tailwind
+  verified: false
+  note: Palette picker and exporter for Tailwind
+  search: TailwindInk color and tokens
+  license_url: https://tailwind.ink/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Hypercolor
+  url: https://hypercolor.dev/
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: unknown
+  cost: free
+  install: web tool
+  stack:
+  - tailwind
+  verified: false
+  note: Tailwind gradient collection to copy
+  search: Hypercolor color and tokens
+  license_url: https://hypercolor.dev/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Inclusive Colors
+  url: https://www.inclusivecolors.com/
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: unknown
+  cost: free
+  install: web tool
+  stack:
+  - tailwind
+  verified: false
+  note: Build accessible colour scales with contrast checks
+  search: Inclusive Colors color and tokens
+  license_url: https://www.inclusivecolors.com/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Tailwind Color Shades
+  url: https://javisperez.github.io/tailwindcolorshades
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: unknown
+  cost: free
+  install: web tool
+  stack:
+  - tailwind
+  last_commit: '2026-12-05'
+  verified: false
+  note: Generates shades from a base colour
+  search: Tailwind Color Shades color and tokens
+  repo: javisperez/tailwindcolorshades
+  license_url: https://javisperez.github.io/tailwindcolorshades
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 765
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: null
+- name: Colorshot
+  url: https://orshot.com/open-source/colorshot
+  branch: ui-kits
+  subcategory: Color and tokens
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  verified: false
+  note: Colour and gradient picker using shadcn tokens
+  search: Colorshot color and tokens
+  license_url: https://orshot.com/open-source/colorshot
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Tailwind Themer
+  url: https://github.com/RyanClementsHax/tailwindcss-themer
+  branch: ui-kits
+  subcategory: Theming
+  license: MIT
+  cost: free
+  install: npm i tailwindcss-themer
+  stack:
+  - tailwind
+  last_commit: '2026-11-05'
+  verified: false
+  note: Plugin for multiple Tailwind themes via CSS variables
+  search: Tailwind Themer theming
+  repo: RyanClementsHax/tailwindcss-themer
+  npm: tailwindcss-themer
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 315
+    pushed: '2026-11-05'
+    archived: true
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2024-11-19'
+    npm_weekly: 38514
+- name: Clerk shadcn theme
+  url: https://github.com/stormynight9/clerk-shadcn-theme
+  branch: ui-kits
+  subcategory: Theming
+  license: unknown
+  cost: free
+  install: see repo
+  stack:
+  - react
+  last_commit: '2025-06-13'
+  verified: false
+  note: Styles Clerk components to match shadcn tokens
+  search: Clerk shadcn theme theming
+  repo: stormynight9/clerk-shadcn-theme
+  license_url: https://github.com/stormynight9/clerk-shadcn-theme
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 214
+    pushed: '2025-06-13'
+    archived: false
+    gh_license: MIT
+- name: Cortexcn
+  url: https://www.cortexcn.dev
+  branch: ui-kits
+  subcategory: Theming
+  license: unknown
+  cost: free
+  install: npx shadcn add @cortexcn/...
+  stack:
+  - react
+  verified: false
+  note: shadcn components on a design token set; licence not checked
+  search: Cortexcn theming
+  license_url: https://www.cortexcn.dev
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: ibelick background snippets
+  url: https://github.com/ibelick/background-snippets
+  branch: ui-kits
+  subcategory: Theming
+  license: unknown
+  cost: free
+  install: copy from repo
+  stack:
+  - css
+  - tailwind
+  last_commit: '2024-09-26'
+  verified: false
+  note: Background snippets to drop into themes
+  search: ibelick background snippets theming
+  repo: ibelick/background-snippets
+  license_url: https://github.com/ibelick/background-snippets
+  problems:
+  - no updates for 806 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 2028
+    pushed: '2024-09-26'
+    archived: false
+    gh_license: null
+- name: Obra shadcn/ui Figma
+  url: https://www.figma.com/community/file/1514746685758799870/obra-shadcn-ui
+  branch: ui-kits
+  subcategory: Theming
+  license: unknown
+  cost: free
+  install: Figma community file
+  stack:
+  - figma
+  verified: false
+  note: Figma library of shadcn components for design handoff
+  search: Obra shadcn/ui Figma theming
+  license_url: https://www.figma.com/community/file/1514746685758799870/obra-shadcn-ui
+  problems:
+  - link returned 403
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: shadcn Storybook registry
+  url: https://registry.lloydrichards.dev/
+  branch: ui-kits
+  subcategory: Theming
+  license: unknown
+  cost: free
+  install: see site
+  stack:
+  - react
+  - storybook
+  verified: false
+  note: Storybook stories registry for shadcn components
+  search: shadcn Storybook registry theming
+  license_url: https://registry.lloydrichards.dev/
+  problems:
+  - no license
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200

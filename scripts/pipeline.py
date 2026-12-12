@@ -12,7 +12,7 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-from catalog import REJECTED, ROOT, branch_files, inbox_files, load, walk
+from catalog import REJECTED, ROOT, branch_files, entries_of, inbox_files, load
 
 PY = sys.executable
 
@@ -25,10 +25,10 @@ def run(*args):
 
 
 def counts():
-    c = {"verified": 0, "candidate": 0, "declining": 0}
+    c = {"verified": 0, "unverified": 0}
     for p in branch_files():
-        for _, _, e in walk(load(p)):
-            c[e.get("status")] = c.get(e.get("status"), 0) + 1
+        for e in entries_of(load(p)):
+            c["verified" if e.get("verified") else "unverified"] += 1
     waiting = sum(len(load(p).get("proposals") or []) for p in inbox_files())
     rejected = len(load(REJECTED).get("rejected") or []) if REJECTED.exists() else 0
     return c, waiting, rejected
@@ -52,7 +52,7 @@ def main():
     report.write_text(
         f"# Pipeline run {stamp}\n\n"
         f"- Entries: {sum(after.values())} (+{added}); verified {after['verified']}, "
-        f"candidate {after['candidate']}, declining {after['declining']}\n"
+        f"unverified {after['unverified']}\n"
         f"- Inbox waiting: {waiting}; rejected so far: {rejected}\n\n"
         "```\n" + "\n".join(log) + "\n```\n", encoding="utf-8")
     print(f"\nreport: {report.relative_to(ROOT)}")

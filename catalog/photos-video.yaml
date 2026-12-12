@@ -1,0 +1,2454 @@
+branch: photos-video
+title: Photos and video
+intro: Free stock photos, video and the licences they come with.
+entries:
+- name: Burst
+  url: https://burst.shopify.com
+  branch: photos-video
+  subcategory: Photos
+  license: Burst license, mostly "Shopify some rights reserved" (some photos CC0)
+  cost: free
+  install: download
+  verified: true
+  note: You need product, e-commerce and small-business photos Check each photo's license; CC0 photos are listed at https://burst.shopify.com/licenses/creative-commons
+  search: Burst by Shopify free stock photos
+  license_url: https://burst.shopify.com/licenses/shopify-some-rights-reserved
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: StockSnap
+  url: https://stocksnap.io
+  branch: photos-video
+  subcategory: Photos
+  license: CC0
+  cost: free
+  install: download
+  verified: true
+  note: You want photos that are CC0 so they can sit in a repo without license questions
+  search: StockSnap.io CC0 photos
+  license_url: https://www.stocksnap.io/license
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    license_link: 200
+- name: Openverse
+  url: https://github.com/wordpress/openverse
+  branch: photos-video
+  subcategory: Photos
+  license: per item (CC licenses and public domain); the code is MIT
+  cost: free
+  install: openverse.org search, or its public API
+  last_commit: '2026-11-27'
+  verified: true
+  note: You want one search (and API) across many openly licensed image and audio sources, filterable by license Each result keeps its own CC license; read it and credit where required. Catalog docs https://make.wordpress.org/openverse/handbook/openverse-catalog/
+  search: Openverse openly licensed images audio search
+  repo: WordPress/openverse
+  verified_by: auto
+  facts:
+    checked: '2026-11-27'
+    link: 200
+    stars: 838
+    pushed: '2026-11-27'
+    archived: false
+    gh_license: MIT
+- name: Unsplash
+  url: https://unsplash.com
+  branch: photos-video
+  subcategory: Photos
+  license: Unsplash License (free, not CC)
+  cost: free
+  install: download, or the Unsplash API (needs an access key)
+  verified: false
+  note: 'you need good general-purpose photos for a site or app No credit needed for downloads; can''t sell unaltered copies or build a competing service. API rules: hotlink the returned image URLs and
+    credit photographer + Unsplash (https://help.unsplash.com/api-guidelines/unsplash-api-guidelines).'
+  search: Unsplash free photos API
+  license_url: https://unsplash.com/license
+  problems:
+  - link returned 401
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 401
+    license_link: 401
+- name: Pexels
+  url: https://www.pexels.com
+  branch: photos-video
+  subcategory: Photos
+  license: Pexels License (free, not CC)
+  cost: free
+  install: download, or the Pexels API (needs a key)
+  verified: false
+  note: 'Unsplash lacks the subject, or you also want free stock video from the same API Credit appreciated, not required; don''t sell unaltered copies. Terms: https://pexels.com/terms-of-service'
+  search: Pexels free stock photos API
+  license_url: https://help.pexels.com/hc/en-us/articles/360042332714-What-are-the-rules-for-using-Pexels-photos-or-videos
+  problems:
+  - link returned 403
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-10'
+    link: 403
+    license_link: 200
+- name: Pixabay
+  url: https://pixabay.com
+  branch: photos-video
+  subcategory: Photos
+  license: Pixabay Content License (free, not CC)
+  cost: free
+  install: download, or the Pixabay API
+  verified: false
+  note: you want photos, vectors and illustrations from one free source with an API No standalone redistribution (don't ship the files as-is in a repo or asset pack); no credit needed.
+  search: Pixabay content license free images
+  license_url: https://pixabay.com/en/service/license/
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 403
+    license_link: 403
+  never_copy: true
+- name: awesome-stock-resources
+  url: https://github.com/neutraltone/awesome-stock-resources
+  branch: photos-video
+  subcategory: Photos
+  license: list
+  cost: free
+  last_commit: '2026-02-11'
+  verified: false
+  search: neutraltone awesome-stock-resources
+  repo: neutraltone/awesome-stock-resources
+  problems:
+  - license says 'list' but gh_license is CC0-1.0
+  facts:
+    checked: '2026-12-10'
+    link: 200
+    stars: 14932
+    pushed: '2026-02-11'
+    archived: false
+    gh_license: CC0-1.0
+- name: Adobe Stock
+  url: https://stock.adobe.com/discover
+  branch: photos-video
+  subcategory: Photos
+  license: paid (royalty-free license; some free assets at stock.adobe.com/free)
+  cost: paid
+  verified: false
+  note: 'Free option: Unsplash or Pexels.'
+  search: Adobe Stock royalty-free images
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-10'
+    link: 403
+  never_copy: true
+- name: Kaboompics
+  url: https://kaboompics.com
+  branch: photos-video
+  subcategory: Stock photos
+  license: Kaboompics License
+  cost: free
+  verified: false
+  note: Free photos with colour palettes; read the site licence for restrictions
+  search: Kaboompics stock photos
+  license_url: https://kaboompics.com/page/license
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 500
+- name: Reshot
+  url: https://www.reshot.com
+  branch: photos-video
+  subcategory: Stock photos
+  license: Reshot License
+  cost: free
+  verified: false
+  note: Free photos and icons under the Reshot licence
+  search: Reshot stock photos
+  license_url: https://www.reshot.com/license/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Picjumbo
+  url: https://picjumbo.com
+  branch: photos-video
+  subcategory: Stock photos
+  license: Picjumbo License
+  cost: freemium
+  verified: false
+  note: Free photos plus a paid Plus tier
+  search: Picjumbo stock photos
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Gratisography
+  url: https://gratisography.com
+  branch: photos-video
+  subcategory: Stock photos
+  license: Gratisography License
+  cost: free
+  verified: false
+  note: Quirky free photos for commercial use
+  search: Gratisography stock photos
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: ISO Republic
+  url: https://isorepublic.com
+  branch: photos-video
+  subcategory: Stock photos
+  license: ISO Republic License
+  cost: free
+  verified: false
+  note: Free photos and videos under the ISO Republic licence
+  search: ISO Republic stock photos
+  license_url: https://isorepublic.com/license/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Negative Space
+  url: https://negativespace.co
+  branch: photos-video
+  subcategory: Stock photos
+  license: CC0
+  cost: free
+  verified: true
+  note: CC0 photos
+  search: Negative Space stock photos
+  license_url: https://negativespace.co/license/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: FreeImages
+  url: https://www.freeimages.com
+  branch: photos-video
+  subcategory: Stock photos
+  license: FreeImages Content License
+  cost: free
+  verified: false
+  note: Large free library with its own content licence
+  search: FreeImages stock photos
+  license_url: https://www.freeimages.com/license
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Europeana
+  url: https://www.europeana.eu
+  branch: photos-video
+  subcategory: Stock photos
+  license: Mixed per item (CC0, CC BY, public domain)
+  cost: free
+  verified: false
+  note: European heritage images, filter by reuse rights
+  search: Europeana stock photos
+  license_url: https://www.europeana.eu/en/rights
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Nappy
+  url: https://nappy.co
+  branch: photos-video
+  subcategory: Stock photos
+  license: CC0
+  cost: free
+  verified: true
+  note: Free photos of Black and Brown people under CC0
+  search: Nappy stock photos
+  license_url: https://nappy.co/license
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Lorem Picsum
+  url: https://picsum.photos
+  branch: photos-video
+  subcategory: Stock photos
+  license: MIT
+  cost: free
+  stack:
+  - web
+  last_commit: '2026-01-30'
+  verified: true
+  note: Placeholder photo URLs sized on request; images come from Unsplash contributors
+  search: Lorem Picsum stock photos
+  repo: DMarby/picsum-photos
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2501
+    pushed: '2026-01-30'
+    archived: false
+    gh_license: MIT
+- name: Mixkit
+  url: https://mixkit.co
+  branch: photos-video
+  subcategory: Stock video
+  license: Mixkit License
+  cost: free
+  verified: false
+  note: Free video clips, music and SFX under the Mixkit licence
+  search: Mixkit stock video
+  license_url: https://mixkit.co/license/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Coverr
+  url: https://coverr.co
+  branch: photos-video
+  subcategory: Stock video
+  license: Coverr License
+  cost: free
+  verified: false
+  note: Free video loops for websites
+  search: Coverr stock video
+  license_url: https://coverr.co/license
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Videvo
+  url: https://www.videvo.net
+  branch: photos-video
+  subcategory: Stock video
+  license: Videvo licences (per clip)
+  cost: freemium
+  verified: false
+  note: Free footage with per-clip licences, some need attribution
+  search: Videvo stock video
+  license_url: https://www.videvo.net/licenses/
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Internet Archive Moving Image Archive
+  url: https://archive.org/details/movies
+  branch: photos-video
+  subcategory: Stock video
+  license: Mixed per item (public domain, CC)
+  cost: free
+  verified: true
+  note: Public domain films and footage such as the Prelinger Archives; check each item
+  search: Internet Archive Moving Image Archive stock video
+  license_url: https://archive.org/about/terms.php
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Dareful
+  url: https://dareful.com
+  branch: photos-video
+  subcategory: Stock video
+  license: CC0
+  cost: free
+  verified: false
+  note: Free video clips by one filmmaker
+  search: Dareful stock video
+  license_url: https://dareful.com
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Free Music Archive
+  url: https://freemusicarchive.org
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Mixed Creative Commons per track
+  cost: free
+  verified: false
+  note: Tracks under different CC licences, check attribution and NC per track
+  search: Free Music Archive music and sound effects
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Freesound
+  url: https://freesound.org
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Mixed CC0, CC BY, CC BY-NC per sound
+  cost: free
+  verified: false
+  note: Community sound effects with a licence per file; API available
+  search: Freesound music and sound effects
+  license_url: https://freesound.org/help/faq/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Pixabay Music
+  url: https://pixabay.com/music/
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Pixabay Content License
+  cost: free
+  verified: false
+  note: Royalty-free music and sound effects
+  search: Pixabay Music music and sound effects
+  license_url: https://pixabay.com/service/license-summary/
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Incompetech
+  url: https://incompetech.com/music/royalty-free/
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: CC BY 4.0
+  cost: free
+  verified: false
+  note: Kevin MacLeod tracks, attribution required unless you buy a licence
+  search: Incompetech music and sound effects
+  license_url: https://incompetech.com/music/royalty-free/
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Musopen
+  url: https://musopen.org
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Public domain and CC per recording
+  cost: freemium
+  verified: false
+  note: Public domain classical recordings
+  search: Musopen music and sound effects
+  license_url: https://musopen.org/about/
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: ccMixter
+  url: https://ccmixter.org
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Creative Commons per track
+  cost: free
+  verified: false
+  note: Remixes and samples under CC licences
+  search: ccMixter music and sound effects
+  license_url: https://ccmixter.org/terms
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Jamendo Music
+  url: https://www.jamendo.com
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: CC per track
+  cost: freemium
+  verified: false
+  note: Independent music, CC for personal use and paid licensing for commercial use
+  search: Jamendo Music music and sound effects
+  license_url: https://www.jamendo.com/legal/terms
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Zapsplat
+  url: https://www.zapsplat.com
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Zapsplat Standard License
+  cost: freemium
+  verified: false
+  note: SFX library, free tier needs attribution
+  search: Zapsplat music and sound effects
+  license_url: https://www.zapsplat.com/license-type/standard-license/
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Sonniss GDC Game Audio Bundle
+  url: https://sonniss.com/gameaudiogdc
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Sonniss royalty-free licence
+  cost: free
+  verified: false
+  note: Yearly free bundles of pro sound effects, no attribution
+  search: Sonniss GDC Game Audio Bundle music and sound effects
+  license_url: https://sonniss.com/gameaudiogdc
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: BBC Sound Effects
+  url: https://sound-effects.bbcrewind.co.uk
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: RemArc licence
+  cost: free
+  verified: false
+  note: Archive effects for personal, educational or research use only
+  search: BBC Sound Effects music and sound effects
+  license_url: https://sound-effects.bbcrewind.co.uk/licensing
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Bensound
+  url: https://www.bensound.com
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Bensound licence (attribution on free tier)
+  cost: freemium
+  verified: false
+  note: Royalty-free music, free with credit
+  search: Bensound music and sound effects
+  license_url: https://www.bensound.com/licensing
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Uppbeat
+  url: https://uppbeat.io
+  branch: photos-video
+  subcategory: Music and sound effects
+  license: Uppbeat licence
+  cost: freemium
+  verified: false
+  note: Free music for creators with credit, limited monthly downloads
+  search: Uppbeat music and sound effects
+  license_url: https://uppbeat.io/terms-license
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 429
+    license_link: 429
+- name: Unsplash API
+  url: https://unsplash.com/developers
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Unsplash API Terms
+  cost: freemium
+  verified: false
+  note: Search and hotlink photos; demo tier is 50 requests per hour, attribution and download tracking required
+  search: Unsplash API photo and video apis
+  license_url: https://unsplash.com/api-terms
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 401
+- name: Pexels API
+  url: https://www.pexels.com/api/
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Pexels API Terms
+  cost: free
+  verified: false
+  note: Free photo and video search API with a key, attribution requested
+  search: Pexels API photo and video apis
+  license_url: https://www.pexels.com/api/documentation/
+  problems:
+  - link returned 403
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 403
+    license_link: 403
+- name: Pixabay API
+  url: https://pixabay.com/api/docs/
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Pixabay Content License
+  cost: free
+  verified: false
+  note: Free image and video search API; cache results, no permanent hotlinking
+  search: Pixabay API photo and video apis
+  license_url: https://pixabay.com/service/license-summary/
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 403
+- name: Openverse API
+  url: https://api.openverse.org/v1/
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Mixed CC per item
+  cost: free
+  verified: false
+  note: Search API for CC images and audio with licence fields
+  search: Openverse API photo and video apis
+  license_url: https://openverse.org/about
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 403
+- name: Giphy API
+  url: https://developers.giphy.com
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Giphy API Terms
+  cost: freemium
+  verified: false
+  note: GIF and sticker search API, free key with rate limits
+  search: Giphy API photo and video apis
+  license_url: https://support.giphy.com/hc/en-us/articles/360020283431-Giphy-API-Terms-of-Service
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Tenor API
+  url: https://developers.google.com/tenor
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Tenor API Terms
+  cost: free
+  verified: false
+  note: GIF search API from Google
+  search: Tenor API photo and video apis
+  problems:
+  - license has no evidence (add license_url)
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Mux
+  url: https://www.mux.com
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Proprietary
+  cost: freemium
+  verified: true
+  note: Video upload, encoding, streaming and analytics API with a free tier
+  search: Mux photo and video apis
+  license_url: https://www.mux.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Cloudflare Stream
+  url: https://www.cloudflare.com/products/cloudflare-stream/
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Proprietary
+  cost: paid
+  verified: true
+  note: Video storage, encoding and delivery billed per minute stored and delivered
+  search: Cloudflare Stream photo and video apis
+  license_url: https://www.cloudflare.com/service-specific-terms-application-services/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: api.video
+  url: https://api.video
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Proprietary
+  cost: freemium
+  verified: false
+  note: Video hosting API with a free sandbox
+  search: api.video photo and video apis
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Bunny Stream
+  url: https://bunny.net/stream/
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Proprietary
+  cost: paid
+  verified: true
+  note: Low-cost video hosting and delivery, pay as you go
+  search: Bunny Stream photo and video apis
+  license_url: https://bunny.net/tos/
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Remove.bg API
+  url: https://www.remove.bg/api
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Proprietary
+  cost: freemium
+  verified: false
+  note: Background removal API, a few free calls
+  search: Remove.bg API photo and video apis
+  license_url: https://www.remove.bg/terms
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 403
+- name: Shotstack
+  url: https://shotstack.io
+  branch: photos-video
+  subcategory: Photo and video APIs
+  license: Proprietary
+  cost: freemium
+  verified: false
+  note: JSON-to-video rendering API with a free sandbox
+  search: Shotstack photo and video apis
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Cloudinary
+  url: https://cloudinary.com
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: Proprietary
+  cost: freemium
+  install: npm i cloudinary
+  stack:
+  - node
+  - react
+  verified: false
+  note: Transform, optimise and deliver images and video by URL, free plan with monthly credits
+  search: Cloudinary image optimisation and cdn
+  npm: cloudinary
+  license_url: https://cloudinary.com/tos
+  problems:
+  - license says 'Proprietary' but npm_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-08-27'
+    npm_weekly: 1109535
+- name: ImageKit
+  url: https://imagekit.io
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: Proprietary
+  cost: freemium
+  install: npm i imagekit
+  stack:
+  - node
+  - react
+  verified: false
+  note: Image and video CDN with URL transforms, free plan available
+  search: ImageKit image optimisation and cdn
+  npm: imagekit
+  license_url: https://imagekit.io/terms/
+  problems:
+  - license says 'Proprietary' but npm_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-01-20'
+    npm_weekly: 43237
+- name: imgix
+  url: https://imgix.com
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: Proprietary
+  cost: paid
+  verified: true
+  note: Real-time image processing CDN billed by usage
+  search: imgix image optimisation and cdn
+  license_url: https://imgix.com/terms
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Uploadcare
+  url: https://uploadcare.com
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: Proprietary
+  cost: freemium
+  verified: false
+  note: File uploader widget plus image CDN, free tier
+  search: Uploadcare image optimisation and cdn
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: imgproxy
+  url: https://imgproxy.net
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: MIT
+  cost: free
+  install: docker run -p 8080:8080 ghcr.io/imgproxy/imgproxy
+  stack:
+  - docker
+  - go
+  last_commit: '2026-12-09'
+  verified: false
+  note: Self-hosted on-the-fly image resizing server based on libvips
+  search: imgproxy image optimisation and cdn
+  repo: imgproxy/imgproxy
+  problems:
+  - license says 'MIT' but gh_license is Apache-2.0
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11245
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: Apache-2.0
+- name: Thumbor
+  url: https://www.thumbor.org
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: MIT
+  cost: free
+  install: pip install thumbor
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: true
+  note: Self-hosted smart cropping and resizing service
+  search: Thumbor image optimisation and cdn
+  repo: thumbor/thumbor
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10537
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: MIT
+- name: imaginary
+  url: https://github.com/h2non/imaginary
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: MIT
+  cost: free
+  stack:
+  - go
+  - docker
+  last_commit: '2025-11-08'
+  verified: false
+  note: HTTP microservice for image resizing based on libvips
+  search: imaginary image optimisation and cdn
+  repo: h2non/imaginary
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6091
+    pushed: '2025-11-08'
+    archived: false
+    gh_license: MIT
+- name: TinyPNG
+  url: https://tinypng.com
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: Proprietary
+  cost: freemium
+  install: npm i tinify
+  stack:
+  - node
+  verified: false
+  note: PNG, JPEG and WebP compression, 500 free API compressions per month
+  search: TinyPNG image optimisation and cdn
+  npm: tinify
+  license_url: https://tinypng.com/terms
+  problems:
+  - license says 'Proprietary' but npm_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    npm_license: MIT
+    npm_modified: '2026-11-18'
+    npm_weekly: 52807
+- name: Statically
+  url: https://statically.io
+  branch: photos-video
+  subcategory: Image optimisation and CDN
+  license: Proprietary
+  cost: free
+  verified: false
+  note: Free CDN with image optimisation for GitHub and WordPress assets
+  search: Statically image optimisation and cdn
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: sharp
+  url: https://sharp.pixelplumbing.com
+  branch: photos-video
+  subcategory: Image tooling
+  license: Apache-2.0
+  cost: free
+  install: npm i sharp
+  stack:
+  - node
+  last_commit: '2026-12-07'
+  verified: true
+  note: Fast Node resize and convert for JPEG, PNG, WebP, AVIF using libvips
+  search: sharp image tooling
+  repo: lovell/sharp
+  npm: sharp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 32915
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-28'
+    npm_error: 429
+- name: libvips
+  url: https://www.libvips.org
+  branch: photos-video
+  subcategory: Image tooling
+  license: LGPL-2.1-or-later
+  cost: free
+  stack:
+  - c
+  - python
+  last_commit: '2026-12-10'
+  verified: true
+  note: Low-memory image processing library behind sharp and imgproxy
+  search: libvips image tooling
+  repo: libvips/libvips
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 11880
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: LGPL-2.1
+- name: ImageMagick
+  url: https://imagemagick.org
+  branch: photos-video
+  subcategory: Image tooling
+  license: ImageMagick License
+  cost: free
+  stack:
+  - cli
+  last_commit: '2026-12-11'
+  verified: false
+  note: Command line image conversion and editing under an Apache-style licence
+  search: ImageMagick image tooling
+  repo: ImageMagick/ImageMagick
+  license_url: https://imagemagick.org/script/license.php
+  problems:
+  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 18060
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Pillow
+  url: https://python-pillow.org
+  branch: photos-video
+  subcategory: Image tooling
+  license: MIT-CMU
+  cost: free
+  install: pip install pillow
+  stack:
+  - python
+  last_commit: '2026-12-11'
+  verified: false
+  note: Standard Python image library
+  search: Pillow image tooling
+  repo: python-pillow/Pillow
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14067
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: Jimp
+  url: https://jimp-dev.github.io/jimp/
+  branch: photos-video
+  subcategory: Image tooling
+  license: MIT
+  cost: free
+  install: npm i jimp
+  stack:
+  - node
+  last_commit: '2026-12-05'
+  verified: true
+  note: Pure JavaScript image processing with no native dependencies
+  search: Jimp image tooling
+  repo: jimp-dev/jimp
+  npm: jimp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 14733
+    pushed: '2026-12-05'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-12-04'
+    npm_error: 429
+- name: ImageOptim
+  url: https://imageoptim.com
+  branch: photos-video
+  subcategory: Image tooling
+  license: GPL-2.0-or-later
+  cost: free
+  stack:
+  - macos
+  last_commit: '2026-07-13'
+  verified: true
+  note: macOS drag and drop image optimiser
+  search: ImageOptim image tooling
+  repo: ImageOptim/ImageOptim
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10062
+    pushed: '2026-07-13'
+    archived: false
+    gh_license: GPL-2.0
+- name: unpic
+  url: https://unpic.pics
+  branch: photos-video
+  subcategory: Image tooling
+  license: MIT
+  cost: free
+  install: npm i @unpic/core
+  stack:
+  - react
+  - vue
+  - svelte
+  - astro
+  last_commit: '2026-02-02'
+  verified: true
+  note: Responsive image components that work with many image CDNs
+  search: unpic image tooling
+  repo: ascorbic/unpic
+  npm: '@unpic/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 431
+    pushed: '2026-02-02'
+    archived: false
+    gh_license: null
+    npm_license: MIT
+    npm_modified: '2025-12-08'
+    npm_weekly: 2645506
+- name: BlurHash
+  url: https://blurha.sh
+  branch: photos-video
+  subcategory: Image tooling
+  license: MIT
+  cost: free
+  stack:
+  - js
+  - swift
+  - kotlin
+  last_commit: '2024-07-08'
+  verified: false
+  note: Compact blurred placeholder strings for loading images
+  search: BlurHash image tooling
+  repo: woltapp/blurhash
+  problems:
+  - no updates for 886 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17096
+    pushed: '2024-07-08'
+    archived: false
+    gh_license: MIT
+- name: ThumbHash
+  url: https://evanw.github.io/thumbhash/
+  branch: photos-video
+  subcategory: Image tooling
+  license: MIT
+  cost: free
+  install: npm i thumbhash
+  stack:
+  - js
+  last_commit: '2024-05-26'
+  verified: false
+  note: Image placeholder hash with alpha support
+  search: ThumbHash image tooling
+  repo: evanw/thumbhash
+  npm: thumbhash
+  problems:
+  - no updates for 929 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4251
+    pushed: '2024-05-26'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-03-22'
+    npm_error: 429
+- name: browser-image-compression
+  url: https://github.com/donaldcwl/browser-image-compression
+  branch: photos-video
+  subcategory: Image tooling
+  license: MIT
+  cost: free
+  install: npm i browser-image-compression
+  stack:
+  - js
+  last_commit: '2024-03-08'
+  verified: false
+  note: Client-side image compression before upload
+  search: browser-image-compression image tooling
+  repo: donaldcwl/browser-image-compression
+  npm: browser-image-compression
+  problems:
+  - no updates for 1008 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 1722
+    pushed: '2024-03-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-03-06'
+    npm_error: 429
+- name: Cropper.js
+  url: https://fengyuanchen.github.io/cropperjs/
+  branch: photos-video
+  subcategory: Image tooling
+  license: MIT
+  cost: free
+  install: npm i cropperjs
+  stack:
+  - js
+  last_commit: '2026-11-15'
+  verified: true
+  note: Image cropping widget for the browser
+  search: Cropper.js image tooling
+  repo: fengyuanchen/cropperjs
+  npm: cropperjs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13929
+    pushed: '2026-11-15'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-16'
+    npm_error: 429
+- name: Fabric.js
+  url: https://fabricjs.com
+  branch: photos-video
+  subcategory: Image tooling
+  license: MIT
+  cost: free
+  install: npm i fabric
+  stack:
+  - js
+  last_commit: '2026-12-08'
+  verified: true
+  note: Canvas object model for image editing UIs
+  search: Fabric.js image tooling
+  repo: fabricjs/fabric.js
+  npm: fabric
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 31583
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-31'
+    npm_weekly: 1499408
+- name: Background Removal JS
+  url: https://github.com/imgly/background-removal-js
+  branch: photos-video
+  subcategory: Image tooling
+  license: AGPL-3.0
+  cost: free
+  install: npm i @imgly/background-removal
+  stack:
+  - js
+  last_commit: '2026-12-04'
+  verified: true
+  note: Background removal in the browser, AGPL so check fit for closed source
+  search: Background Removal JS image tooling
+  repo: imgly/background-removal-js
+  npm: '@imgly/background-removal'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7397
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: AGPL-3.0
+    npm_license: SEE LICENSE IN LICENSE.md
+    npm_modified: '2026-11-11'
+    npm_error: 429
+- name: FFmpeg
+  url: https://ffmpeg.org
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: LGPL-2.1-or-later
+  cost: free
+  stack:
+  - cli
+  last_commit: '2026-12-11'
+  verified: true
+  note: Standard tool for converting, cutting and streaming audio and video; GPL if built with some options
+  search: FFmpeg video editors and encoders
+  repo: FFmpeg/FFmpeg
+  license_url: https://ffmpeg.org/legal.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+    stars: 69204
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: ffmpeg.wasm
+  url: https://ffmpegwasm.netlify.app
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: MIT
+  cost: free
+  install: npm i @ffmpeg/ffmpeg
+  stack:
+  - js
+  last_commit: '2026-09-29'
+  verified: true
+  note: FFmpeg in the browser via WebAssembly; wrapper is MIT while the core is LGPL or GPL
+  search: ffmpeg.wasm video editors and encoders
+  repo: ffmpegwasm/ffmpeg.wasm
+  npm: '@ffmpeg/ffmpeg'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18027
+    pushed: '2026-09-29'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-04-07'
+    npm_error: 429
+- name: fluent-ffmpeg
+  url: https://github.com/fluent-ffmpeg/node-fluent-ffmpeg
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: MIT
+  cost: free
+  install: npm i fluent-ffmpeg
+  stack:
+  - node
+  last_commit: '2025-05-22'
+  verified: false
+  note: Fluent Node API over the ffmpeg binary; archived so check maintenance
+  search: fluent-ffmpeg video editors and encoders
+  repo: fluent-ffmpeg/node-fluent-ffmpeg
+  npm: fluent-ffmpeg
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8223
+    pushed: '2025-05-22'
+    archived: true
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-05-22'
+    npm_error: 429
+- name: HandBrake
+  url: https://handbrake.fr
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: GPL-2.0-only
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-10'
+  verified: false
+  note: Open source video transcoder with presets
+  search: HandBrake video editors and encoders
+  repo: HandBrake/HandBrake
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 25329
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Shotcut
+  url: https://shotcut.org
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-09'
+  verified: true
+  note: Cross-platform open source video editor
+  search: Shotcut video editors and encoders
+  repo: mltframework/shotcut
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15915
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: GPL-3.0
+- name: Kdenlive
+  url: https://kdenlive.org
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-11'
+  verified: true
+  note: Multi-track open source video editor from KDE
+  search: Kdenlive video editors and encoders
+  repo: KDE/kdenlive
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6290
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: GPL-3.0
+- name: OpenShot
+  url: https://www.openshot.org
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-10'
+  verified: false
+  note: Simple open source video editor
+  search: OpenShot video editors and encoders
+  repo: OpenShot/openshot-qt
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6923
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+- name: Olive
+  url: https://www.olivevideoeditor.org
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2024-12-05'
+  verified: false
+  note: Non-linear editor, still early development
+  search: Olive video editors and encoders
+  repo: olive-editor/olive
+  problems:
+  - no updates for 736 days
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 9170
+    pushed: '2024-12-05'
+    archived: false
+    gh_license: GPL-3.0
+- name: DaVinci Resolve
+  url: https://www.blackmagicdesign.com/products/davinciresolve
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: Proprietary (free edition)
+  cost: freemium
+  stack:
+  - windows
+  - macos
+  - linux
+  verified: false
+  note: Pro colour and editing suite, free version with limits
+  search: DaVinci Resolve video editors and encoders
+  license_url: https://www.blackmagicdesign.com/products/davinciresolve
+  problems:
+  - license_url is the product's own page, not a licence or terms page
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: Revideo
+  url: https://re.video
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: MIT
+  cost: free
+  install: npm i @revideo/core
+  stack:
+  - typescript
+  last_commit: '2026-07-15'
+  verified: true
+  note: Programmatic video with TypeScript, forked from Motion Canvas
+  search: Revideo video editors and encoders
+  repo: redotvideo/revideo
+  npm: '@revideo/core'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4274
+    pushed: '2026-07-15'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-07-10'
+    npm_error: 429
+- name: MoviePy
+  url: https://zulko.github.io/moviepy/
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: MIT
+  cost: free
+  install: pip install moviepy
+  stack:
+  - python
+  last_commit: '2026-08-26'
+  verified: true
+  note: Script video cuts, compositing and titles in Python
+  search: MoviePy video editors and encoders
+  repo: Zulko/moviepy
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15292
+    pushed: '2026-08-26'
+    archived: false
+    gh_license: MIT
+- name: Editly
+  url: https://github.com/mifi/editly
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: MIT
+  cost: free
+  install: npm i editly
+  stack:
+  - node
+  last_commit: '2025-05-12'
+  verified: false
+  note: Declarative command line video editing from JSON
+  search: Editly video editors and encoders
+  repo: mifi/editly
+  npm: editly
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5677
+    pushed: '2025-05-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-01-19'
+    npm_error: 429
+- name: LosslessCut
+  url: https://github.com/mifi/lossless-cut
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: GPL-2.0-only
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-09'
+  verified: true
+  note: Cut and trim video without re-encoding
+  search: LosslessCut video editors and encoders
+  repo: mifi/lossless-cut
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 46933
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: GPL-2.0
+- name: Av1an
+  url: https://github.com/master-of-zen/Av1an
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: GPL-3.0-only
+  cost: free
+  stack:
+  - cli
+  last_commit: '2026-12-08'
+  verified: true
+  note: Chunked parallel encoding wrapper for AV1 and other encoders
+  search: Av1an video editors and encoders
+  repo: master-of-zen/Av1an
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2022
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: GPL-3.0
+- name: yt-dlp
+  url: https://github.com/yt-dlp/yt-dlp
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: Unlicense
+  cost: free
+  install: pip install yt-dlp
+  stack:
+  - python
+  - cli
+  last_commit: '2026-12-10'
+  verified: true
+  note: Download video and audio from many sites; only use on content you have rights to
+  search: yt-dlp video editors and encoders
+  repo: yt-dlp/yt-dlp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 214544
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Unlicense
+- name: Whisper.cpp
+  url: https://github.com/ggml-org/whisper.cpp
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: MIT
+  cost: free
+  stack:
+  - c++
+  - cli
+  last_commit: '2026-12-10'
+  verified: true
+  note: Local speech-to-text for generating subtitles
+  search: Whisper.cpp video editors and encoders
+  repo: ggml-org/whisper.cpp
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 56092
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Subtitle Edit
+  url: https://www.nikse.dk/subtitleedit
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - windows
+  last_commit: '2026-12-10'
+  verified: false
+  note: Subtitle editor with sync and OCR tools
+  search: Subtitle Edit video editors and encoders
+  repo: SubtitleEdit/subtitleedit
+  problems:
+  - license says 'GPL-3.0-or-later' but gh_license is MIT
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 15284
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MIT
+- name: Aegisub
+  url: https://aegisub.org
+  branch: photos-video
+  subcategory: Video editors and encoders
+  license: BSD-3-Clause
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-08'
+  verified: false
+  note: Advanced subtitle timing and styling editor
+  search: Aegisub video editors and encoders
+  repo: TypesettingTools/Aegisub
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2087
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: NOASSERTION
+- name: Darktable
+  url: https://www.darktable.org
+  branch: photos-video
+  subcategory: Photo editors
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-11'
+  verified: true
+  note: RAW photo workflow and non-destructive editor
+  search: Darktable photo editors
+  repo: darktable-org/darktable
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 13603
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: GPL-3.0
+- name: RawTherapee
+  url: https://rawtherapee.com
+  branch: photos-video
+  subcategory: Photo editors
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-11-29'
+  verified: true
+  note: RAW image processor
+  search: RawTherapee photo editors
+  repo: RawTherapee/RawTherapee
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4330
+    pushed: '2026-11-29'
+    archived: false
+    gh_license: GPL-3.0
+- name: Paint.NET
+  url: https://www.getpaint.net
+  branch: photos-video
+  subcategory: Photo editors
+  license: Proprietary (freeware)
+  cost: free
+  stack:
+  - windows
+  verified: true
+  note: Lightweight Windows image editor
+  search: Paint.NET photo editors
+  license_url: https://www.getpaint.net/license.html
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 200
+- name: digiKam
+  url: https://www.digikam.org
+  branch: photos-video
+  subcategory: Photo editors
+  license: GPL-2.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2019-12-21'
+  verified: false
+  note: Photo library manager with tagging and editing
+  search: digiKam photo editors
+  repo: KDE/digikam
+  problems:
+  - archived on GitHub
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 811
+    pushed: '2019-12-21'
+    archived: true
+    gh_license: GPL-2.0
+- name: Hugin
+  url: https://hugin.sourceforge.io
+  branch: photos-video
+  subcategory: Photo editors
+  license: GPL-2.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  verified: false
+  note: Panorama stitcher
+  search: Hugin photo editors
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    license_link: 404
+- name: Upscayl
+  url: https://upscayl.org
+  branch: photos-video
+  subcategory: Photo editors
+  license: AGPL-3.0
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-10'
+  verified: true
+  note: Local AI image upscaler that runs on your GPU
+  search: Upscayl photo editors
+  repo: upscayl/upscayl
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 54149
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: AGPL-3.0
+- name: Pinta
+  url: https://www.pinta-project.com
+  branch: photos-video
+  subcategory: Photo editors
+  license: MIT
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-07'
+  verified: true
+  note: Simple Paint.NET-style editor
+  search: Pinta photo editors
+  repo: PintaProject/Pinta
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 4183
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: MIT
+- name: OBS Studio
+  url: https://obsproject.com
+  branch: photos-video
+  subcategory: Screen recording
+  license: GPL-2.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-11'
+  verified: true
+  note: Standard open source recorder and streaming tool
+  search: OBS Studio screen recording
+  repo: obsproject/obs-studio
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 80765
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: GPL-2.0
+- name: ScreenToGif
+  url: https://www.screentogif.com
+  branch: photos-video
+  subcategory: Screen recording
+  license: MIT
+  cost: free
+  stack:
+  - windows
+  last_commit: '2026-10-14'
+  verified: false
+  note: Record screen to GIF or video with an editor
+  search: ScreenToGif screen recording
+  repo: NickeManarin/ScreenToGif
+  problems:
+  - license says 'MIT' but gh_license is MS-PL
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 28069
+    pushed: '2026-10-14'
+    archived: false
+    gh_license: MS-PL
+- name: Cap
+  url: https://cap.so
+  branch: photos-video
+  subcategory: Screen recording
+  license: AGPL-3.0
+  cost: freemium
+  stack:
+  - windows
+  - macos
+  last_commit: '2026-12-11'
+  verified: false
+  note: Open source Loom alternative with local or cloud sharing
+  search: Cap screen recording
+  repo: CapSoftware/Cap
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 26207
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+- name: ShareX
+  url: https://getsharex.com
+  branch: photos-video
+  subcategory: Screen recording
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - windows
+  last_commit: '2026-12-01'
+  verified: true
+  note: Screenshots, screen recording and uploads on Windows
+  search: ShareX screen recording
+  repo: ShareX/ShareX
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 42077
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: GPL-3.0
+- name: Kooha
+  url: https://github.com/SeaDve/Kooha
+  branch: photos-video
+  subcategory: Screen recording
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - linux
+  last_commit: '2026-12-07'
+  verified: true
+  note: Simple Wayland screen recorder
+  search: Kooha screen recording
+  repo: SeaDve/Kooha
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3575
+    pushed: '2026-12-07'
+    archived: false
+    gh_license: GPL-3.0
+- name: SimpleScreenRecorder
+  url: https://www.maartenbaert.be/simplescreenrecorder/
+  branch: photos-video
+  subcategory: Screen recording
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - linux
+  last_commit: '2026-08-14'
+  verified: true
+  note: Linux X11 screen recorder
+  search: SimpleScreenRecorder screen recording
+  repo: MaartenBaert/ssr
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2914
+    pushed: '2026-08-14'
+    archived: false
+    gh_license: GPL-3.0
+- name: Screenity
+  url: https://screenity.io
+  branch: photos-video
+  subcategory: Screen recording
+  license: GPL-3.0-or-later
+  cost: free
+  stack:
+  - chrome
+  last_commit: '2026-11-25'
+  verified: true
+  note: Browser extension for screen recording with annotation
+  search: Screenity screen recording
+  repo: alyssaxuu/screenity
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 19054
+    pushed: '2026-11-25'
+    archived: false
+    gh_license: GPL-3.0
+- name: Gifski
+  url: https://gif.ski
+  branch: photos-video
+  subcategory: Screen recording
+  license: MIT
+  cost: free
+  stack:
+  - macos
+  last_commit: '2026-09-11'
+  verified: true
+  note: Convert video to high-quality GIFs on macOS
+  search: Gifski screen recording
+  repo: sindresorhus/Gifski
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8629
+    pushed: '2026-09-11'
+    archived: false
+    gh_license: MIT
+- name: asciinema
+  url: https://asciinema.org
+  branch: photos-video
+  subcategory: Screen recording
+  license: GPL-3.0-or-later
+  cost: free
+  install: pip install asciinema
+  stack:
+  - cli
+  last_commit: '2026-12-04'
+  verified: true
+  note: Record terminal sessions as text-based playback
+  search: asciinema screen recording
+  repo: asciinema/asciinema
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 18028
+    pushed: '2026-12-04'
+    archived: false
+    gh_license: GPL-3.0
+- name: VHS
+  url: https://github.com/charmbracelet/vhs
+  branch: photos-video
+  subcategory: Screen recording
+  license: MIT
+  cost: free
+  stack:
+  - cli
+  last_commit: '2026-12-08'
+  verified: true
+  note: Script terminal demos as GIF or video from a tape file
+  search: VHS screen recording
+  repo: charmbracelet/vhs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 21645
+    pushed: '2026-12-08'
+    archived: false
+    gh_license: MIT
+- name: Video.js
+  url: https://videojs.com
+  branch: photos-video
+  subcategory: Player libraries
+  license: Apache-2.0
+  cost: free
+  install: npm i video.js
+  stack:
+  - js
+  last_commit: '2026-12-11'
+  verified: true
+  note: Long-standing HTML5 video player with plugins
+  search: Video.js player libraries
+  repo: videojs/video.js
+  npm: video.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 40307
+    pushed: '2026-12-11'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-11'
+    npm_weekly: 2008584
+- name: Plyr
+  url: https://plyr.io
+  branch: photos-video
+  subcategory: Player libraries
+  license: MIT
+  cost: free
+  install: npm i plyr
+  stack:
+  - js
+  last_commit: '2026-12-01'
+  verified: true
+  note: Lightweight accessible player for HTML5, YouTube and Vimeo
+  search: Plyr player libraries
+  repo: sampotts/plyr
+  npm: plyr
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 29961
+    pushed: '2026-12-01'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-06'
+    npm_error: 429
+- name: hls.js
+  url: https://hlsjs.video-dev.org
+  branch: photos-video
+  subcategory: Player libraries
+  license: Apache-2.0
+  cost: free
+  install: npm i hls.js
+  stack:
+  - js
+  last_commit: '2026-12-10'
+  verified: true
+  note: HLS playback in browsers via Media Source Extensions
+  search: hls.js player libraries
+  repo: video-dev/hls.js
+  npm: hls.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 17089
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-10'
+    npm_weekly: 15856712
+- name: Shaka Player
+  url: https://github.com/shaka-project/shaka-player
+  branch: photos-video
+  subcategory: Player libraries
+  license: Apache-2.0
+  cost: free
+  install: npm i shaka-player
+  stack:
+  - js
+  last_commit: '2026-12-10'
+  verified: true
+  note: DASH and HLS player with DRM support from Google
+  search: Shaka Player player libraries
+  repo: shaka-project/shaka-player
+  npm: shaka-player
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 8295
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: Apache-2.0
+    npm_license: Apache-2.0
+    npm_modified: '2026-12-04'
+    npm_error: 429
+- name: Vidstack
+  url: https://www.vidstack.io
+  branch: photos-video
+  subcategory: Player libraries
+  license: MIT
+  cost: free
+  install: npm i vidstack
+  stack:
+  - react
+  - vue
+  - svelte
+  - web-components
+  last_commit: '2026-10-07'
+  verified: true
+  note: Player components for several frameworks
+  search: Vidstack player libraries
+  repo: vidstack/player
+  npm: vidstack
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 3732
+    pushed: '2026-10-07'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-10-06'
+    npm_weekly: 132343
+- name: dash.js
+  url: https://dashjs.org
+  branch: photos-video
+  subcategory: Player libraries
+  license: BSD-3-Clause
+  cost: free
+  install: npm i dashjs
+  stack:
+  - js
+  last_commit: '2026-12-10'
+  verified: true
+  note: Reference MPEG-DASH player
+  search: dash.js player libraries
+  repo: Dash-Industry-Forum/dash.js
+  npm: dashjs
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 5556
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-11-04'
+    npm_error: 429
+- name: Media Chrome
+  url: https://www.media-chrome.org
+  branch: photos-video
+  subcategory: Player libraries
+  license: MIT
+  cost: free
+  install: npm i media-chrome
+  stack:
+  - web-components
+  - react
+  last_commit: '2026-11-12'
+  verified: true
+  note: Custom media controls as web components
+  search: Media Chrome player libraries
+  repo: muxinc/media-chrome
+  npm: media-chrome
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 2774
+    pushed: '2026-11-12'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-12'
+    npm_error: 429
+- name: Mux Player
+  url: https://www.mux.com/player
+  branch: photos-video
+  subcategory: Player libraries
+  license: MIT
+  cost: free
+  install: npm i @mux/mux-player
+  stack:
+  - web-components
+  - react
+  last_commit: '2026-11-24'
+  verified: true
+  note: Drop-in player that works with HLS and Mux streams
+  search: Mux Player player libraries
+  repo: muxinc/elements
+  npm: '@mux/mux-player'
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 365
+    pushed: '2026-11-24'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2026-11-24'
+    npm_error: 429
+- name: lite-youtube-embed
+  url: https://github.com/paulirish/lite-youtube-embed
+  branch: photos-video
+  subcategory: Player libraries
+  license: Apache-2.0
+  cost: free
+  install: npm i lite-youtube-embed
+  stack:
+  - js
+  last_commit: '2026-11-16'
+  verified: true
+  note: Lazy YouTube embed that avoids loading the full player up front
+  search: lite-youtube-embed player libraries
+  repo: paulirish/lite-youtube-embed
+  npm: lite-youtube-embed
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 6358
+    pushed: '2026-11-16'
+    archived: false
+    gh_license: NOASSERTION
+    npm_license: Apache-2.0
+    npm_modified: '2026-11-16'
+    npm_error: 429
+- name: ReactPlayer
+  url: https://github.com/cookpete/react-player
+  branch: photos-video
+  subcategory: Player libraries
+  license: MIT
+  cost: free
+  install: npm i react-player
+  stack:
+  - react
+  last_commit: '2026-10-03'
+  verified: true
+  note: React component for many video sources
+  search: ReactPlayer player libraries
+  repo: cookpete/react-player
+  npm: react-player
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10301
+    pushed: '2026-10-03'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2025-11-13'
+    npm_error: 429
+- name: Mediabunny
+  url: https://mediabunny.dev
+  branch: photos-video
+  subcategory: Player libraries
+  license: MPL-2.0
+  cost: free
+  install: npm i mediabunny
+  stack:
+  - js
+  last_commit: '2026-12-10'
+  verified: true
+  note: Read, write and convert media files in the browser with WebCodecs
+  search: Mediabunny player libraries
+  repo: Vanilagy/mediabunny
+  npm: mediabunny
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 7637
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: MPL-2.0
+    npm_license: MPL-2.0
+    npm_modified: '2026-12-10'
+    npm_error: 429
+- name: WaveSurfer.js
+  url: https://wavesurfer.xyz
+  branch: photos-video
+  subcategory: Player libraries
+  license: BSD-3-Clause
+  cost: free
+  install: npm i wavesurfer.js
+  stack:
+  - js
+  last_commit: '2026-12-09'
+  verified: true
+  note: Audio waveform player
+  search: WaveSurfer.js player libraries
+  repo: katspaugh/wavesurfer.js
+  npm: wavesurfer.js
+  verified_by: auto
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 10496
+    pushed: '2026-12-09'
+    archived: false
+    gh_license: BSD-3-Clause
+    npm_license: BSD-3-Clause
+    npm_modified: '2026-12-09'
+    npm_weekly: 2331837
+- name: Howler.js
+  url: https://howlerjs.com
+  branch: photos-video
+  subcategory: Player libraries
+  license: MIT
+  cost: free
+  install: npm i howler
+  stack:
+  - js
+  last_commit: '2025-11-23'
+  verified: false
+  note: Web audio library for sound effects and music
+  search: Howler.js player libraries
+  repo: goldfire/howler.js
+  npm: howler
+  problems:
+  - no updates in the last year
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 25484
+    pushed: '2025-11-23'
+    archived: false
+    gh_license: MIT
+    npm_license: MIT
+    npm_modified: '2023-09-19'
+    npm_weekly: 1486493
+- name: Audacity
+  url: https://www.audacityteam.org
+  branch: photos-video
+  subcategory: Player libraries
+  license: GPL-2.0-or-later
+  cost: free
+  stack:
+  - windows
+  - macos
+  - linux
+  last_commit: '2026-12-10'
+  verified: false
+  note: Audio recorder and editor for voiceover and cleanup
+  search: Audacity player libraries
+  repo: audacity/audacity
+  problems:
+  - license has no evidence (add license_url)
+  facts:
+    checked: '2026-12-11'
+    link: 200
+    stars: 19307
+    pushed: '2026-12-10'
+    archived: false
+    gh_license: NOASSERTION
