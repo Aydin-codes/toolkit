@@ -42,7 +42,7 @@ Animation libraries, scroll, text effects, Lottie, Rive, Theatre.js.
 ## Easing and tools
 
 - [cubic-bezier.com](https://cubic-bezier.com) (search: cubic-bezier.com animation): Edit and compare cubic-bezier curves, by Lea Verou. Free. License: unspecified. **Licence unclear; check before use.** Install: `web tool`. Stack: css. *(unverified)*
-- [Easings.net](https://easings.net) (search: Easings.net animation): Cheat sheet of easing functions with CSS and code snippets. Free. License: unspecified. **Licence unclear; check before use.** Install: `web reference`. Stack: css. *(unverified)*
+- [Easings.net](https://easings.net) (search: Easings.net animation): Cheat sheet of easing functions with CSS and code snippets. Free. License: GPL-3.0. **Install only; never copy its files or code into another repo.** Install: `web reference`. Stack: css. *(unverified)*
 - [Linear easing generator](https://linear-easing-generator.netlify.app) (search: Linear easing generator animation): Generates CSS linear() easing from JS functions or SVG paths. Free. License: Apache-2.0. Install: `web tool`. Stack: css. (164 stars, last commit 2024-08) *(unverified)*
 
 ## Lottie and Rive

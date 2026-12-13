@@ -1160,7 +1160,7 @@ entries:
   url: https://matplotlib.org/
   branch: dataviz
   subcategory: Python plotting
-  license: PSF-based Matplotlib License
+  license: Matplotlib License (PSF-based)
   cost: free
   install: pip install matplotlib
   stack:
@@ -1171,7 +1171,7 @@ entries:
   pick_first: true
   search: Matplotlib Python plotting
   repo: matplotlib/matplotlib
-  license_url: https://github.com/matplotlib/matplotlib/blob/main/LICENSE/LICENSE
+  license_url: https://matplotlib.org/stable/project/license.html
   problems:
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
@@ -2713,7 +2713,7 @@ entries:
   url: https://graphviz.org/
   branch: dataviz
   subcategory: Diagrams
-  license: EPL-1.0
+  license: EPL-2.0
   cost: free
   install: download from graphviz.org
   stack:
@@ -2722,6 +2722,7 @@ entries:
   note: DOT language layout engines for graphs and trees
   search: Graphviz DOT
   repo: graphviz/graphviz
+  license_url: https://graphviz.org/license/
   problems:
   - archived on GitHub
   facts:

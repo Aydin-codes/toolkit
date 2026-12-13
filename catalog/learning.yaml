@@ -45,15 +45,13 @@ entries:
   url: https://cs50.harvard.edu/x
   branch: learning
   subcategory: Curricula and courses
-  license: varies
+  license: CC-BY-NC-SA-4.0
   cost: free
-  verified: false
+  verified: true
   note: Harvard intro to computer science, lectures and problem sets free online
   search: CS50 learning
-  license_url: https://cs50.harvard.edu/x
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://cs50.harvard.edu/x/license/
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -313,7 +311,7 @@ entries:
   search: Practical Deep Learning for Coders learning
   repo: fastai/course22
   problems:
-  - no updates for 794 days
+  - no updates for 796 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -325,17 +323,15 @@ entries:
   url: https://docs.python.org/3/tutorial
   branch: learning
   subcategory: Curricula and courses
-  license: PSF-2.0
+  license: PSF-2.0 (docs); examples also 0BSD
   cost: free
   last_commit: '2026-12-11'
-  verified: false
+  verified: true
   note: Official Python tutorial
   search: Python Tutorial (official) learning
   repo: python/cpython
-  license_url: https://docs.python.org/3/tutorial
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://docs.python.org/3/license.html
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -762,15 +758,13 @@ entries:
   url: https://codecrafters.io
   branch: learning
   subcategory: Build your own X
-  license: varies
+  license: proprietary service terms
   cost: freemium
-  verified: false
+  verified: true
   note: Guided build-your-own Redis, Git, SQLite, Docker challenges
   search: CodeCrafters learning
-  license_url: https://codecrafters.io
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://codecrafters.io/terms
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -787,7 +781,7 @@ entries:
   search: Crafting Interpreters learning
   repo: munificent/craftinginterpreters
   problems:
-  - no updates for 856 days
+  - no updates for 858 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -799,15 +793,13 @@ entries:
   url: https://www.nand2tetris.org
   branch: learning
   subcategory: Build your own X
-  license: varies
+  license: CC BY-NC-SA 3.0
   cost: free
-  verified: false
+  verified: true
   note: Build a computer from logic gates to a compiler
   search: Nand2Tetris learning
-  license_url: https://www.nand2tetris.org
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://www.nand2tetris.org/license
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -876,17 +868,15 @@ entries:
   url: https://wyag.thb.lt
   branch: learning
   subcategory: Build your own X
-  license: varies
+  license: CC BY-NC-SA 4.0 (article); GPL-3.0-or-later (program)
   cost: free
   last_commit: '2026-11-30'
-  verified: false
+  verified: true
   note: Implement git in Python
   search: Write Yourself a Git learning
   repo: thblt/write-yourself-a-git
   license_url: https://wyag.thb.lt
-  problems:
-  - license says 'varies' but gh_license is GPL-3.0
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -916,17 +906,15 @@ entries:
   url: https://github.com/ssloy/tinyrenderer
   branch: learning
   subcategory: Build your own X
-  license: varies
+  license: zlib
   cost: free
   last_commit: '2026-07-29'
-  verified: false
+  verified: true
   note: Software rasterizer in few hundred lines
   search: Tiny Renderer learning
   repo: ssloy/tinyrenderer
-  license_url: https://github.com/ssloy/tinyrenderer
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://raw.githubusercontent.com/ssloy/tinyrenderer/HEAD/LICENSE.txt
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -947,7 +935,7 @@ entries:
   search: Pintos and xv6 OS learning
   repo: mit-pdos/xv6-public
   problems:
-  - no updates for 850 days
+  - no updates for 852 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -987,7 +975,7 @@ entries:
   repo: snaptoken/kilo-src
   license_url: https://viewsourcecode.org/snaptoken/kilo
   problems:
-  - no updates for 1481 days
+  - no updates for 1483 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1009,7 +997,7 @@ entries:
   repo: JoeyDeVries/LearnOpenGL
   license_url: https://learnopengl.com
   problems:
-  - no updates for 857 days
+  - no updates for 859 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1371,7 +1359,7 @@ entries:
   url: https://github.com/nocodb/nocodb
   branch: learning
   subcategory: Real-world app repos
-  license: varies
+  license: Sustainable Use License
   cost: free
   last_commit: '2026-12-11'
   verified: false
@@ -1413,17 +1401,15 @@ entries:
   url: https://github.com/toeverything/AFFiNE
   branch: learning
   subcategory: Real-world app repos
-  license: varies
+  license: MIT (except packages/backend and packages/common/native under separate licence)
   cost: free
   last_commit: '2026-12-10'
-  verified: false
+  verified: true
   note: Local-first workspace with docs and whiteboard
   search: AFFiNE learning
   repo: toeverything/AFFiNE
-  license_url: https://github.com/toeverything/AFFiNE
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/toeverything/AFFiNE/blob/HEAD/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1573,17 +1559,15 @@ entries:
   url: https://github.com/tldraw/tldraw
   branch: learning
   subcategory: Real-world app repos
-  license: varies
+  license: tldraw license (custom; production use needs trial or commercial licence)
   cost: free
   last_commit: '2026-12-10'
-  verified: false
+  verified: true
   note: Canvas whiteboard SDK in React
   search: Tldraw learning
   repo: tldraw/tldraw
-  license_url: https://github.com/tldraw/tldraw
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/tldraw/tldraw/blob/main/LICENSE.md
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1907,11 +1891,12 @@ entries:
   license: MIT
   cost: free
   last_commit: '2025-12-11'
-  verified: true
+  verified: false
   note: Official SaaS starter with Stripe and auth
   search: Next.js SaaS Starter learning
   repo: nextjs/saas-starter
-  verified_by: auto
+  problems:
+  - no updates in the last year
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2470,17 +2455,15 @@ entries:
   url: https://github.com/hesreallyhim/awesome-claude-code
   branch: learning
   subcategory: Awesome lists as indexes
-  license: varies
+  license: CC-BY-NC-ND-4.0
   cost: free
   last_commit: '2026-12-11'
-  verified: false
+  verified: true
   note: Claude Code commands, skills and tools index
   search: awesome-claude-code learning
   repo: hesreallyhim/awesome-claude-code
-  license_url: https://github.com/hesreallyhim/awesome-claude-code
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/main/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2664,7 +2647,7 @@ entries:
   url: https://github.com/nicolesaidy/awesome-web-design
   branch: learning
   subcategory: Awesome lists as indexes
-  license: varies
+  license: CC0-1.0
   cost: free
   last_commit: '2023-10-19'
   verified: false
@@ -2673,7 +2656,7 @@ entries:
   repo: nicolesaidy/awesome-web-design
   license_url: https://github.com/nicolesaidy/awesome-web-design
   problems:
-  - no updates for 1149 days
+  - no updates for 1151 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2800,15 +2783,13 @@ entries:
   url: https://refactoring.guru
   branch: learning
   subcategory: System design and architecture
-  license: varies
+  license: proprietary; Content Usage Policy
   cost: freemium
-  verified: false
+  verified: true
   note: Design patterns and refactoring explained
   search: Refactoring Guru learning
-  license_url: https://refactoring.guru
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://refactoring.guru/content-usage-policy
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2885,7 +2866,7 @@ entries:
   search: Big-O Cheat Sheet learning
   repo: ericdrowell/bigocheatsheet
   problems:
-  - no updates for 823 days
+  - no updates for 825 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2897,7 +2878,7 @@ entries:
   url: https://visualgo.net
   branch: learning
   subcategory: System design and architecture
-  license: varies
+  license: free to use, no forks or variants, own terms
   cost: free
   verified: false
   note: Animated data structure and algorithm visualisations
@@ -2905,7 +2886,6 @@ entries:
   license_url: https://visualgo.net
   problems:
   - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3012,7 +2992,7 @@ entries:
   url: https://iquilezles.org/articles
   branch: learning
   subcategory: Creative coding learning
-  license: varies
+  license: MIT for code snippets; shader art protected
   cost: free
   verified: false
   note: Shader and SDF technique articles
@@ -3020,7 +3000,6 @@ entries:
   license_url: https://iquilezles.org/articles
   problems:
   - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3128,14 +3107,13 @@ entries:
   url: https://webaim.org
   branch: learning
   subcategory: Accessibility and UX learning
-  license: varies
+  license: Copyright WebAIM; reproduction allowed only at no cost with credit and link
   cost: free
   verified: false
   note: Accessibility articles and tools
   search: WebAIM learning
-  license_url: https://webaim.org
+  license_url: https://webaim.org/copyright
   problems:
-  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -3182,7 +3160,7 @@ entries:
   url: https://www.nngroup.com/articles
   branch: learning
   subcategory: Accessibility and UX learning
-  license: varies
+  license: All Rights Reserved
   cost: free
   verified: false
   note: UX research articles

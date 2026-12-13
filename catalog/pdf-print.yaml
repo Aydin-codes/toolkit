@@ -1476,7 +1476,7 @@ entries:
   repo: SheetJS/sheetjs
   npm: xlsx
   problems:
-  - no updates for 967 days
+  - no updates for 969 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1524,7 +1524,7 @@ entries:
   search: python-pptx Office documents
   repo: scanny/python-pptx
   problems:
-  - no updates for 856 days
+  - no updates for 858 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1660,7 +1660,7 @@ entries:
   repo: soldair/node-qrcode
   npm: qrcode
   problems:
-  - no updates for 840 days
+  - no updates for 842 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1899,16 +1899,15 @@ entries:
   url: https://github.com/typst/templates
   branch: pdf-print
   subcategory: Templates
-  license: not stated on the repo page; check LICENSE
+  license: MIT-0
   cost: free
   last_commit: '2026-03-20'
-  verified: false
+  verified: true
   note: you want small reference templates from the Typst team to learn from or adapt
   search: typst templates repository
   repo: typst/templates
-  problems:
-  - license says 'not stated on the repo page; check LICENSE' but gh_license is MIT-0
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/typst/templates/blob/HEAD/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-10'
     link: 200

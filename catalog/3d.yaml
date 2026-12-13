@@ -739,7 +739,7 @@ entries:
   url: https://science.nasa.gov/3d-resources/
   branch: 3d
   subcategory: 3D models
-  license: NASA media usage guidelines
+  license: generally not subject to copyright in the US; NASA media usage guidelines (logos not public domain)
   cost: free
   verified: false
   note: NASA spacecraft, planet and asteroid models in glTF and OBJ
@@ -747,7 +747,6 @@ entries:
   license_url: https://www.nasa.gov/nasa-brand-center/images-and-media/
   problems:
   - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -772,7 +771,7 @@ entries:
   url: https://www.fab.com
   branch: 3d
   subcategory: 3D models
-  license: Fab Standard License (per listing)
+  license: Fab Standard License
   cost: freemium
   verified: false
   note: Epic marketplace for 3D assets, many free; usable in Unreal, Unity, Blender
@@ -924,14 +923,13 @@ entries:
   url: https://sketchfab.com/developers/viewer
   branch: 3d
   subcategory: 3D models
-  license: Sketchfab terms
+  license: Sketchfab Terms of Use (proprietary)
   cost: free
-  verified: false
+  verified: true
   note: Embeddable 3D viewer API for hosted models
   search: Sketchfab Viewer API
   license_url: https://sketchfab.com/terms
-  problems:
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -996,14 +994,14 @@ entries:
   url: https://www.poliigon.com
   branch: 3d
   subcategory: Textures and HDRIs
-  license: Poliigon licence
+  license: Poliigon licence (Free/Commercial/Enterprise tiers)
   cost: freemium
   verified: false
   note: Textures, models and HDRIs with a free weekly allowance
   search: Poliigon
+  license_url: https://www.poliigon.com/terms
   problems:
   - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1012,14 +1010,13 @@ entries:
   url: https://www.textures.com
   branch: 3d
   subcategory: Textures and HDRIs
-  license: Textures.com licence
+  license: 'Textures.com Terms: licensed for personal and commercial use, no resale, no AI training'
   cost: freemium
-  verified: false
+  verified: true
   note: Large texture library with daily free credits
   search: Textures.com
   license_url: https://www.textures.com/terms-of-use
-  problems:
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1049,15 +1046,14 @@ entries:
   url: https://matheowis.github.io/HDRI-to-CubeMap/
   branch: 3d
   subcategory: Textures and HDRIs
-  license: Not stated
+  license: MIT
   cost: free
   verified: false
   note: Convert equirectangular HDRIs to cube map faces in the browser
   search: HDRI-to-CubeMap matheowis
-  license_url: https://matheowis.github.io/HDRI-to-CubeMap/
+  license_url: https://github.com/matheowis/HDRI-to-CubeMap
   problems:
   - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1079,7 +1075,7 @@ entries:
   repo: pmndrs/gltfjsx
   npm: gltfjsx
   problems:
-  - no updates for 767 days
+  - no updates for 769 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1212,7 +1208,7 @@ entries:
   npm: '@theatre/r3f'
   license_url: https://github.com/theatre-js/theatre/blob/main/LICENSE
   problems:
-  - no updates for 849 days
+  - no updates for 851 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1466,7 +1462,7 @@ entries:
   repo: pmndrs/cannon-es
   npm: cannon-es
   problems:
-  - no updates for 1070 days
+  - no updates for 1072 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1493,7 +1489,7 @@ entries:
   repo: pmndrs/use-cannon
   npm: '@react-three/cannon'
   problems:
-  - no updates for 1020 days
+  - no updates for 1022 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1519,7 +1515,7 @@ entries:
   repo: lo-th/Oimo.js
   npm: oimo
   problems:
-  - no updates for 1982 days
+  - no updates for 1984 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1534,19 +1530,17 @@ entries:
   url: https://doc.babylonjs.com/features/featuresDeepDive/physics/havokPlugin
   branch: 3d
   subcategory: Physics
-  license: Havok web licence (free)
+  license: MIT
   cost: free
   install: npm i @babylonjs/havok
   stack:
   - babylon
-  verified: false
+  verified: true
   note: Havok WASM physics plugin for Babylon.js
   search: Havok for Babylon.js
   npm: '@babylonjs/havok'
-  license_url: https://www.havok.com/
-  problems:
-  - license says 'Havok web licence (free)' but npm_license is MIT
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://doc.babylonjs.com/features/featuresDeepDive/physics/havokPlugin
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1645,16 +1639,16 @@ entries:
   url: https://flaxengine.com
   branch: 3d
   subcategory: Engines
-  license: Flax licence (free below revenue threshold)
+  license: Flax EULA; free for non-commercial/educational use, 4% royalty on earnings above $250,000 per quarter
   cost: freemium
   stack:
   - csharp
   verified: false
   note: C# and C++ 3D engine
   search: Flax Engine
+  license_url: https://flaxengine.com/licensing/
   problems:
   - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2166,15 +2160,14 @@ entries:
   url: https://cascadeur.com
   branch: 3d
   subcategory: Motion capture and animation
-  license: Cascadeur free licence
+  license: Cascadeur EULA; Free licence type is non-commercial use only
   cost: freemium
   verified: false
   note: Physics-aware keyframe animation tool
   search: Cascadeur
-  license_url: https://cascadeur.com/plans
+  license_url: https://cascadeur.com
   problems:
   - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2215,14 +2208,13 @@ entries:
   url: https://www.deepmotion.com
   branch: 3d
   subcategory: Motion capture and animation
-  license: Service terms
+  license: proprietary service terms
   cost: freemium
-  verified: false
+  verified: true
   note: AI video to 3D animation with a free tier
   search: DeepMotion Animate 3D
-  license_url: https://www.deepmotion.com/terms
-  problems:
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://www.deepmotion.com/terms-of-use
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2290,14 +2282,14 @@ entries:
   url: https://www.meshy.ai
   branch: 3d
   subcategory: AI 3D generators and scanning
-  license: Service terms
+  license: proprietary service terms; free-plan outputs under CC BY 4.0 (Meshy owns), paid users own outputs
   cost: freemium
   verified: false
   note: Text and image to 3D with free credits
   search: Meshy
+  license_url: https://www.meshy.ai/terms-of-use
   problems:
   - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2341,13 +2333,14 @@ entries:
   url: https://github.com/Tencent-Hunyuan/Hunyuan3D-2
   branch: 3d
   subcategory: AI 3D generators and scanning
-  license: Tencent Hunyuan community licence
+  license: Tencent Hunyuan 3D 2.0 Community License Agreement
   cost: free
   last_commit: '2025-10-28'
   verified: false
   note: Open image-to-3D generation model
   search: Hunyuan3D-2
   repo: Tencent-Hunyuan/Hunyuan3D-2
+  license_url: https://github.com/Tencent-Hunyuan/Hunyuan3D-2/blob/main/LICENSE
   problems:
   - license has no evidence (add license_url)
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -2382,14 +2375,14 @@ entries:
   url: https://www.kiriengine.app
   branch: 3d
   subcategory: AI 3D generators and scanning
-  license: Service terms
+  license: proprietary service terms
   cost: freemium
   verified: false
   note: Photogrammetry scanning from phone
   search: Kiri Engine
+  license_url: https://www.kiriengine.app/user-agreement
   problems:
   - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2398,14 +2391,14 @@ entries:
   url: https://poly.cam
   branch: 3d
   subcategory: AI 3D generators and scanning
-  license: Service terms
+  license: proprietary service, own terms
   cost: freemium
   verified: false
   note: Phone LiDAR and photo 3D scanning
   search: Polycam
+  license_url: https://poly.cam/legal/terms-of-service
   problems:
   - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2474,14 +2467,14 @@ entries:
   url: https://www.onshape.com
   branch: 3d
   subcategory: CAD and web viewers
-  license: Service terms (free plan is public documents)
+  license: proprietary service terms; free plan documents are public with a broad royalty-free licence to anyone
   cost: freemium
   verified: false
   note: Browser CAD with free public-document plan
   search: Onshape
+  license_url: https://www.onshape.com/en/legal/terms-of-use
   problems:
   - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2499,7 +2492,7 @@ entries:
   repo: donalffons/opencascade.js
   npm: opencascade.js
   problems:
-  - no updates for 1214 days
+  - no updates for 1216 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2629,16 +2622,15 @@ entries:
   url: https://github.com/ellisonleao/magictools
   branch: 3d
   subcategory: Learning and lists
-  license: Unspecified
+  license: MIT
   cost: free
   last_commit: '2026-12-09'
-  verified: false
+  verified: true
   note: Game dev resource list
   search: magictools
   repo: ellisonleao/magictools
-  problems:
-  - license says 'Unspecified' but gh_license is MIT
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/ellisonleao/magictools
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200

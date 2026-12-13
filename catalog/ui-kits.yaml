@@ -638,17 +638,16 @@ entries:
   url: https://coss.com/ui
   branch: ui-kits
   subcategory: Base kits
-  license: free and open source (check repo license)
+  license: MIT
   cost: free
   install: npx shadcn@latest add @coss/<component>
   last_commit: '2026-12-04'
-  verified: false
+  verified: true
   note: you want shadcn-style Tailwind components built on Base UI instead of Radix License file not read yet.
   search: coss ui Cal.com Base UI Tailwind
   repo: cosscom/ui
-  problems:
-  - license says 'free and open source (check repo license)' but gh_license is MIT
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/cosscom/ui
+  verified_by: auto
   facts:
     checked: '2026-12-10'
     link: 200
@@ -660,17 +659,16 @@ entries:
   url: https://ui.watermelon.sh
   branch: ui-kits
   subcategory: Animated kits
-  license: free, open source (license not confirmed)
+  license: MIT
   cost: free
   install: npx shadcn@latest add @watermelon/<component>
   last_commit: '2026-12-10'
-  verified: false
+  verified: true
   note: you want animated app components, blocks and dashboards for shadcn/ui Site links a copyright and attribution policy; read the repo license before copying.
   search: Watermelon UI animated components
   repo: WatermelonCorp/watermelon-platform
-  problems:
-  - license says 'free, open source (license not confirmed)' but gh_license is MIT
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/WatermelonCorp/watermelon-platform
+  verified_by: auto
   facts:
     checked: '2026-12-10'
     link: 200
@@ -944,7 +942,7 @@ entries:
   repo: Semantic-Org/Semantic-UI-React
   npm: semantic-ui-react
   problems:
-  - no updates for 749 days
+  - no updates for 751 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1715,7 +1713,7 @@ entries:
   url: https://merakiui.com
   branch: ui-kits
   subcategory: Base kits
-  license: unknown
+  license: MIT
   cost: free
   install: copy from site
   stack:
@@ -1724,10 +1722,9 @@ entries:
   verified: false
   note: Free Tailwind components as copy-paste HTML; licence not checked
   search: Meraki UI base kits
-  license_url: https://merakiui.com
+  license_url: https://github.com/merakiuilabs/merakiui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1736,7 +1733,7 @@ entries:
   url: https://hyperui.dev
   branch: ui-kits
   subcategory: Base kits
-  license: unknown
+  license: MIT
   cost: free
   install: copy from site
   stack:
@@ -1747,8 +1744,7 @@ entries:
   search: HyperUI base kits
   license_url: https://hyperui.dev
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1777,7 +1773,7 @@ entries:
   url: https://devdojo.com/pines
   branch: ui-kits
   subcategory: Base kits
-  license: unknown
+  license: MIT
   cost: free
   install: copy from site
   stack:
@@ -1788,8 +1784,7 @@ entries:
   search: Pines UI base kits
   license_url: https://devdojo.com/pines
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1819,7 +1814,7 @@ entries:
   url: https://www.franken-ui.dev/
   branch: ui-kits
   subcategory: Base kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -1828,10 +1823,9 @@ entries:
   verified: false
   note: Framework-agnostic shadcn-style components; licence not checked
   search: Franken UI base kits
-  license_url: https://www.franken-ui.dev/
+  license_url: https://github.com/franken-ui/ui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1890,7 +1884,7 @@ entries:
   url: https://astryx.atmeta.com
   branch: ui-kits
   subcategory: Base kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -1898,10 +1892,9 @@ entries:
   verified: false
   note: Meta's accessible design system in the shadcn directory; licence not checked
   search: Astryx base kits
-  license_url: https://astryx.atmeta.com
+  license_url: https://github.com/meta/astryx
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2075,7 +2068,7 @@ entries:
   search: AgnosUI headless primitives
   npm: '@agnos-ui/react'
   problems:
-  - no updates for 1011 days
+  - no updates for 1013 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2086,7 +2079,7 @@ entries:
   url: https://ui.human-kit.com
   branch: ui-kits
   subcategory: Headless primitives
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2096,8 +2089,7 @@ entries:
   search: human-kit headless primitives
   license_url: https://ui.human-kit.com
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2588,7 +2580,7 @@ entries:
   url: https://animation-svelte.vercel.app
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2596,10 +2588,9 @@ entries:
   verified: false
   note: Animated Svelte components listed in awesome-svelte; licence not checked
   search: Svelte Animations animated kits
-  license_url: https://animation-svelte.vercel.app
+  license_url: https://github.com/SikandarJODD/svelte-animations
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2631,7 +2622,7 @@ entries:
   url: https://www.8bitcn.com
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: npx shadcn add @8bitcn/...
   stack:
@@ -2640,10 +2631,9 @@ entries:
   verified: false
   note: Retro 8-bit shadcn components; licence not checked
   search: 8bitcn animated kits
-  license_url: https://www.8bitcn.com
+  license_url: https://github.com/theorcdev/8bitcn-ui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2652,7 +2642,7 @@ entries:
   url: https://github.com/itsjavi/glasscn-ui
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -2725,7 +2715,7 @@ entries:
   url: https://cloverui.xyz
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2734,10 +2724,9 @@ entries:
   verified: false
   note: Components built with Motion and Tailwind; licence not checked
   search: Clover UI animated kits
-  license_url: https://cloverui.xyz
+  license_url: https://github.com/purposewalks9/cloverui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2746,7 +2735,7 @@ entries:
   url: https://chewypixel.io/components
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2756,8 +2745,7 @@ entries:
   search: Chewy Pixel animated kits
   license_url: https://chewypixel.io/components
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2786,7 +2774,7 @@ entries:
   url: https://bevel-ui.vercel.app
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2796,8 +2784,7 @@ entries:
   search: Bevel animated kits
   license_url: https://bevel-ui.vercel.app
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2826,7 +2813,7 @@ entries:
   url: https://glitchcn-ui.vercel.app/
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2835,10 +2822,9 @@ entries:
   verified: false
   note: Terminal-styled cyberpunk components for Next.js; licence not checked
   search: Glitchcn UI animated kits
-  license_url: https://glitchcn-ui.vercel.app/
+  license_url: https://github.com/woustachemax/glitchcn-ui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2887,7 +2873,7 @@ entries:
   url: https://avaraui.com
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2897,8 +2883,7 @@ entries:
   search: Avara UI animated kits
   license_url: https://avaraui.com
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2907,7 +2892,7 @@ entries:
   url: https://cloudlet.dev/toaster
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2917,8 +2902,7 @@ entries:
   search: Cloudlet Toaster animated kits
   license_url: https://cloudlet.dev/toaster
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2927,7 +2911,7 @@ entries:
   url: https://1st-pouf.worksonmy.dev
   branch: ui-kits
   subcategory: Animated kits
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -2936,10 +2920,9 @@ entries:
   verified: false
   note: Pastel claymorphism components on Tailwind v4 and Radix; licence not checked
   search: 1st-pouf animated kits
-  license_url: https://1st-pouf.worksonmy.dev
+  license_url: https://github.com/moji2002/1st-pouf
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2968,7 +2951,7 @@ entries:
   url: https://blocks.mvp-subha.me
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: BSD-3-Clause
   cost: free
   install: see site
   stack:
@@ -2977,10 +2960,9 @@ entries:
   verified: false
   note: Responsive copy-paste section components
   search: MVPBlocks blocks and sections
-  license_url: https://blocks.mvp-subha.me
+  license_url: https://github.com/subhadeeproy3902/mvpblocks
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2989,7 +2971,7 @@ entries:
   url: https://blocks.cnippet.dev/
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: MIT (core)
   cost: free
   install: see site
   stack:
@@ -3000,8 +2982,7 @@ entries:
   search: Cnippet Blocks blocks and sections
   license_url: https://blocks.cnippet.dev/
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3010,7 +2991,7 @@ entries:
   url: https://calmui.dev
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -3020,8 +3001,7 @@ entries:
   search: Calm UI blocks and sections
   license_url: https://calmui.dev
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3030,7 +3010,7 @@ entries:
   url: https://7ovr.com
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: MIT-0 (free library); separate Pro License
   cost: free
   install: see site
   stack:
@@ -3040,8 +3020,7 @@ entries:
   search: 7ovr blocks and sections
   license_url: https://7ovr.com
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3050,7 +3029,7 @@ entries:
   url: https://ui.beste.co
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: MIT for free blocks, commercial licence for Pro
   cost: free
   install: see site
   stack:
@@ -3059,10 +3038,9 @@ entries:
   verified: false
   note: Section blocks in the shadcn registry index; licence not checked
   search: Beste UI blocks and sections
-  license_url: https://ui.beste.co
+  license_url: https://beste.dev/
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3071,7 +3049,7 @@ entries:
   url: https://github.com/stackzero-labs/ui
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -3084,8 +3062,6 @@ entries:
   repo: stackzero-labs/ui
   license_url: https://github.com/stackzero-labs/ui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -3120,21 +3096,19 @@ entries:
   url: https://github.com/untitleduico/react
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: MIT
   cost: freemium
   install: see repo
   stack:
   - react
   - tailwind
   last_commit: '2026-12-04'
-  verified: false
+  verified: true
   note: Free React components; larger set is paid, check licence
   search: Untitled UI React blocks and sections
   repo: untitleduico/react
-  license_url: https://github.com/untitleduico/react
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/untitleduico/react/blob/main/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3173,7 +3147,7 @@ entries:
   url: https://github.com/redpangilinan/credenza
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -3185,8 +3159,6 @@ entries:
   repo: redpangilinan/credenza
   license_url: https://github.com/redpangilinan/credenza
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -3200,20 +3172,18 @@ entries:
   url: https://github.com/jiaweing/DropDrawer
   branch: ui-kits
   subcategory: Blocks and sections
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2026-11-17'
-  verified: false
+  verified: true
   note: Dropdown on desktop that becomes a drawer on mobile
   search: Drop Drawer blocks and sections
   repo: jiaweing/DropDrawer
   license_url: https://github.com/jiaweing/DropDrawer
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3226,20 +3196,18 @@ entries:
   url: https://github.com/birobirobiro/awesome-shadcn-ui
   branch: ui-kits
   subcategory: Component registries and directories
-  license: unknown
+  license: MIT
   cost: free
   install: browse list
   stack:
   - react
   last_commit: '2026-12-10'
-  verified: false
+  verified: true
   note: Curated list of shadcn/ui extensions, ports, templates and tools
   search: awesome-shadcn-ui component registries and directories
   repo: birobirobiro/awesome-shadcn-ui
   license_url: https://github.com/birobirobiro/awesome-shadcn-ui
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3297,18 +3265,16 @@ entries:
   url: https://ai-sdk.dev/elements
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: Apache-2.0
   cost: free
   install: npx shadcn add @ai-elements/...
   stack:
   - react
-  verified: false
+  verified: true
   note: Conversation and message components for AI apps from the AI SDK team
   search: AI Elements shadcn registries
-  license_url: https://ai-sdk.dev/elements
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://raw.githubusercontent.com/vercel/ai-elements/HEAD/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3343,7 +3309,7 @@ entries:
   url: https://livekit.io/ui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: Apache-2.0
   cost: free
   install: npx shadcn add @agents-ui/...
   stack:
@@ -3351,10 +3317,9 @@ entries:
   verified: false
   note: Components for voice agent interfaces; licence not checked
   search: LiveKit Agents UI shadcn registries
-  license_url: https://livekit.io/ui
+  license_url: https://github.com/livekit/components-js
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3363,20 +3328,18 @@ entries:
   url: https://github.com/ouestlabs/audio-ui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: npx shadcn add @audio-ui/...
   stack:
   - react
   last_commit: '2026-12-11'
-  verified: false
+  verified: true
   note: 'Accessible audio controls: knobs, faders, meters'
   search: Audio UI shadcn registries
   repo: ouestlabs/audio-ui
   license_url: https://github.com/ouestlabs/audio-ui
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3409,21 +3372,19 @@ entries:
   url: https://github.com/vantezzen/auto-form
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   - zod
   last_commit: '2026-11-24'
-  verified: false
+  verified: true
   note: Generates a shadcn form from a Zod schema
   search: Auto Form shadcn registries
   repo: vantezzen/auto-form
-  license_url: https://github.com/vantezzen/auto-form
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/vantezzen/auto-form/blob/main/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3436,20 +3397,18 @@ entries:
   url: https://github.com/sadmann7/diceui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2026-12-11'
-  verified: false
+  verified: true
   note: Accessible copy-paste components
   search: Dice UI shadcn registries
   repo: sadmann7/diceui
   license_url: https://github.com/sadmann7/diceui
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3462,20 +3421,18 @@ entries:
   url: https://github.com/Aslam97/shadcn-minimal-tiptap
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2026-03-30'
-  verified: false
+  verified: true
   note: Minimal Tiptap WYSIWYG editor styled for shadcn
   search: Minimal Tiptap shadcn registries
   repo: Aslam97/shadcn-minimal-tiptap
   license_url: https://github.com/Aslam97/shadcn-minimal-tiptap
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3488,20 +3445,18 @@ entries:
   url: https://github.com/JaleelB/emblor
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2026-11-12'
-  verified: false
+  verified: true
   note: Accessible tag input for shadcn/ui
   search: Emblor shadcn registries
   repo: JaleelB/emblor
   license_url: https://github.com/JaleelB/emblor
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3514,20 +3469,18 @@ entries:
   url: https://github.com/sadmann7/file-uploader
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2025-12-14'
-  verified: false
+  verified: true
   note: File uploader built on react-dropzone
   search: File Uploader (sadmann7) shadcn registries
   repo: sadmann7/file-uploader
   license_url: https://github.com/sadmann7/file-uploader
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3560,20 +3513,18 @@ entries:
   url: https://github.com/vmnog/calendarcn
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2026-11-30'
-  verified: false
+  verified: true
   note: Notion Calendar style calendar with week view
   search: calendarcn shadcn registries
   repo: vmnog/calendarcn
   license_url: https://github.com/vmnog/calendarcn
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3586,7 +3537,7 @@ entries:
   url: https://github.com/SSShooter/mindmapcn
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -3598,8 +3549,6 @@ entries:
   repo: SSShooter/mindmapcn
   license_url: https://github.com/SSShooter/mindmapcn
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
@@ -3633,7 +3582,7 @@ entries:
   url: https://usechartory.com
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT (free charts); paid tiers separate licence
   cost: free
   install: npx shadcn add @chartory/...
   stack:
@@ -3643,8 +3592,7 @@ entries:
   search: Chartory shadcn registries
   license_url: https://usechartory.com
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3653,7 +3601,7 @@ entries:
   url: https://chartslibraryui.com
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT (free charts); Pro under Pro license
   cost: free
   install: npx shadcn add @chartslibraryui/...
   stack:
@@ -3663,8 +3611,7 @@ entries:
   search: Charts Library UI shadcn registries
   license_url: https://chartslibraryui.com
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3673,7 +3620,7 @@ entries:
   url: https://www.cupertino-ui.com
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT (Free plan); paid plans separate
   cost: free
   install: npx shadcn add @cupertinoui/...
   stack:
@@ -3683,8 +3630,7 @@ entries:
   search: Cupertino UI shadcn registries
   license_url: https://www.cupertino-ui.com
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3693,7 +3639,7 @@ entries:
   url: https://basecn.dev
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: npx shadcn add @basecn/...
   stack:
@@ -3701,10 +3647,9 @@ entries:
   verified: false
   note: shadcn-style components on Base UI
   search: basecn shadcn registries
-  license_url: https://basecn.dev
+  license_url: https://github.com/akash3444/basecn
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3753,7 +3698,7 @@ entries:
   url: https://ajibadedapo.github.io/agentfaces/
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: npx shadcn add @agentfaces/...
   stack:
@@ -3761,10 +3706,9 @@ entries:
   verified: false
   note: Animated agent faces with voice lip sync
   search: Agent Faces shadcn registries
-  license_url: https://ajibadedapo.github.io/agentfaces/
+  license_url: https://github.com/ajibadedapo/agentfaces
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3773,7 +3717,7 @@ entries:
   url: https://copybook.dev/docs/components
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: npx shadcn add @copybook/...
   stack:
@@ -3781,10 +3725,9 @@ entries:
   verified: false
   note: Components for code snippets, commands and agent prompts
   search: Copybook shadcn registries
-  license_url: https://copybook.dev/docs/components
+  license_url: https://github.com/neon-solutions/copybook
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3813,7 +3756,7 @@ entries:
   url: https://kumo-ui.com/
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -3821,10 +3764,9 @@ entries:
   verified: false
   note: Cloudflare's component library; licence not checked
   search: Cloudflare Kumo shadcn registries
-  license_url: https://kumo-ui.com/
+  license_url: https://github.com/cloudflare/kumo
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3833,7 +3775,7 @@ entries:
   url: https://better-auth-ui.com
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -3843,8 +3785,7 @@ entries:
   search: Better Auth UI shadcn registries
   license_url: https://better-auth-ui.com
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3873,7 +3814,7 @@ entries:
   url: https://c15t.com
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: Apache-2.0
   cost: free
   install: see site
   stack:
@@ -3881,10 +3822,9 @@ entries:
   verified: false
   note: Cookie banners and consent preferences components; licence not checked
   search: c15t shadcn registries
-  license_url: https://c15t.com
+  license_url: https://github.com/c15t/c15t
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3893,7 +3833,7 @@ entries:
   url: https://form.buildnbuzz.com
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -3901,10 +3841,9 @@ entries:
   verified: false
   note: Form components in the shadcn directory
   search: BuzzForm shadcn registries
-  license_url: https://form.buildnbuzz.com
+  license_url: https://github.com/buildnbuzz/buzzform
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3933,7 +3872,7 @@ entries:
   url: https://sitesearch.algolia.com
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: freemium
   install: see site
   stack:
@@ -3941,10 +3880,9 @@ entries:
   verified: false
   note: Site search components needing an Algolia account
   search: Algolia Site Search shadcn registries
-  license_url: https://sitesearch.algolia.com
+  license_url: https://github.com/algolia/sitesearch
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3953,7 +3891,7 @@ entries:
   url: https://ui.cuelark.com
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see site
   stack:
@@ -3963,8 +3901,7 @@ entries:
   search: Cuelark UI shadcn registries
   license_url: https://ui.cuelark.com
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3973,7 +3910,7 @@ entries:
   url: https://billingsdk.com/
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: GPL-3.0
   cost: free
   install: see site
   stack:
@@ -3981,10 +3918,9 @@ entries:
   verified: false
   note: Billing and subscription management components
   search: BillingSDK shadcn registries
-  license_url: https://billingsdk.com/
+  license_url: https://github.com/dodopayments/billingsdk
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3993,7 +3929,7 @@ entries:
   url: https://github.com/nyxb-ui/ui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4018,20 +3954,18 @@ entries:
   url: https://github.com/Johuniq/jolyui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2026-10-07'
-  verified: false
+  verified: true
   note: Accessible components with Tailwind and Motion
   search: Jolyui shadcn registries
   repo: Johuniq/jolyui
   license_url: https://github.com/Johuniq/jolyui
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -4044,20 +3978,18 @@ entries:
   url: https://github.com/Ali-Hussein-dev/indie-ui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2026-01-07'
-  verified: false
+  verified: true
   note: UI components with variants
   search: Indie UI shadcn registries
   repo: Ali-Hussein-dev/indie-ui
   license_url: https://github.com/Ali-Hussein-dev/indie-ui
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -4070,7 +4002,7 @@ entries:
   url: https://github.com/creatorem/ui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4080,10 +4012,8 @@ entries:
   note: Extra components such as tour, stepper and QR code
   search: Creatorem UI shadcn registries
   repo: creatorem/ui
-  license_url: https://github.com/creatorem/ui
+  license_url: https://github.com/creatorem/ui/blob/main/LICENSE
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
@@ -4097,7 +4027,7 @@ entries:
   url: https://github.com/ganonym741/ergon-shadcn-ui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4109,8 +4039,6 @@ entries:
   repo: ganonym741/ergon-shadcn-ui
   license_url: https://github.com/ganonym741/ergon-shadcn-ui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
@@ -4124,7 +4052,7 @@ entries:
   url: https://github.com/ravijoon/agentdeck-ui
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4136,8 +4064,6 @@ entries:
   repo: ravijoon/agentdeck-ui
   license_url: https://github.com/ravijoon/agentdeck-ui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
@@ -4151,7 +4077,7 @@ entries:
   url: https://github.com/lirena00/blobz
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4163,8 +4089,6 @@ entries:
   repo: lirena00/blobz
   license_url: https://github.com/lirena00/blobz
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
@@ -4178,20 +4102,18 @@ entries:
   url: https://github.com/shadcn-labs/framecn
   branch: ui-kits
   subcategory: shadcn registries
-  license: unknown
+  license: MIT (some files Apache-2.0)
   cost: free
   install: see repo
   stack:
   - react
   last_commit: '2026-11-28'
-  verified: false
+  verified: true
   note: Customisable video components for React
   search: Framecn shadcn registries
   repo: shadcn-labs/framecn
   license_url: https://github.com/shadcn-labs/framecn
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -4325,20 +4247,18 @@ entries:
   url: https://github.com/epicmaxco/vuestic-admin
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - vue
   last_commit: '2026-02-26'
-  verified: false
+  verified: true
   note: Free Vue 3 admin dashboard template
   search: Vuestic Admin admin and dashboard templates
   repo: epicmaxco/vuestic-admin
   license_url: https://github.com/epicmaxco/vuestic-admin
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -4351,7 +4271,7 @@ entries:
   url: https://github.com/justboil/admin-one-react-tailwind
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4364,8 +4284,6 @@ entries:
   repo: justboil/admin-one-react-tailwind
   license_url: https://github.com/justboil/admin-one-react-tailwind
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -4379,7 +4297,7 @@ entries:
   url: https://github.com/justboil/admin-one-vue-tailwind
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4392,8 +4310,6 @@ entries:
   repo: justboil/admin-one-vue-tailwind
   license_url: https://github.com/justboil/admin-one-vue-tailwind
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -4407,7 +4323,7 @@ entries:
   url: https://github.com/themesberg/flowbite-admin-dashboard
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4419,8 +4335,6 @@ entries:
   repo: themesberg/flowbite-admin-dashboard
   license_url: https://github.com/themesberg/flowbite-admin-dashboard
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -4434,7 +4348,7 @@ entries:
   url: https://github.com/themeselection/materio-vuetify-vuejs-admin-template-free
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4444,10 +4358,8 @@ entries:
   note: Free Vuetify admin template; paid Pro exists
   search: Materio Vuetify Admin (free) admin and dashboard templates
   repo: themeselection/materio-vuetify-vuejs-admin-template-free
-  license_url: https://github.com/themeselection/materio-vuetify-vuejs-admin-template-free
+  license_url: https://github.com/themeselection/materio-vuetify-vuejs-admin-template-free/blob/main/LICENSE
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -4461,7 +4373,7 @@ entries:
   url: https://github.com/cruip/vuejs-admin-dashboard-template
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: GPL (v3 per README summary)
   cost: free
   install: see repo
   stack:
@@ -4474,8 +4386,7 @@ entries:
   repo: cruip/vuejs-admin-dashboard-template
   license_url: https://github.com/cruip/vuejs-admin-dashboard-template
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -4489,7 +4400,7 @@ entries:
   url: https://github.com/otezz/tailmin
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4501,8 +4412,6 @@ entries:
   repo: otezz/tailmin
   license_url: https://github.com/otezz/tailmin
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   - under 100 stars and 500 weekly downloads
   facts:
@@ -4517,7 +4426,7 @@ entries:
   url: https://github.com/ltv/argon-dashboard-vue3
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4529,8 +4438,6 @@ entries:
   repo: ltv/argon-dashboard-vue3
   license_url: https://github.com/ltv/argon-dashboard-vue3
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -4544,7 +4451,7 @@ entries:
   url: https://github.com/bit-ocean-studio/dolphin-admin-vue
   branch: ui-kits
   subcategory: Admin and dashboard templates
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -4556,7 +4463,7 @@ entries:
   repo: bit-ocean-studio/dolphin-admin-vue
   license_url: https://github.com/bit-ocean-studio/dolphin-admin-vue
   problems:
-  - no updates for 974 days
+  - no updates for 976 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -4602,7 +4509,7 @@ entries:
   repo: olliethedev/dnd-dashboard
   license_url: https://github.com/olliethedev/dnd-dashboard
   problems:
-  - no updates for 829 days
+  - no updates for 831 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -4993,20 +4900,18 @@ entries:
   url: https://github.com/mrzachnugent/react-native-reusables
   branch: ui-kits
   subcategory: Mobile UI kits
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
   - react-native
   last_commit: '2026-11-17'
-  verified: false
+  verified: true
   note: shadcn-style components for React Native
   search: React Native Reusables mobile ui kits
   repo: mrzachnugent/react-native-reusables
   license_url: https://github.com/mrzachnugent/react-native-reusables
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -5019,7 +4924,7 @@ entries:
   url: https://github.com/Mobilecn-UI/nativecn-ui
   branch: ui-kits
   subcategory: Mobile UI kits
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -5031,7 +4936,7 @@ entries:
   repo: Mobilecn-UI/nativecn-ui
   license_url: https://github.com/Mobilecn-UI/nativecn-ui
   problems:
-  - no updates for 824 days
+  - no updates for 826 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -5044,7 +4949,7 @@ entries:
   url: https://github.com/Liamandrew/tetra-ui
   branch: ui-kits
   subcategory: Mobile UI kits
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -5056,8 +4961,6 @@ entries:
   repo: Liamandrew/tetra-ui
   license_url: https://github.com/Liamandrew/tetra-ui
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - under 100 stars and 500 weekly downloads
   facts:
     checked: '2026-12-11'
@@ -5253,20 +5156,18 @@ entries:
   url: https://github.com/nank1ro/shadcn-ui
   branch: ui-kits
   subcategory: Mobile UI kits
-  license: unknown
+  license: MIT
   cost: free
   install: flutter pub add shadcn_ui
   stack:
   - flutter
   last_commit: '2026-12-08'
-  verified: false
+  verified: true
   note: Flutter port of shadcn/ui
   search: shadcn_ui for Flutter mobile ui kits
   repo: nank1ro/shadcn-ui
   license_url: https://github.com/nank1ro/shadcn-ui
-  problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -5279,7 +5180,7 @@ entries:
   url: https://github.com/Mobilecn-UI/swiftcn-ui
   branch: ui-kits
   subcategory: Mobile UI kits
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -5291,7 +5192,7 @@ entries:
   repo: Mobilecn-UI/swiftcn-ui
   license_url: https://github.com/Mobilecn-UI/swiftcn-ui
   problems:
-  - no updates for 961 days
+  - no updates for 963 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -5450,7 +5351,7 @@ entries:
   url: https://javisperez.github.io/tailwindcolorshades
   branch: ui-kits
   subcategory: Color and tokens
-  license: unknown
+  license: MIT
   cost: free
   install: web tool
   stack:
@@ -5460,10 +5361,9 @@ entries:
   note: Generates shades from a base colour
   search: Tailwind Color Shades color and tokens
   repo: javisperez/tailwindcolorshades
-  license_url: https://javisperez.github.io/tailwindcolorshades
+  license_url: https://github.com/javisperez/tailwindcolorshades
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license_url is the product's own page, not a licence or terms page
   facts:
     checked: '2026-12-11'
     link: 200
@@ -5523,7 +5423,7 @@ entries:
   url: https://github.com/stormynight9/clerk-shadcn-theme
   branch: ui-kits
   subcategory: Theming
-  license: unknown
+  license: MIT
   cost: free
   install: see repo
   stack:
@@ -5535,8 +5435,6 @@ entries:
   repo: stormynight9/clerk-shadcn-theme
   license_url: https://github.com/stormynight9/clerk-shadcn-theme
   problems:
-  - no license
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-11'
@@ -5583,7 +5481,7 @@ entries:
   repo: ibelick/background-snippets
   license_url: https://github.com/ibelick/background-snippets
   problems:
-  - no updates for 806 days
+  - no updates for 808 days
   facts:
     checked: '2026-12-11'
     link: 200

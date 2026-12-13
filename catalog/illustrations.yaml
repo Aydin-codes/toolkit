@@ -429,18 +429,17 @@ entries:
   url: https://github.com/chr15m/jsfxr
   branch: illustrations
   subcategory: Audio
-  license: not stated in npm metadata; check the repo
+  license: Unlicense
   cost: free
   install: npm i jsfxr, or use the web generator
   last_commit: '2026-05-05'
-  verified: false
+  verified: true
   note: you need retro game sound effects (jumps, coins, hits) generated in seconds
   search: jsfxr sfxr game sound effects JavaScript
   repo: chr15m/jsfxr
   npm: jsfxr
-  problems:
-  - license says 'not stated in npm metadata; check the repo' but gh_license is Unlicense
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/chr15m/jsfxr
+  verified_by: auto
   facts:
     checked: '2026-12-10'
     link: 200
@@ -577,7 +576,7 @@ entries:
   url: https://www.vecteezy.com/
   branch: illustrations
   subcategory: Illustration libraries
-  license: Vecteezy Free License (attribution required; print runs capped at 50; budget limits)
+  license: Vecteezy Free License (attribution required, print cap 50, video budget $1000 max, individual use)
   cost: freemium
   install: Download from site
   stack:
@@ -598,18 +597,17 @@ entries:
   url: https://www.doodleipsum.com/
   branch: illustrations
   subcategory: Illustration libraries
-  license: Blush License Agreement (terms on blush.design/license, not read)
+  license: Blush licence (own terms)
   cost: free
   install: Copy code from site
   stack:
   - svg
   - html
-  verified: false
+  verified: true
   note: Placeholder doodle illustrations, customisable and copied as code; made by Blush.
   search: Doodle Ipsum Blush placeholder illustrations
-  license_url: https://www.doodleipsum.com/
-  problems:
-  - license_url is the product's own page, not a licence or terms page
+  license_url: https://blush.design/license
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -619,18 +617,17 @@ entries:
   url: https://www.svgbackgrounds.com/
   branch: illustrations
   subcategory: Backgrounds and patterns
-  license: SVG Backgrounds License Agreement (free set of 48; premium needs Pro)
+  license: SVGBackgrounds.com License Agreement
   cost: freemium
   install: Copy SVG or CSS from site
   stack:
   - svg
   - css
-  verified: false
+  verified: true
   note: Small SVG backgrounds and patterns; 48 free, thousands more for Pro members; terms not read in full.
   search: SVG Backgrounds svgbackgrounds.com
-  license_url: https://www.svgbackgrounds.com/
-  problems:
-  - license_url is the product's own page, not a licence or terms page
+  license_url: https://www.svgbackgrounds.com/license/
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -734,7 +731,7 @@ entries:
   repo: catchspider2002/svelte-svg-patterns
   license_url: https://github.com/catchspider2002/svelte-svg-patterns
   problems:
-  - no updates for 821 days
+  - no updates for 823 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -913,7 +910,7 @@ entries:
   npm: '@multiavatar/multiavatar'
   license_url: https://github.com/multiavatar/Multiavatar
   problems:
-  - no updates for 1721 days
+  - no updates for 1723 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1281,7 +1278,7 @@ entries:
   npm: roughjs
   license_url: https://github.com/rough-stuff/rough
   problems:
-  - no updates for 866 days
+  - no updates for 868 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1426,7 +1423,7 @@ entries:
   npm: bezier-js
   license_url: https://github.com/Pomax/bezierjs
   problems:
-  - no updates for 859 days
+  - no updates for 861 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1442,21 +1439,19 @@ entries:
   url: https://github.com/openrndr/openrndr
   branch: illustrations
   subcategory: Generative art and drawing libraries
-  license: See LICENSE file in repo (not read)
+  license: BSD-2-Clause
   cost: free
   install: Use the openrndr-template repository
   stack:
   - kotlin
   - jvm
   last_commit: '2026-11-30'
-  verified: false
+  verified: true
   note: Kotlin library for creative coding and real-time graphics; JS target is experimental.
   search: OPENRNDR Kotlin creative coding
   repo: openrndr/openrndr
-  license_url: https://github.com/openrndr/openrndr
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/openrndr/openrndr/blob/master/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1495,20 +1490,18 @@ entries:
   url: https://github.com/openframeworks/openFrameworks
   branch: illustrations
   subcategory: Generative art and drawing libraries
-  license: See LICENSE.md in repo (not read)
+  license: MIT
   cost: free
   install: Download from project site
   stack:
   - cpp
   last_commit: '2026-12-10'
-  verified: false
+  verified: true
   note: Community C++ toolkit for creative coding with addons and examples.
   search: openFrameworks C++ creative coding
   repo: openframeworks/openFrameworks
-  license_url: https://github.com/openframeworks/openFrameworks
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/openframeworks/openFrameworks/blob/HEAD/LICENSE.md
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1604,7 +1597,7 @@ entries:
   url: https://github.com/willianjusten/awesome-svg
   branch: illustrations
   subcategory: Resources and lists
-  license: Not checked
+  license: CC0 (copyright waived per License section)
   cost: free
   install: Read on GitHub
   stack:
@@ -1617,7 +1610,6 @@ entries:
   license_url: https://github.com/willianjusten/awesome-svg
   problems:
   - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200

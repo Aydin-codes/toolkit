@@ -24,14 +24,14 @@ entries:
   url: https://images.nasa.gov
   branch: public-domain-art
   subcategory: Public domain and open collections
-  license: generally not copyrighted (US government work); see NASA media guidelines
+  license: generally not subject to copyright in the US; NASA media usage guidelines
   cost: free
   install: download, or the images.nasa.gov API (docs https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf)
   verified: false
   note: You need space, Earth and spaceflight images, video or audio NASA logos and insignia are restricted (https://www.nasa.gov/nasa-brand-center/nasa-logo-use/); don't imply NASA endorsement; some items
     are third-party.
   search: NASA Image and Video Library images.nasa.gov
-  license_url: https://nasa.gov/nasa-brand-center/images-and-media
+  license_url: https://www.nasa.gov/nasa-brand-center/images-and-media/
   problems:
   - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -151,7 +151,7 @@ entries:
   url: https://api.nasa.gov
   branch: public-domain-art
   subcategory: Space and science
-  license: NASA media guidelines (mostly not copyrighted in the US; some third-party items)
+  license: NASA content generally not subject to copyright in the US; insignia and third-party material excluded
   cost: free
   install: free API key at https://api.nasa.gov
   stack:
@@ -159,7 +159,7 @@ entries:
   verified: false
   note: Key signup for NASA's REST APIs including Astronomy Picture of the Day.
   search: NASA open APIs APOD key
-  license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  license_url: https://www.nasa.gov/nasa-brand-center/images-and-media/
   problems:
   - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -215,13 +215,13 @@ entries:
   url: https://science.nasa.gov/nasa-brand-center/images-and-media
   branch: public-domain-art
   subcategory: Space and science
-  license: NASA media guidelines
+  license: NASA media guidelines (generally not copyrighted in US)
   cost: free
   install: rights page, no install
   verified: false
   note: Rules for reusing NASA images, including logos, people and third-party items.
   search: NASA media usage guidelines
-  license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  license_url: https://www.nasa.gov/nasa-brand-center/images-and-media/
   problems:
   - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -233,13 +233,13 @@ entries:
   url: https://science.nasa.gov/photojournal
   branch: public-domain-art
   subcategory: Space and science
-  license: NASA media guidelines
+  license: 'NASA media guidelines: generally not subject to copyright in the US; third-party images excepted'
   cost: free
   install: web archive, no key
   verified: false
   note: Image archive from Solar System missions run by JPL and the PDS.
   search: NASA Photojournal planetary images
-  license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  license_url: https://www.nasa.gov/nasa-brand-center/images-and-media/
   problems:
   - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -251,13 +251,13 @@ entries:
   url: https://science.nasa.gov/earth/earth-observatory
   branch: public-domain-art
   subcategory: Space and science
-  license: NASA media guidelines
+  license: generally not subject to copyright in the US; NASA media usage guidelines
   cost: free
   install: web, no key
   verified: false
   note: Daily satellite imagery of Earth with articles.
   search: NASA Earth Observatory image of the day
-  license_url: https://science.nasa.gov/nasa-brand-center/images-and-media
+  license_url: https://www.nasa.gov/nasa-brand-center/images-and-media/
   problems:
   - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -555,7 +555,7 @@ entries:
   repo: tategallery/collection
   license_url: https://github.com/tategallery/collection
   problems:
-  - no updates for 1865 days
+  - no updates for 1867 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -578,7 +578,7 @@ entries:
   repo: cooperhewitt/collection
   license_url: https://github.com/cooperhewitt/collection
   problems:
-  - no updates for 3257 days
+  - no updates for 3259 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -715,7 +715,7 @@ entries:
   url: https://www.loc.gov/apis/
   branch: public-domain-art
   subcategory: Libraries and archives
-  license: varies per item, check rights field
+  license: varies per item; LoC generally does not own rights
   cost: free
   install: docs at the URL
   stack:
@@ -724,9 +724,8 @@ entries:
   verified: false
   note: JSON API and microservices for text, IIIF images and streaming.
   search: loc.gov API JSON IIIF
-  license_url: https://www.loc.gov/free-to-use/
+  license_url: https://www.loc.gov/legal/
   problems:
-  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -773,15 +772,14 @@ entries:
   url: https://www.flickr.com/commons
   branch: public-domain-art
   subcategory: Libraries and archives
-  license: No known copyright restrictions, per-photo rights statement
+  license: No known copyright restrictions (per-institution rights statement, no warranty)
   cost: free
   install: Flickr web and API
   verified: false
   note: Photo archives from 100+ institutions; run by the Flickr Foundation.
   search: Flickr Commons institutions
-  license_url: https://www.flickr.com/commons
+  license_url: https://www.flickr.com/commons/usage
   problems:
-  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -1094,7 +1092,7 @@ entries:
   url: https://github.com/cantaloupe-project/cantaloupe
   branch: public-domain-art
   subcategory: Viewers and tools
-  license: NCSA
+  license: NCSA (University of Illinois/NCSA Open Source License)
   cost: free
   install: see README
   stack:
@@ -1104,9 +1102,8 @@ entries:
   note: Open-source IIIF image server.
   search: Cantaloupe IIIF image server
   repo: cantaloupe-project/cantaloupe
-  license_url: https://github.com/cantaloupe-project/cantaloupe
+  license_url: https://raw.githubusercontent.com/cantaloupe-project/cantaloupe/develop/LICENSE.txt
   problems:
-  - license_url is the product's own page, not a licence or terms page
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
