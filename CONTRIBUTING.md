@@ -19,3 +19,5 @@ All five must be true:
 5. A free demo or specimen you can actually see.
 
 Links are checked every Monday by a workflow; broken ones open an issue.
+
+By contributing you agree that your code is licensed under Apache-2.0 and your catalog entries and text under CC BY 4.0, as described in [NOTICE](NOTICE).

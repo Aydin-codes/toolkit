@@ -1,0 +1,42 @@
+toolkit
+Copyright 2026 Aydin H (https://github.com/Aydin-codes/toolkit)
+
+This repository has two licenses:
+
+1. Code is licensed under the Apache License 2.0 (see LICENSE).
+   Code means: scripts/, .github/ and any other program or workflow file.
+
+2. Content is licensed under Creative Commons Attribution 4.0 International
+   (CC BY 4.0, see LICENSE-CONTENT). Content means: catalog/, reference/,
+   SKILL.md, README.md, CONTRIBUTING.md, catalog/SCHEMA.md, docs/ and the
+   images in .github/assets/ that were made for this project.
+
+If you copy, fork, redistribute or build on this project, or on a modified
+copy of it, you must give credit:
+
+  - Keep this NOTICE file with the code and the content.
+  - Where you show the catalog or pages made from it (a website, app, README,
+    dataset or AI skill), name the project, "toolkit by Aydin H", and link to
+    https://github.com/Aydin-codes/toolkit.
+  - Say if you changed it.
+
+Suggested credit line:
+
+  Based on toolkit by Aydin H, https://github.com/Aydin-codes/toolkit
+  (Apache-2.0 for code, CC BY 4.0 for content). Changes were made.
+
+Third-party material
+--------------------
+The catalog is a list of links, facts and short notes about other people's
+work. Every tool, font, asset and site it points to keeps its own license and
+owner. Nothing in this repository changes those licenses, and being listed here
+is not an endorsement. Check each item's own license before you use it.
+Entries marked install-only must not be copied into another repository.
+
+Some entries were found through public lists and data sources, including
+sindresorhus/awesome and the lists it links to, free-for-dev, public-apis,
+awesome-mcp-servers, awesome-react-components, and the google-font-metadata npm
+package (MIT, the source for fonts-google). We list facts and links only.
+
+Bundled icons: Microsoft Fluent Emoji (MIT) and Simple Icons (CC0). See the
+README for details.

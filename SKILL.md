@@ -1,5 +1,6 @@
 ---
 name: toolkit
+license: "Apache-2.0 (code), CC-BY-4.0 (content); see NOTICE"
 description: "Builder's reference library, free and open-source first: stack choices, UI kits, fonts, assets with licenses, back ends, print and PDF tools, repos to learn from, connectors, numbered rules and quality checks. Helps scope the project and pick 1-3 options with reasons. Use when planning, building or polishing any site, app or document."
 ---
 

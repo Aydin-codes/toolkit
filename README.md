@@ -8,7 +8,7 @@
   <a href="https://github.com/Aydin-codes/toolkit/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Aydin-codes/toolkit/ci.yml?style=flat-square&label=ci" alt="CI"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent_Skills-compatible-2f7a4a?style=flat-square" alt="Agent Skills compatible"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-early_draft-161616?style=flat-square" alt="Status: early draft"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-161616?style=flat-square" alt="MIT license"></a>
+  <a href="NOTICE"><img src="https://img.shields.io/badge/license-Apache--2.0%20%2B%20CC%20BY%204.0-161616?style=flat-square" alt="Apache-2.0 for code, CC BY 4.0 for content"></a>
 </p>
 
 <p align="center">
@@ -177,6 +177,6 @@ Know a free font, icon set, library or asset source that belongs here? Open a [S
 
 ## License
 
-The text in this repo is MIT. Every tool, font and asset it links to keeps its own license.
+Code (`scripts/`, `.github/`) is Apache-2.0 ([LICENSE](LICENSE)). Content (`catalog/`, `reference/`, `SKILL.md` and the docs) is CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)): use it freely, but credit "toolkit by Aydin H" with a link, and say if you changed it. Copies and forks keep the [NOTICE](NOTICE). Every tool, font and asset the catalog links to keeps its own license.
 
 <sub>Icons from Microsoft <a href="https://github.com/microsoft/fluentui-emoji">Fluent Emoji</a> (MIT) and <a href="https://simpleicons.org">Simple Icons</a> (CC0).</sub>
