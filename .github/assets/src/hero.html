@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>toolkit hero</title>
 <!--
-  Counts come from catalog/index.json (4,246 entries, 3,142 verified).
+  Counts come from catalog/index.json (4,323 entries, 3,255 verified).
   Source for hero-light.png and hero-dark.png (2000x1236: a 1000x618 page at 2x).
   Light is the default; add #dark to the URL for the dark version.
   Re-render from this folder with headless Chrome at 2x:
@@ -48,23 +48,23 @@
 <body>
 <svg id="lines" width="1000" height="618"></svg>
 <div class="g r1" id="r1"></div>
-<div class="hub"><img src="../../../docs/icons/compass.png" alt=""><div><b>SKILL.md, the index</b><p>Your AI reads it first, then opens only the page it needs. 4,246 entries.</p>
+<div class="hub"><img src="../../../docs/icons/compass.png" alt=""><div><b>SKILL.md, the index</b><p>Your AI reads it first, then opens only the page it needs. 4,323 entries.</p>
 <div class="chips"><span>12 project stacks</span><span>12 rules</span><span>Quality checklist</span><span>License rules</span></div></div></div>
 <div class="g r2" id="r2"></div>
 <script>
   if (location.hash === '#dark') document.documentElement.classList.add('dark');
   // [name, icon (null = glyph), glyph, logos, text, entries, verified]. Counts from catalog/index.json.
   const CATS = [
-    ['Front end', 'desktop-computer', '', ['astro', 'nextdotjs', 'shadcnui'], 'Frameworks, UI kits, motion, charts', 626, 390],
+    ['Front end', 'desktop-computer', '', ['astro', 'nextdotjs', 'shadcnui'], 'Frameworks, UI kits, motion, charts', 626, 409],
     ['Fonts', null, 'Aa', ['googlefonts'], 'Google Fonts, Fontshare', 2073, 1856],
-    ['Icons & art', 'framed-picture', '', [], 'Icon sets, illustrations', 195, 99],
-    ['Photos & video', null, '\u25B6', [], 'Stock, video, public-domain art', 177, 69],
-    ['3D', null, '\u25A3', ['blender'], 'Models, engines, tools', 145, 63],
-    ['Back end', 'gear', '', ['supabase', 'stripe'], 'Databases, auth, payments', 312, 156],
-    ['Deploy', 'rocket', '', ['vercel', 'netlify'], 'Hosting, CI, platforms', 118, 93],
-    ['PDF & print', 'printer', '', [], 'Typst, Paged.js and more', 90, 56],
-    ['Agent tools', 'electric-plug', '', [], 'MCP servers, skills, agents', 342, 290],
-    ['Learn', 'books', '', [], 'Repos, courses, references', 168, 70],
+    ['Icons & art', 'framed-picture', '', [], 'Icon sets, illustrations', 195, 106],
+    ['Photos & video', null, '\u25B6', [], 'Stock, video, public-domain art', 177, 70],
+    ['3D', null, '\u25A3', ['blender'], 'Models, engines, tools', 145, 68],
+    ['Back end', 'gear', '', ['supabase', 'stripe'], 'Databases, auth, payments', 369, 208],
+    ['Deploy', 'rocket', '', ['vercel', 'netlify'], 'Hosting, CI, platforms', 138, 111],
+    ['PDF & print', 'printer', '', [], 'Typst, Paged.js and more', 90, 57],
+    ['Agent tools', 'electric-plug', '', [], 'MCP servers, skills, agents', 342, 291],
+    ['Learn', 'books', '', [], 'Repos, courses, references', 168, 79],
   ];
   const fmt = n => n.toLocaleString('en-US');
   const tile = ([name, icon, glyph, logos, txt, n, v]) => `
