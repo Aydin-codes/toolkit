@@ -1756,7 +1756,7 @@ entries:
   repo: vuejs/vuepress
   npm: vuepress
   problems:
-  - no updates for 856 days
+  - no updates for 858 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3183,7 +3183,7 @@ entries:
   repo: ianstormtaylor/superstruct
   npm: superstruct
   problems:
-  - no updates for 801 days
+  - no updates for 803 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3264,7 +3264,7 @@ entries:
   repo: pablo-abc/felte
   npm: '@felte/core'
   problems:
-  - no updates for 766 days
+  - no updates for 768 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3794,7 +3794,7 @@ entries:
   repo: pmndrs/cannon-es
   npm: cannon-es
   problems:
-  - no updates for 1070 days
+  - no updates for 1072 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3991,14 +3991,14 @@ entries:
   url: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions
   branch: frameworks
   subcategory: Browser extensions
-  license: Creative Commons (MDN content; version not checked)
+  license: CC-BY-SA-2.5 (docs); CC0-1.0 / MIT (code samples)
   cost: free
   verified: false
   note: you need cross-browser API docs and Firefox-specific differences
   search: MDN browser extensions WebExtensions API
+  license_url: https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
   problems:
   - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-10'
     link: 200
@@ -4006,11 +4006,12 @@ entries:
   url: https://itch.io/developers
   branch: frameworks
   subcategory: Games
-  license: free to upload; seller sets the revenue share (not checked)
+  license: free to upload; seller sets revenue share 0-100% (default 10%) plus payment processor fees
   cost: free
   verified: false
   note: you want to publish a browser or downloadable game with a page and pay-what-you-want
   search: itch.io publish indie games
+  license_url: https://itch.io/docs/creators/payments
   problems:
   - license has no evidence (add license_url)
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)

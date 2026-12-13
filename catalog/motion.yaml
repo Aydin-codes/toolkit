@@ -670,7 +670,7 @@ entries:
   repo: Popmotion/popmotion
   npm: popmotion
   problems:
-  - no updates for 1004 days
+  - no updates for 1006 days
   facts:
     checked: '2026-12-11'
     link: 403
@@ -828,7 +828,7 @@ entries:
   repo: aholachek/react-flip-toolkit
   npm: react-flip-toolkit
   problems:
-  - no updates for 804 days
+  - no updates for 806 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -855,7 +855,7 @@ entries:
   repo: pmndrs/use-gesture
   npm: '@use-gesture/react'
   problems:
-  - no updates for 879 days
+  - no updates for 881 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -908,7 +908,7 @@ entries:
   repo: metafizzy/zdog
   npm: zdog
   problems:
-  - no updates for 1242 days
+  - no updates for 1244 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1041,7 +1041,7 @@ entries:
   repo: glennreyes/react-countup
   npm: react-countup
   problems:
-  - no updates for 923 days
+  - no updates for 925 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1094,7 +1094,7 @@ entries:
   repo: micku7zu/vanilla-tilt.js
   npm: vanilla-tilt
   problems:
-  - no updates for 1015 days
+  - no updates for 1017 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1121,7 +1121,7 @@ entries:
   repo: julianshapiro/velocity
   npm: velocity-animate
   problems:
-  - no updates for 2239 days
+  - no updates for 2241 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1148,7 +1148,7 @@ entries:
   repo: michalsnik/aos
   npm: aos
   problems:
-  - no updates for 990 days
+  - no updates for 992 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1227,7 +1227,7 @@ entries:
   repo: graingert/WOW
   npm: wow.js
   problems:
-  - no updates for 1309 days
+  - no updates for 1311 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1254,7 +1254,7 @@ entries:
   repo: mciastek/sal
   npm: sal.js
   problems:
-  - no updates for 1434 days
+  - no updates for 1436 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1281,7 +1281,7 @@ entries:
   repo: dixonandmoe/rellax
   npm: rellax
   problems:
-  - no updates for 839 days
+  - no updates for 841 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1360,7 +1360,7 @@ entries:
   repo: shshaw/splitting
   npm: splitting
   problems:
-  - no updates for 905 days
+  - no updates for 907 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1387,7 +1387,7 @@ entries:
   repo: lukePeavey/SplitType
   npm: split-type
   problems:
-  - no updates for 1104 days
+  - no updates for 1106 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1440,7 +1440,7 @@ entries:
   repo: maxeth/react-type-animation
   npm: react-type-animation
   problems:
-  - no updates for 882 days
+  - no updates for 884 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1467,7 +1467,7 @@ entries:
   repo: jschr/textillate
   npm: textillate
   problems:
-  - no updates for 1955 days
+  - no updates for 1957 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1546,7 +1546,7 @@ entries:
   repo: barbajs/barba
   npm: '@barba/core'
   problems:
-  - no updates for 739 days
+  - no updates for 741 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1645,7 +1645,7 @@ entries:
   repo: animate-css/animate.css
   npm: animate.css
   problems:
-  - no updates for 865 days
+  - no updates for 867 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1672,7 +1672,7 @@ entries:
   repo: IanLunn/Hover
   npm: hover.css
   problems:
-  - no updates for 1140 days
+  - no updates for 1142 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1898,7 +1898,7 @@ entries:
   search: flutter_animate animation
   repo: gskinner/flutter_animate
   problems:
-  - no updates for 746 days
+  - no updates for 748 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1988,7 +1988,7 @@ entries:
   search: flutter_staggered_animations animation
   repo: mobiten/flutter_staggered_animations
   problems:
-  - no updates for 1360 days
+  - no updates for 1362 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2190,7 +2190,7 @@ entries:
   repo: tengbao/vanta
   npm: vanta
   problems:
-  - no updates for 1013 days
+  - no updates for 1015 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2217,7 +2217,7 @@ entries:
   repo: patriciogonzalezvivo/glslCanvas
   npm: glslCanvas
   problems:
-  - no updates for 1241 days
+  - no updates for 1243 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2270,7 +2270,7 @@ entries:
   repo: VincentGarreau/particles.js
   npm: particles.js
   problems:
-  - no updates for 988 days
+  - no updates for 990 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2285,7 +2285,7 @@ entries:
   url: https://easings.net
   branch: motion
   subcategory: Easing and tools
-  license: unspecified
+  license: GPL-3.0
   cost: free
   install: web reference
   stack:
@@ -2293,10 +2293,9 @@ entries:
   verified: false
   note: Cheat sheet of easing functions with CSS and code snippets
   search: Easings.net animation
-  license_url: https://easings.net
+  license_url: https://github.com/ai/easings.net
   problems:
   - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2336,7 +2335,7 @@ entries:
   search: Linear easing generator animation
   repo: jakearchibald/linear-easing-generator
   problems:
-  - no updates for 840 days
+  - no updates for 842 days
   facts:
     checked: '2026-12-11'
     link: 200

@@ -190,9 +190,9 @@ MCP servers, skills and docs for coding agents.
 
 - ★ [MCP TypeScript SDK](https://modelcontextprotocol.io) (search: Model Context Protocol TypeScript SDK): You want to build an MCP server or client in TypeScript with the official SDK. Free. License: MIT. Install: `npm i @modelcontextprotocol/sdk`. (13.8k stars, last commit 2026-11)
 - [FastMCP](https://gofastmcp.com) (search: FastMCP Python MCP framework): You want a higher-level Python framework with less boilerplate than the official SDK. Free. License: Apache-2.0. Install: `uv add fastmcp`. (28.8k stars, last commit 2026-11)
-- [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) (search: MCP Inspector debug MCP servers): You need to test and debug an MCP server in a browser, CLI or terminal UI. Free. License: see LICENSE in repo (npm says "SEE LICENSE IN LICENSE"). **Licence unclear; check before use.** Install: `npx @modelcontextprotocol/inspector`. (11.4k stars, last commit 2026-11) *(unverified)*
+- [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) (search: MCP Inspector debug MCP servers): You need to test and debug an MCP server in a browser, CLI or terminal UI. Free. License: Apache-2.0 for new code, MIT for older contributions, CC-BY-4.0 for docs. **Install only; never copy its files or code into another repo.** Install: `npx @modelcontextprotocol/inspector`. (11.4k stars, last commit 2026-11) *(unverified)*
 - [MCP Python SDK](https://py.sdk.modelcontextprotocol.io/) (search: Model Context Protocol Python SDK): Your server is in Python and you want the official SDK. Free. License: MIT. Install: `pip install mcp`. (25k stars, last commit 2026-11)
-- [MCP reference servers](https://github.com/modelcontextprotocol/servers) (search: modelcontextprotocol servers reference implementations): You want working example servers to copy patterns from or run as-is. Free. License: see LICENSE in repo (npm says "SEE LICENSE IN LICENSE"). **Licence unclear; check before use.** Install: `npx -y @modelcontextprotocol/server-filesystem <dir>`. (92.3k stars, last commit 2026-11) *(unverified)*
+- [MCP reference servers](https://github.com/modelcontextprotocol/servers) (search: modelcontextprotocol servers reference implementations): You want working example servers to copy patterns from or run as-is. Free. License: Apache-2.0 (new code), MIT (older code), CC-BY-4.0 (docs). **Install only; never copy its files or code into another repo.** Install: `npx -y @modelcontextprotocol/server-filesystem <dir>`. (92.3k stars, last commit 2026-11) *(unverified)*
 
 ## MCP servers - browser and automation
 
@@ -352,7 +352,7 @@ MCP servers, skills and docs for coding agents.
 
 ## Plugins and marketplaces
 
-- [Claude Code official plugin marketplace](https://github.com/anthropics/claude-plugins-official) (search: anthropics claude-plugins-official marketplace): you want vetted Claude Code plugins (Figma, Context7, Playwright, GitHub and more) installed by name. Free. License: per plugin (check each). **Licence unclear; check before use.** Install: `claude plugin install <name>@claude-plugins-official`. (49.6k stars, last commit 2026-12) *(unverified)*
+- [Claude Code official plugin marketplace](https://github.com/anthropics/claude-plugins-official) (search: anthropics claude-plugins-official marketplace): you want vetted Claude Code plugins (Figma, Context7, Playwright, GitHub and more) installed by name. Free. License: Apache-2.0 (repo); per-plugin licences. Install: `claude plugin install <name>@claude-plugins-official`. (49.6k stars, last commit 2026-12)
 - [Claude plugins directory](https://claude.com/marketplace/plugins) (search: Claude marketplace plugins directory). Free. License: list. **Install only; never copy its files or code into another repo.** *(unverified)*
 
 ## Prompt and context tooling

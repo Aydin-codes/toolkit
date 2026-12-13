@@ -10,17 +10,17 @@ Repos and courses to learn patterns from.
 
 - [Inclusive Components](https://inclusive-components.design) (search: Inclusive Components learning): Accessible component pattern book. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
 - [Laws of UX](https://lawsofux.com) (search: Laws of UX learning): Collection of UX principles. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
-- [Nielsen Norman Group articles](https://www.nngroup.com/articles) (search: Nielsen Norman Group articles learning): UX research articles. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
+- [Nielsen Norman Group articles](https://www.nngroup.com/articles) (search: Nielsen Norman Group articles learning): UX research articles. Free. License: All Rights Reserved. **Licence unclear; check before use.** *(unverified)*
 - [The A11y Project](https://www.a11yproject.com) (search: The A11y Project learning): Community accessibility resources and checklist. Free. License: MIT. (3.9k stars, last commit 2026-11) *(unverified)*
 - [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg) (search: WAI-ARIA Authoring Practices learning): Official ARIA patterns with keyboard behavior. Free. License: W3C-Software-and-Document. **Install only; never copy its files or code into another repo.** (1.4k stars, last commit 2026-12) *(unverified)*
 - [Web Accessibility by Google](https://web.dev/learn/accessibility) (search: Web Accessibility by Google learning): Free accessibility course. Free. License: Apache-2.0. (3.6k stars, last commit 2024-03) *(unverified)*
-- [WebAIM](https://webaim.org) (search: WebAIM learning): Accessibility articles and tools. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
+- [WebAIM](https://webaim.org) (search: WebAIM learning): Accessibility articles and tools. Free. License: Copyright WebAIM; reproduction allowed only at no cost with credit and link. **Licence unclear; check before use.** *(unverified)*
 - [Refactoring UI](https://www.refactoringui.com) (search: Refactoring UI learning): Design tips book for developers. Paid. License: varies. **Licence unclear; check before use.** *(unverified)*
 
 ## Awesome lists as indexes
 
 - [awesome](https://github.com/sindresorhus/awesome) (search: awesome learning): Index of awesome lists by topic. Free. License: CC0-1.0. (550.7k stars, last commit 2026-09)
-- [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) (search: awesome-claude-code learning): Claude Code commands, skills and tools index. Free. License: varies. **Licence unclear; check before use.** (59.8k stars, last commit 2026-12) *(unverified)*
+- [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) (search: awesome-claude-code learning): Claude Code commands, skills and tools index. Free. License: CC-BY-NC-ND-4.0. **Install only; never copy its files or code into another repo.** (59.8k stars, last commit 2026-12)
 - [awesome-css](https://github.com/awesome-css-group/awesome-css) (search: awesome-css learning): CSS resources index. Free. License: CC0-1.0. (5.7k stars, last commit 2026-12) *(unverified)*
 - [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) (search: awesome-design-systems learning): Public design systems index. Free. License: CC0-1.0. (26.5k stars, last commit 2026-11) *(unverified)*
 - [awesome-docker](https://github.com/veggiemonk/awesome-docker) (search: awesome-docker learning): Docker resources index. Free. License: CC0-1.0. (37.4k stars, last commit 2026-12) *(unverified)*
@@ -32,7 +32,7 @@ Repos and courses to learn patterns from.
 - [awesome-svelte](https://github.com/TheComputerM/awesome-svelte) (search: awesome-svelte learning): Svelte resources index. Free. License: CC0-1.0. (2.2k stars, last commit 2026-11)
 - [awesome-typescript](https://github.com/dzharii/awesome-typescript) (search: awesome-typescript learning): TypeScript resources index. Free. License: CC0-1.0. (5.1k stars, last commit 2026-02) *(unverified)*
 - [awesome-vue](https://github.com/vuejs/awesome-vue) (search: awesome-vue learning): Vue resources index. Free. License: CC0-1.0. (73.4k stars, last commit 2026-11) *(unverified)*
-- [awesome-web-design](https://github.com/nicolesaidy/awesome-web-design) (search: awesome-web-design learning): Web design resources index. Free. License: varies. **Licence unclear; check before use.** (2.8k stars, last commit 2023-10) *(unverified)*
+- [awesome-web-design](https://github.com/nicolesaidy/awesome-web-design) (search: awesome-web-design learning): Web design resources index. Free. License: CC0-1.0. (2.8k stars, last commit 2023-10) *(unverified)*
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) (search: free-for-dev learning): SaaS with free tiers for developers. Free. License: CC-BY-4.0. **Install only; never copy its files or code into another repo.** (145.3k stars, last commit 2026-12) *(unverified)*
 - [public-apis](https://github.com/public-apis/public-apis) (search: public-apis learning): List of free public APIs. Free. License: MIT. (504.2k stars, last commit 2026-12)
 
@@ -44,18 +44,18 @@ Repos and courses to learn patterns from.
 - [Crafting Interpreters](https://craftinginterpreters.com) (search: Crafting Interpreters learning): Book building two interpreters from scratch. Free. License: MIT. (11.2k stars, last commit 2024-08) *(unverified)*
 - [Learn OpenGL](https://learnopengl.com) (search: Learn OpenGL learning): Modern OpenGL tutorial. Free. License: CC-BY-4.0. **Install only; never copy its files or code into another repo.** (12.7k stars, last commit 2024-08) *(unverified)*
 - [Let's Build a Compiler](https://compilers.iecc.com/crenshaw) (search: Let's Build a Compiler learning): Classic tutorial writing a small compiler. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
-- [Nand2Tetris](https://www.nand2tetris.org) (search: Nand2Tetris learning): Build a computer from logic gates to a compiler. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
+- [Nand2Tetris](https://www.nand2tetris.org) (search: Nand2Tetris learning): Build a computer from logic gates to a compiler. Free. License: CC BY-NC-SA 3.0. **Install only; never copy its files or code into another repo.**
 - [Pintos and xv6 OS](https://github.com/mit-pdos/xv6-public) (search: Pintos and xv6 OS learning): Teaching Unix-like OS used in MIT 6.828. Free. License: MIT. (9.8k stars, last commit 2024-08) *(unverified)*
 - [Project-Based Learning](https://github.com/practical-tutorials/project-based-learning) (search: Project-Based Learning learning): List of project tutorials by language. Free. License: MIT. (291.3k stars, last commit 2026-12)
 - [Ray Tracing in One Weekend](https://raytracing.github.io) (search: Ray Tracing in One Weekend learning): Build a path tracer step by step. Free. License: CC0-1.0. (10.8k stars, last commit 2026-08)
-- [Tiny Renderer](https://github.com/ssloy/tinyrenderer) (search: Tiny Renderer learning): Software rasterizer in few hundred lines. Free. License: varies. **Licence unclear; check before use.** (24.6k stars, last commit 2026-07) *(unverified)*
-- [Write Yourself a Git](https://wyag.thb.lt) (search: Write Yourself a Git learning): Implement git in Python. Free. License: varies. **Licence unclear; check before use.** (750 stars, last commit 2026-11) *(unverified)*
+- [Tiny Renderer](https://github.com/ssloy/tinyrenderer) (search: Tiny Renderer learning): Software rasterizer in few hundred lines. Free. License: zlib. (24.6k stars, last commit 2026-07)
+- [Write Yourself a Git](https://wyag.thb.lt) (search: Write Yourself a Git learning): Implement git in Python. Free. License: CC BY-NC-SA 4.0 (article); GPL-3.0-or-later (program). **Install only; never copy its files or code into another repo.** (750 stars, last commit 2026-11)
 - [Build Your Own Redis](https://build-your-own.org/redis) (search: Build Your Own Redis learning): Book on building a Redis-like server in C++. Freemium. License: varies. **Licence unclear; check before use.** *(unverified)*
-- [CodeCrafters](https://codecrafters.io) (search: CodeCrafters learning): Guided build-your-own Redis, Git, SQLite, Docker challenges. Freemium. License: varies. **Licence unclear; check before use.** *(unverified)*
+- [CodeCrafters](https://codecrafters.io) (search: CodeCrafters learning): Guided build-your-own Redis, Git, SQLite, Docker challenges. Freemium. License: proprietary service terms. **Install only; never copy its files or code into another repo.**
 
 ## Creative coding learning
 
-- [Inigo Quilez articles](https://iquilezles.org/articles) (search: Inigo Quilez articles learning): Shader and SDF technique articles. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
+- [Inigo Quilez articles](https://iquilezles.org/articles) (search: Inigo Quilez articles learning): Shader and SDF technique articles. Free. License: MIT for code snippets; shader art protected. *(unverified)*
 - [Learn WebGL](https://learnwebgl.brown37.net) (search: Learn WebGL learning): WebGL course notes. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
 - [p5.js Learn](https://p5js.org/tutorials) (search: p5.js Learn learning): Official p5.js tutorials. Free. License: CC-BY-4.0. **Install only; never copy its files or code into another repo.** (100 stars, last commit 2026-12) *(unverified)*
 - [The Nature of Code](https://natureofcode.com) (search: The Nature of Code learning): Book on simulation and creative coding with p5.js. Free. License: CC-BY-NC-4.0. **Install only; never copy its files or code into another repo.** (2k stars, last commit 2026-05) *(unverified)*
@@ -67,7 +67,7 @@ Repos and courses to learn patterns from.
 - [A Tour of Go](https://go.dev/tour) (search: A Tour of Go learning): Official interactive Go introduction in the browser. Free. License: BSD-3-Clause. (1.6k stars, last commit 2025-10) *(unverified)*
 - [Automate the Boring Stuff with Python](https://automatetheboringstuff.com) (search: Learn Python the Hard Way alternative: Automate the Boring Stuff learning): Python for practical scripting tasks, free online. Free. License: CC-BY-NC-SA-3.0. **Install only; never copy its files or code into another repo.** *(unverified)*
 - [Comprehensive Rust](https://google.github.io/comprehensive-rust) (search: The Rust Quiz style: Comprehensive Rust learning): Google multi-day Rust course. Free. License: Apache-2.0. (33.7k stars, last commit 2026-12)
-- [CS50](https://cs50.harvard.edu/x) (search: CS50 learning): Harvard intro to computer science, lectures and problem sets free online. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
+- [CS50](https://cs50.harvard.edu/x) (search: CS50 learning): Harvard intro to computer science, lectures and problem sets free online. Free. License: CC-BY-NC-SA-4.0. **Install only; never copy its files or code into another repo.**
 - [CSS Grid Garden](https://cssgridgarden.com) (search: CSS Grid Garden learning): Game for learning CSS grid. Free. License: MIT. (3.4k stars, last commit 2026-01)
 - [Eloquent JavaScript](https://eloquentjavascript.net) (search: Eloquent JavaScript learning): Free JavaScript book with in-browser exercises. Free. License: CC-BY-NC-3.0. **Install only; never copy its files or code into another repo.** (3.1k stars, last commit 2026-07) *(unverified)*
 - [Exercism](https://exercism.org) (search: Exercism learning): Free coding exercises in 70+ languages with mentoring. Free. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (553 stars, last commit 2026-12)
@@ -83,7 +83,7 @@ Repos and courses to learn patterns from.
 - [Open Source Society University CS](https://github.com/ossu/computer-science) (search: Open Source Society University CS learning): Self-taught computer science degree path made of free courses. Free. License: MIT. (212.5k stars, last commit 2026-12)
 - [Practical Deep Learning for Coders](https://course.fast.ai) (search: Practical Deep Learning for Coders learning): fast.ai deep learning course with notebooks. Free. License: Apache-2.0. (3.8k stars, last commit 2024-10) *(unverified)*
 - [Pro Git](https://git-scm.com/book) (search: Pro Git learning): Official Git book. Free. License: CC-BY-NC-SA-3.0. **Install only; never copy its files or code into another repo.** (6.6k stars, last commit 2026-05) *(unverified)*
-- [Python Tutorial (official)](https://docs.python.org/3/tutorial) (search: Python Tutorial (official) learning): Official Python tutorial. Free. License: PSF-2.0. **Licence unclear; check before use.** (78k stars, last commit 2026-12) *(unverified)*
+- [Python Tutorial (official)](https://docs.python.org/3/tutorial) (search: Python Tutorial (official) learning): Official Python tutorial. Free. License: PSF-2.0 (docs); examples also 0BSD. **Install only; never copy its files or code into another repo.** (78k stars, last commit 2026-12)
 - [React Learn](https://react.dev/learn) (search: React Learn learning): Official React tutorial and reference. Free. License: CC-BY-4.0. **Install only; never copy its files or code into another repo.** (11.9k stars, last commit 2026-12)
 - [roadmap.sh](https://roadmap.sh) (search: roadmap.sh learning): Visual role and skill roadmaps for developers. Free. License: Custom. **Install only; never copy its files or code into another repo.** (373.7k stars, last commit 2026-12) *(unverified)*
 - [Rust by Example](https://doc.rust-lang.org/rust-by-example) (search: Rust by Example learning): Runnable Rust examples, official. Free. License: MIT. (8.2k stars, last commit 2026-09) *(unverified)*
@@ -122,7 +122,7 @@ Repos and courses to learn patterns from.
 
 ## Real-world app repos
 
-- [AFFiNE](https://github.com/toeverything/AFFiNE) (search: AFFiNE learning): Local-first workspace with docs and whiteboard. Free. License: varies. **Licence unclear; check before use.** (82.7k stars, last commit 2026-12) *(unverified)*
+- [AFFiNE](https://github.com/toeverything/AFFiNE) (search: AFFiNE learning): Local-first workspace with docs and whiteboard. Free. License: MIT (except packages/backend and packages/common/native under separate licence). (82.7k stars, last commit 2026-12)
 - [Appsmith](https://github.com/appsmithorg/appsmith) (search: Appsmith learning): Low-code internal tool builder in Java and React. Free. License: Apache-2.0. (41.4k stars, last commit 2026-12)
 - [Bitwarden server](https://github.com/bitwarden/server) (search: Bitwarden server learning): Password manager server in C#. Free. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (20.8k stars, last commit 2026-12) *(unverified)*
 - [cal.com](https://github.com/calcom/cal.com) (search: cal.com learning): Scheduling app, Next.js and tRPC monorepo. Free. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (50.7k stars, last commit 2026-11) *(unverified)*
@@ -142,7 +142,7 @@ Repos and courses to learn patterns from.
 - [Memos](https://github.com/usememos/memos) (search: Memos learning): Small note app in Go and React. Free. License: MIT. (65k stars, last commit 2026-12)
 - [Metabase](https://github.com/metabase/metabase) (search: Metabase learning): BI tool in Clojure and React. Free. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (50.9k stars, last commit 2026-12) *(unverified)*
 - [Nextcloud server](https://github.com/nextcloud/server) (search: Nextcloud server learning): File sync and collaboration platform in PHP. Free. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (37.8k stars, last commit 2026-12)
-- [NocoDB](https://github.com/nocodb/nocodb) (search: NocoDB learning): Airtable-style database UI. Free. License: varies. **Licence unclear; check before use.** (65.7k stars, last commit 2026-12) *(unverified)*
+- [NocoDB](https://github.com/nocodb/nocodb) (search: NocoDB learning): Airtable-style database UI. Free. License: Sustainable Use License. **Licence unclear; check before use.** (65.7k stars, last commit 2026-12) *(unverified)*
 - [Outline](https://github.com/outline/outline) (search: Outline learning): Team wiki in React, Node and Prosemirror. Free. License: BUSL-1.1. **Install only; never copy its files or code into another repo.** (41.5k stars, last commit 2026-12) *(unverified)*
 - [Penpot](https://github.com/penpot/penpot) (search: Penpot learning): Design tool in Clojure and ClojureScript. Free. License: MPL-2.0. **Install only; never copy its files or code into another repo.** (63.4k stars, last commit 2026-12)
 - [Plausible Analytics](https://github.com/plausible/analytics) (search: Plausible Analytics learning): Privacy-friendly analytics in Elixir. Free. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (30.1k stars, last commit 2026-12)
@@ -151,7 +151,7 @@ Repos and courses to learn patterns from.
 - [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) (search: Rocket.Chat learning): Team chat in Meteor and TypeScript. Free. License: MIT. (46.6k stars, last commit 2026-12) *(unverified)*
 - [Strapi](https://github.com/strapi/strapi) (search: Strapi learning): Headless CMS in Node. Free. License: MIT. (73.7k stars, last commit 2026-12) *(unverified)*
 - [Supabase](https://github.com/supabase/supabase) (search: Supabase learning): Postgres platform with dashboard in Next.js. Free. License: Apache-2.0. (116k stars, last commit 2026-12)
-- [Tldraw](https://github.com/tldraw/tldraw) (search: Tldraw learning): Canvas whiteboard SDK in React. Free. License: varies. **Licence unclear; check before use.** (51.8k stars, last commit 2026-12) *(unverified)*
+- [Tldraw](https://github.com/tldraw/tldraw) (search: Tldraw learning): Canvas whiteboard SDK in React. Free. License: tldraw license (custom; production use needs trial or commercial licence). **Install only; never copy its files or code into another repo.** (51.8k stars, last commit 2026-12)
 - [Umami](https://github.com/umami-software/umami) (search: Umami learning): Analytics app in Next.js and Prisma. Free. License: MIT. (40.7k stars, last commit 2026-12)
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) (search: Vaultwarden learning): Bitwarden-compatible server in Rust. Free. License: AGPL-3.0. **Install only; never copy its files or code into another repo.** (72.4k stars, last commit 2026-12)
 
@@ -180,7 +180,7 @@ Repos and courses to learn patterns from.
 - [Laravel Breeze](https://github.com/laravel/breeze) (search: Laravel Breeze learning): Laravel auth starter kit. Free. License: MIT. (3.1k stars, last commit 2026-12)
 - [Next.js Commerce](https://github.com/vercel/commerce) (search: Next.js Commerce learning): Storefront starter in Next.js. Free. License: MIT. (14.3k stars, last commit 2026-10) *(unverified)*
 - [Next.js examples](https://github.com/vercel/next.js/tree/canary/examples) (search: Next.js examples learning): Official example apps per integration. Free. License: MIT. (144.1k stars, last commit 2026-12)
-- [Next.js SaaS Starter](https://github.com/nextjs/saas-starter) (search: Next.js SaaS Starter learning): Official SaaS starter with Stripe and auth. Free. License: MIT. (16.3k stars, last commit 2025-12)
+- [Next.js SaaS Starter](https://github.com/nextjs/saas-starter) (search: Next.js SaaS Starter learning): Official SaaS starter with Stripe and auth. Free. License: MIT. (16.3k stars, last commit 2025-12) *(unverified)*
 - [Nuxt starter templates](https://github.com/nuxt/starter) (search: Nuxt starter templates learning): Official Nuxt starters. Free. License: MIT. (584 stars, last commit 2026-12)
 - [Remix examples](https://github.com/remix-run/examples) (search: Remix examples learning): Official Remix example apps. Free. License: MIT. (1.2k stars, last commit 2026-12)
 - [shadcn/ui examples](https://github.com/shadcn-ui/ui) (search: shadcn/ui examples learning): Reference blocks and templates for shadcn. Free. License: MIT. (130.4k stars, last commit 2026-12)
@@ -201,5 +201,5 @@ Repos and courses to learn patterns from.
 - [system-design-primer](https://github.com/donnemartin/system-design-primer) (search: system-design-primer learning): Scalable system design study guide with interview prep. Free. License: CC-BY-4.0. **Install only; never copy its files or code into another repo.** (380k stars, last commit 2026-09) *(unverified)*
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org) (search: Tech Interview Handbook learning): Interview prep guide and algorithm cheatsheets. Free. License: MIT. (143.9k stars, last commit 2026-08)
 - [The Twelve-Factor App](https://12factor.net) (search: The Twelve-Factor App learning): Method for building portable service apps. Free. License: MIT. (3.8k stars, last commit 2026-11)
-- [VisuAlgo](https://visualgo.net) (search: VisuAlgo learning): Animated data structure and algorithm visualisations. Free. License: varies. **Licence unclear; check before use.** *(unverified)*
-- [Refactoring Guru](https://refactoring.guru) (search: Refactoring Guru learning): Design patterns and refactoring explained. Freemium. License: varies. **Licence unclear; check before use.** *(unverified)*
+- [VisuAlgo](https://visualgo.net) (search: VisuAlgo learning): Animated data structure and algorithm visualisations. Free. License: free to use, no forks or variants, own terms. **Install only; never copy its files or code into another repo.** *(unverified)*
+- [Refactoring Guru](https://refactoring.guru) (search: Refactoring Guru learning): Design patterns and refactoring explained. Freemium. License: proprietary; Content Usage Policy. **Install only; never copy its files or code into another repo.**

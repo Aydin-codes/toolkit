@@ -1055,7 +1055,7 @@ entries:
   repo: bookshelf/bookshelf
   npm: bookshelf
   problems:
-  - no updates for 853 days
+  - no updates for 855 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2281,7 +2281,7 @@ entries:
   repo: primus/primus
   npm: primus
   problems:
-  - no updates for 1131 days
+  - no updates for 1133 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2870,13 +2870,14 @@ entries:
   url: https://www.goatcounter.com
   branch: back-ends
   subcategory: Analytics and monitoring
-  license: EUPL-1.2
+  license: EUPL-1.2 (modified appendix)
   cost: freemium
   last_commit: '2026-09-27'
   verified: false
   note: Lightweight web analytics without tracking
   search: GoatCounter analytics and monitoring
   repo: arp242/goatcounter
+  license_url: https://github.com/arp242/goatcounter/blob/master/LICENSE
   problems:
   - license has no evidence (add license_url)
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -3225,17 +3226,15 @@ entries:
   url: https://www.openreplay.com
   branch: back-ends
   subcategory: Analytics and monitoring
-  license: ELv2
+  license: AGPL-3.0 default, some dirs MIT, ee/ under separate licence
   cost: freemium
   last_commit: '2026-12-10'
-  verified: false
+  verified: true
   note: Session replay and product analytics
   search: OpenReplay analytics and monitoring
   repo: openreplay/openreplay
-  license_url: https://www.openreplay.com
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/openreplay/openreplay/blob/main/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3490,7 +3489,7 @@ entries:
   search: JSONPlaceholder public apis
   repo: typicode/jsonplaceholder
   problems:
-  - no updates for 884 days
+  - no updates for 886 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -4841,20 +4840,18 @@ entries:
   url: https://liveblocks.io
   branch: back-ends
   subcategory: Realtime
-  license: Mixed, see LICENSE
+  license: Apache-2.0 and AGPL-3.0-or-later
   cost: freemium
   install: npm i @liveblocks/client
   last_commit: '2026-12-11'
-  verified: false
+  verified: true
   note: Hosted presence, comments and collaborative editing with client SDKs
   pick_first: false
   search: Liveblocks realtime self-hosted
   repo: liveblocks/liveblocks
   npm: '@liveblocks/client'
-  license_url: https://github.com/liveblocks/liveblocks/blob/main/LICENSE
-  problems:
-  - license says 'Mixed, see LICENSE' but npm_license is Apache-2.0
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/liveblocks/liveblocks/blob/HEAD/LICENSE
+  verified_by: auto
   facts:
     checked: '2026-12-12'
     link: 200
@@ -4870,7 +4867,7 @@ entries:
   url: https://www.postgresql.org/
   branch: back-ends
   subcategory: Databases
-  license: PostgreSQL
+  license: PostgreSQL License
   cost: free
   last_commit: '2026-12-11'
   verified: false

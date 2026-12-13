@@ -341,7 +341,7 @@ entries:
   url: https://modelcontextprotocol.io/docs/tools/inspector
   branch: agent-tooling
   subcategory: MCP servers
-  license: see LICENSE in repo (npm says "SEE LICENSE IN LICENSE")
+  license: Apache-2.0 for new code, MIT for older contributions, CC-BY-4.0 for docs
   cost: free
   install: npx @modelcontextprotocol/inspector
   last_commit: '2026-11-27'
@@ -350,8 +350,9 @@ entries:
   search: MCP Inspector debug MCP servers
   repo: modelcontextprotocol/inspector
   npm: '@modelcontextprotocol/inspector'
+  license_url: https://github.com/modelcontextprotocol/inspector/blob/main/LICENSE
   problems:
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license says 'Apache-2.0 for new code, MIT for older contributions, CC-BY-4.0 for docs' but npm_license is SEE LICENSE IN LICENSE
   facts:
     checked: '2026-11-27'
     link: 200
@@ -366,7 +367,7 @@ entries:
   url: https://github.com/modelcontextprotocol/servers
   branch: agent-tooling
   subcategory: MCP servers
-  license: see LICENSE in repo (npm says "SEE LICENSE IN LICENSE")
+  license: Apache-2.0 (new code), MIT (older code), CC-BY-4.0 (docs)
   cost: free
   install: npx -y @modelcontextprotocol/server-filesystem <dir>
   last_commit: '2026-11-27'
@@ -375,8 +376,9 @@ entries:
   search: modelcontextprotocol servers reference implementations
   repo: modelcontextprotocol/servers
   npm: '@modelcontextprotocol/server-filesystem'
+  license_url: https://github.com/modelcontextprotocol/servers/blob/main/LICENSE
   problems:
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  - license says 'Apache-2.0 (new code), MIT (older code), CC-BY-4.0 (docs)' but npm_license is SEE LICENSE IN LICENSE
   facts:
     checked: '2026-11-27'
     link: 200
@@ -4921,7 +4923,7 @@ entries:
   search: smol developer developer
   repo: smol-ai/developer
   problems:
-  - no updates for 978 days
+  - no updates for 980 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -7756,17 +7758,16 @@ entries:
   url: https://github.com/anthropics/claude-plugins-official
   branch: agent-tooling
   subcategory: Plugins and marketplaces
-  license: per plugin (check each)
+  license: Apache-2.0 (repo); per-plugin licences
   cost: free
   install: claude plugin install <name>@claude-plugins-official
   last_commit: '2026-12-11'
-  verified: false
+  verified: true
   note: you want vetted Claude Code plugins (Figma, Context7, Playwright, GitHub and more) installed by name
   search: anthropics claude-plugins-official marketplace
   repo: anthropics/claude-plugins-official
-  problems:
-  - license says 'per plugin (check each)' but gh_license is Apache-2.0
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://github.com/anthropics/claude-plugins-official
+  verified_by: auto
   facts:
     checked: '2026-12-10'
     link: 200

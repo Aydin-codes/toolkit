@@ -1831,7 +1831,7 @@ entries:
   url: https://n8n.io
   branch: deploy
   subcategory: CI and automation
-  license: Sustainable Use License
+  license: Sustainable Use License 1.0 (plus separate Enterprise licence for .ee files)
   cost: freemium
   install: npx n8n
   stack:
@@ -1844,7 +1844,7 @@ entries:
   npm: n8n
   license_url: https://github.com/n8n-io/n8n/blob/master/LICENSE.md
   problems:
-  - license says 'Sustainable Use License' but npm_license is SEE LICENSE IN LICENSE.md
+  - license says 'Sustainable Use License 1.0 (plus separate Enterprise licence for .ee files)' but npm_license is SEE LICENSE IN LICENSE.md
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
@@ -2192,7 +2192,7 @@ entries:
   search: mkcert local certificates
   repo: FiloSottile/mkcert
   problems:
-  - no updates for 850 days
+  - no updates for 852 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2753,7 +2753,7 @@ entries:
   url: https://www.openfaas.com
   branch: deploy
   subcategory: Serverless
-  license: OpenFaaS CE EULA
+  license: OpenFaaS CE EULA (OpenFaaS contributions); MIT for third-party contributions
   cost: freemium
   last_commit: '2026-10-23'
   verified: true

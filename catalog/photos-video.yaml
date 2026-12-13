@@ -58,7 +58,7 @@ entries:
   url: https://unsplash.com
   branch: photos-video
   subcategory: Photos
-  license: Unsplash License (free, not CC)
+  license: Unsplash License
   cost: free
   install: download, or the Unsplash API (needs an access key)
   verified: false
@@ -78,13 +78,13 @@ entries:
   url: https://www.pexels.com
   branch: photos-video
   subcategory: Photos
-  license: Pexels License (free, not CC)
+  license: Pexels License
   cost: free
   install: download, or the Pexels API (needs a key)
   verified: false
   note: 'Unsplash lacks the subject, or you also want free stock video from the same API Credit appreciated, not required; don''t sell unaltered copies. Terms: https://pexels.com/terms-of-service'
   search: Pexels free stock photos API
-  license_url: https://help.pexels.com/hc/en-us/articles/360042332714-What-are-the-rules-for-using-Pexels-photos-or-videos
+  license_url: https://www.pexels.com/license/
   problems:
   - link returned 403
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -96,13 +96,13 @@ entries:
   url: https://pixabay.com
   branch: photos-video
   subcategory: Photos
-  license: Pixabay Content License (free, not CC)
+  license: Pixabay Content License
   cost: free
   install: download, or the Pixabay API
   verified: false
   note: you want photos, vectors and illustrations from one free source with an API No standalone redistribution (don't ship the files as-is in a repo or asset pack); no credit needed.
   search: Pixabay content license free images
-  license_url: https://pixabay.com/en/service/license/
+  license_url: https://pixabay.com/service/license-summary/
   problems:
   - link returned 403
   - license has no evidence (add license_url)
@@ -199,11 +199,12 @@ entries:
   url: https://gratisography.com
   branch: photos-video
   subcategory: Stock photos
-  license: Gratisography License
+  license: The Free Gratisography Photo License
   cost: free
   verified: false
   note: Quirky free photos for commercial use
   search: Gratisography stock photos
+  license_url: https://gratisography.com/license/
   problems:
   - license has no evidence (add license_url)
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -215,14 +216,13 @@ entries:
   url: https://isorepublic.com
   branch: photos-video
   subcategory: Stock photos
-  license: ISO Republic License
+  license: CC0
   cost: free
-  verified: false
+  verified: true
   note: Free photos and videos under the ISO Republic licence
   search: ISO Republic stock photos
   license_url: https://isorepublic.com/license/
-  problems:
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -527,7 +527,7 @@ entries:
   url: https://sonniss.com/gameaudiogdc
   branch: photos-video
   subcategory: Music and sound effects
-  license: Sonniss royalty-free licence
+  license: Sonniss royalty-free licence (no AI training, no resale as sounds)
   cost: free
   verified: false
   note: Yearly free bundles of pro sound effects, no attribution
@@ -592,7 +592,7 @@ entries:
   url: https://unsplash.com/developers
   branch: photos-video
   subcategory: Photo and video APIs
-  license: Unsplash API Terms
+  license: Unsplash API Terms (images under Unsplash License)
   cost: freemium
   verified: false
   note: Search and hotlink photos; demo tier is 50 requests per hour, attribution and download tracking required
@@ -644,15 +644,14 @@ entries:
   url: https://api.openverse.org/v1/
   branch: photos-video
   subcategory: Photo and video APIs
-  license: Mixed CC per item
+  license: Creative Commons or public domain per item
   cost: free
   verified: false
   note: Search API for CC images and audio with licence fields
   search: Openverse API photo and video apis
-  license_url: https://openverse.org/about
+  license_url: https://docs.openverse.org/api/reference/made_with_ov.html
   problems:
   - license has no evidence (add license_url)
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
     checked: '2026-12-11'
     link: 200
@@ -677,11 +676,12 @@ entries:
   url: https://developers.google.com/tenor
   branch: photos-video
   subcategory: Photo and video APIs
-  license: Tenor API Terms
+  license: Tenor API Terms of Service + Google API ToS
   cost: free
   verified: false
   note: GIF search API from Google
   search: Tenor API photo and video apis
+  license_url: https://tenor.com/gifapi/documentation
   problems:
   - license has no evidence (add license_url)
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
@@ -1026,7 +1026,7 @@ entries:
   note: Command line image conversion and editing under an Apache-style licence
   search: ImageMagick image tooling
   repo: ImageMagick/ImageMagick
-  license_url: https://imagemagick.org/script/license.php
+  license_url: https://imagemagick.org/license/
   problems:
   - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   facts:
@@ -1152,7 +1152,7 @@ entries:
   search: BlurHash image tooling
   repo: woltapp/blurhash
   problems:
-  - no updates for 886 days
+  - no updates for 888 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1176,7 +1176,7 @@ entries:
   repo: evanw/thumbhash
   npm: thumbhash
   problems:
-  - no updates for 929 days
+  - no updates for 931 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1203,7 +1203,7 @@ entries:
   repo: donaldcwl/browser-image-compression
   npm: browser-image-compression
   problems:
-  - no updates for 1008 days
+  - no updates for 1010 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1478,7 +1478,7 @@ entries:
   search: Olive video editors and encoders
   repo: olive-editor/olive
   problems:
-  - no updates for 736 days
+  - no updates for 738 days
   facts:
     checked: '2026-12-11'
     link: 200

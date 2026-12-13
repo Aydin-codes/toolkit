@@ -267,16 +267,15 @@ entries:
   url: https://github.com/Templarian/MaterialDesign
   branch: icons
   subcategory: Icons
-  license: Pictogrammers Free License
+  license: Pictogrammers Free License (icons and fonts Apache-2.0, code MIT)
   cost: free
   last_commit: '2025-01-20'
   verified: false
   note: you want a very large community icon set in Material style
   search: Pictogrammers Material Design Icons
   repo: Templarian/MaterialDesign
-  license_url: https://raw.githubusercontent.com/Templarian/MaterialDesign/HEAD/LICENSE
+  license_url: https://github.com/Templarian/MaterialDesign/blob/master/LICENSE
   problems:
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
   - no updates in the last year
   facts:
     checked: '2026-12-10'
@@ -290,16 +289,15 @@ entries:
   url: https://iconify.design/icon-sets/
   branch: icons
   subcategory: Icons
-  license: list; license shown per set
+  license: per set (MIT, Apache-2.0, CC BY 4.0, CC0, ISC, GPL-2.0 and others)
   cost: free
   last_commit: '2026-12-10'
-  verified: false
+  verified: true
   search: Iconify icon sets browse
   repo: iconify/icon-sets
   npm: '@iconify/json'
-  problems:
-  - license says 'list; license shown per set' but npm_license is MIT
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://icon-sets.iconify.design/
+  verified_by: auto
   facts:
     checked: '2026-12-10'
     link: 200
@@ -635,7 +633,7 @@ entries:
   npm: css.gg
   license_url: https://github.com/astrit/css.gg
   problems:
-  - no updates for 837 days
+  - no updates for 839 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -663,7 +661,7 @@ entries:
   repo: akveo/eva-icons
   npm: eva-icons
   problems:
-  - no updates for 1378 days
+  - no updates for 1380 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -842,7 +840,7 @@ entries:
   repo: dariushhpg1/IconaMoon
   license_url: https://creativecommons.org/licenses/by/4.0/
   problems:
-  - no updates for 1882 days
+  - no updates for 1884 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -867,7 +865,7 @@ entries:
   repo: artcoholic/akar-icons
   npm: akar-icons-fonts
   problems:
-  - no updates for 995 days
+  - no updates for 997 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -893,7 +891,7 @@ entries:
   search: Lineicons icons
   repo: LineiconsHQ/Lineicons
   problems:
-  - no updates for 773 days
+  - no updates for 775 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -962,7 +960,7 @@ entries:
   search: Mage Icons icons
   repo: Mage-Icons/mage-icons
   problems:
-  - no updates for 985 days
+  - no updates for 987 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1258,7 +1256,7 @@ entries:
   search: Bytesize Icons icons
   repo: danklammer/bytesize-icons
   problems:
-  - no updates for 1523 days
+  - no updates for 1525 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1280,7 +1278,7 @@ entries:
   note: Fill style set by Steve Schoger
   search: Zondicons icons
   problems:
-  - no updates for 1466 days
+  - no updates for 1468 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1303,7 +1301,7 @@ entries:
   search: System UIcons icons
   repo: CoreyGinnivan/system-uicons
   problems:
-  - no updates for 1367 days
+  - no updates for 1369 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1431,7 +1429,7 @@ entries:
   repo: stephenhutchings/typicons.font
   license_url: https://creativecommons.org/licenses/by-sa/4.0/
   problems:
-  - no updates for 1967 days
+  - no updates for 1969 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1455,7 +1453,7 @@ entries:
   search: Evil Icons icons
   repo: evil-icons/evil-icons
   problems:
-  - no updates for 1879 days
+  - no updates for 1881 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1550,7 +1548,7 @@ entries:
   repo: erikflowers/weather-icons
   license_url: https://github.com/erikflowers/weather-icons
   problems:
-  - no updates for 1363 days
+  - no updates for 1365 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1596,7 +1594,7 @@ entries:
   search: SVG Spinners icons
   repo: n3r4zzurr0/svg-spinners
   problems:
-  - no updates for 1316 days
+  - no updates for 1318 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1693,7 +1691,7 @@ entries:
   repo: scottdejonge/map-icons
   license_url: https://github.com/scottdejonge/map-icons
   problems:
-  - no updates for 1022 days
+  - no updates for 1024 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1905,7 +1903,7 @@ entries:
   search: Cryptocurrency Icons icons
   repo: atomiclabs/cryptocurrency-icons
   problems:
-  - no updates for 844 days
+  - no updates for 846 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1976,7 +1974,7 @@ entries:
   search: File Icons icons
   repo: file-icons/icons
   problems:
-  - no updates for 1056 days
+  - no updates for 1058 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2441,7 +2439,7 @@ entries:
   search: react-feather icons
   npm: react-feather
   problems:
-  - no updates for 1032 days
+  - no updates for 1034 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2493,7 +2491,7 @@ entries:
   search: Vue Icons icons
   repo: vue-icons/vue-icons
   problems:
-  - no updates for 1050 days
+  - no updates for 1052 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2872,7 +2870,7 @@ entries:
   repo: svgstore/svgstore
   npm: svgstore
   problems:
-  - no updates for 1607 days
+  - no updates for 1609 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2899,7 +2897,7 @@ entries:
   repo: vbenjs/vite-plugin-svg-icons
   npm: vite-plugin-svg-icons
   problems:
-  - no updates for 853 days
+  - no updates for 855 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2926,7 +2924,7 @@ entries:
   repo: JetBrains/svg-sprite-loader
   npm: svg-sprite-loader
   problems:
-  - no updates for 1155 days
+  - no updates for 1157 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2952,7 +2950,7 @@ entries:
   search: Fontello icons
   repo: fontello/fontello
   problems:
-  - no updates for 1441 days
+  - no updates for 1443 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -2976,7 +2974,7 @@ entries:
   repo: Keyamoon/IcoMoon-Free
   license_url: https://creativecommons.org/licenses/by/4.0/
   problems:
-  - no updates for 3925 days
+  - no updates for 3927 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3006,18 +3004,16 @@ entries:
   url: https://www.svgrepo.com
   branch: icons
   subcategory: Tooling
-  license: mixed per icon
+  license: 'mixed per icon: SVG Repo License default, CC0, open source, CC BY/SA/NC, logo licence'
   cost: free
   install: web app
   stack:
   - vanilla
-  verified: false
+  verified: true
   note: Searchable SVG library; each icon carries its own licence
   search: SVG Repo icons
-  license_url: https://www.svgrepo.com
-  problems:
-  - license_url is the product's own page, not a licence or terms page
-  - licence unclear (not MIT/Apache/ISC/OFL-style and not clearly restricted)
+  license_url: https://www.svgrepo.com/page/licensing/
+  verified_by: auto
   facts:
     checked: '2026-12-11'
     link: 200
@@ -3038,7 +3034,7 @@ entries:
   repo: elrumordelaluz/svgson
   npm: svgson
   problems:
-  - no updates for 1142 days
+  - no updates for 1144 days
   facts:
     checked: '2026-12-11'
     link: 200

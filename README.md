@@ -25,7 +25,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/hero-dark.png">
-    <img src=".github/assets/hero-light.png" width="838" alt="What's in the toolkit. In the middle, SKILL.md, the index: your AI reads it first, then opens only the page it needs; it holds 12 project stacks, 12 rules, a quality checklist and license rules. Around it, ten categories with entry counts out of 4,246 in all: Front end 626 (frameworks, UI kits, motion, charts), Fonts 2,073 (Google Fonts, Fontshare), Icons and art 195, Photos and video 177, 3D 145, Back end 312 (databases, auth, payments), Deploy 118, PDF and print 90, Agent tools 342, Learn 168. 3,142 entries are verified.">
+    <img src=".github/assets/hero-light.png" width="838" alt="What's in the toolkit. In the middle, SKILL.md, the index: your AI reads it first, then opens only the page it needs; it holds 12 project stacks, 12 rules, a quality checklist and license rules. Around it, ten categories with entry counts out of 4,323 in all: Front end 626 (frameworks, UI kits, motion, charts), Fonts 2,073 (Google Fonts, Fontshare), Icons and art 195, Photos and video 177, 3D 145, Back end 369 (databases, auth, payments), Deploy 138, PDF and print 90, Agent tools 342, Learn 168. 3,255 entries are verified.">
   </picture>
 </p>
 
@@ -53,7 +53,7 @@ It works with any tool that reads `SKILL.md`: Claude Code, Codex, Cursor, Gemini
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/how-it-works-dark.png">
-    <img src=".github/assets/how-it-works-light.png" width="760" alt="Diagram, How the toolkit works: four numbered stages on a winding path. 1. Read SKILL.md: stack for 12 kinds of project, 12 rules to follow, license rules, which page to open. 2. Open one page: fonts (2,073), front end (626), assets such as icons, photos and 3D (517), back end, deploy and print (520), agent tools and learning (510). 3. Pick 1 to 3: fits your stack, free first, license allows it, verified first, the AI can install it. 4. Check the work: screenshots at 375 and 1440 px, keyboard and contrast, speed on mobile, no placeholders or fake claims.">
+    <img src=".github/assets/how-it-works-light.png" width="760" alt="Diagram, How the toolkit works: four numbered stages on a winding path. 1. Read SKILL.md: stack for 12 kinds of project, 12 rules to follow, license rules, which page to open. 2. Open one page: fonts (2,073), front end (626), assets such as icons, photos and 3D (517), back end, deploy and print (597), agent tools and learning (510). 3. Pick 1 to 3: fits your stack, free first, license allows it, verified first, the AI can install it. 4. Check the work: screenshots at 375 and 1440 px, keyboard and contrast, speed on mobile, no placeholders or fake claims.">
   </picture>
 </p>
 
@@ -65,10 +65,10 @@ It works with any tool that reads `SKILL.md`: Claude Code, Codex, Cursor, Gemini
 | [Fonts](reference/fonts.md), [Google Fonts](reference/fonts-google.md), [Fontshare](reference/fonts-fontshare.md) | Free fonts by style, type-scale tools, the full Google Fonts and Fontshare lists | 2,073 |
 | [Frameworks](reference/frameworks.md), [UI kits](reference/ui-kits.md), [Icons](reference/icons.md), [Motion](reference/motion.md), [3D](reference/3d.md), [Dataviz](reference/dataviz.md) | Frameworks, component libraries and registries, icon sets, animation, 3D tools, charts | 895 |
 | [Photos and video](reference/photos-video.md), [Illustrations](reference/illustrations.md), [Public-domain art](reference/public-domain-art.md) | Free asset sources with their licenses | 248 |
-| [Back ends](reference/back-ends.md), [Auth and payments](reference/auth-payments.md), [Deploy](reference/deploy.md), [PDF and print](reference/pdf-print.md) | Databases, auth, hosting, documents | 520 |
+| [Back ends](reference/back-ends.md), [Auth and payments](reference/auth-payments.md), [Deploy](reference/deploy.md), [PDF and print](reference/pdf-print.md) | Databases, auth, hosting, documents | 597 |
 | [Agent tooling](reference/agent-tooling.md), [Learning](reference/learning.md) | MCP servers, agent tools, repos to learn from | 510 |
 
-Counts are from `catalog/index.json` (4,246 entries in all; 3,142 verified). Some entries are still unverified.
+Counts are from `catalog/index.json` (4,323 entries in all; 3,255 verified). Some entries are still unverified.
 
 <details>
 <summary><b>A look inside <code>SKILL.md</code>: the stack it suggests for each kind of project</b></summary>
@@ -167,7 +167,7 @@ toolkit/
 
 ## Current limits
 
-- 1,104 of 4,246 entries are still unverified (a few hundred have an unclear license). Treat those as leads and check the source first.
+- 1,068 of 4,323 entries are still unverified (about 150 have an unclear license). Treat those as leads and check the source first.
 - Entries were harvested from awesome lists and checked by script. `install` commands are not tested, and some `SKILL.md` rows are still marked coming soon.
 - Licenses change. Check anything you'll sell or ship against the source before relying on it.
 

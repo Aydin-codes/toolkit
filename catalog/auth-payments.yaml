@@ -1685,7 +1685,7 @@ entries:
   repo: jaredhanson/passport
   npm: passport
   problems:
-  - no updates for 847 days
+  - no updates for 849 days
   facts:
     checked: '2026-12-11'
     link: 200
@@ -1987,7 +1987,7 @@ entries:
   npm: '@lemonsqueezy/lemonsqueezy.js'
   license_url: https://www.lemonsqueezy.com/terms
   problems:
-  - no updates for 766 days
+  - no updates for 768 days
   facts:
     checked: '2026-12-11'
     link: 200
